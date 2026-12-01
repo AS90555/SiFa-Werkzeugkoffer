@@ -140,3 +140,21 @@ Bis 17.11. galt eine Regel nur dann als belegt, wenn jede einzelne Maßnahme wö
 Seit 18.11. gilt: Eine Regel ist belegt, wenn beide Prüfer unabhängig mindestens eine Maßnahme wörtlich belegen und keiner einen Widerspruch findet. Jede Maßnahme ohne doppelten Beleg bleibt stehen, bekommt `fundstelle: keine` und erscheint im Bericht als „fachliche Empfehlung, ohne Fundstelle“. Sie steht auf Andres Liste `freigabe/Massnahmen-ohne-Fundstelle.md`; er entscheidet je Maßnahme: Erfahrung, streichen oder Quelle nennen. Die Verbindlichkeit richtet sich nur nach den Quellen der belegten Maßnahmen. Für Pflichten bleibt es streng: jede Aussage doppelt belegt.
 
 Die Läufe B001 bis B005 wurden ohne neue Prüfer nach dieser Regel neu ausgewertet: 52 statt 35 Regeln belegt.
+
+## Lern-Routine (seit 01.12.2026)
+
+Andre am 01.12.2026: Das System soll sich selbst aufbauen, lernen und Lücken schließen. Entschieden: drei Durchgänge pro Woche nachts (Mo, Mi, Fr), voller Umfang, Nachricht aufs Handy. Freigaben bleiben bei Andre.
+
+Ein Durchgang (`node lernen/routine.js weiter`, so oft aufrufen, bis FERTIG erscheint):
+
+1. **Vorrat.** Sind weniger als 40 freie Arbeitsplätze da, schlägt der Vorratsplaner (Sonnet, `agenten/vorratsplaner.md`) 48 neue vor. Etwa die Hälfte zielt auf vorgemerkte Themen aus `lernen/offene-themen.json`, damit sie ihren zweiten Fall bekommen und zur Regel werden können. `lernen/vorrat.js` nimmt nur an, was die Schranken einhält: Gruppe t01 bis t10, Faktoren 1 bis 11, kein Paar aus Branche und Bereich doppelt, keine Firmennamen, höchstens 60.
+2. **Lernen.** Ein Selbstlern-Zyklus wie oben (zwei Lernrunden, eine Prüfrunde, Lückenschluss mit Schranken).
+3. **Belegen.** Beleg-Lauf für die noch nie geprüften Regeln, höchstens 40, je Paket 5, Prüfer und Gegenprüfer auf Sonnet. Übernommen wird nur über `beleg/zusammenfuehren.js --uebernehmen`. Fehlen die Regelwerkstexte in der Umgebung, fällt der Schritt aus und der Bericht sagt es.
+4. **Freigabe vorbereiten.** Freigabe-Paket, Liste der Regeln ohne Beleg, Liste der Maßnahmen ohne Fundstelle, Werkzeug neu bauen.
+5. **Bericht.** `lernen/routinen/L00n.md`, Eintrag im Lernbuch, Leitstand, Sichern; eine Zeile `NACHRICHT:` für das Handy.
+
+**Bremse.** Die Routine hält das Lernen an (`lernen/bremse.json`), wenn zwei Prüfrunden hintereinander unter 80 % liegen oder die Stichprobe weniger als 7 von 10 Treffer-Urteilen bestätigt. Dann laufen nur noch Belege und Listen. Lösen darf die Bremse nur Andre: `node lernen/routine.js bremse-loesen` erst nach seinem ausdrücklichen Wort.
+
+**Was die Routine nie tut:** Freigaben setzen, `grundlage: erfahrung` setzen, Schranken lockern, Protokolle ändern, weitere geplante Aufgaben anlegen.
+
+**Kosten.** Ein Durchgang rund 3 bis 4 Millionen Tokens, 30 bis 60 Minuten.

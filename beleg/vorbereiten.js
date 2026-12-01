@@ -2,12 +2,12 @@
 'use strict';
 // Stellt einen Beleg-Lauf zusammen: wählt die meistgenutzten, noch nicht doppelt geprüften Regeln und Pflichten,
 // teilt sie in Pakete und schreibt die Aufträge für Prüfer (A) und Gegenprüfer (B).
-// Aufruf: node beleg/vorbereiten.js [--regeln 18] [--pflichten 6] [--pakete 2] [--zuerst R93,R94]
+// Aufruf: node beleg/vorbereiten.js [--regeln 18] [--pflichten 6] [--pakete 2 | --jepaket 5] [--zuerst R93,R94]
 const fs = require('fs'); const path = require('path');
 const { ladeBibliothek, fingerabdruck } = require('../kern/laden'); const { auswerten } = require('../kern/auswerten'); const { klartext } = require('../kern/klartext');
 const { ORT, WURZEL, textDateien } = require('./text');
 const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i > 0 ? Number(process.argv[i + 1]) : d; };
-const nRegeln = arg('regeln', 18), nPflichten = arg('pflichten', 6), nPakete = arg('pakete', 2);
+const nRegeln = arg('regeln', 18), nPflichten = arg('pflichten', 6), nPakete = arg('pakete', 2), jePaket = arg('jepaket', 0); // --jepaket 5: so viele Pakete, dass je Paket höchstens 5 Einträge liegen
 const zi = process.argv.indexOf('--zuerst'); const zuerst = zi > 0 ? process.argv[zi + 1].split(',') : []; const vor = x => (zuerst.includes(x.e.id) ? 1 : 0); // --zuerst R93,R94: diese Regeln auf jeden Fall aufnehmen
 const b = ladeBibliothek(path.join(WURZEL, 'bibliothek')); const lies = p => JSON.parse(fs.readFileSync(p, 'utf8'));
 const Q = new Map(b.quellen.map(q => [q.id, q])); const G = new Map(b.gefaehrdungen.map(g => [g.id, g]));
@@ -44,7 +44,7 @@ if (!alle.length) { console.log('Nichts zu prüfen: alle prüfbaren Einträge si
 const ld = path.join(WURZEL, 'beleg', 'laeufe'); fs.mkdirSync(ld, { recursive: true });
 const nr = 'B' + String(fs.readdirSync(ld).filter(x => /^B\d{3}$/.test(x)).length + 1).padStart(3, '0');
 const ordner = path.join(ld, nr); for (const u of ['pakete', 'auftraege', 'berichte']) fs.mkdirSync(path.join(ordner, u), { recursive: true });
-const pakete = Array.from({ length: Math.min(nPakete, alle.length) }, () => []); alle.forEach((e, i) => pakete[i % pakete.length].push(e));
+const pakete = Array.from({ length: Math.min(jePaket ? Math.ceil(alle.length / jePaket) : nPakete, alle.length) }, () => []); alle.forEach((e, i) => pakete[i % pakete.length].push(e));
 const ohneStelle = e => ({ ...e, quellen: e.quellen.map(({ behauptete_stelle, ...q }) => q) });
 pakete.forEach((p, i) => {
   const name = 'P' + (i + 1);

@@ -104,3 +104,13 @@ test('Unterlagen: Eingaben der Fachkraft landen im Maßnahmenplan, „entfällt�
   for (const t of ['Meisterin', '15.12.2026', 'Fachkraft A']) assert.ok(html.includes(t), t);
   if (m2) assert.ok(zahlen.pruefliste <= vorher - 2, 'erfasste Maßnahmen verlassen die Prüfliste');
 });
+test('Vorrat: nur gültige, neue Aufträge ohne Firmennamen werden angenommen', () => {
+  const { pruefe } = require('../lernen/vorrat'); const abd = require('../lernen/abdeckung.json'); const alt = abd.auftraege.find(a => a.feld === 'bghm');
+  const { gut, fehler } = pruefe({ auftraege: [
+    { gruppe: 't03', branche: 'Metall, Federnfertigung', bereich: 'Wickelautomat beim Rüsten', faktoren: [1, 8] },
+    { gruppe: alt.gruppe, branche: alt.branche, bereich: alt.bereich, faktoren: [1] },
+    { gruppe: 't04', branche: 'Muster GmbH', bereich: 'Montagehalle Nord', faktoren: [1] },
+    { gruppe: 't12', branche: 'Holz, Tischlerei', bereich: 'Kantenanleimer', faktoren: [0] },
+    { gruppe: 't05', branche: 'Holz, Tischlerei', bereich: 'Plattenaufteilsäge im Keller', faktoren: [1], thema: 'gibt es nicht' }] }, abd);
+  assert.strictEqual(gut.length, 1); assert.strictEqual(fehler.length, 4);
+});

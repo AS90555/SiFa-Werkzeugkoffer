@@ -22,6 +22,7 @@ Sprache: Deutsch, klar, ohne Fachjargon aus der Softwareentwicklung. Andre ist F
 - `grundlage: erfahrung` an einer Maßnahme setzt nur Andre.
 - Agenten bekommen ihre Aufträge aus den erzeugten Auftragsdateien, nicht frei formuliert. Sprecher laufen auf dem kleinsten Modell.
 - Selbstlern-Zyklus: `node lernen/zyklus.js weiter` sagt, was zu tun ist und welche Agenten mit welchem Modell zu starten sind. Lücken schließt dort nur `lernen/uebernehmen.js` innerhalb seiner Schranken (`docs/05_Lernkreislauf.md`). Die Schranken nicht lockern, ohne dass Andre es sagt.
+- Lern-Routine (geplante Aufgabe Mo, Mi, Fr nachts): `node lernen/routine.js weiter` bis FERTIG, Agenten genau wie angegeben starten. Die Bremse (`lernen/bremse.json`) löst nur Andre (`node lernen/routine.js bremse-loesen` erst nach seinem ausdrücklichen Wort).
 - Protokolle in `protokolle/` nie verändern.
 - Keine Unterlagen von Andres Arbeitgeber verwenden.
 - Protokolle und Fälle enthalten keinen Firmennamen, keinen Ort und keine Personennamen. Taucht so etwas in einem Diktat auf, vor dem Ablegen durch eine neutrale Bezeichnung ersetzen und Andre darauf hinweisen.
