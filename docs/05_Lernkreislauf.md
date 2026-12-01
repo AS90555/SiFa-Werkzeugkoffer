@@ -72,7 +72,7 @@ Eine Aussage gilt als belegt, wenn A und B unabhängig ein Zitat liefern, das w�
 
 Maßnahmen ohne Fundstelle werden gestrichen, umformuliert oder von Andre als Erfahrungswissen gekennzeichnet (`grundlage: erfahrung`). Sie erscheinen dann offen als Empfehlung der Fachkraft, nicht als Vorschrift.
 
-Die Regelwerkstexte liegen außerhalb des Repositorys (Umgebungsvariable `REGELWERK_TEXT`, sonst der Nachbarordner `regelwerk-text`). Sie entstehen aus den PDF-Dateien im Regelwerk-Ordner auf Andres Rechner.
+Die Regelwerkstexte liegen außerhalb dieses öffentlichen Repositorys (Umgebungsvariable `REGELWERK_TEXT`, sonst der Nachbarordner `regelwerk-text`). Sie entstehen aus den PDF-Dateien im Regelwerk-Ordner auf Andres Rechner. Gesichert sind sie im privaten Repository `AS90555/Andr-Schenkelberger` (seit 01.12.2026); die Lern-Routine klont es nach `regelwerk-text`. Neue Textfassungen dort ablegen, das Repository bleibt privat.
 
 ## Schleife Freigeben
 
