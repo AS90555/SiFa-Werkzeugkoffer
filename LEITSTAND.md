@@ -31,7 +31,7 @@ Stand nach R022 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand
 | Regeln nur einfach geprüft | 0 |
 | Pflichten doppelt belegt | 20 von 20 |
 | Von Andre freigegeben | 34 Regeln, 19 Pflichten |
-| Freie Aufträge im Abdeckungsplan | 49 von 263 |
+| Freie Aufträge im Abdeckungsplan | 97 von 311 |
 
 ## Runden
 
