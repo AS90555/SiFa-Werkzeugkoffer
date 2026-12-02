@@ -1,0 +1,27 @@
+{
+ "runde": "R024",
+ "uebernommen": {
+  "merkmale": [
+   "m.ionisierend",
+   "m.dichtstoff"
+  ],
+  "gefaehrdungen": [
+   "g-ionisierend"
+  ],
+  "stammdaten": [
+   "material/roentgenstrahlung",
+   "material/silikon_dichtstoff"
+  ],
+  "woerter": [
+   "durchstrahlungsprüfung, röntgenkabine, bleikabine, strahlenbereich",
+   "silikon, dichtstoff, kartuschenkleber"
+  ],
+  "regeln": [
+   "R145 Ionisierende Strahlung bei der Röntgenprüfung",
+   "R146 Dichtstoff und Kleber: Dämpfe und Hautkontakt"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 37
+}

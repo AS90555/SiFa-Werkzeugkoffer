@@ -6516,5 +6516,84 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R145",
+  "name": "Ionisierende Strahlung bei der Röntgenprüfung",
+  "wenn": "m.ionisierend",
+  "entsteht": "Wer bei laufender oder nicht gesicherter Anlage in den Strahlenbereich gelangt oder die Tür öffnet, kann unzulässig bestrahlt werden",
+  "gefaehrdung": "g-ionisierend",
+  "massnahmen": [
+   {
+    "id": "R145-M1",
+    "art": "T",
+    "text": "Strahlenbereich abschirmen und die Tür so verriegeln, dass die Anlage beim Öffnen abschaltet und bei offener Tür nicht einschaltbar ist"
+   },
+   {
+    "id": "R145-M2",
+    "art": "T",
+    "text": "Warnlampe am Eingang funktionsfähig halten und im Kabineninneren eine Möglichkeit zum Öffnen und Abschalten vorsehen"
+   },
+   {
+    "id": "R145-M3",
+    "art": "O",
+    "text": "Schlüssel des Schalters abziehen und verwahren, Zutritt zum Strahlenbereich regeln, bei Störungen nur bei ausgeschalteter Anlage nachsehen"
+   },
+   {
+    "id": "R145-M4",
+    "art": "O",
+    "text": "Personendosimeter ordnungsgemäß tragen und aufbewahren"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "hersteller",
+    "stelle": null
+   },
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R146",
+  "name": "Dichtstoff und Kleber: Dämpfe und Hautkontakt",
+  "wenn": "m.dichtstoff",
+  "entsteht": "Beim Verarbeiten von Dichtstoff oder Kleber können Dämpfe eingeatmet werden und der Stoff kann auf die Haut gelangen",
+  "gefaehrdung": "g-haut-augen",
+  "massnahmen": [
+   {
+    "id": "R146-M1",
+    "art": "T",
+    "text": "Für Frischluft oder Lüftung beim Verarbeiten sorgen, besonders in geschlossenen Räumen"
+   },
+   {
+    "id": "R146-M2",
+    "art": "O",
+    "text": "Sicherheitsdatenblatt beachten und Beschäftigte zum Stoff unterweisen"
+   },
+   {
+    "id": "R146-M3",
+    "art": "P",
+    "text": "Geeignete Schutzhandschuhe und Schutzbrille tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   },
+   {
+    "id": "sdb",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

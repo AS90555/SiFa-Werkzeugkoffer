@@ -789,6 +789,20 @@
    "merkmale": [
     "m.durchschlag"
    ]
+  },
+  {
+   "id": "roentgenstrahlung",
+   "name": "Röntgenstrahlung im Prüfbereich, Strahlenbereich einer Durchstrahlungsprüfung",
+   "merkmale": [
+    "m.ionisierend"
+   ]
+  },
+  {
+   "id": "silikon_dichtstoff",
+   "name": "Silikon, Dichtstoff aus der Kartusche",
+   "merkmale": [
+    "m.dichtstoff"
+   ]
   }
  ],
  "vorgang": [

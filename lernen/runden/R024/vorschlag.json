@@ -1,0 +1,59 @@
+{"runde": "R024",
+ "merkmale": [
+  {"id": "m.ionisierend", "name": "Quelle ionisierender Strahlung: Röntgenanlage im Prüfbetrieb, Strahlenbereich"},
+  {"id": "m.dichtstoff", "name": "Dichtstoff oder Kleber aus Kartusche oder Kessel mit Geruch: Dämpfe und Hautkontakt"}
+ ],
+ "gefaehrdungen": [
+  {"id": "g-ionisierend", "faktor": 7, "name": "Strahlenschaden durch ionisierende Strahlung im Strahlenbereich",
+   "anlass": [{"kennung": "R016-01", "stelle": "Die Schweißnaht wird mit einem mobilen Röntgengerät durchstrahlt"},
+              {"kennung": "R024-04", "stelle": "öffnet die Tür mit einem Haken und schaut nach"}]}
+ ],
+ "stammdaten": [
+  {"typ": "material", "id": "roentgenstrahlung", "name": "Röntgenstrahlung im Prüfbereich, Strahlenbereich einer Durchstrahlungsprüfung", "merkmale": ["m.ionisierend"],
+   "anlass": [{"kennung": "R024-04", "stelle": "Bleikabine mit Schiebetür"}]},
+  {"typ": "material", "id": "silikon_dichtstoff", "name": "Silikon, Dichtstoff aus der Kartusche", "merkmale": ["m.dichtstoff"],
+   "anlass": [{"kennung": "R024-08", "stelle": "Abgedichtet wird mit Silikon aus der Kartusche"}]}
+ ],
+ "woerter": [
+  {"worte": ["durchstrahlungsprüfung", "röntgenkabine", "bleikabine", "strahlenbereich"], "material": ["roentgenstrahlung"]},
+  {"worte": ["silikon", "dichtstoff", "kartuschenkleber"], "material": ["silikon_dichtstoff"]}
+ ],
+ "regeln": [
+  {"name": "Ionisierende Strahlung bei der Röntgenprüfung", "wenn": "m.ionisierend",
+   "entsteht": "Wer bei laufender oder nicht gesicherter Anlage in den Strahlenbereich gelangt oder die Tür öffnet, kann unzulässig bestrahlt werden",
+   "gefaehrdung": "g-ionisierend",
+   "massnahmen": [
+    {"art": "T", "text": "Strahlenbereich abschirmen und die Tür so verriegeln, dass die Anlage beim Öffnen abschaltet und bei offener Tür nicht einschaltbar ist"},
+    {"art": "T", "text": "Warnlampe am Eingang funktionsfähig halten und im Kabineninneren eine Möglichkeit zum Öffnen und Abschalten vorsehen"},
+    {"art": "O", "text": "Schlüssel des Schalters abziehen und verwahren, Zutritt zum Strahlenbereich regeln, bei Störungen nur bei ausgeschalteter Anlage nachsehen"},
+    {"art": "O", "text": "Personendosimeter ordnungsgemäß tragen und aufbewahren"}
+   ],
+   "quellen": ["hersteller", "arbschg"],
+   "anlass": [{"kennung": "R016-01", "stelle": "Die Schweißnaht wird mit einem mobilen Röntgengerät durchstrahlt"},
+              {"kennung": "R024-04", "stelle": "öffnet die Tür mit einem Haken und schaut nach"}]},
+  {"name": "Dichtstoff und Kleber: Dämpfe und Hautkontakt", "wenn": "m.dichtstoff",
+   "entsteht": "Beim Verarbeiten von Dichtstoff oder Kleber können Dämpfe eingeatmet werden und der Stoff kann auf die Haut gelangen",
+   "gefaehrdung": "g-haut-augen",
+   "massnahmen": [
+    {"art": "T", "text": "Für Frischluft oder Lüftung beim Verarbeiten sorgen, besonders in geschlossenen Räumen"},
+    {"art": "O", "text": "Sicherheitsdatenblatt beachten und Beschäftigte zum Stoff unterweisen"},
+    {"art": "P", "text": "Geeignete Schutzhandschuhe und Schutzbrille tragen"}
+   ],
+   "quellen": ["gefstoffv", "sdb"],
+   "anlass": [{"kennung": "R018-01", "stelle": "im Vorratsbehälter schmilzt der Schmelzkleber"},
+              {"kennung": "R024-08", "stelle": "Abgedichtet wird mit Silikon aus der Kartusche"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Beschädigte Akkuzellen: Brand beim Öffnen und Löten", "grund": "Einzelfall; die Gefahr (Brand) ist eine andere als beim vorgemerkten Elektrolyt-Thema",
+   "anlass": [{"kennung": "R024-01", "stelle": "einige haben Schäden an der Hülle"}]},
+  {"thema": "Seitenschneider von Hand: Schnitt an Drahtenden", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R024-01", "stelle": "mit einem Seitenschneider von Hand herausgeschnitten"}]},
+  {"thema": "Chemikalien in Kanistern an der Dunkelkammer", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R024-04", "stelle": "Chemikalien stehen in Kanistern am Waschbecken"}]},
+  {"thema": "Quetschen der Hand beim Entnehmen von Angüssen am Spritzgießwerkzeug", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R024-05", "stelle": "Der Bediener entnimmt die Angüsse von Hand."}]},
+  {"thema": "Kippen eines Behälters auf Böcken", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R024-07", "stelle": "zwei oder drei stehen gleichzeitig auf Böcken"}]}
+ ],
+ "erledigt": ["Ionisierende Strahlung bei der Röntgenprüfung", "Dämpfe und Hautkontakt bei Schmelzkleber"]
+}

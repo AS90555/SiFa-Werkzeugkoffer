@@ -124,16 +124,6 @@
   ]
  },
  {
-  "thema": "Ionisierende Strahlung bei der Röntgenprüfung",
-  "seit": "R016",
-  "anlass": [
-   {
-    "kennung": "R016-01",
-    "stelle": "Die Schweißnaht wird mit einem mobilen Röntgengerät durchstrahlt"
-   }
-  ]
- },
- {
   "thema": "Erfassen der Hände an Drahtführung und Werkzeug eines Federwindeautomaten",
   "seit": "R016",
   "anlass": [
@@ -170,16 +160,6 @@
    {
     "kennung": "R017-04",
     "stelle": "stellt es hinten mit einer Gurtsicherung fest"
-   }
-  ]
- },
- {
-  "thema": "Dämpfe und Hautkontakt bei Schmelzkleber",
-  "seit": "R018",
-  "anlass": [
-   {
-    "kennung": "R018-01",
-    "stelle": "im Vorratsbehälter schmilzt der Schmelzkleber"
    }
   ]
  },
@@ -340,6 +320,56 @@
    {
     "kennung": "R023-01",
     "stelle": "mit einer Handkurbel über eine Rolle hoch"
+   }
+  ]
+ },
+ {
+  "thema": "Beschädigte Akkuzellen: Brand beim Öffnen und Löten",
+  "seit": "R024",
+  "anlass": [
+   {
+    "kennung": "R024-01",
+    "stelle": "einige haben Schäden an der Hülle"
+   }
+  ]
+ },
+ {
+  "thema": "Seitenschneider von Hand: Schnitt an Drahtenden",
+  "seit": "R024",
+  "anlass": [
+   {
+    "kennung": "R024-01",
+    "stelle": "mit einem Seitenschneider von Hand herausgeschnitten"
+   }
+  ]
+ },
+ {
+  "thema": "Chemikalien in Kanistern an der Dunkelkammer",
+  "seit": "R024",
+  "anlass": [
+   {
+    "kennung": "R024-04",
+    "stelle": "Chemikalien stehen in Kanistern am Waschbecken"
+   }
+  ]
+ },
+ {
+  "thema": "Quetschen der Hand beim Entnehmen von Angüssen am Spritzgießwerkzeug",
+  "seit": "R024",
+  "anlass": [
+   {
+    "kennung": "R024-05",
+    "stelle": "Der Bediener entnimmt die Angüsse von Hand."
+   }
+  ]
+ },
+ {
+  "thema": "Kippen eines Behälters auf Böcken",
+  "seit": "R024",
+  "anlass": [
+   {
+    "kennung": "R024-07",
+    "stelle": "zwei oder drei stehen gleichzeitig auf Böcken"
    }
   ]
  }
