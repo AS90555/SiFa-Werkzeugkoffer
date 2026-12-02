@@ -1,0 +1,17 @@
+{"id":"R023-07",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Schwebende Last fällt herab","grund":"Schrank am Hallenkran, Maßnahmen Niemand unter der Last und Anschlagmittel prüfen passen."},
+  {"nr":2,"urteil":"getroffen","system":"Schnitt- und Stichverletzung","grund":"Scharfe Blechkanten, Maßnahmen Entgraten und Schnittschutzhandschuhe passen."},
+  {"nr":3,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Verteiler unter Spannung, Maßnahme spannungsfreien Zustand herstellen und Elektrofachkraft passen."},
+  {"nr":4,"urteil":"getroffen","system":"Muskel-Skelett-Beschwerden durch Zwangshaltung","grund":"Gebückt und über Kopf, Maßnahmen zur Vermeidung von Zwangshaltungen passen."},
+  {"nr":5,"urteil":"getroffen","system":"Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge","grund":"Stückzahlvorgabe und Überstunden, Maßnahmen zur Arbeitsgestaltung passen."},
+  {"nr":6,"urteil":"getroffen","system":"Stolpern, Rutschen, Stürzen","grund":"Mangel-Eintrag zum glatten Boden durch Späne, Maßnahme Verunreinigungen beseitigen passt."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Gehörschaden durch Lärm","urteil":"unbegruendet","grund":"Das Protokoll nennt keinen Lärm."},
+  {"gefaehrdung":"Kontakt mit laufendem Werkzeug","urteil":"unbegruendet","grund":"Nur ein Akkuschrauber zum Bohren, kein offenes Werkzeug mit Rückschlag genannt."},
+  {"gefaehrdung":"Getroffen werden von Klammer oder Teil","urteil":"unbegruendet","grund":"Keine Funken, Splitter oder Trennscheibe im Protokoll."},
+  {"gefaehrdung":"Atemwegserkrankung durch Staub","urteil":"unbegruendet","grund":"Das Protokoll nennt Späne, aber keinen Metall- oder Schleifstaub."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"Kraftbetriebene Geräte wie Kran und Akkuschrauber, Unterweisung und Bedienung sind zu prüfen."},
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"\"Gereinigt wird mit Pressluft\"."}
+ ]}

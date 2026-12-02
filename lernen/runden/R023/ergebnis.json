@@ -1,0 +1,150 @@
+{
+ "runde": "R023",
+ "blind": true,
+ "regeln": 144,
+ "quote": 81,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 39,
+  "schritte": 28,
+  "maengel": 41
+ },
+ "faelle": [
+  {
+   "id": "R023-01",
+   "arbeitsplatz": "Reinigung und Wartung der Kühlschmierstoffanlage",
+   "branche": "Metall, Maschinenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R023-02",
+   "arbeitsplatz": "Prüffeld für Wicklungen",
+   "branche": "Metall, Transformatorenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R023-03",
+   "arbeitsplatz": "Bremsenprüfstand für Lkw",
+   "branche": "Kfz, Nutzfahrzeugwerkstatt",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R023-04",
+   "arbeitsplatz": "Beschicken der Hackschnitzelfeuerung und Aschentsorgung",
+   "branche": "Holz, Biomasseheizwerk",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R023-05",
+   "arbeitsplatz": "Schichtbetrieb an der Eckverbindung im Akkord",
+   "branche": "Holz, Fensterbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R023-06",
+   "arbeitsplatz": "Reinigung unter dem Rollengang",
+   "branche": "Holz, Sägewerk",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R023-07",
+   "arbeitsplatz": "Montage von Schaltschränken in der Fertigung",
+   "branche": "Metall, Maschinenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R023-08",
+   "arbeitsplatz": "Abfüllen und Sieben von Metallpulver",
+   "branche": "Metall, Pulverherstellung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 13,
+   "verfehlt": 0
+  },
+  "2": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "4": {
+   "getroffen": 0,
+   "verfehlt": 2
+  },
+  "5": {
+   "getroffen": 0,
+   "verfehlt": 3
+  },
+  "7": {
+   "getroffen": 5,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "10": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "11": {
+   "getroffen": 1,
+   "verfehlt": 1
+  }
+ },
+ "schiedsrichter": {
+  "quote": 81,
+  "getroffen": 35,
+  "rueckfrage": 2,
+  "verfehlt": 6,
+  "unbegruendet": 0,
+  "zBerechtigt": 30,
+  "zTypisch": 6,
+  "zUnbegruendet": 6
+ }
+}

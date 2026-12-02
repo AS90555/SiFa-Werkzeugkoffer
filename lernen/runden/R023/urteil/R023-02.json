@@ -1,0 +1,13 @@
+{"id":"R023-02",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Stromschlag an Käfig und Anschlussklemmen ist gemeint, Maßnahmen Abdecken, spannungsfrei, Elektrofachkraft passen."},
+  {"nr":2,"urteil":"getroffen","system":"Schwebende Last fällt herab","grund":"Spule am Kran, Maßnahmen Niemand unter der Last und Anschlagmittel prüfen passen."},
+  {"nr":3,"urteil":"getroffen","system":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","grund":"Mangel-Eintrag zu fehlender Lüftung im Raum mit aushärtendem Harz, Maßnahme Lüftung instand setzen passt."},
+  {"nr":4,"urteil":"rueckfrage","system":"Brand oder Explosion durch entzündbare Stoffe oder Gase","grund":"Brand durch Durchschlag steht nur unter den Rückfragen."},
+  {"nr":5,"urteil":"getroffen","system":"Belastung durch Kälte, Hitze oder Zugluft","grund":"Hohe Raumtemperatur im Sommer, Lüftung und Trinkpausen passen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","urteil":"berechtigt","grund":"\"Die Tür geht auf ... der Schalter ist mit einem Draht überbrückt\"."},
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"\"Die Lackdrähte liegen in Ringen auf dem Boden\"."},
+  {"gefaehrdung":"Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung","urteil":"berechtigt","grund":"\"ein Nachweis zur letzten Prüfung der Erdung fehlt\"."}
+ ]}

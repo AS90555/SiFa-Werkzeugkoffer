@@ -1,0 +1,18 @@
+{"id":"R023-04",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Einzug von Hand oder Arm","grund":"Nachgreifen am laufenden Band, Maßnahme Reinigen und Entstören nur im Stillstand passt."},
+  {"nr":2,"urteil":"getroffen","system":"Absturz aus der Höhe","grund":"Bunkergrube mit offenem Rand, Öffnungen umwehren und Absturzsicherung herstellen passen."},
+  {"nr":3,"urteil":"verfehlt","system":null,"grund":"Entzünden von Material durch glühende Asche ist nicht gemeint, der Brandeintrag betrifft nur Staubschichten."},
+  {"nr":4,"urteil":"verfehlt","system":null,"grund":"Kein Eintrag zur Atemwegsbelastung durch Holzstaub, der Eintrag zu Gasen und Rauch meint ein anderes Verfahren."},
+  {"nr":5,"urteil":"verfehlt","system":null,"grund":"Nichts zu Schimmelsporen in der Systemliste, auch nicht unter den Rückfragen."},
+  {"nr":6,"urteil":"getroffen","system":"Gehörschaden durch Lärm","grund":"Lärm des Gebläses, Lärmminderung und Gehörschutz passen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","urteil":"typisch","grund":"Schaufeln der Hackschnitzel und Hantieren am Kessel gehören typischerweise zu körperlicher Belastung."},
+  {"gefaehrdung":"Unerwarteter Anlauf im Sonderbetrieb","urteil":"berechtigt","grund":"\"das Gebläse reinigt das Betriebspersonal, wenn es verstopft ist\" und Wartung durch den Heizungsbauer."},
+  {"gefaehrdung":"Brand oder Staubexplosion","urteil":"berechtigt","grund":"\"im Licht von der Tür sieht man Staubfahnen\"."},
+  {"gefaehrdung":"Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf","urteil":"berechtigt","grund":"\"die Asche ist noch warm und glüht manchmal\"."},
+  {"gefaehrdung":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","urteil":"berechtigt","grund":"\"Beim Öffnen der Kesseltür riecht es nach Rauch\"."},
+  {"gefaehrdung":"Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten","urteil":"berechtigt","grund":"\"den zieht man über den Hof\" (Container auf Rädern)."},
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"\"greift der Mitarbeiter am laufenden Band nach, mit einer Holzstange in der Hand\"."}
+ ]}

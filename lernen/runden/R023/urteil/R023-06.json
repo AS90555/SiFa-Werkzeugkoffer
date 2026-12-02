@@ -1,0 +1,17 @@
+{"id":"R023-06",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","grund":"Mangel-Eintrag zur nicht abgedeckten Lücke neben den Ketten und zum weiterlaufenden Gang, Maßnahme Schutzeinrichtung herstellen passt."},
+  {"nr":2,"urteil":"verfehlt","system":null,"grund":"Sturz beim Auf- und Abstieg über Leiter und Gitterrost ist nicht gemeint, die Stolpereinträge betreffen Späne am Boden."},
+  {"nr":3,"urteil":"verfehlt","system":null,"grund":"Schimmelpilzsporen kommen in der Systemliste nicht vor, der Holzstaub-Eintrag hat dafür keine passenden Maßnahmen."},
+  {"nr":4,"urteil":"getroffen","system":"Gehörschaden durch Lärm","grund":"Lärm der Säge, Lärmminderung und Gehörschutz passen."},
+  {"nr":5,"urteil":"getroffen","system":"Muskel-Skelett-Beschwerden durch Zwangshaltung","grund":"Ständig gebückte und hockende Haltung, Maßnahmen zur Vermeidung von Zwangshaltungen passen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","urteil":"berechtigt","grund":"\"Die Schaufel ist schwer, weil das Material nass ist\"."},
+  {"gefaehrdung":"Unerwarteter Anlauf im Sonderbetrieb","urteil":"berechtigt","grund":"\"Der Rollengang läuft dabei weiter\" während der Reinigung."},
+  {"gefaehrdung":"Atemwegserkrankung durch Holzstaub","urteil":"typisch","grund":"Rinde und Sägemehl im Sägewerk, Staub wird beim Schaufeln aufgewirbelt."},
+  {"gefaehrdung":"Brand oder Staubexplosion","urteil":"typisch","grund":"Sägemehl etwa zwanzig Zentimeter hoch unter dem Gang."},
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"\"Unter dem Gang liegen Rinde, Sägemehl und nasse Späne etwa zwanzig Zentimeter hoch\"."},
+  {"gefaehrdung":"Unfall oder Fehlgriff durch unzureichende Beleuchtung","urteil":"berechtigt","grund":"\"eine Lampe gibt es nicht, er arbeitet mit der Taschenlampe am Helm\"."},
+  {"gefaehrdung":"Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung","urteil":"berechtigt","grund":"\"sie steht nicht im Plan\"."}
+ ]}

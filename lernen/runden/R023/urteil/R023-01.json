@@ -1,0 +1,15 @@
+{"id":"R023-01",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Absturz aus der Höhe","grund":"Der Mangel-Eintrag zur Plattform ohne Geländer und zum nicht abgedeckten Tankdeckel meint dieselbe Gefahr, die Maßnahme Absturzsicherung herstellen passt."},
+  {"nr":2,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Mangel-Eintrag zur fehlenden Schrankabdeckung, Maßnahme Schaltschränke geschlossen halten passt."},
+  {"nr":3,"urteil":"getroffen","system":"Haut- und Atemwegserkrankung durch Kühlschmierstoff","grund":"Hautkontakt und Dämpfe über dem Tank sind gemeint, Hautschutz, Handschuhe und Absaugung passen."},
+  {"nr":4,"urteil":"getroffen","system":"Stolpern, Rutschen, Stürzen","grund":"Mangel-Eintrag zum feuchten, glatten Boden mit Pfützen, Maßnahme Verunreinigungen beseitigen passt."},
+  {"nr":5,"urteil":"verfehlt","system":null,"grund":"Keine Gefährdung zu Überlastung durch Handkurbel und Schlammkübel in der Systemliste, nur eine Rückfrage zu Hand-Arm-Beschwerden, die andere Gefahr meint."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Unerwarteter Anlauf im Sonderbetrieb","urteil":"typisch","grund":"Wartung der Pumpen und Filterwagen durch den Instandhaltungsmann (\"Die Wartung macht der Instandhaltungsmann\")."},
+  {"gefaehrdung":"Last fällt, rutscht oder trifft Personen","urteil":"unbegruendet","grund":"Der Kübel wird mit Handkurbel hochgezogen, das Protokoll nennt keine Last über Personen."},
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"\"dabei steht er über dem offenen Tank und atmet den Dampf ein\"."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"\"Bei der Reinigung trägt er keine Handschuhe\"."},
+  {"gefaehrdung":"Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung","urteil":"berechtigt","grund":"\"Der Wartungsplan hängt an der Tür, ist aber vom letzten Jahr\"."}
+ ]}

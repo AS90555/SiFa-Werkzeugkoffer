@@ -1,0 +1,19 @@
+{"id":"R023-05",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Quetschen und Scheren an bewegten Teilen","grund":"Hand im Bereich der Pressbacke, Maßnahme Schutzeinrichtung prüfen, nichts überbrücken passt."},
+  {"nr":2,"urteil":"getroffen","system":"Unerwarteter Anlauf im Sonderbetrieb","grund":"Eingriff bei Stillstand mit gespeicherter Energie, Maßnahme Abschalten und sichern passt zum nicht abgelassenen Druck."},
+  {"nr":3,"urteil":"getroffen","system":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","grund":"Schwere Flügel von Hand gehoben, Hebehilfe und Tätigkeitswechsel passen."},
+  {"nr":4,"urteil":"getroffen","system":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","grund":"Mangel-Eintrag zur abgeschalteten Absaugung aus demselben Anlass, Maßnahme Absaugung instand setzen passt zur Ursache."},
+  {"nr":5,"urteil":"getroffen","system":"Gehörschaden durch Lärm","grund":"Lärm von Presse und Nachbarmaschinen, Lärmminderung und Gehörschutz passen."},
+  {"nr":6,"urteil":"getroffen","system":"Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge","grund":"Akkord und Takt, Maßnahmen zur Gestaltung der Arbeitsabläufe passen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Atemwegserkrankung durch Holzstaub","urteil":"berechtigt","grund":"\"Späne und Staub liegen am Boden\" und \"Gereinigt wird ... mit Druckluft\"."},
+  {"gefaehrdung":"Brand oder Staubexplosion","urteil":"berechtigt","grund":"\"Späne und Staub liegen am Boden\"."},
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"\"Späne und Staub liegen am Boden\"."},
+  {"gefaehrdung":"Atemwegserkrankung durch Staub","urteil":"berechtigt","grund":"\"Gereinigt wird am Schichtende mit Druckluft\", Staub wird aufgewirbelt."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"Kraftbetriebene Eckverbindungsmaschine, Unterweisung und Betriebsanweisung sind zu prüfen."},
+  {"gefaehrdung":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","urteil":"berechtigt","grund":"\"die Zweihandschaltung hat er mit einem Klebeband überbrückt\"."},
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"\"Gereinigt wird am Schichtende mit Druckluft, dabei stehen Kollegen im selben Bereich\"."},
+  {"gefaehrdung":"Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe","urteil":"berechtigt","grund":"\"der Pinsel liegt in einem offenen Becher auf dem Tisch\"."}
+ ]}
