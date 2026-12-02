@@ -1,0 +1,93 @@
+{
+ "id": "R025-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Keine Verkleidung am Messer, Maßnahme passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Feiner Holzstaub, Absaugung und Grenzwert passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Abblasen mit Druckluft, Reinigungsplan und Zündquellen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heißer Ofen beim Einlegen, Handschuhe und Schutzkleidung."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laute Schälmaschine, Gehörschutz."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hitze am Trockner, Lüftung und Trinkpausen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Krebs der Nase durch Hartholzstaub",
+   "urteil": "berechtigt",
+   "grund": "Buche und Birke mit feinem Staub."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Staub und Abblasen mit Druckluft."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "berechtigt",
+   "grund": "\"Im Sommer steht die Luft in der Halle\"."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Schälmaschine."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Rundholz wird mit Radlader bewegt."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "\"der Abfall von Hand mit einem Haken herausgezogen\"."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "\"nur einmal im Monat gewartet\"."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "unbegruendet",
+   "grund": "Keine Instandhaltung im Betrieb beschrieben."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Kein Hinweis auf Taktarbeit mit Hand im Bereich."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "unbegruendet",
+   "grund": "Nur Staub genannt, kein Gas oder Dampf."
+  }
+ ]
+}

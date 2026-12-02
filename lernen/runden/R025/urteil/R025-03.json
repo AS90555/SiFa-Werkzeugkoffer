@@ -1,0 +1,93 @@
+{
+ "id": "R025-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heiße Pistole und Kleber, Ablageplatz und Handschuhe passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Kleberdämpfe, Lüftung bei geschlossenem Fenster passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Das System kennt nur Brand durch Staubschicht, nichts zur heißen Pistole auf dem Holztisch."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Schutzhaube an der Säge hängt ab, Maßnahme passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Ständiges Bücken am niedrigen Tisch, Arbeitshöhe passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Aufgescheuertes Kabel, beschädigte Betriebsmittel aus dem Verkehr ziehen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Holzstaub",
+   "urteil": "berechtigt",
+   "grund": "\"Sägemehl saugt man mit dem Staubsauger ab\", Kiefernholz an der Säge."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Tischkreissäge."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "typisch",
+   "grund": "Sägemehl und Holzstaub an der Säge, Zündquellen vorhanden."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "typisch",
+   "grund": "Tischkreissäge, Handvorschub."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "berechtigt",
+   "grund": "\"Der Raum ist klein, das Fenster bleibt zu\"."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Tischkreissäge, Unterweisung und Betriebsanweisung."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "unbegruendet",
+   "grund": "Protokoll nennt keine verstellten Flächen."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "\"alte Kleberreste wirft man in einen Eimer neben der Heizung\"."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "\"Pistole und Kabel prüft niemand regelmäßig\"."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Falsche Zuordnung: Pistole ohne Halter ist kein Hebeproblem."
+  }
+ ]
+}

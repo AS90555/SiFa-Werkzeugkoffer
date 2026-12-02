@@ -1,0 +1,89 @@
+{
+ "id": "R025-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Bühne ohne Geländer, Absturzsicherung passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Quer laufender Schlauch ist als Stolperstelle erfasst, Verkehrswege freihalten passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Schnitt- und Stichverletzung",
+   "grund": "Scharfe Kanten, Maßnahmen zu Kanten und Handschuhen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Nur die Rückfrage zu Gefahrstoffen nach Einstufung betrifft den Kraftstoff."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Funken und Kraftstoff, Funkenbereich freihalten passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm, Gehörschutz passt."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Kälte und Zugluft, Heizen und Kleidung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "typisch",
+   "grund": "Türen, Motorhaube und Kotflügel werden von Hand abgebaut und geworfen."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "typisch",
+   "grund": "Handgeführte Trennschleifmaschine mit Trennscheibe."
+  },
+  {
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "urteil": "typisch",
+   "grund": "Funken und Metallstaub beim Trennen, Trennscheibe."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "\"es fliegen Funken und Metallstaub\"."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Maschinen: Schlagschrauber, Trennschleifer."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Funkenflug beim Trennen trifft Haut und Kleidung."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Keine gleichförmige Arbeit in hoher Zahl beschrieben."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Kein Absetzen schwerer Teile von Hand genannt."
+  }
+ ]
+}

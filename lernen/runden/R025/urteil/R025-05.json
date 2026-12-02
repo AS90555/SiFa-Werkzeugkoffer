@@ -1,0 +1,73 @@
+{
+ "id": "R025-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Gestell am Kran, Anschlagmittel und Aufenthalt unter Last passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verbrennung durch flüssiges Metall, Auswurf von Schmelze bei Feuchtigkeit",
+   "grund": "Zinkschmelze spritzt, Hitzeschutz und Gesichtsschutz passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Gasbrenner mit offener Flamme, Zündquellen und Explosionsschutz passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Staub der Zinkasche ist nicht erfasst, die Dämpfe-Gefährdung meint Gase und Dämpfe."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schwere Gestelle von Hand, Hebehilfe passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hohe Raumtemperatur, Lüftung und Trinkpausen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "berechtigt",
+   "grund": "Zinkkessel mit 450 Grad, Dampf beim Herausheben."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "\"überall Staub auf dem Boden\"."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Teile werden von Hand aufgehängt, Hände zwischen Last und festem Teil."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "\"Beim Herausheben steigt Dampf auf\", Säuregeruch, Luft steht."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "berechtigt",
+   "grund": "\"die Luft unter der Decke steht\"."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "\"Der Griff der Kelle ist aus Holz und schon angekohlt\"."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "R025-12",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Gasflasche und Gasbrenner mit Schlauch; Zündquellen fernhalten und Explosionsschutz prüfen passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Brandfall im fensterlosen Raum mit Fluchtweg und Rauchableitung wird nicht angesprochen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heiße Teile von Hand; hitzebeständige Handschuhe passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Mangel vor Ort: schwache Absaugung, Rauch zieht am Rand weiter."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "Lamellen auf dem Gestell bis fünfzehn Kilo."
+  },
+  {
+   "gefaehrdung": "Umfallende Druckgasflasche, abgerissenes Ventil",
+   "urteil": "typisch",
+   "grund": "Gasflasche steht neben dem Tisch; Sicherung gegen Umfallen gehört dazu."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Schlauch quer über die Arbeitsfläche, Flussmittelreste oft auf dem Boden."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Im Raum ist es warm durch Öfen und Lötbäder."
+  }
+ ]
+}

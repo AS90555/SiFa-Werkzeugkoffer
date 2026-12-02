@@ -1,0 +1,88 @@
+{
+ "id": "R025-09",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schnitt- und Stichverletzung",
+   "grund": "Meint Schnitt an der Glasscheibe beim Abrutschen oder Bruch; Schnittschutzhandschuhe passen zur Verletzung der Hände."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Scheibe am Hallenkran, Monteure stehen im Rahmen darunter; Maßnahme: niemand unter der schwebenden Last."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel vor Ort: Öl vom Schleifen am Boden; Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Mangel vor Ort: Stichsäge an Verlängerung quer über dem Boden; beschädigte Betriebsmittel entziehen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Mangel vor Ort: Folien neben Gasflaschenkäfig; von Zündquellen fernhalten passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Kalte Halle, Zug durch das Tor; Maßnahme Heizen und Kälteschutzkleidung passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Protokoll nennt keinen Lärm; Akkuschrauber und Stichsäge geben im Zweifel nichts her."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "Scheiben von 80 kg werden von Hand gehoben, manchmal allein."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "typisch",
+   "grund": "Stichsäge gehört typisch zu dieser Arbeit."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "typisch",
+   "grund": "Verschrauben mit Akkuschrauber ist typisch gleichförmig."
+  },
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "typisch",
+   "grund": "Aluprofile kommen auf einem Hubwagen."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "typisch",
+   "grund": "Hubwagen mit Aluprofilen wird bewegt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kran, Stichsäge und Heißluftpistole sind kraftbetrieben; Kran bedient der Lehrling."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Eine der zwei Leuchtstoffröhren flackert."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Monteure stehen im Rahmen; Scheibe manchmal allein gehoben, weil es eilig ist."
+  }
+ ]
+}

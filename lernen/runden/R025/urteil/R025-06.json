@@ -1,0 +1,84 @@
+{
+ "id": "R025-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Rohre am Bagger, Niemand unter der Last passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Graben ohne Verbau, Arbeit unterbrechen und sichere Arbeitsweise festlegen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Kabel im nassen Lehm, Maßnahmen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Gefährdung durch Dämmschaum ist nicht erfasst."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nur Rückfrage zu gleichförmiger Arbeit, keine Gefährdung durch Richten schwerer Rohre mit Kraft."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "grund": "Regen und Nässe, Schutz gegen Witterung passt."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Autos fahren an der Baustelle vorbei, Wege trennen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Schweißrauch",
+   "urteil": "berechtigt",
+   "grund": "\"Die Schweißnähte werden mit einem Schweißgerät gemacht\"."
+  },
+  {
+   "gefaehrdung": "Augen- und Hautschaden durch optische Strahlung",
+   "urteil": "typisch",
+   "grund": "Schweißen."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Schweißen, Funken und heiße Teile."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "typisch",
+   "grund": "Schweißen, Funken, Dämmschaum."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "\"Kabel und Schläuche im nassen Lehm\", Pfützen."
+  },
+  {
+   "gefaehrdung": "Absturz aus der Höhe",
+   "urteil": "unbegruendet",
+   "grund": "Entry meint Öffnungen im Boden, nicht den Graben."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Rohre im Lager am Straßenrand und beim Verlegen."
+  }
+ ]
+}

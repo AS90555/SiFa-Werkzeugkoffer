@@ -1,0 +1,47 @@
+{
+ "id": "R025-10",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Zimmerer steht beim schwingenden Binder unter dem Hub; niemand unter der Last passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Mangel vor Ort: Ladefläche ohne Geländer in zwei Metern Höhe."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "grund": "Mangel vor Ort: alte Gurte mit Scheuerstellen; nicht verwenden und instand setzen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Tragen von Holzstücken von Hand; Hebehilfe und Tätigkeitswechsel passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Kompressor so laut, dass man schreien muss; Lärmminderung und Gehörschutz passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Zimmerer steht unter dem Hub und zieht mit der Hand nach."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Ladegeschirr kontrolliert niemand."
+  }
+ ]
+}

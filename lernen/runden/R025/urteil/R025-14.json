@@ -1,0 +1,63 @@
+{
+ "id": "R025-14",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Helfer steht zwischen Lkw und Stapler; Fahr- und Gehwege trennen, Sicht schaffen passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel vor Ort: Lkw-Fahrer steigt aus, während der Stapler rangiert."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Ladung nicht sicher gesichert, Pakete bis 1,5 Tonnen; Last sichern passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Fahrzeug kippt oder wird falsch bedient",
+   "grund": "Schlaglöcher und Wasser in Senken; ebene trittsichere Verkehrswege passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Holzschutzmittel; Sicherheitsdatenblatt und Schutzhandschuhe passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kein Eintrag zu Brand oder Explosion von Holzabfällen und Lagerung am Stapler."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Stapler wird wöchentlich abgeschmiert (Wartung)."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Schlaglöcher und Wasser in Senken, Fußgänger auf dem Platz."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Arbeit auf dem Außenplatz bei Regen, Schnee im Winter."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "Mangel vor Ort: Hälfte der Gurte verschlissen."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "R025-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Coil rollt oder kippt, Sicherung gegen Wegrollen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "\"die Bänder schnellen zurück\", sichere Arbeitsweise festlegen und unterweisen."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Schnitt-Eintrag meint offene Klinge, seine Maßnahmen passen nicht zu scharfen Blechkanten."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Ölflecken am Boden, Verunreinigungen beseitigen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Maschinenlärm, Lärmminderung und Gehörschutz."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Kalte Halle, Zugluft am Tor, Heizen und Kleidung."
+  },
+  {
+   "nr": 7,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Belastung durch Nachziehen von Hand ist nicht erfasst, Einzug meint eine andere Gefahr."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "berechtigt",
+   "grund": "Coils kommen mit dem Gabelstapler von der Rampe."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Umreifungsband wird mit einer Schere durchgeschnitten."
+  },
+  {
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "urteil": "berechtigt",
+   "grund": "Bandkante läuft in den Richtapparat, Mitarbeiter zieht nach."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Haspel und Richtapparat sind kraftbetrieben."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "unbegruendet",
+   "grund": "Öl tropft nur auf den Boden, Hautkontakt nicht genannt."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "berechtigt",
+   "grund": "\"Man steht beim Abladen oft zwischen Coil und Wand\"."
+  }
+ ]
+}
