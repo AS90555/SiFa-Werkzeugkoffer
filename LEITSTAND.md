@@ -8,11 +8,7 @@ Stand nach R025 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand
 
 ## Wartet auf Andre
 
-- **Freigabe-Paket F005:** 2 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F005.md`.
-- **Freigabe-Paket F006:** 17 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F006.md`.
-- **Freigabe-Paket F007:** 25 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F007.md`.
-- **Freigabe-Paket F008:** 22 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F008.md`.
-- **Freigabe-Paket F009:** 1 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F009.md`.
+Nichts.
 
 ## Hinweise
 
@@ -30,7 +26,7 @@ Stand nach R025 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand
 | Regeln doppelt belegt | 100 von 150 (67 %) |
 | Regeln nur einfach geprüft | 0 |
 | Pflichten doppelt belegt | 20 von 20 |
-| Von Andre freigegeben | 34 Regeln, 19 Pflichten |
+| Von Andre freigegeben | 100 Regeln, 20 Pflichten |
 | Freie Aufträge im Abdeckungsplan | 65 von 311 |
 
 ## Runden

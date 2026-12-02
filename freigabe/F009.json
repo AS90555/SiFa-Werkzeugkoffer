@@ -1,11 +1,21 @@
 {
  "paket": "F009",
- "status": "offen",
+ "status": "erledigt",
  "eintraege": [
   {
    "id": "R132",
    "art": "regel",
    "fingerabdruck": "5588b2b4b59b830e"
   }
- ]
+ ],
+ "von": "Andre",
+ "datum": "2026-12-02",
+ "entscheidung": {
+  "frei": [
+   "R132"
+  ],
+  "gesperrt": [],
+  "zurueck": [],
+  "veraltet": []
+ }
 }

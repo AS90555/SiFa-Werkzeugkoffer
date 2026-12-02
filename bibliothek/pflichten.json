@@ -566,11 +566,17 @@
    }
   ],
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B005",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "017f6d8c46d7b709"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F005",
    "fingerabdruck": "017f6d8c46d7b709"
   }
  }

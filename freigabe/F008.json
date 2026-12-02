@@ -1,6 +1,6 @@
 {
  "paket": "F008",
- "status": "offen",
+ "status": "erledigt",
  "eintraege": [
   {
    "id": "R06",
@@ -112,5 +112,36 @@
    "art": "regel",
    "fingerabdruck": "c01b1181cbbbf3d4"
   }
- ]
+ ],
+ "von": "Andre",
+ "datum": "2026-12-02",
+ "entscheidung": {
+  "frei": [
+   "R06",
+   "R25",
+   "R32",
+   "R33",
+   "R40",
+   "R43",
+   "R45",
+   "R46",
+   "R52",
+   "R69",
+   "R84",
+   "R85",
+   "R107",
+   "R108",
+   "R115",
+   "R116",
+   "R126",
+   "R128",
+   "R129",
+   "R133",
+   "R138",
+   "R143"
+  ],
+  "gesperrt": [],
+  "zurueck": [],
+  "veraltet": []
+ }
 }

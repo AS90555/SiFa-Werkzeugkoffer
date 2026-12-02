@@ -194,11 +194,17 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "94d152376d9e1cf8"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
    "fingerabdruck": "94d152376d9e1cf8"
   }
  },
@@ -266,7 +272,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -275,6 +281,12 @@
    "ohneFundstelle": [
     "R06-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "f5073c0a60d70d92"
   }
  },
  {
@@ -321,7 +333,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -330,6 +342,12 @@
    "ohneFundstelle": [
     "R07-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "67ca2309344445ef"
   }
  },
  {
@@ -373,7 +391,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B003",
    "datum": "2026-11-18",
@@ -382,6 +400,12 @@
    "ohneFundstelle": [
     "R08-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "bce7834f3e078f1f"
   }
  },
  {
@@ -621,11 +645,17 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B004",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "f49a2409b30070ec"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F005",
    "fingerabdruck": "f49a2409b30070ec"
   }
  },
@@ -704,7 +734,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B003",
    "datum": "2026-11-18",
@@ -713,6 +743,12 @@
    "ohneFundstelle": [
     "R14-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "ce9c35a4d33da8f2"
   }
  },
  {
@@ -965,7 +1001,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -974,6 +1010,12 @@
    "ohneFundstelle": [
     "R19-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "0952c956751eed44"
   }
  },
  {
@@ -1055,7 +1097,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B003",
    "datum": "2026-11-18",
@@ -1064,6 +1106,12 @@
    "ohneFundstelle": [
     "R21-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "16d28d92b5eb3fdb"
   }
  },
  {
@@ -1240,7 +1288,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -1250,6 +1298,12 @@
     "R25-M1",
     "R25-M3"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "f17886a85aa0085f"
   }
  },
  {
@@ -1348,7 +1402,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B003",
    "datum": "2026-11-18",
@@ -1357,6 +1411,12 @@
    "ohneFundstelle": [
     "R27-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "2375ca23d265bbe8"
   }
  },
  {
@@ -1409,7 +1469,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -1419,6 +1479,12 @@
     "R28-M2",
     "R28-M3"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "c15db74fb65186e7"
   }
  },
  {
@@ -1456,7 +1522,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B003",
    "datum": "2026-11-18",
@@ -1465,6 +1531,12 @@
    "ohneFundstelle": [
     "R29-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "0c4cc17b8b27c935"
   }
  },
  {
@@ -1536,11 +1608,17 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "6aea7aaaf57218a3"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
    "fingerabdruck": "6aea7aaaf57218a3"
   }
  },
@@ -1626,11 +1704,17 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "ff61578a85b29393"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
    "fingerabdruck": "ff61578a85b29393"
   }
  },
@@ -1669,7 +1753,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -1678,6 +1762,12 @@
    "ohneFundstelle": [
     "R33-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "8d78337b833a34bc"
   }
  },
  {
@@ -1932,11 +2022,17 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "8559f7f84011b637"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
    "fingerabdruck": "8559f7f84011b637"
   }
  },
@@ -2085,7 +2181,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -2094,6 +2190,12 @@
    "ohneFundstelle": [
     "R43-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "392d4b00950148e9"
   }
  },
  {
@@ -2168,7 +2270,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -2177,6 +2279,12 @@
    "ohneFundstelle": [
     "R45-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "97ef455776ac8584"
   }
  },
  {
@@ -2221,11 +2329,17 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "e6e0aa5554e1a3c0"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
    "fingerabdruck": "e6e0aa5554e1a3c0"
   }
  },
@@ -2439,7 +2553,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -2448,6 +2562,12 @@
    "ohneFundstelle": [
     "R52-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "9c7d15a3b61a7143"
   }
  },
  {
@@ -2615,7 +2735,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -2624,6 +2744,12 @@
    "ohneFundstelle": [
     "R56-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "a5aa3bff43131dc4"
   }
  },
  {
@@ -2669,11 +2795,17 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "fb6c4a4b6e834096"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
    "fingerabdruck": "fb6c4a4b6e834096"
   }
  },
@@ -2708,7 +2840,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -2717,6 +2849,12 @@
    "ohneFundstelle": [
     "R58-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "dc747fef2e3b96e4"
   }
  },
  {
@@ -2797,7 +2935,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B004",
    "datum": "2026-11-18",
@@ -2806,6 +2944,12 @@
    "ohneFundstelle": [
     "R60-M3"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "c12b317705a840be"
   }
  },
  {
@@ -2842,11 +2986,17 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "f6d1c48774df1d7e"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
    "fingerabdruck": "f6d1c48774df1d7e"
   }
  },
@@ -2894,7 +3044,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "braucht": [
    "sdb"
   ],
@@ -2906,6 +3056,12 @@
    "ohneFundstelle": [
     "R62-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "b72cb2111afdc63e"
   }
  },
  {
@@ -2947,7 +3103,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -2956,6 +3112,12 @@
    "ohneFundstelle": [
     "R63-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "68fd23a8b2203f4e"
   }
  },
  {
@@ -2995,7 +3157,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -3005,6 +3167,12 @@
     "R64-M1",
     "R64-M3"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "de5d6cfd5bfb9427"
   }
  },
  {
@@ -3048,7 +3216,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B005",
    "datum": "2026-11-18",
@@ -3058,6 +3226,12 @@
     "R65-M1",
     "R65-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "db7fc3e95e6577af"
   }
  },
  {
@@ -3119,7 +3293,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B005",
    "datum": "2026-11-18",
@@ -3128,6 +3302,12 @@
    "ohneFundstelle": [
     "R67-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "f585308d4448544c"
   }
  },
  {
@@ -3194,7 +3374,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -3203,6 +3383,12 @@
    "ohneFundstelle": [
     "R69-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "3c984376b808dc59"
   }
  },
  {
@@ -3239,11 +3425,17 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "ce5debfdd8954945"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
    "fingerabdruck": "ce5debfdd8954945"
   }
  },
@@ -3423,7 +3615,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -3432,6 +3624,12 @@
    "ohneFundstelle": [
     "R74-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "4c7feb5634a1cd08"
   }
  },
  {
@@ -3529,7 +3727,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B005",
    "datum": "2026-11-18",
@@ -3538,6 +3736,12 @@
    "ohneFundstelle": [
     "R76-M3"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "1ad3cadcaf6d84c6"
   }
  },
  {
@@ -3632,7 +3836,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B003",
    "datum": "2026-11-18",
@@ -3641,6 +3845,12 @@
    "ohneFundstelle": [
     "R78-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "40e9535180ae7e76"
   }
  },
  {
@@ -3680,7 +3890,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -3690,6 +3900,12 @@
     "R79-M1",
     "R79-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "0c221f598b0432f5"
   }
  },
  {
@@ -3760,11 +3976,17 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "db8d1c6396577000"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
    "fingerabdruck": "db8d1c6396577000"
   }
  },
@@ -3804,7 +4026,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B002",
    "datum": "2026-11-18",
@@ -3813,6 +4035,12 @@
    "ohneFundstelle": [
     "R82-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "61791a9ee7fad429"
   }
  },
  {
@@ -3902,7 +4130,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "braucht": [
    "sdb"
   ],
@@ -3910,6 +4138,12 @@
    "lauf": "B007",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "6cd515d8233c62d4"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
    "fingerabdruck": "6cd515d8233c62d4"
   }
  },
@@ -3956,7 +4190,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "braucht": [
    "sdb"
   ],
@@ -3964,6 +4198,12 @@
    "lauf": "B007",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "92d69253d7e50d7e"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
    "fingerabdruck": "92d69253d7e50d7e"
   }
  },
@@ -3998,7 +4238,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B005",
    "datum": "2026-11-18",
@@ -4007,6 +4247,12 @@
    "ohneFundstelle": [
     "R86-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "7676ac49111999d7"
   }
  },
  {
@@ -4147,7 +4393,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "braucht": [
    "sdb"
   ],
@@ -4160,6 +4406,12 @@
     "R89-M2",
     "R89-M3"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "ee61d38c0ea8e89e"
   }
  },
  {
@@ -4210,7 +4462,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B005",
    "datum": "2026-11-18",
@@ -4219,6 +4471,12 @@
    "ohneFundstelle": [
     "R90-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "4bfd3a1f502abf09"
   }
  },
  {
@@ -4252,7 +4510,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -4261,6 +4519,12 @@
    "ohneFundstelle": [
     "R91-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "0818549da99ccd20"
   }
  },
  {
@@ -4298,7 +4562,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -4307,6 +4571,12 @@
    "ohneFundstelle": [
     "R92-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "7693fa5b4be8318c"
   }
  },
  {
@@ -5023,11 +5293,17 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "05ec3e9d0a9904da"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
    "fingerabdruck": "05ec3e9d0a9904da"
   }
  },
@@ -5065,11 +5341,17 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "619080baa165ae02"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
    "fingerabdruck": "619080baa165ae02"
   }
  },
@@ -5098,11 +5380,17 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "ec7a271b02f54822"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
    "fingerabdruck": "ec7a271b02f54822"
   }
  },
@@ -5144,11 +5432,17 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "d9e375ebdae714c6"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
    "fingerabdruck": "d9e375ebdae714c6"
   }
  },
@@ -5183,7 +5477,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B005",
    "datum": "2026-11-18",
@@ -5192,6 +5486,12 @@
    "ohneFundstelle": [
     "R112-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "8ccf450bba5cb720"
   }
  },
  {
@@ -5234,7 +5534,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B005",
    "datum": "2026-11-18",
@@ -5243,6 +5543,12 @@
    "ohneFundstelle": [
     "R113-M3"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "71a8d320cdb8d03c"
   }
  },
  {
@@ -5285,7 +5591,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B005",
    "datum": "2026-11-18",
@@ -5294,6 +5600,12 @@
    "ohneFundstelle": [
     "R114-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "cb8d7a1347442908"
   }
  },
  {
@@ -5327,7 +5639,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -5336,6 +5648,12 @@
    "ohneFundstelle": [
     "R115-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "3865980fe8f0d373"
   }
  },
  {
@@ -5372,11 +5690,17 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
    "pruefungen": 2,
+   "fingerabdruck": "2c06ca278944432b"
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
    "fingerabdruck": "2c06ca278944432b"
   }
  },
@@ -5411,7 +5735,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -5420,6 +5744,12 @@
    "ohneFundstelle": [
     "R117-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "68ae1e3e60de481f"
   }
  },
  {
@@ -5528,7 +5858,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B005",
    "datum": "2026-11-18",
@@ -5538,6 +5868,12 @@
     "R120-M2",
     "R120-M3"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F006",
+   "fingerabdruck": "9f9100d93add171b"
   }
  },
  {
@@ -5584,7 +5920,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -5593,6 +5929,12 @@
    "ohneFundstelle": [
     "R121-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "de447a5152f02908"
   }
  },
  {
@@ -5666,7 +6008,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -5677,6 +6019,12 @@
     "R123-M2",
     "R123-M3"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "9b5652941545388b"
   }
  },
  {
@@ -5710,7 +6058,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B006",
    "datum": "2026-11-18",
@@ -5719,6 +6067,12 @@
    "ohneFundstelle": [
     "R124-M1"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F007",
+   "fingerabdruck": "04a69a88b5b082b7"
   }
  },
  {
@@ -5793,7 +6147,7 @@
   ],
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -5802,6 +6156,12 @@
    "ohneFundstelle": [
     "R126-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "4c06b6d0d62638a4"
   }
  },
  {
@@ -5867,7 +6227,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -5876,6 +6236,12 @@
    "ohneFundstelle": [
     "R128-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "c4a741ba06a88805"
   }
  },
  {
@@ -5915,7 +6281,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -5925,6 +6291,12 @@
     "R129-M1",
     "R129-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "87b8fe4887c9194c"
   }
  },
  {
@@ -6043,7 +6415,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B008",
    "datum": "2026-11-18",
@@ -6053,6 +6425,12 @@
     "R132-M1",
     "R132-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F009",
+   "fingerabdruck": "5588b2b4b59b830e"
   }
  },
  {
@@ -6100,7 +6478,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -6109,6 +6487,12 @@
    "ohneFundstelle": [
     "R133-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "114704c09172fde0"
   }
  },
  {
@@ -6297,7 +6681,7 @@
   ],
   "verbindlichkeit": "empfehlung",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -6307,6 +6691,12 @@
     "R138-M2",
     "R138-M3"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "f04fbd469ccdd19e"
   }
  },
  {
@@ -6478,7 +6868,7 @@
   ],
   "verbindlichkeit": "pflicht",
   "beleg": "geprueft",
-  "freigabe": "entwurf",
+  "freigabe": "geprueft",
   "belegstand": {
    "lauf": "B007",
    "datum": "2026-11-18",
@@ -6487,6 +6877,12 @@
    "ohneFundstelle": [
     "R143-M2"
    ]
+  },
+  "freigegeben": {
+   "von": "Andre",
+   "datum": "2026-12-02",
+   "paket": "F008",
+   "fingerabdruck": "c01b1181cbbbf3d4"
   }
  },
  {

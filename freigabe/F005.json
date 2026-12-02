@@ -1,6 +1,6 @@
 {
  "paket": "F005",
- "status": "offen",
+ "status": "erledigt",
  "eintraege": [
   {
    "id": "R12",
@@ -12,5 +12,16 @@
    "art": "pflicht",
    "fingerabdruck": "017f6d8c46d7b709"
   }
- ]
+ ],
+ "von": "Andre",
+ "datum": "2026-12-02",
+ "entscheidung": {
+  "frei": [
+   "R12",
+   "P20"
+  ],
+  "gesperrt": [],
+  "zurueck": [],
+  "veraltet": []
+ }
 }
