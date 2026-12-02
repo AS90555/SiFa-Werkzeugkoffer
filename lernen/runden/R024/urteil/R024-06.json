@@ -1,0 +1,68 @@
+{
+ "id": "R024-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Leuchte kann herabfallen; Bereich darunter absperren passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Fahrzeug kippt oder wird falsch bedient",
+   "grund": "Hubbühne auf nassem Asphalt; tragfähiger Untergrund und Standsicherheit prüfen passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Helfer ohne Auffanggurt im Korb; Gurt am Anschlagpunkt passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Spannungsfreiheit nicht geprüft; spannungsfreien Zustand herstellen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "grund": "Wind und Nässe im Freien; Witterungsschutz oder Schutzausrüstung passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Lieferwagen und Querende am Hubsteiger; Fahr- und Gehwege trennen passt zur fehlenden Absperrung."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die zwölf Kilo schwere Leuchte wird mit der Hand an den Ausleger gehoben."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Es ist windig und kalt."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Spannungsfreiheit wird nicht geprüft, nur ein Kegel sperrt ab."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Der Helfer steht ohne Auffanggurt im Korb."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Der Untergrund ist nass vom Regen."
+  }
+ ]
+}

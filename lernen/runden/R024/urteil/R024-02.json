@@ -1,0 +1,51 @@
+{
+ "id": "R024-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verbrennung durch flüssiges Metall, Auswurf von Schmelze bei Feuchtigkeit",
+   "grund": "Flüssiges Eisen in der Pfanne; Hitzeschutz und Sperren des Transportwegs passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Pendelnde oder abrutschende Last am Kran; niemand unter die Last und Anschlagmittel prüfen passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Formkästen auf der Strecke; Verkehrswege freihalten und Stolperstellen beseitigen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hitze durch Öfen über dreißig Grad; Abschirmung, Lüftung und Trinkpausen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Pfanne mit flüssigem Eisen, Hitzeschutzhandschuhe werden getragen."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Einer am Boden hängt die Last ein, dabei können Hände zwischen Last und festem Teil geraten."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Sichtverbindung zur Last ist durch einen Pfeiler versperrt."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "typisch",
+   "grund": "Protokoll: Lüftung läuft nur einen Teil der Schicht; in der Gießerei fallen Dämpfe und Rauch typisch an."
+  }
+ ]
+}

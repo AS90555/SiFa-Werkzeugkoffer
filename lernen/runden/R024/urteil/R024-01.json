@@ -1,0 +1,67 @@
+{
+ "id": "R024-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Brand durch beschädigte Akkuzellen ist gemeint; die Maßnahmen des Brand-Eintrags (Funkenbereich, Schweißerlaubnis) passen nicht zur Ursache der Zellen in der Wanne."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heißer Lötkolben ohne Ablageplatz; fester Ablageplatz für heiße Teile passt zur Ursache."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lötrauch ohne Absaugung; erfassen, lüften und Absaugung instand setzen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Der Schnitt-Eintrag sieht nur die Abdeckung einer offenen Klinge vor, das passt nicht zum Seitenschneider und abspringenden Drahtenden."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Schwaches Licht mit defekten Röhren; Beleuchtung instand setzen passt (Ölflecken siehe Zusatz)."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "berechtigt",
+   "grund": "Das Protokoll nennt Herausschneiden der Zellen mit dem Seitenschneider von Hand."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "typisch",
+   "grund": "Löten, Lötkolben und Kunststoffgehäuse sowie Akkuzellen gehören typischerweise mit einer Brandprüfung zusammen."
+  },
+  {
+   "gefaehrdung": "Elektrischer Schlag, Störlichtbogen",
+   "urteil": "typisch",
+   "grund": "Eine Lötstation ist ein Elektrogerät mit Kabel; Protokoll nennt das über die Kante hängende Kabel."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Der Lötkolben wird am Schichtende nicht abgekühlt, nur auf den Tisch gelegt."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Ölflecken am Boden und Kabel hängt über die Kante."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt kein Heben oder Tragen schwerer Lasten."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "R024-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kippen eines Behälters auf Böcken wird in der Systemliste nicht genannt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Lack mit Lösemittel und Epoxidharz; Einstufung, Hautschutz und Handschuhe passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Staub beim Strahlen; Absaugung und Atemschutz passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Offene brennbare Lösemittel; Zündquellen fernhalten und Menge begrenzen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lauter Kompressor; Kapselung und Gehörschutz passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Sonne heizt den Hof auf; Trinkpausen und Aufenthalt begrenzen passen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Unebener Boden mit Schotter; Verkehrswege freihalten passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Der Strahler wechselt die Düse selbst; Sonderbetrieb an einer Strahlanlage."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Bedienung einer Druckstrahlanlage verlangt Unterweisung und Betriebsanweisung."
+  },
+  {
+   "gefaehrdung": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Strahlmittel mit Druckluft aus dem Schlauch, Airless-Pistole."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Epoxidharz und Lösemittel am Mischen und Streichen."
+  },
+  {
+   "gefaehrdung": "Gefährdung Dritter außerhalb des Arbeitsplatzes durch verwehten Spritznebel",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Der Wind weht vom Hang, Staub zieht über den Hof zum Nachbarn, Spritzen im Freien."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die Lösemittel-Eimer stehen offen neben dem Kompressor."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Arbeit im Freien mit Wind und Sonne."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keinen brennbaren Staub."
+  }
+ ]
+}

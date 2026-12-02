@@ -1,0 +1,66 @@
+{
+ "id": "R024-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Stapler fährt im engen Gang an Personen heran; Fahrer geeignet, ausgebildet und beauftragt passt zur Staplerführung."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Glatter Boden durch Holzstaub und Folienreste; unverzüglich beseitigen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Aufgewirbelter Holzstaub beim Reinigen; kein Kehren, Sauger passt genau."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schwere Teile von Hand ziehen und tragen; Hebehilfe und Leitmerkmalmethode passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "typisch",
+   "grund": "Holzstaub liegt am Boden und wird aufgewirbelt; Staubschicht ist typischer Brandanlass."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Lärm der Fördertechnik am Hallenende."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Schwere Teile bis 80 kg in acht Metern Höhe im Regal; Herabfallen gehört zum Regallager."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Schwere Teile werden von Hand auf die Palette abgesetzt."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Licht im Gang nur an den Stirnseiten."
+  },
+  {
+   "gefaehrdung": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Eine Person arbeitet allein im Gang."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Nur wenige Zentimeter zwischen Regal und Staplerkabine, Staub wird aufgewirbelt."
+  }
+ ]
+}

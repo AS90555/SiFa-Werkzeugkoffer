@@ -1,0 +1,66 @@
+{
+ "id": "R024-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Strahlung beim Öffnen der Tür bei laufender Anlage wird nirgends als Gefahr genannt; die allgemeinen Einträge nennen weder Strahlung noch eine passende Ursache."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Steckender Schlüssel macht die Sicherung unwirksam; Eintrag stammt aus genau dieser Beobachtung."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts in der Systemliste meint Chemikalien in Kanistern oder Dunkelkammer."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Gussteile von Hand auflegen und drehen; Hebehilfe und Bewertung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die Lüftung der Kabine ist laut."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Bei Störungen wird die Kabine geöffnet; Sonderbetrieb an einer Röntgenanlage ist typisch."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Kabine wird mit der Druckluftpistole gereinigt."
+  },
+  {
+   "gefaehrdung": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Der Prüfer arbeitet allein in der Kabine."
+  },
+  {
+   "gefaehrdung": "Elektrischer Schlag, Störlichtbogen",
+   "urteil": "typisch",
+   "grund": "Röntgenanlage mit Hochspannung gehört typisch zur Prüfung."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Tür wird bei Störung mit einem Haken geöffnet."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Lüftung der Kabine ist meist abgeschaltet."
+  }
+ ]
+}

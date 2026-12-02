@@ -1,0 +1,105 @@
+{
+ "id": "R024-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Schwere Elemente werden getragen und eingehängt; auf Unterlagen absetzen und Positionierhilfen passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Fehlendes Geländer an der Fensteröffnung; Absturzsicherung herstellen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schwere Elemente über Kopf einhängen; Hebehilfe und Verteilen der Last passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Beschädigtes Kabel am Boden; beschädigte Betriebsmittel entziehen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Lungenerkrankung durch mineralischen Staub mit Quarzanteil",
+   "grund": "Bohren im Beton; Absaugen an der Entstehungsstelle passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts in der Systemliste meint Dämpfe oder Hautkontakt von Silikon."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm der Baustelle; Gehörschutz passt."
+  },
+  {
+   "nr": 8,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Kälte und Zugluft im Rohbau; Heizen und Kleidung gegen Kälte passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Handkreissäge zur Anpassung der Schienen."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "typisch",
+   "grund": "Akkuschrauber und Bohrmaschine in Serie beim Einbau."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keinen brennbaren Metallstaub."
+  },
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "unbegruendet",
+   "grund": "Ein Hubwagen ist nur ein Handgerät; angefahren wird niemand."
+  },
+  {
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "urteil": "typisch",
+   "grund": "Handkreissäge und Schleifmaschine erzeugen Funken und Splitter."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Schutt liegt im Flur, Elemente werden über die Treppe getragen."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Beim Bohren staubt es sehr."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Einhängen über Kopf ist Kraftarbeit."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Bohrmaschine und Handkreissäge verlangen Unterweisung und Betriebsanweisung."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Elemente kommen mit dem Hubwagen auf die Etage."
+  }
+ ]
+}

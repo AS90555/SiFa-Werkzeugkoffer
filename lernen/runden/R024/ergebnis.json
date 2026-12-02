@@ -1,0 +1,146 @@
+{
+ "runde": "R024",
+ "blind": true,
+ "regeln": 145,
+ "quote": 84,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 44,
+  "schritte": 41,
+  "maengel": 34
+ },
+ "faelle": [
+  {
+   "id": "R024-01",
+   "arbeitsplatz": "Werkbank für Akkupacks mit Lötstation",
+   "branche": "Metall, Elektrowerkzeug-Reparatur",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R024-02",
+   "arbeitsplatz": "Pfannentransport mit Hallenkran in der Gießerei",
+   "branche": "Metall, Gießerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R024-03",
+   "arbeitsplatz": "Kommissionierplatz im Hochregallager mit Schubmaststapler",
+   "branche": "Holz, Möbelfertigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R024-04",
+   "arbeitsplatz": "Röntgenkabine für Gussteile",
+   "branche": "Metall, Gießerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R024-05",
+   "arbeitsplatz": "Spritzgießen und Entgraten von Kunststoffteilen",
+   "branche": "Zulieferer",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R024-06",
+   "arbeitsplatz": "Mastleuchten wechseln mit dem Hubsteiger auf dem Betriebshof",
+   "branche": "Metall, Beleuchtungstechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R024-07",
+   "arbeitsplatz": "Sandstrahlen und Beschichten im Freien",
+   "branche": "Metall, Behälterbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R024-08",
+   "arbeitsplatz": "Fenster aus Aluminium einbauen auf der Baustelle",
+   "branche": "Metallbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 10,
+   "verfehlt": 3
+  },
+  "2": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 6,
+   "verfehlt": 2
+  },
+  "5": {
+   "getroffen": 1,
+   "verfehlt": 1
+  },
+  "6": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 3,
+   "verfehlt": 1
+  },
+  "8": {
+   "getroffen": 6,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "11": {
+   "getroffen": 3,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 84,
+  "getroffen": 38,
+  "rueckfrage": 0,
+  "verfehlt": 7,
+  "unbegruendet": 0,
+  "zBerechtigt": 32,
+  "zTypisch": 19,
+  "zUnbegruendet": 4
+ }
+}
