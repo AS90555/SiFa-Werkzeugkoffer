@@ -1,0 +1,31 @@
+{"runde": "R023",
+ "merkmale": [
+  {"id": "m.durchschlag", "name": "Prüfling, der bei der Spannungsprüfung durchschlagen und dabei verschmoren oder brennen kann"}
+ ],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "schimmel", "name": "Schimmel auf Hackschnitzeln, Rinde oder Sägemehl", "merkmale": ["m.biostoff"],
+   "anlass": [{"kennung": "R023-04", "stelle": "bildet sich Schimmel an der Oberfläche"}, {"kennung": "R023-06", "stelle": "Auf der Rinde ist Schimmel zu sehen"}]},
+  {"typ": "material", "id": "pruefling_durchschlag", "name": "Prüfling, der bei der Hochspannungsprüfung durchschlagen kann", "merkmale": ["m.durchschlag"],
+   "anlass": [{"kennung": "R023-02", "stelle": "Riecht es im Raum nach verbranntem Lack"}, {"kennung": "R021-01", "stelle": "nach verbranntem Isoliermaterial"}]}
+ ],
+ "woerter": [
+  {"worte": ["schimmel", "schimmelpilz"], "material": ["schimmel"]},
+  {"worte": ["durchschlag", "durchschlagen"], "material": ["pruefling_durchschlag"]}
+ ],
+ "regeln": [
+  {"name": "Brand bei Durchschlag eines Prüflings", "wenn": "m.durchschlag",
+   "entsteht": "Schlägt ein Prüfling bei der Spannungsprüfung durch, können Lack, Harz oder Isoliermaterial verschmoren und in Brand geraten; der Raum verqualmt",
+   "gefaehrdung": "g-brand-ex-stoff",
+   "massnahmen": [
+    {"art": "T", "text": "Prüfstand mit geschlossenem Käfig und geeigneter Löscheinrichtung in Griffweite ausrüsten"},
+    {"art": "O", "text": "Verhalten bei Durchschlag, Rauch und Brand festlegen, Prüfling erst nach dem Abschalten und Abkühlen anfassen und Löschmittel regelmäßig prüfen"}
+   ],
+   "quellen": ["arbschg"],
+   "anlass": [{"kennung": "R023-02", "stelle": "Riecht es im Raum nach verbranntem Lack"}, {"kennung": "R021-01", "stelle": "nach verbranntem Isoliermaterial"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Glühende Asche entzündet brennbares Material", "grund": "Einzelfall", "anlass": [{"kennung": "R023-04", "stelle": "die Asche ist noch warm und glüht manchmal"}]},
+  {"thema": "Handkurbel und Schlammkübel überlasten Schultern und Rücken", "grund": "Einzelfall", "anlass": [{"kennung": "R023-01", "stelle": "mit einer Handkurbel über eine Rolle hoch"}]}
+ ],
+ "erledigt": ["Brand bei Durchschlag eines Prüflings im Prüffeld"]}

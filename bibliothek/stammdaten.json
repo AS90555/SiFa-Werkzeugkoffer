@@ -775,6 +775,20 @@
    "merkmale": [
     "m.schwer"
    ]
+  },
+  {
+   "id": "schimmel",
+   "name": "Schimmel auf Hackschnitzeln, Rinde oder Sägemehl",
+   "merkmale": [
+    "m.biostoff"
+   ]
+  },
+  {
+   "id": "pruefling_durchschlag",
+   "name": "Prüfling, der bei der Hochspannungsprüfung durchschlagen kann",
+   "merkmale": [
+    "m.durchschlag"
+   ]
   }
  ],
  "vorgang": [

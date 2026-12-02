@@ -234,16 +234,6 @@
   ]
  },
  {
-  "thema": "Brand bei Durchschlag eines Prüflings im Prüffeld",
-  "seit": "R021",
-  "anlass": [
-   {
-    "kennung": "R021-01",
-    "stelle": "riecht es leicht nach verbranntem Isoliermaterial"
-   }
-  ]
- },
- {
   "thema": "Verkehrsunfall bei der Probefahrt im Straßenverkehr",
   "seit": "R021",
   "anlass": [
@@ -330,6 +320,26 @@
    {
     "kennung": "R022-11",
     "stelle": "Innen geht es über eine steile Leiter zwei Stockwerke nach unten"
+   }
+  ]
+ },
+ {
+  "thema": "Glühende Asche entzündet brennbares Material",
+  "seit": "R023",
+  "anlass": [
+   {
+    "kennung": "R023-04",
+    "stelle": "die Asche ist noch warm und glüht manchmal"
+   }
+  ]
+ },
+ {
+  "thema": "Handkurbel und Schlammkübel überlasten Schultern und Rücken",
+  "seit": "R023",
+  "anlass": [
+   {
+    "kennung": "R023-01",
+    "stelle": "mit einer Handkurbel über eine Rolle hoch"
    }
   ]
  }
