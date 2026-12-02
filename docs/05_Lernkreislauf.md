@@ -143,7 +143,7 @@ Die Läufe B001 bis B005 wurden ohne neue Prüfer nach dieser Regel neu ausgewer
 
 ## Lern-Routine (seit 01.12.2026)
 
-Andre am 01.12.2026: Das System soll sich selbst aufbauen, lernen und Lücken schließen. Entschieden: drei Durchgänge pro Woche nachts (Mo, Mi, Fr), voller Umfang, Nachricht aufs Handy. Freigaben bleiben bei Andre.
+Andre am 01.12.2026: Das System soll sich selbst aufbauen, lernen und Lücken schließen. Entschieden: drei Durchgänge pro Woche nachts (Mo, Mi, Fr), voller Umfang, Nachricht aufs Handy. Freigaben bleiben bei Andre. Seit 02.12.2026 jede Nacht, gekoppelt an die Freigabe: Warten mehr als 100 belegte Einträge auf Andres Freigabe, lernt die Routine nicht weiter, bis er nachgekommen ist (Belege und Listen laufen weiter).
 
 Ein Durchgang (`node lernen/routine.js weiter`, so oft aufrufen, bis FERTIG erscheint):
 

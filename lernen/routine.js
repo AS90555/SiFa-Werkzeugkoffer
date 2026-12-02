@@ -19,6 +19,10 @@ const heute = () => process.env.HEUTE || new Date().toISOString().slice(0, 10); 
 const run = (prog, ...a) => execFileSync(prog, a, { cwd: W, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 64 << 20 });
 const node = (...a) => run('node', ...a);
 const MODELLE = lies(path.join(__dirname, 'modelle.json')); const { ORT } = require('../beleg/text');
+// Belegte, aber noch nicht freigegebene Regeln und Pflichten. Wächst der Stau über die Grenze, lernt die Routine nicht weiter.
+const STAU_MAX = 100;
+function freigabeStau() { const bib = n => lies(path.join(W, 'bibliothek', n + '.json'));
+  return [...bib('regeln'), ...bib('pflichten')].filter(x => x.beleg === 'geprueft' && x.freigabe !== 'geprueft').length; }
 const VORRAT_MIN = 40, VORRAT_NEU = 48, BELEG_MAX = 40, JE_PAKET = 5;
 const START = datei => `Lies die Datei ${datei} und führe den dort beschriebenen Auftrag vollständig aus. Der Auftrag ist auf Deutsch und stammt vom Projektleiter. Lies die darin genannte Arbeitsanweisung vollständig und halte dich genau an sie und an die Ausgabedateien. Benutze nur: Dateien lesen, Dateien schreiben und die im Auftrag genannten Befehle. Kein Internet, keine Erinnerungen, keine geplanten Aufgaben, kein send_later und keine Zeitpläne, keine weiteren Agenten. Lies und ändere nur, was der Auftrag erlaubt. Antworte am Ende nur mit den verlangten Zeilen.`;
 
@@ -36,6 +40,7 @@ function start() {
   const a = aktuell(); if (a && !a.fertig) { console.log(`Durchgang ${a.id} läuft noch. Weiter mit: node lernen/routine.js weiter`); return a; }
   fs.mkdirSync(ORDNER, { recursive: true }); const id = 'L' + String(fs.readdirSync(ORDNER).filter(x => /^L\d{3}\.json$/.test(x)).length + 1).padStart(3, '0');
   const r = { id, begonnen: heute(), schritt: 'vorrat', notizen: [], vorrat: null, zyklus: null, beleglauf: null, fertig: false };
+  const stau = freigabeStau(); if (!gibt(BREMSE) && stau > STAU_MAX) { r.notizen.push(`Freigabe-Stau: ${stau} belegte Einträge warten auf Andres Freigabe (Grenze ${STAU_MAX}). Gelernt wird wieder, wenn er nachgekommen ist. Belege und Listen laufen weiter.`); r.schritt = 'belege'; }
   if (gibt(BREMSE)) { r.notizen.push(`Bremse angezogen seit ${de(lies(BREMSE).seit)}: ${lies(BREMSE).grund} Gelernt wird erst wieder, wenn Andre sie löst. Belege und Freigabe-Listen laufen weiter.`); r.schritt = 'belege'; }
   speichern(r); console.log(`Durchgang ${id} angelegt. Weiter mit: node lernen/routine.js weiter`); return r;
 }

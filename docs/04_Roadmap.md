@@ -1,6 +1,6 @@
 # Roadmap und Meilensteine
 
-Stand: 12.11.2026. Die Reihenfolge folgt der Abhängigkeit, nicht dem Kalender. Ein Meilenstein ist erreicht, wenn seine Abnahme erfüllt ist.
+Stand: 02.12.2026. Die Reihenfolge folgt der Abhängigkeit, nicht dem Kalender. Ein Meilenstein ist erreicht, wenn seine Abnahme erfüllt ist.
 
 ## Übersicht
 
@@ -48,6 +48,19 @@ Das, was der Unternehmer in der Hand hält.
 
 **Abnahme:** Für das Fensterwerk und einen zweiten Fall entstehen alle fünf Dokumente druckfertig. Die Gefährdungsbeurteilung enthält die drei gesetzlich verlangten Teile: Ergebnis der Beurteilung, festgelegte Maßnahmen, Ergebnis der Überprüfung. Je Arbeitsplatz sind alle elf Gefährdungsfaktoren als betrachtet belegt. Die Prüfliste nach DGUV Grundsatz 311-003 (Pflichtenheft 2.3) steht vollständig auf „vorhanden“.
 
+### ME Im Einsatz (seit 02.12.2026, vor M8)
+
+Andre am 02.12.2026: „Es ist an der Zeit, das System zugänglich zu machen. Der Motor funktioniert.“ Entschieden: zuerst für Andre selbst im Einsatz, erster Einsatz parallel im Fensterwerk (nur eigene Beobachtung, keine Unterlagen des Arbeitgebers, keine Namen im Fall), Daten aus dem Rundgang bleiben nur auf seinem Gerät, Lernmotor jede Nacht, gekoppelt an die Freigabe.
+
+- **E1 Zugang:** Die Aufnahme öffnet auf Handy und Laptop über einen festen Link. Fälle bleiben im Browser des Geräts; Übertragen und Sichern als Datei (Export, Import).
+- **E2 Rundgang am Handy:** Je Arbeitsplatz ein Diktatfeld (Mikrofon der Handy-Tastatur). Bekannte Begriffe erkennt das Wörterbuch sofort und ohne KI und schlägt die Merkmale zum Antippen vor; Unbekanntes wird als Wunsch notiert.
+- **E3 Weg mit KI:** Diktate eines Rundgangs als ein Paket in den Claude-Chat geben, der Übersetzer macht daraus den Fall mit markierten Unsicherheiten, zurück in die Aufnahme laden.
+- **E4 Freigabe am Handy:** Freigabe-Pult je Paket mit Regel, Zitaten und Ja oder Sperren; heraus kommt der Satz für das Gespräch („F006 frei außer R86“). Eingetragen wird weiter erst auf Andres ausdrückliches Wort.
+- **E5 Bewertung nach Nohl:** Originalquelle laden, Verfahren als Daten, Meilenstein 3 abschließen.
+- **E6 Pilot Fensterwerk:** Fünf Arbeitsplätze am Handy aufnehmen, Zeit messen, Unterlagen am Laptop erzeugen. Was fehlt, wird Lücke für die Bibliothek.
+
+**Abnahme:** Andre nimmt fünf Arbeitsplätze im Fensterwerk am Handy auf und hält danach am Laptop die Unterlagen in der Hand. Dazwischen muss Claude nichts von Hand tun, außer der Übersetzung, die Andre selbst anstößt.
+
 ### M4 Abgeleitete Dokumente
 
 - Betriebsanweisungen für Maschinen und für Gefahrstoffe.
@@ -94,4 +107,4 @@ Metallbranche in der Tiefe, mehrere Benutzer, Kundenzugang, Lizenz und Support. 
 
 ## Nächster Schritt
 
-M1: Übersetzer als festen Ablauf beschreiben, erstes Protokoll verarbeiten, Trefferquote messen.
+ME: E1 und E2, die Aufnahme am Handy erreichbar machen und das Diktat je Arbeitsplatz einbauen.
