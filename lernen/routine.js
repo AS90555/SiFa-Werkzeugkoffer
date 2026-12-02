@@ -74,6 +74,7 @@ function weiter() {
     }
     if (r.schritt === 'belege') {
       if (!r.beleglauf) {
+        if (!regelwerkDa()) try { run('git', 'clone', '-q', '--depth', '1', 'https://github.com/AS90555/andr-schenkelberger', ORT); } catch (x) { r.notizen.push('Regelwerkstexte holen ging nicht: ' + String(x.stderr || x.message).split('\n')[0]); }
         if (!regelwerkDa()) { r.notizen.push(`Beleg-Lauf ausgelassen: Die Regelwerkstexte fehlen in dieser Umgebung (${ORT}).`); r.schritt = 'freigabe'; speichern(r); continue; }
         const aus = node('beleg/vorbereiten.js', '--regeln', String(BELEG_MAX), '--pflichten', '6', '--jepaket', String(JE_PAKET));
         const m = /^(B\d{3}):/m.exec(aus); if (!m) { r.notizen.push('Beleg-Lauf: ' + aus.trim().split('\n')[0]); r.schritt = 'freigabe'; speichern(r); continue; }

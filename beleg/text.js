@@ -2,7 +2,9 @@
 // Zugriff auf die Regelwerkstexte und wörtliche Zitat-Kontrolle.
 // Die Texte liegen außerhalb des Repositorys: Umgebungsvariable REGELWERK_TEXT oder ../regelwerk-text
 const fs = require('fs'); const path = require('path');
-const ORT = process.env.REGELWERK_TEXT || path.join(__dirname, '..', '..', 'regelwerk-text');
+// Ort der Regelwerkstexte: Umgebungsvariable, sonst Nachbarordner regelwerk-text, sonst der Klon des privaten Repositorys (andr-schenkelberger).
+const KANDIDATEN = [path.join(__dirname, '..', '..', 'regelwerk-text'), path.join(__dirname, '..', '..', 'andr-schenkelberger')];
+const ORT = process.env.REGELWERK_TEXT || KANDIDATEN.find(o => fs.existsSync(o) && fs.readdirSync(o).some(d => !d.startsWith('.') && fs.statSync(path.join(o, d)).isDirectory())) || KANDIDATEN[0];
 const WURZEL = path.join(__dirname, '..');
 const STUFE = { pflicht: 3, vermutungswirkung: 2, empfehlung: 1 };
 
