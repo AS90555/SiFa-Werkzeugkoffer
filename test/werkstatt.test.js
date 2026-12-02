@@ -114,3 +114,10 @@ test('Vorrat: nur gültige, neue Aufträge ohne Firmennamen werden angenommen', 
     { gruppe: 't05', branche: 'Holz, Tischlerei', bereich: 'Plattenaufteilsäge im Keller', faktoren: [1], thema: 'gibt es nicht' }] }, abd);
   assert.strictEqual(gut.length, 1); assert.strictEqual(fehler.length, 4);
 });
+test('Diktat: Wörterbuch erkennt Schritte, markiert Verneinung und Unbekanntes', () => {
+  const path = require('path'); const { ladeBibliothek } = require('../kern/laden'); const { erkenne } = require('../kern/diktat');
+  const b = ladeBibliothek(path.join(__dirname, '..', 'bibliothek'));
+  const e = erkenne(b, 'Hier wird an der Formatkreissäge zugeschnitten. Es gibt keine Absaugung. Der Kollege telefoniert.');
+  assert.deepStrictEqual(e[0].schritte.map(s => s.vorgang + '/' + s.ausfuehrung), ['saegen/stationaer_handvorschub']);
+  assert.strictEqual(e[0].verneinung, false); assert.strictEqual(e[1].verneinung, true); assert.strictEqual(e[2].erkannt, false);
+});

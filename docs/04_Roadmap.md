@@ -52,8 +52,8 @@ Das, was der Unternehmer in der Hand hält.
 
 Andre am 02.12.2026: „Es ist an der Zeit, das System zugänglich zu machen. Der Motor funktioniert.“ Entschieden: zuerst für Andre selbst im Einsatz, erster Einsatz parallel im Fensterwerk (nur eigene Beobachtung, keine Unterlagen des Arbeitgebers, keine Namen im Fall), Daten aus dem Rundgang bleiben nur auf seinem Gerät, Lernmotor jede Nacht, gekoppelt an die Freigabe.
 
-- **E1 Zugang:** Die Aufnahme öffnet auf Handy und Laptop über einen festen Link. Fälle bleiben im Browser des Geräts; Übertragen und Sichern als Datei (Export, Import).
-- **E2 Rundgang am Handy:** Je Arbeitsplatz ein Diktatfeld (Mikrofon der Handy-Tastatur). Bekannte Begriffe erkennt das Wörterbuch sofort und ohne KI und schlägt die Merkmale zum Antippen vor; Unbekanntes wird als Wunsch notiert.
+- **E1 Zugang:** Die Aufnahme öffnet auf Handy und Laptop über einen festen Link. Fälle bleiben im Browser des Geräts; Übertragen und Sichern als Datei (Export, Import). **Stand 02.12.2026: erledigt.** Private Seite auf claude.ai: https://claude.ai/artifact/CzYaLnri5Jd37S2vnMG4NU (aus `dist/artifact.html`, nach `node bauen.js` unter dieser Adresse neu veröffentlichen, damit die Bibliothek aktuell ist).
+- **E2 Rundgang am Handy:** Je Arbeitsplatz ein Diktatfeld (Mikrofon der Handy-Tastatur). Bekannte Begriffe erkennt das Wörterbuch sofort und ohne KI und schlägt die Merkmale zum Antippen vor; Unbekanntes wird als Wunsch notiert. **Stand 02.12.2026: erledigt** (`kern/diktat.js`; Sprechen direkt in der Seite in Chrome, sonst Mikrofon der Tastatur; Sätze mit Verneinung werden markiert und nie von allein übernommen).
 - **E3 Weg mit KI:** Diktate eines Rundgangs als ein Paket in den Claude-Chat geben, der Übersetzer macht daraus den Fall mit markierten Unsicherheiten, zurück in die Aufnahme laden.
 - **E4 Freigabe am Handy:** Freigabe-Pult je Paket mit Regel, Zitaten und Ja oder Sperren; heraus kommt der Satz für das Gespräch („F006 frei außer R86“). Eingetragen wird weiter erst auf Andres ausdrückliches Wort.
 - **E5 Bewertung nach Nohl:** Originalquelle laden, Verfahren als Daten, Meilenstein 3 abschließen.
@@ -107,4 +107,4 @@ Metallbranche in der Tiefe, mehrere Benutzer, Kundenzugang, Lizenz und Support. 
 
 ## Nächster Schritt
 
-ME: E1 und E2, die Aufnahme am Handy erreichbar machen und das Diktat je Arbeitsplatz einbauen.
+ME: E4 Freigabe-Pult am Handy, dann E5 Nohl und E3 Weg mit KI; E6 Pilot, sobald Andre im Fensterwerk aufnimmt.

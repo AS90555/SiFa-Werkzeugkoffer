@@ -73,13 +73,14 @@
         return `<div class="mass"><span class="art" title="S Ersatz, T technisch, O organisatorisch, P persönlich">${m.art}</span><span>${esc(m.text)}</span><span class="wahl">${[['ok', 'Vorhanden'], ['fehlt', 'Fehlt'], ['entfaellt', 'Trifft nicht zu']].map(([k, l]) => `<button data-a="pruef" data-v="${m.id}|${k}" data-w="${k}" aria-pressed="${w === k}">${l}</button>`).join('')}</span></div>`; }).join('')
         : `<div class="hinweis">Noch offen. Es fehlt: ${esc(x.fehlt.map(a => A.get(a).frage).join(' '))}</div>`;
       return `<div class="gef"><div class="gefkopf"><h3>${esc(g.name)}</h3><span class="marken"><span class="marke ${r.verbindlichkeit === 'pflicht' ? 'pflicht' : ''}">${esc(r.verbindlichkeit)}</span><span class="marke">${r.id}</span></span></div>
-        <p class="klein leise">Entsteht durch: ${esc(r.entsteht)}</p>${mass}<p class="quelle">Quelle: ${esc(quelle)}. Beleg ${r.beleg === 'geprueft' ? 'am Text geprüft' : r.beleg === 'offen' ? 'noch nicht geprüft' : 'fehlt'}; Regel im Entwurf.</p></div>`; }).join('');
+        <p class="klein leise">Entsteht durch: ${esc(r.entsteht)}</p>${mass}<p class="quelle">Quelle: ${esc(quelle)}. Beleg ${r.beleg === 'geprueft' ? 'am Text geprüft' : r.beleg === 'offen' ? 'noch nicht geprüft' : 'fehlt'}; ${r.freigabe === 'geprueft' ? 'fachlich freigegeben' : r.beleg === 'geprueft' ? 'Freigabe offen' : 'Regel im Entwurf'}.</p></div>`; }).join('');
     return `<button class="zurueck" data-a="sicht" data-v="ablauf">← Zum Rundgang</button>
       <div class="blatt"><div class="reihe"><label>Arbeitsplatz ${s.nr}<input type="text" id="st-name" data-a-change="station-name" value="${esc(s.name)}"></label><label>Bereich<input type="text" id="st-bereich" data-a-change="station-bereich" value="${esc(s.bereich || '')}"></label><label>Personen<input type="number" min="0" id="st-personen" data-a-change="station-personen" value="${s.personen == null ? '' : s.personen}"></label><button class="knopf zweit fest" data-a="station-weg">Löschen</button></div>
-        <div><div class="klein leise">Umgebung</div><div class="chips">${umg}</div></div></div>
+        <details data-k="umg"${(Z.auf || {}).umg ? ' open' : ''}><summary>Umgebung${(s.umgebung || []).length ? ': ' + esc(nameListe('umgebung', s.umgebung)) : ' wählen'}</summary><div class="chips">${umg}</div></details></div>
+      ${sDiktat(s)}
       <div class="blatt"><h2>Was wird hier getan?</h2>${schritte || '<p class="leise">Noch kein Schritt. Ein Schritt ist ein Vorgang mit seiner Ausführung und dem Material.</p>'}
         <div class="reihe"><label>Vorgang<select id="e-vorgang" data-a-change="entwurf" data-v="vorgang">${opt('vorgang', E.vorgang)}</select></label><label>Ausführung<select id="e-ausf" data-a-change="entwurf" data-v="ausfuehrung">${opt('ausfuehrung', E.ausfuehrung)}</select></label></div>
-        <div><div class="klein leise">Material und Stoffe in diesem Schritt</div><div class="chips">${mat}</div></div>
+        <details data-k="mat"${(Z.auf || {}).mat ? ' open' : ''}><summary>Material und Stoffe in diesem Schritt${E.material.length ? ': ' + esc(nameListe('material', E.material)) : ' wählen'}</summary><div class="chips">${mat}</div></details>
         <div class="reihe"><button class="knopf fest" data-a="schritt-neu">Schritt hinzufügen</button></div>
         <div class="reihe"><label>Fehlt etwas in den Listen? Kurz beschreiben, es wird als Wunsch an die Bibliothek notiert.<input type="text" id="wunsch" placeholder="zum Beispiel Kleben mit Heißleim, Kantenanleimmaschine"></label><button class="knopf zweit fest" data-a="wunsch">Notieren</button></div></div>
       ${fragen || beantwortet ? `<div class="blatt"><h2>Angaben zu dieser Station</h2>${fragen}${beantwortet ? `<div class="chips">${beantwortet}</div>` : ''}</div>` : ''}
@@ -169,13 +170,54 @@
         <div class="tabelle"><table class="plan"><thead><tr><th>Platz</th><th>Arbeitsplatz</th><th>Am</th><th>Von</th><th>Ergebnis</th></tr></thead><tbody>${uez || '<tr><td colspan="5" class="leise">Noch kein Arbeitsplatz mit Schritten.</td></tr>'}</tbody></table></div></div>`;
   }
   const unterlagen = () => KERN.dokumente.dokumente(BIB, fuerKern(fall())).html;
+  // ---------- Diktat je Arbeitsplatz: sprechen oder tippen, das Wörterbuch erkennt, die Fachkraft übernimmt
+  const nameListe = (typ, ids) => (ids || []).map(m => name(typ, m)).join(', ');
+  function sDiktat(s) {
+    const E = Z.erkannt && Z.erkannt.station === s.nr ? Z.erkannt : null; const fertig = E ? E.fertig : {};
+    const knopf = (k, text, a = 'vorschlag') => fertig[k] ? `<span class="marke">übernommen</span>` : `<button class="knopf zweit klein" data-a="${a}" data-v="${k}">${text}</button>`;
+    const liste = E ? E.liste.map((x, i) => {
+      if (!x.erkannt) return `<div class="vorschlag leise"><div>„${esc(x.satz)}“<div class="klein">Kein bekannter Begriff.</div></div>${knopf('w' + i, 'Als Wunsch notieren')}</div>`;
+      const teile = [
+        ...x.schritte.map((y, j) => `<div class="vorschlag"><div><b>${esc(name('vorgang', y.vorgang))}</b> · ${y.ausfuehrung ? esc(name('ausfuehrung', y.ausfuehrung)) : '<i>Ausführung bitte wählen</i>'}<div class="klein leise">${esc(nameListe('material', y.material) || 'ohne Material')}</div></div>${knopf(`s${i}.${j}`, y.ausfuehrung ? 'Übernehmen' : 'Zum Ergänzen')}</div>`),
+        x.material.length ? `<div class="vorschlag"><div>Material: ${esc(nameListe('material', x.material))}<div class="klein leise">ohne Vorgang im Satz</div></div>${knopf('m' + i, 'Zum Ergänzen')}</div>` : '',
+        x.umgebung.length ? `<div class="vorschlag"><div>Umgebung: ${esc(nameListe('umgebung', x.umgebung))}</div>${knopf('u' + i, 'Übernehmen')}</div>` : '',
+        Object.keys(x.angaben).length ? `<div class="vorschlag"><div>${Object.entries(x.angaben).map(([k, v]) => `${esc(A.get(k) ? A.get(k).frage : k)} ${v === true ? 'Ja' : v === false ? 'Nein' : esc(v)}`).join('; ')}</div>${knopf('a' + i, 'Übernehmen')}</div>` : ''].join('');
+      return `<div class="satz"><div class="klein">„${esc(x.satz)}“</div>${x.verneinung ? '<div class="hinweis">Der Satz enthält eine Verneinung. Bitte genau prüfen, ob der Vorschlag stimmt.</div>' : ''}${x.hinweise.map(h => `<div class="klein leise">Hinweis: ${esc(h)}</div>`).join('')}${teile}</div>`; }).join('') : '';
+    const sicher = E ? E.liste.some((x, i) => x.erkannt && !x.verneinung && (x.schritte.some((y, j) => y.ausfuehrung && !fertig[`s${i}.${j}`]) || (x.umgebung.length && !fertig['u' + i]) || (Object.keys(x.angaben).length && !fertig['a' + i]))) : false;
+    return `<div class="blatt"><h2>Diktat</h2><p class="leise klein">Sprich oder tippe, was hier passiert: Tätigkeit, Maschinen, Material, Stoffe, Umgebung. Keine Namen von Personen oder vom Betrieb. Auf dem Handy geht auch das Mikrofon der Tastatur.</p>
+        <textarea id="diktat" class="diktat" data-a-change="diktat" placeholder="zum Beispiel: Zwei Mitarbeiter schneiden Eichenkanteln an der Formatkreissäge zu. Danach wird mit dem Exzenterschleifer geschliffen.">${esc(s.diktat || '')}</textarea>
+        <div class="reihe">${Z.dikt ? `<button class="knopf fest" id="mikro" data-a="mikro">${Z.hoert ? 'Stopp' : 'Sprechen'}</button>` : ''}<button class="knopf ${Z.dikt ? 'zweit ' : ''}fest" data-a="erkennen">Erkennen</button>${sicher ? '<button class="knopf zweit fest" data-a="alles-uebernehmen">Alles Eindeutige übernehmen</button>' : ''}</div>
+        ${liste ? `<div class="vorschlaege">${liste}</div>` : ''}</div>`;
+  }
+  function vorschlag(k) {
+    const s = station(); const E = Z.erkannt; if (!E || E.station !== s.nr || E.fertig[k]) return; const typ = k[0]; const [i, j] = k.slice(1).split('.').map(Number); const x = E.liste[i];
+    if (typ === 'w') { const f = fall(); (f.wuensche = f.wuensche || []).push({ station: s.nr, text: x.satz }); }
+    if (typ === 's') { const y = x.schritte[j];
+      if (y.ausfuehrung) { if (!s.schritte.some(z => z.vorgang === y.vorgang && z.ausfuehrung === y.ausfuehrung && JSON.stringify([...(z.material || [])].sort()) === JSON.stringify([...y.material].sort()))) s.schritte.push({ material: [...y.material], vorgang: y.vorgang, ausfuehrung: y.ausfuehrung }); }
+      else { Z.entwurf = { material: [...y.material], vorgang: y.vorgang }; Z.meldung = 'Steht unten im Schritt. Bitte die Ausführung wählen und hinzufügen.'; } }
+    if (typ === 'm') { Z.entwurf = { ...Z.entwurf, material: [...new Set([...(Z.entwurf.material || []), ...x.material])] }; Z.meldung = 'Material steht unten im Schritt. Bitte den Vorgang wählen.'; }
+    if (typ === 'u') s.umgebung = [...new Set([...(s.umgebung || []), ...x.umgebung])];
+    if (typ === 'a') s.angaben = { ...(s.angaben || {}), ...x.angaben };
+    E.fertig[k] = true;
+  }
+  // Spracheingabe über die Plattform, wo es sie gibt (Chrome, Claude-App am Rechner). Sonst bleibt das Tippen und das Mikrofon der Tastatur.
+  function diktatAnhaengen(t) { const s = station(); if (!s || !t) return; s.diktat = ((s.diktat || '').replace(/\s+$/, '') + (s.diktat ? ' ' : '') + t.trim()).trim(); sichern(); const e = document.getElementById('diktat'); if (e) e.value = s.diktat; }
+  async function diktatVorbereiten() {
+    try { if (!window.claude || !window.claude.use) return; const d = await window.claude.use('dictation'); if (!d) return; Z.dikt = d;
+      d.onFinal(({ text }) => diktatAnhaengen(text));
+      d.onState(({ state, reason }) => { Z.hoert = state === 'listening' || state === 'starting'; const m = document.getElementById('mikro'); if (m) m.textContent = Z.hoert ? 'Stopp' : 'Sprechen';
+        if (state === 'idle' && ['not_granted', 'unavailable'].includes(reason)) { Z.dikt = null; Z.meldung = 'Sprechen ist hier nicht möglich. Bitte tippen oder das Mikrofon der Tastatur nutzen.'; zeichne(); } });
+      zeichne(); } catch (e) { /* ohne Sprechen weiter */ }
+  }
+  let ablage = null; (async () => { try { if (window.claude && window.claude.use) ablage = await window.claude.use('downloads'); } catch (e) { ablage = null; } })();
   function sDaten() {
     const f = fall(); const andere = Object.values(Z.faelle).map(x => `<button class="chip" data-a="fall" data-v="${esc(x.id)}" aria-pressed="${x.id === f.id}">${esc(x.name)}</button>`).join('');
     return `<div class="blatt"><h2>Betriebe</h2><div class="chips">${andere}</div>
         <div class="reihe"><label>Neuer Betrieb<input type="text" id="neu-fall" placeholder="Name des Betriebs"></label><button class="knopf fest" data-a="fall-neu">Anlegen</button></div></div>
       <div class="blatt"><h2>Sichern und übertragen</h2><p class="leise">Die Aufnahme liegt im Browser dieses Geräts. Zum Sichern oder für ein anderes Gerät den Text kopieren und dort einfügen. Der Text ist zugleich die Datei für den Projektordner.</p>
         <textarea id="fall-text" readonly>${esc(JSON.stringify(f, null, 1))}</textarea>
-        <div class="reihe"><button class="knopf fest" data-a="kopieren">Text kopieren</button>${location.protocol === 'file:' ? '<button class="knopf zweit fest" data-a="datei">Als Datei speichern</button>' : ''}</div>
+        <div class="reihe"><button class="knopf fest" data-a="kopieren">Text kopieren</button><button class="knopf zweit fest" data-a="datei-sichern">Als Datei speichern</button></div>
+        <label>Fall aus einer Datei laden<input type="file" id="fall-datei" accept=".json,application/json"></label>
         <label>Fall einfügen<textarea id="fall-ein" placeholder="Hier den kopierten Text einfügen"></textarea></label><div class="reihe"><button class="knopf zweit fest" data-a="einlesen">Einlesen</button></div></div>
       <div class="blatt"><h2>Bibliothek</h2><p class="leise">${BIB.regeln.length} Regeln, davon ${BIB.regeln.filter(r => r.beleg === 'geprueft').length} mit am Text geprüftem Beleg und ${BIB.regeln.filter(r => r.freigabe === 'geprueft').length} fachlich freigegeben. ${S.material.length + S.vorgang.length + S.ausfuehrung.length + S.umgebung.length} Stammdaten, ${BIB.gefaehrdungen.length} Gefährdungen. Stand ${esc(STAND)}.</p>${fehlerBib.length ? `<div class="hinweis">${esc(fehlerBib.join(' · '))}</div>` : ''}</div>`;
   }
@@ -198,6 +240,10 @@
     'station-weg': () => { const f = fall(); const s = station(); if (!s.loeschen) { s.loeschen = true; Z.meldung = 'Zum Löschen noch einmal auf „Löschen“ tippen.'; return; } f.stationen = f.stationen.filter(x => x.nr !== s.nr); Z.sicht = 'ablauf'; },
     umgebung: v => { const s = station(); s.umgebung = s.umgebung || []; s.umgebung = s.umgebung.includes(v) ? s.umgebung.filter(x => x !== v) : [...s.umgebung, v]; },
     'entwurf-material': v => { const m = Z.entwurf.material; Z.entwurf.material = m.includes(v) ? m.filter(x => x !== v) : [...m, v]; },
+    erkennen: () => { const s = station(); const t = document.getElementById('diktat'); if (t) s.diktat = t.value; Z.erkannt = { station: s.nr, liste: KERN.diktat.erkenne(BIB, s.diktat || ''), fertig: {} }; if (!Z.erkannt.liste.length) Z.meldung = 'Noch kein Text im Diktat.'; },
+    vorschlag: v => vorschlag(v),
+    'alles-uebernehmen': () => { const E = Z.erkannt; E.liste.forEach((x, i) => { if (!x.erkannt || x.verneinung) return; x.schritte.forEach((y, j) => { if (y.ausfuehrung) vorschlag(`s${i}.${j}`); }); if (x.umgebung.length) vorschlag('u' + i); if (Object.keys(x.angaben).length) vorschlag('a' + i); }); Z.meldung = 'Eindeutige Vorschläge übernommen. Sätze mit Verneinung und Unvollständiges bitte einzeln prüfen.'; },
+    mikro: () => { const d = Z.dikt; if (!d) return 'ohne'; if (Z.hoert) { d.stop().catch(() => {}); } else { d.start().catch(e => { if (e && e.code === 'not_granted') { Z.dikt = null; Z.meldung = 'Sprechen wurde nicht erlaubt. Bitte tippen oder das Mikrofon der Tastatur nutzen.'; zeichne(); } }); } return 'ohne'; },
     'schritt-neu': () => { const E = Z.entwurf; if (!E.vorgang || !E.ausfuehrung) { Z.meldung = 'Bitte Vorgang und Ausführung wählen.'; return; } station().schritte.push({ material: E.material, vorgang: E.vorgang, ausfuehrung: E.ausfuehrung }); Z.entwurf = { material: [] }; },
     'schritt-weg': v => { station().schritte.splice(Number(v), 1); },
     wunsch: () => { const t = wert('wunsch'); if (!t) return; const f = fall(); (f.wuensche = f.wuensche || []).push({ station: Z.station, text: t }); Z.meldung = 'Notiert. Der Wunsch steht unter Ergebnis.'; },
@@ -216,10 +262,13 @@
     'unterlagen-zeigen': () => { Z.vorschau = true; },
     'unterlagen-zu': () => { Z.vorschau = false; },
     'unterlagen-drucken': () => { const i = document.getElementById('vorschau'); try { i.contentWindow.focus(); i.contentWindow.print(); } catch (e) { Z.meldung = 'Drucken ist hier nicht erlaubt. Bitte „Als Datei speichern“ und die Datei im Browser drucken.'; zeichne(); } return 'ohne'; },
-    'unterlagen-datei': () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([unterlagen()], { type: 'text/html' })); a.download = (fall().id || 'fall') + '-unterlagen.html'; document.body.appendChild(a); a.click(); a.remove(); return 'ohne'; },
+    'unterlagen-datei': () => { if (ablage) { ablage.save({ filename: (fall().id || 'fall') + '-unterlagen.html', data: unterlagen() }).catch(e => { if (e && e.code !== 'declined') { Z.meldung = 'Speichern ging nicht. Bitte „Unterlagen ansehen“ und drucken.'; zeichne(); } }); return 'ohne'; } const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([unterlagen()], { type: 'text/html' })); a.download = (fall().id || 'fall') + '-unterlagen.html'; document.body.appendChild(a); a.click(); a.remove(); return 'ohne'; },
     fall: v => { Z.aktiv = v; Z.sicht = 'ablauf'; },
     'fall-neu': () => { const n = wert('neu-fall'); if (!n) { Z.meldung = 'Bitte einen Namen eingeben.'; return; } const id = 'fall-' + Date.now().toString(36); Z.faelle[id] = { id, name: n, betrieb: {}, angaben: {}, stoffe: [], stationen: [], pruefung: {}, pflichtpruefung: {}, wuensche: [] }; Z.aktiv = id; Z.sicht = 'ablauf'; },
     kopieren: () => { const t = document.getElementById('fall-text'); const fertig = () => { Z.meldung = 'Text kopiert.'; zeichne(); }; try { navigator.clipboard.writeText(t.value).then(fertig, () => { t.select(); }); } catch (e) { t.select(); } return 'ohne'; },
+    'datei-sichern': () => { const name = (fall().id || 'fall') + '.json'; const data = JSON.stringify(fall(), null, 1);
+      if (ablage) { ablage.save({ filename: name, data }).then(() => { Z.meldung = 'Datei gespeichert.'; zeichne(); }, e => { if (e && e.code !== 'declined') { Z.meldung = 'Speichern ging nicht. Bitte den Text kopieren.'; zeichne(); } }); return 'ohne'; }
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); return 'ohne'; },
     datei: () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(fall(), null, 1)], { type: 'application/json' })); a.download = fall().id + '.json'; a.click(); return 'ohne'; },
     einlesen: () => { try { const f = JSON.parse(wert('fall-ein')); pruefeFall(BIB, { ...f, stationen: f.stationen.filter(s => s.schritte.length) }); if (!f.id || !f.name) throw new Error('Kennung oder Name fehlt.'); delete f.beispiel; Z.faelle[f.id] = f; Z.aktiv = f.id; Z.sicht = 'ablauf'; Z.meldung = 'Fall eingelesen.'; } catch (e) { Z.meldung = 'Einlesen nicht möglich: ' + e.message; } }
   };
@@ -229,6 +278,7 @@
     'station-bereich': (v, w) => { station().bereich = w.trim() || undefined; },
     'station-personen': (v, w) => { if (w === '') delete station().personen; else station().personen = Number(w); },
     betrieb: (v, w) => { const f = fall(); f.betrieb = f.betrieb || {}; if (w === '') delete f.betrieb[v]; else f.betrieb[v] = Number(w); },
+    diktat: (v, w) => { const s = station(); if (s) s.diktat = w; return 'ohne'; },
     kopf: (v, w) => { const f = fall(); if (w.trim()) f[v] = w.trim(); else delete f[v]; return 'ohne'; },
     plan: (v, w, b) => { const f = fall(); const p = (f.massnahmenplan = f.massnahmenplan || {}); const z = (p[b.dataset.k] = p[b.dataset.k] || {}); if (w.trim()) z[v] = w.trim(); else delete z[v]; if (!Object.keys(z).length) delete p[b.dataset.k]; return b.tagName === 'SELECT' ? '' : 'ohne'; },
     ueberpruefung: (v, w, b) => { const f = fall(); const u = (f.ueberpruefung = f.ueberpruefung || {}); const z = (u[b.dataset.k] = u[b.dataset.k] || {}); if (w.trim()) z[v] = w.trim(); else delete z[v]; if (!Object.keys(z).length) delete u[b.dataset.k]; return 'ohne'; },
@@ -236,6 +286,7 @@
     angabe: (v, w) => { const s = station(); s.angaben = s.angaben || {}; if (w === '') delete s.angaben[v]; else s.angaben[v] = Number(w); }
   };
   document.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (!b) return; const f = AKT[b.dataset.a]; if (!f) return; if (b.dataset.a !== 'station-weg' && Z.sicht === 'station' && station()) delete station().loeschen; if (f(b.dataset.v) === 'ohne') return; sichern(); zeichne(); });
-  document.addEventListener('change', e => { const b = e.target.closest('[data-a-change]'); if (!b) return; const r = AEND[b.dataset.aChange](b.dataset.v, b.value, b); sichern(); if (r !== 'ohne') zeichne(); });
-  laden(); zeichne();
+  document.addEventListener('change', e => { if (e.target.id === 'fall-datei' && e.target.files[0]) { e.target.files[0].text().then(t => { const ein = document.getElementById('fall-ein'); if (ein) ein.value = t; AKT.einlesen(); sichern(); zeichne(); }); return; } const b = e.target.closest('[data-a-change]'); if (!b) return; const r = AEND[b.dataset.aChange](b.dataset.v, b.value, b); sichern(); if (r !== 'ohne') zeichne(); });
+  document.addEventListener('toggle', e => { const d = e.target; if (d.tagName === 'DETAILS' && d.dataset.k) (Z.auf = Z.auf || {})[d.dataset.k] = d.open; }, true);
+  laden(); zeichne(); diktatVorbereiten();
 })();
