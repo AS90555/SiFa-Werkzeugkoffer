@@ -1,0 +1,30 @@
+{"id":"R024-06","name":"R024-06","betrieb":{},"angaben":{},"stoffe":[],
+ "stationen":[
+  {"nr":1,"name":"Wechsel der Mastleuchten auf dem Hof","bereich":"Betriebshof","personen":2,"umgebung":["aussen","witterung","kalt","fahrverkehr"],"angaben":{},
+   "schritte":[
+    {"vorgang":"maschine_bedienen","ausfuehrung":"hubarbeitsbuehne","material":[]},
+    {"vorgang":"hoehenarbeit","ausfuehrung":"hubarbeitsbuehne","material":[]},
+    {"vorgang":"elektroarbeiten","ausfuehrung":"von_hand","material":["elektro_betriebsmittel"]},
+    {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[],"angaben":{"last_kg":12}}]},
+  {"nr":2,"name":"Prüfung der Leuchten am Tisch","bereich":"Lager","umgebung":["lager"],"angaben":{},
+   "schritte":[
+    {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["elektro_betriebsmittel"]}]}],
+ "wuensche":[
+  {"text":"Die Leuchten sind Aluminiumgehäuse mit LED-Modulen und wiegen etwa zwölf Kilo","fehlt":"Material Leuchte oder Leuchtmittel"},
+  {"text":"Der Hubsteiger ist eine Gelenkteleskop-Arbeitsbühne mit Dieselmotor","fehlt":"Ausführung Gelenkteleskop-Arbeitsbühne mit Fahrer am Boden; Material Diesel oder Abgase nicht gewählt, da keine Gefährdung beschrieben"},
+  {"text":"Die alte Leuchte wird mit dem Schraubenschlüssel gelöst","fehlt":"Vorgang Lösen und Montieren von Hand mit Werkzeug in der Höhe"},
+  {"text":"Die letzte Sichtprüfung des Hubsteigers liegt etwa drei Monate zurück","fehlt":"Angabe Prüfintervall und Prüfdatum der Arbeitsbühne"},
+  {"text":"Mitarbeiter des Lagers queren den Hof","fehlt":"Umgebung eigene Beschäftigte kreuzen Arbeitsbereich"},
+  {"text":"Station Prüfung der Leuchten im Lager am Tisch","fehlt":"Personenzahl und Ausführung der Prüfung nicht genannt"}],
+ "maengel":[
+  {"text":"Im Korb steht der Helfer ohne Auffanggurt.","art":"psa","gegenstand":"Auffanggurt im Korb"},
+  {"text":"ob die Leitung spannungsfrei ist, wird nicht geprüft","art":"arbeitsweise","gegenstand":"Kabel werden ohne Spannungsprüfung abgeklemmt"},
+  {"text":"Abgesperrt ist nur mit einem Kegel an der Einfahrt.","art":"arbeitsweise","gegenstand":"Absperrung des Arbeitsbereichs"},
+  {"text":"Die Werkzeuge liegen lose im Korb.","art":"last_ungesichert","gegenstand":"Werkzeuge im Korb"},
+  {"text":"Der Untergrund ist nass vom Regen.","art":"weg_boden","gegenstand":"Standfläche des Hubsteigers"}],
+ "zuordnung":[
+  {"station":1,"schritt":1,"stelle":"einer steuert den Hubsteiger","sicher":true},
+  {"station":1,"schritt":2,"stelle":"der andere steht im Korb und tauscht die Leuchte aus","sicher":true},
+  {"station":1,"schritt":3,"stelle":"die Kabel werden von Hand abgeklemmt","sicher":true},
+  {"station":1,"schritt":4,"stelle":"Dann wird die neue Leuchte mit Hand an den Ausleger gehoben","sicher":true},
+  {"station":2,"schritt":1,"stelle":"Die Leuchten werden vorher im Lager am Tisch geprüft","sicher":false}]}

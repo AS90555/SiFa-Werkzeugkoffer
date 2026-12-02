@@ -1,0 +1,24 @@
+{"id":"R024-04","name":"R024-04","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Entwicklerchemikalien in Kanistern","material":"beize_saeure","sdb":null,"h":[]}],
+"stationen":[{"nr":1,"name":"Durchstrahlungsprüfung von Gussteilen","bereich":"Prüfabteilung der Gießerei","personen":1,"umgebung":["werkstatt","alleinarbeit","gefahrbereich","laerm_umgebung"],"angaben":{},
+"schritte":[
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+{"vorgang":"maschine_bedienen","ausfuehrung":"von_hand","material":["roentgenanlage"]},
+{"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+{"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage"]}]}],
+"wuensche":[
+{"text":"Filme werden in einer Dunkelkammer entwickelt","fehlt":"Vorgang Filmentwicklung mit Chemikalien"},
+{"text":"Der Filmwechsel findet am Ende der Schicht statt","fehlt":"Vorgang Filmwechsel, Strahlenschutz"},
+{"text":"Bleikabine mit Schiebetür","fehlt":"Umgebung Strahlenschutzbereich, Kabine"},
+{"text":"Die Gussteile kommen auf einem Rollband","fehlt":"Fördern auf Rollband als eigener Schritt nicht beschrieben (nur Auflegen von Hand)"},
+{"text":"Die Chemikalien stehen in Kanistern am Waschbecken","fehlt":"Stoff Filmentwickler und Fixierer mit passendem Material"}],
+"maengel":[
+{"text":"Der Schlüssel steckt die ganze Schicht über darin","art":"schutzeinrichtung","gegenstand":"Schlüsselschalter der Röntgenanlage"},
+{"text":"Die Tür der Kabine hat nur einen Riegel von außen, einen Taster im Inneren gibt es nicht","art":"schutzeinrichtung","gegenstand":"Kabinentür ohne Öffnung von innen"},
+{"text":"Die Lüftung der Kabine ist laut, aber meist abgeschaltet","art":"lueftung","gegenstand":"Kabinenlüftung"},
+{"text":"öffnet die Tür mit einem Haken und schaut nach","art":"arbeitsweise","gegenstand":"Störungsbeseitigung bei möglicher Anlage unter Spannung"}],
+"zuordnung":[
+{"schritt":1,"stelle":"der Prüfer legt sie von Hand auf einen Drehtisch und dreht sie vor dem Strahl","sicher":true},
+{"schritt":2,"stelle":"Röntgenanlage ... mit einem Schalter an der Außenwand eingeschaltet","sicher":false},
+{"schritt":3,"stelle":"Bei Störungen geht der Prüfer zur Kabine, öffnet die Tür mit einem Haken und schaut nach","sicher":true},
+{"schritt":4,"stelle":"Die Kabine wird über die Woche mit einer Druckluftpistole gereinigt","sicher":true}]}

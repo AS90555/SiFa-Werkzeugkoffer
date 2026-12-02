@@ -1,0 +1,27 @@
+{"id":"R024-01","name":"R024-01","betrieb":{},"angaben":{},
+"stoffe":[],
+"stationen":[{"nr":1,"name":"Akkupacks öffnen und Zellen tauschen","bereich":"Reparaturwerkstatt für Elektrowerkzeuge","personen":2,"umgebung":["werkstatt","boden","dunkel"],"angaben":{},
+"schritte":[
+{"vorgang":"verschrauben","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"schneiden","ausfuehrung":"schneidzange","material":[]},
+{"vorgang":"loeten_brennschneiden","ausfuehrung":"von_hand","material":["prozessrauch"]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]}]}],
+"wuensche":[
+{"text":"Akkupacks, Akkuzellen, Kunststoffgehäuse, auch mit Schäden an der Hülle","fehlt":"Material Akkuzelle oder Akkupack (Lithium, nicht Hochvolt-System)"},
+{"text":"Die neuen Zellen werden mit einer Lötstation angelötet","fehlt":"Ausführung Lötstation oder Lötkolben"},
+{"text":"Lötzinn","fehlt":"Material Lötzinn"},
+{"text":"Jeden Pack öffnet man von Hand mit einem Schraubendreher","fehlt":"Vorgang Öffnen oder Aufhebeln eines Gehäuses"},
+{"text":"Metallwanne mit Deckel und Eimer mit Sand","fehlt":"Material und Vorgang Lagern beschädigter Akkuzellen mit Brandgefahr"},
+{"text":"Rüsten und Reinigen macht die Kollegin am Platz","fehlt":"Keine Beschreibung der Tätigkeit, daher kein Schritt"}],
+"maengel":[
+{"text":"der Lötkolben steht ungesichert auf dem Tisch und sein Kabel hängt über die Kante","art":"elektrik","gegenstand":"Lötkolben und Kabel"},
+{"text":"Eine Absaugung gibt es nicht, der Lötrauch zieht ungefiltert in den Raum","art":"lueftung","gegenstand":"Absaugung am Lötplatz"},
+{"text":"Metallwanne, die nur mit einem Deckel verschlossen ist","gegenstand":"Wanne mit alten Zellen"},
+{"text":"am Boden liegen Ölflecken","art":"weg_boden","gegenstand":"Boden am Platz"},
+{"text":"das Licht über dem Platz ist schwach, zwei Röhren sind defekt","art":"beleuchtung","gegenstand":"Leuchtröhren"},
+{"text":"der Lötkolben wird nicht abgekühlt, sondern nur wieder auf den Tisch gelegt","art":"arbeitsweise","gegenstand":"Lötkolben nach Schichtende"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Jeden Pack öffnet man von Hand mit einem Schraubendreher","sicher":false},
+{"schritt":2,"stelle":"alten Zellen mit einem Seitenschneider von Hand herausgeschnitten","sicher":true},
+{"schritt":3,"stelle":"neuen Zellen werden mit einer Lötstation angelötet; Lötrauch","sicher":false},
+{"schritt":4,"stelle":"Die alten Zellen legt man in eine Metallwanne","sicher":true}]}

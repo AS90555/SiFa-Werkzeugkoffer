@@ -1,0 +1,32 @@
+{"id":"R024-07","name":"R024-07","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Zweikomponenten-Epoxidharz mit Lösemittel","material":"lack","sdb":null,"h":[]},
+  {"id":"s2","name":"Lösemittel zum Reinigen der Pistolen","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[
+  {"nr":1,"name":"Strahlen der Behälter","bereich":"Freigelände","personen":1,"umgebung":["aussen","witterung","hitze","laerm_umgebung","eng","boden"],"angaben":{},
+   "schritte":[
+    {"vorgang":"strahlen","ausfuehrung":"hochdruckgeraet","material":["strahlmittel","stahlbehaelter"]},
+    {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+    {"vorgang":"kehren","ausfuehrung":"von_hand","material":["strahlmittel"]}]},
+  {"nr":2,"name":"Beschichten der Behälter","bereich":"Freigelände","personen":1,"umgebung":["aussen","witterung","hitze","laerm_umgebung","eng","boden"],"angaben":{},
+   "schritte":[
+    {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["lack"],"stoffe":["s1"]},
+    {"vorgang":"lackieren","ausfuehrung":"hochdruckgeraet","material":["lack","stahlbehaelter"],"stoffe":["s1"]},
+    {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["loesemittel"],"stoffe":["s2"]}]}],
+ "wuensche":[
+  {"text":"Der Strahler trägt einen Helm mit Zuluftschlauch","fehlt":"Angabe oder Merkmal Atemschutz mit Zuluft"},
+  {"text":"Der Wind weht vom Hang her, der Staub zieht über den Hof zum Nachbarn","fehlt":"Umgebung Staubverfrachtung zu Nachbarn, Dritte außerhalb des Betriebs"},
+  {"text":"Ein Behälter ist etwa vier Meter hoch, zwei oder drei stehen gleichzeitig auf Böcken","fehlt":"Angabe Arbeitshöhe und Zugang zum Behälter (Leiter, Gerüst oder Bühne nicht genannt); Standsicherheit der Böcke"},
+  {"text":"Gestrahlt wird mit einer Druckstrahlanlage","fehlt":"Ausführung Druckstrahlanlage; Hochdruckgerät nur näherungsweise gewählt"},
+  {"text":"Die Behälter stehen dicht beieinander, zwischen den Böcken ist kaum Platz","fehlt":"Angabe Abstände zwischen Behältern"}],
+ "maengel":[
+  {"text":"die Lösemittel-Eimer stehen offen neben dem Kompressor","art":"stoff_lagerung","gegenstand":"Lösemittel-Eimer"},
+  {"text":"Der Boden ist uneben, Schotter liegt verstreut.","art":"weg_boden","gegenstand":"Boden im Strahl- und Streichbereich"},
+  {"text":"zwischen den Böcken ist kaum Platz","art":"weg_boden","gegenstand":"Verkehrs- und Arbeitsfläche zwischen Behältern"}],
+ "zuordnung":[
+  {"station":1,"schritt":1,"stelle":"Gestrahlt wird mit einer Druckstrahlanlage, das Strahlmittel fliegt mit Druckluft aus dem Schlauch","sicher":false},
+  {"station":1,"schritt":2,"stelle":"Der Strahler wechselt die Düse selbst","sicher":true},
+  {"station":1,"schritt":3,"stelle":"Gereinigt wird der Platz einmal in der Woche mit dem Besen","sicher":false},
+  {"station":2,"schritt":1,"stelle":"der Maler mischt den Lack","sicher":true},
+  {"station":2,"schritt":2,"stelle":"Gestrichen wird mit einer Airless-Pistole","sicher":true},
+  {"station":2,"schritt":3,"stelle":"Die Pistolen werden mit Lösemittel gereinigt","sicher":true}]}

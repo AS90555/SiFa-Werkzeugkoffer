@@ -1,0 +1,35 @@
+{"id":"R024-05","name":"R024-05","betrieb":{},"angaben":{},"stoffe":[],
+ "stationen":[
+  {"nr":1,"name":"Spritzgießmaschinen","bereich":"Spritzgießfertigung","personen":2,"umgebung":["halle","stickig","hitze","boden"],"angaben":{"gleichfoermig":true},
+   "schritte":[
+    {"vorgang":"spritzgiessen","ausfuehrung":"vollautomat","material":["heisses_maschinenteil"]},
+    {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","heisses_maschinenteil"]},
+    {"vorgang":"heben","ausfuehrung":"hebezeug","material":[]},
+    {"vorgang":"foerdern","ausfuehrung":"stetigfoerderer","material":[]},
+    {"vorgang":"entleeren","ausfuehrung":"von_hand","material":[]},
+    {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage"]}]},
+  {"nr":2,"name":"Entgratplatz","bereich":"Spritzgießfertigung","personen":1,"umgebung":["halle","stickig","hitze"],"angaben":{},
+   "schritte":[
+    {"vorgang":"entgraten","ausfuehrung":"handmaschine","material":[]},
+    {"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Polyamid mit Glasfaseranteil, aus Big Bags über Trichter eingefüllt","fehlt":"Material Kunststoffgranulat"},
+  {"text":"Die Teile fallen aus dem Werkzeug auf ein Förderband und landen in einer Kiste; Bediener entnimmt Angüsse von Hand","fehlt":"Vorgang für Entnehmen von Teilen und Angüssen von Hand an der Spritzgießmaschine"},
+  {"text":"Das Werkzeug ist ein zweiteiliges Stahlwerkzeug, das der Einrichter mit einem Hebezeug wechselt","fehlt":"Material für Spritzgießwerkzeug als schwere Last"},
+  {"text":"Am Entgratplatz wird mit Druckluft abgeblasen und geschliffen. Dabei fliegt viel Staub","fehlt":"Material Kunststoff- und Glasfaserstaub; Schleifen von Kunststoff als Vorgang"},
+  {"text":"Das Werkzeug wird vor dem Einrichten über Heizkreise auf über 80 Grad gebracht","fehlt":"Material oder Angabe für beheiztes Werkzeug, Temperaturangabe"},
+  {"text":"die Taktzeit liegt bei etwa 30 Sekunden, der Bediener greift ständig zu","fehlt":"Angabe Taktzeit; Umgebung Takt wurde nicht gewählt, nur gleichfoermig gesetzt"}],
+ "maengel":[
+  {"text":"Die Ketten hängen teils lose am Kran.","art":"arbeitsmittel_defekt","gegenstand":"Ketten am Kran"},
+  {"text":"ein Fenster lässt sich nicht öffnen, die Lüftung läuft nur auf einer Stufe","art":"lueftung","gegenstand":"Raumlüftung"},
+  {"text":"Der Boden ist an der Maschine oft ölig, dort liegt ein Lappen.","art":"weg_boden","gegenstand":"Boden an der Maschine"},
+  {"text":"Reinigen macht der Bediener am Schichtende mit Druckluft.","art":"arbeitsweise","gegenstand":"Reinigen mit Druckluft"}],
+ "zuordnung":[
+  {"station":1,"schritt":1,"stelle":"Der Bediener startet die Maschine über das Bedienfeld. Die Schmelze ist sehr heiß","sicher":false},
+  {"station":1,"schritt":2,"stelle":"das der Einrichter alle paar Wochen ... wechselt","sicher":false},
+  {"station":1,"schritt":3,"stelle":"mit einem Hebezeug wechselt. Die Ketten hängen teils lose am Kran","sicher":true},
+  {"station":1,"schritt":4,"stelle":"Die Teile fallen aus dem Werkzeug auf ein Förderband und landen in einer Kiste","sicher":false},
+  {"station":1,"schritt":5,"stelle":"kommt in Big Bags und wird über einen Trichter an der Maschine eingefüllt","sicher":false},
+  {"station":1,"schritt":6,"stelle":"Reinigen macht der Bediener am Schichtende mit Druckluft","sicher":false},
+  {"station":2,"schritt":1,"stelle":"Am Entgratplatz wird ... geschliffen","sicher":false},
+  {"station":2,"schritt":2,"stelle":"Am Entgratplatz wird mit Druckluft abgeblasen","sicher":true}]}

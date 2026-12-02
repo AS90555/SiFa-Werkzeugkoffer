@@ -1,0 +1,24 @@
+{"id":"R024-03","name":"R024-03","betrieb":{},"angaben":{},
+"stoffe":[],
+"stationen":[{"nr":1,"name":"Kommissionieren im Hochregallager","bereich":"Lager einer Möbelfertigung","personen":1,"umgebung":["lager","alleinarbeit","eng","boden","dunkel","laerm_umgebung"],"angaben":{"last_kg":80},
+"schritte":[
+{"vorgang":"lagern_regal","ausfuehrung":"gabelstapler","material":["plattenware","packgut"]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":["plattenware","packgut"]},
+{"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+"wuensche":[
+{"text":"Schubmaststapler","fehlt":"Ausführung Schubmaststapler"},
+{"text":"Regale bis zur Decke, auf etwa acht Metern Höhe; Palette am Stapler auf Höhe gebracht","fehlt":"Arbeiten in der Höhe von der Staplergabel oder Fahrerkabine aus"},
+{"text":"fertige Schrankteile","fehlt":"Material fertiges Möbelteil, über einen Meter breit"},
+{"text":"Der Stapler wird vor Schichtbeginn von dem Kollegen geprüft, der auch die Batterie wechselt","fehlt":"Vorgang Batteriewechsel und Prüfung des Staplers"},
+{"text":"Gereinigt wird mit Besen und Industriestaubsauger","fehlt":"Ausführung Industriestaubsauger"},
+{"text":"eine zweite kommt nur zum Beladen des Lkw","fehlt":"Vorgang Lkw beladen"}],
+"maengel":[
+{"text":"zwischen Regal und Staplerkabine liegen oft nur wenige Zentimeter","art":"arbeitsweise","gegenstand":"Gang zwischen Regal und Stapler"},
+{"text":"Der Boden ist glatt, weil Holzstaub und Folienreste herumliegen","art":"weg_boden","gegenstand":"Boden im Gang"},
+{"text":"keine Rückfahrkamera","gegenstand":"Stapler"},
+{"text":"das Licht im Gang ist nur an den Stirnseiten","art":"beleuchtung","gegenstand":"Beleuchtung im Regalgang"},
+{"text":"der Staub wird dabei aufgewirbelt","art":"arbeitsweise","gegenstand":"Reinigung mit Besen"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Der Kommissionierer fährt mit einem Schubmaststapler in den Gang","sicher":false},
+{"schritt":2,"stelle":"Die Teile werden von Hand aus den Fächern gezogen und auf eine Europalette gelegt","sicher":true},
+{"schritt":3,"stelle":"Gereinigt wird der Platz abends mit Besen und Industriestaubsauger","sicher":true}]}
