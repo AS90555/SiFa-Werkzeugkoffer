@@ -1,0 +1,19 @@
+{"id":"R025-12","name":"R025-12","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Lötpaste","material":"beize_saeure","sdb":null,"h":[]},{"id":"s2","name":"Flussmittel","material":"beize_saeure","sdb":null,"h":[]}],
+"stationen":[{"nr":1,"name":"Lötplatz Wärmetauscher","bereich":"Fertigungsraum","personen":1,"umgebung":["hitze","boden"],"angaben":{"last_kg":15},
+"schritte":[
+{"vorgang":"loeten_brennschneiden","ausfuehrung":"schweissgeraet","material":["brenngas","druckgasflasche","prozessrauch"]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":["heisses_werkstueck"]}]}],
+"wuensche":[
+{"text":"Rohre in Lamellenpakete eingelötet, Wärmetauscher","fehlt":"Material Rohr und Lamellen (Kupfer, Aluminium?) nicht genannt und nicht eindeutig in Stammdaten"},
+{"text":"Er arbeitet mit Lötpaste und Flussmittel","fehlt":"Material Lötpaste und Flussmittel fehlt; als Stoffe ohne Datenblatt eingetragen"},
+{"text":"Die Lamellen liegen auf einem Gestell, das Gewicht ist bis zu fünfzehn Kilo","fehlt":"Gewicht als Last je Griff angenommen; Griffe je Stunde nicht genannt"},
+{"text":"Im Raum ist es warm, weil die Öfen und Lötbäder laufen","fehlt":"Öfen und Lötbäder als Arbeitsmittel nicht beschrieben, kein Schritt"},
+{"text":"Angeleitet wird der Mitarbeiter von einem Meister, der ab und zu vorbeischaut","fehlt":"Unterweisung oder Aufsicht nicht abbildbar"}],
+"maengel":[
+{"text":"Die Absaugung ist eine Haube über dem Tisch, sie ist nicht sehr stark, man sieht den Rauch am Rand weiterziehen","art":"lueftung","gegenstand":"zu schwache Absaugung am Lötplatz"},
+{"text":"Der Schlauch läuft quer über die Arbeitsfläche","gegenstand":"Gasschlauch quer über der Arbeitsfläche"},
+{"text":"Flussmittelreste liegen oft auf dem Boden","art":"weg_boden","gegenstand":"Flussmittelreste auf dem Boden"}],
+"zuordnung":[
+{"schritt":1,"stelle":"arbeitet an einem Lötplatz mit einem Gasbrenner und Lötstab","sicher":true},
+{"schritt":2,"stelle":"Die Teile werden von Hand gehalten und mit der Hand zurechtgerückt, sie sind noch heiß","sicher":true}]}

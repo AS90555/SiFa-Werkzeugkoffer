@@ -1,0 +1,37 @@
+{"id":"R025-16","name":"R025-16","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Lacklösung auf Holzpaletten","material":"lack","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Schweißen und Verladen","bereich":"Fertigungshalle Aufzugskabinen","personen":3,"umgebung":["funkenflug","laerm_umgebung","dunkel","hitze","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"anschlagen","ausfuehrung":"hebezeug","material":["blech"]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["blech"]},
+   {"vorgang":"schweissen","ausfuehrung":"vollautomat","material":["blech"]},
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["blech"]},
+   {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":["blech"]},
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":["blech"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Kabinenwände ... bis zu drei Meter lang und etwa hundertzwanzig Kilo schwer","fehlt":"Last hängt am Kran, daher keine Angabe Last je Griff"},
+  {"text":"Geschweißt wird mit einem Roboter in einer Schutzzelle","fehlt":"Ausführung Schweißroboter fehlt, vollautomatische Anlage nächstliegend"},
+  {"text":"Kabinen werden auf Holzgestelle gestellt und mit Spanngurten verzurrt","fehlt":"Vorgang Ladungssichern/Verzurren fehlt"},
+  {"text":"eine gibt Zeichen","fehlt":"Vorgang Einweisen/Zeichen geben fehlt"},
+  {"text":"gereinigt wird am Ende mit Druckluft","fehlt":"Material beim Abblasen nicht genannt"},
+  {"text":"Die Schichtleitung rüstet die Maschinen","fehlt":"keine Beschreibung der Tätigkeit, kein Schritt"},
+  {"text":"Holzpaletten mit Lacklösung","fehlt":"Material Lacklösung nicht eindeutig, lack nur als nächstliegend"}
+ ],
+ "maengel":[
+  {"text":"Die Schleifstaubabsaugung läuft nur zur Hälfte.","art":"lueftung","gegenstand":"Schleifstaubabsaugung"},
+  {"text":"Holzpaletten mit Lacklösung stehen in Reichweite [des Funkenflugs]","art":"stoff_lagerung","gegenstand":"Lacklösung neben Funkenflug"},
+  {"text":"am Boden liegen Metallreste","art":"weg_boden","gegenstand":"Boden an der Arbeitsbühne"},
+  {"text":"unter dem Dachfenster ist es dunkel","art":"beleuchtung","gegenstand":"Beleuchtung unter dem Dachfenster"},
+  {"text":"die Lüftung ist ausgefallen","art":"lueftung","gegenstand":"Hallenlüftung"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"mit einem Kran an Ketten gehängt","sicher":true},
+  {"schritt":2,"stelle":"und an die Arbeitsbühne gehoben","sicher":true},
+  {"schritt":3,"stelle":"Geschweißt wird mit einem Roboter in einer Schutzzelle","sicher":false},
+  {"schritt":4,"stelle":"Nachbearbeitung mit Handschweißgerät","sicher":true},
+  {"schritt":5,"stelle":"und Flex geschieht daneben am offenen Tisch","sicher":true},
+  {"schritt":6,"stelle":"Beim Verladen ist ein Gabelstapler im Einsatz","sicher":false},
+  {"schritt":7,"stelle":"gereinigt wird am Ende mit Druckluft","sicher":true}
+ ]}

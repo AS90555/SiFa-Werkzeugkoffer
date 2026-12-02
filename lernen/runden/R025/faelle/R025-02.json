@@ -1,0 +1,129 @@
+{
+ "id": "R025-02",
+ "name": "R025-02",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Verladehalle",
+   "bereich": "Stahlhandel",
+   "personen": 3,
+   "umgebung": [
+    "fahrverkehr",
+    "dunkel",
+    "witterung",
+    "boden",
+    "gefahrbereich"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": [
+      "rohr_rundmaterial",
+      "blech",
+      "stahlprofil"
+     ]
+    },
+    {
+     "vorgang": "anschlagen",
+     "ausfuehrung": "hebezeug",
+     "material": [
+      "rohr_rundmaterial"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rohr_rundmaterial",
+      "oel_schmierstoff"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Gurte und Ketten über die Ladefläche ziehen, das geht den ganzen Tag so",
+   "fehlt": "Keine Zahl und kein Takt genannt, deshalb nicht als gleichförmig gesetzt; Gewicht der Gurte fehlt"
+  },
+  {
+   "text": "Er klettert ohne Leiter auf die Ladefläche",
+   "fehlt": "Vorgang Auf- und Absteigen von der Ladefläche fehlt"
+  },
+  {
+   "text": "Coils werden auf Kanthölzer gelegt und mit Gurten gezurrt",
+   "fehlt": "Vorgang Ladungssicherung (Zurren) fehlt; als Handhaben von Hand abgebildet"
+  },
+  {
+   "text": "Die Last hängt an einer Traverse",
+   "fehlt": "Ausführung Kran mit Traverse als eigene Angabe fehlt"
+  },
+  {
+   "text": "Wartung des Krans macht eine Fremdfirma",
+   "fehlt": "Kein Arbeitsschritt beschrieben, nicht als Fremdfirma-Umgebung gesetzt"
+  },
+  {
+   "text": "Walzöl auf den Coils",
+   "fehlt": "Walzöl ist als Material Öl vorhanden, aber kein Gefahrstoff-Stammdatum; Stoffeintrag nicht möglich"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Der Anschläger steht oft direkt unter der Last",
+   "art": "arbeitsweise",
+   "gegenstand": "Aufenthalt unter schwebender Last"
+  },
+  {
+   "text": "Er klettert ohne Leiter auf die Ladefläche, um die Gurte festzuziehen.",
+   "art": "absturzsicherung",
+   "gegenstand": "Aufstieg auf die Ladefläche"
+  },
+  {
+   "text": "Im Tor ist es dunkel",
+   "art": "beleuchtung",
+   "gegenstand": "Beleuchtung im Tor"
+  },
+  {
+   "text": "Regen läuft auf den Boden und bildet Pfützen",
+   "art": "weg_boden",
+   "gegenstand": "Boden im Tor"
+  },
+  {
+   "text": "das tropft auf Hände und Boden",
+   "art": "weg_boden",
+   "gegenstand": "Walzöl auf dem Boden"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Hallenkran mit der Funkfernbedienung, Last hängt an einer Traverse",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Anschläger hängt die Schlinge von Hand ein",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Coils auf Kanthölzer gelegt und von Hand mit Gurten gezurrt",
+   "sicher": false
+  },
+  {
+   "schritt": 4,
+   "stelle": "Gereinigt wird am Ende der Schicht mit dem Besen",
+   "sicher": true
+  }
+ ]
+}

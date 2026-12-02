@@ -1,0 +1,31 @@
+{"id":"R025-01","name":"R025-01","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kraftstoff aus den Tanks","material":"benzin","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Demontagebühne","bereich":"Autoverwertung","personen":2,"umgebung":["boden","kalt","laerm_umgebung","funkenflug"],"angaben":{},
+  "schritte":[
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":["schweres_geraet"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["blechteil"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["blechteil"]},
+   {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":["metallwerkstueck"]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["benzin"]},
+   {"vorgang":"abblasen","ausfuehrung":"handmaschine","material":[]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Altfahrzeuge werden mit dem Stapler auf die erhöhte Bühne gefahren","fehlt":"Arbeiten auf erhöhter Bühne (Absturzkante) ist keine passende Umgebung"},
+  {"text":"Kraftstoff absaugen, Art nicht genannt","fehlt":"Ob Benzin oder Diesel, bleibt offen; Vorgang Absaugen fehlt"},
+  {"text":"Batterie ausbauen, Minuspol lösen","fehlt":"Starterbatterie als Material (Batteriesäure, Kurzschluss) nicht eindeutig"},
+  {"text":"Metallstaub und Funken beim Trennschleifen","fehlt":"Material Metallstaub fehlt"},
+  {"text":"Schlauch des Schlagschraubers läuft quer über die Bühne","fehlt":"Stolperstelle durch Schlauch nicht gesondert abbildbar"},
+  {"text":"Ölabscheider leert die Schichtleitung","fehlt":"Material Ölabscheider-Inhalt fehlt"}],
+ "maengel":[
+  {"text":"Die Bühne hat an der Kante kein Geländer, nur eine niedrige Kette.","art":"absturzsicherung","gegenstand":"Kante der Demontagebühne"},
+  {"text":"Der Boden ist ölig, an einigen Stellen liegen Scherben von Scheinwerfern.","art":"weg_boden","gegenstand":"Boden der Bühne"},
+  {"text":"Schlauch, der quer über die Bühne läuft","art":"weg_boden","gegenstand":"Druckluftschlauch"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"zuerst wird die Batterie ausgebaut, löst den Minuspol mit einem Schraubenschlüssel","sicher":false},
+  {"schritt":2,"stelle":"Türen, Motorhaube und Kotflügel ab, meist mit einem Druckluft-Schlagschrauber","sicher":true},
+  {"schritt":3,"stelle":"Die Fahrzeugteile werden über eine Rutsche nach unten in Container geworfen","sicher":true},
+  {"schritt":4,"stelle":"handgeführte Trennschleifmaschine mit Trennscheibe","sicher":true},
+  {"schritt":5,"stelle":"Tanks öffnet man von Hand und saugt den Kraftstoff ab","sicher":false},
+  {"schritt":6,"stelle":"Gereinigt wird am Ende der Schicht mit Druckluft","sicher":true},
+  {"schritt":7,"stelle":"Gereinigt wird mit Druckluft und Besen","sicher":true}]}

@@ -1,0 +1,124 @@
+{
+ "id": "R025-03",
+ "name": "R025-03",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Kistenbau Klebetisch und Säge",
+   "bereich": "Verpackungsbau",
+   "personen": 2,
+   "umgebung": [
+    "zwangshaltung",
+    "stickig",
+    "eng"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub",
+     "material": [
+      "kantel"
+     ]
+    },
+    {
+     "vorgang": "kleben",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "schmelzkleber",
+      "daempfe_loesemittel"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "holzstaub"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Kiefernholz zu Kisten, Leisten",
+   "fehlt": "Material Leisten oder Schnittholz aus Weichholz; als Kantel gewählt, nicht sicher"
+  },
+  {
+   "text": "Die Pistole wird heiß, der Kleber tropft auf die Finger",
+   "fehlt": "Verbrennungsgefahr durch heißen Kleber nur über Material Schmelzkleber abgebildet"
+  },
+  {
+   "text": "Sägemehl saugt man mit dem Staubsauger ab",
+   "fehlt": "Vorgang Absaugen oder Saugen mit Industriesauger fehlt; als Kehren abgebildet"
+  },
+  {
+   "text": "alte Kleberreste wirft man in einen Eimer neben der Heizung",
+   "fehlt": "Kein passender Schritt für Entsorgung"
+  },
+  {
+   "text": "Rund dreißig Kisten entstehen am Tag",
+   "fehlt": "Zahl der Griffe und Gewicht nicht genannt, Angaben bleiben offen"
+  },
+  {
+   "text": "Es riecht süßlich nach Kleber",
+   "fehlt": "Angabe, ob Dämpfe belastend sind, fehlt; als Material Dämpfe gesetzt"
+  },
+  {
+   "text": "Kleber kommt als Stange, Heißkleber",
+   "fehlt": "Schmelzkleber ist kein Gefahrstoff-Stammdatum; Stoffeintrag nicht möglich"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Schutzhaube an der Säge hängt halb ab, man arbeitet trotzdem damit.",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzhaube der Tischkreissäge"
+  },
+  {
+   "text": "Zwischendurch liegt die Pistole auf dem Holztisch, ohne Halter.",
+   "art": "hilfsmittel",
+   "gegenstand": "Ablage für die Heißklebepistole"
+  },
+  {
+   "text": "Das Kabel der Pistole ist an einer Stelle aufgescheuert.",
+   "art": "elektrik",
+   "gegenstand": "Anschlusskabel der Heißklebepistole"
+  },
+  {
+   "text": "das Fenster bleibt zu",
+   "art": "lueftung",
+   "gegenstand": "Raumlüftung"
+  },
+  {
+   "text": "alte Kleberreste wirft man in einen Eimer neben der Heizung",
+   "art": "stoff_lagerung",
+   "gegenstand": "Kleberreste neben der Heizung"
+  },
+  {
+   "text": "Pistole und Kabel prüft niemand regelmäßig.",
+   "art": "organisation",
+   "gegenstand": "Prüfung von Pistole und Kabel"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Zugeschnitten werden die Leisten an der Tischkreissäge",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Kisten mit Heißkleber zusammengeklebt, Kleber als Stange in die Pistole",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Sägemehl saugt man mit dem Staubsauger ab, Besen",
+   "sicher": false
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{"id":"R025-13","name":"R025-13","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Wasser mit Reinigungszusatz aus dem Kanister","material":"kaltreiniger","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Vibrationsentgrater","bereich":"Entgratung","personen":2,"umgebung":["boden","sommerwaerme"],"angaben":{"last_kg":30},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"hochdruckreiniger","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"drei Vibrationsentgrater, Trog auf Federn schüttelt ständig, Maschinen laufen acht Stunden","fehlt":"Ausführung für Vibrationsentgrater (Behälter-Gleitschleifanlage) fehlt; Schritt Entgraten/Maschine bedienen weggelassen"},
+  {"text":"Das Brummen hört man schon von der Tür aus","fehlt":"Lärm nicht ausdrücklich als laut genannt, daher keine Umgebung Lärm"},
+  {"text":"Trommelgerät, in das die Teile mit Schleifgranulat gegeben werden","fehlt":"Ausführung Trommelgerät und Material Schleifgranulat/Keramikkörper fehlen"},
+  {"text":"Auszubildende im zweiten Jahr","fehlt":"Alter nicht genannt, Angabe Jugendliche offen"},
+  {"text":"Gerüstet wird vom Schichtführer","fehlt":"keine Beschreibung der Tätigkeit, kein Schritt"},
+  {"text":"Wasser mit Reinigungszusatz aus dem Kanister","fehlt":"Material für Reinigungszusatz nicht eindeutig, kaltreiniger nur als nächstliegend"}
+ ],
+ "maengel":[
+  {"text":"Die Deckel sind mit Klemmverschlüssen gesichert, einer davon hakt.","art":"schutzeinrichtung","gegenstand":"Klemmverschluss am Deckel des Vibrationsentgraters"},
+  {"text":"Der Schlauch zum Nachspülen liegt auf dem Boden und ist an einer Stelle aufgescheuert.","art":"arbeitsmittel_defekt","gegenstand":"Spülschlauch"},
+  {"text":"oft keine Schutzbrille, weil sie beim Befüllen über den Rand schauen müssen","art":"psa","gegenstand":"Schutzbrille beim Befüllen"},
+  {"text":"Der Boden ist nass und grau verschmiert.","art":"weg_boden","gegenstand":"Boden im Bereich Entgratung"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"werden von Hand in die Behälter gefüllt ... Eine Charge wiegt etwa dreißig Kilo, das wird vom Tisch in die Wanne gekippt","sicher":true},
+  {"schritt":2,"stelle":"gereinigt am Ende der Schicht mit dem Hochdruckreiniger","sicher":true}
+ ]}

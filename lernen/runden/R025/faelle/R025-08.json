@@ -1,0 +1,28 @@
+{"id":"R025-08","name":"R025-08","betrieb":{},"angaben":{"hartholz":true},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Schälmaschine und Trockner","bereich":"Furnierschälerei","personen":3,"umgebung":["laerm_umgebung","hitze","stickig","sommerwaerme"],"angaben":{"hartholz":true},
+  "schritte":[
+   {"vorgang":"entrinden","ausfuehrung":"stationaer_handvorschub","material":["rundholz"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","restholz"]},
+   {"vorgang":"einbrennen","ausfuehrung":"halbautomat","material":["kantenmaterial","heisses_maschinenteil"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage","holzstaub"]}
+  ]}],
+ "wuensche":[
+  {"text":"der Radlader legt sie in ein Becken mit warmem Wasser und bringt sie zur Schälmaschine","fehlt":"Ausführung Radlader und Material Rundholz im Wasserbecken"},
+  {"text":"Das Holz staubt beim Abschleifen","fehlt":"Schleifschritt ohne genauere Angabe zur Maschine, daher nicht als Schritt angelegt"},
+  {"text":"Die Maschine dreht den Stamm und schält eine lange Furnierbahn ab, die über Rollen läuft","fehlt":"Ausführung Schälmaschine (Messer, Drehung des Stamms)"},
+  {"text":"ein Mann schiebt die Platten in den Ofen, der über zweihundert Grad hat","fehlt":"Ausführung Trockner mit Einschieben von Hand"}
+ ],
+ "maengel":[
+  {"text":"Die Maschine hat keine Verkleidung an der Stelle, wo das Messer ansetzt","art":"schutzeinrichtung","gegenstand":"Verkleidung am Schälmesser"},
+  {"text":"hier wird der Abfall von Hand mit einem Haken herausgezogen","art":"arbeitsweise","gegenstand":"Abfall am laufenden Messer entfernen"},
+  {"text":"die Luft ist voll von feinem Staub","art":"lueftung","gegenstand":"Halle"},
+  {"text":"dabei wird mit Druckluft abgeblasen","art":"arbeitsweise","gegenstand":"Reinigen mit Druckluft"},
+  {"text":"Die Schälmaschine wird nur einmal im Monat gewartet","art":"organisation","gegenstand":"Wartung der Schälmaschine"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Maschine dreht den Stamm und schält eine lange Furnierbahn ab","sicher":false},
+  {"schritt":2,"stelle":"hier wird der Abfall von Hand mit einem Haken herausgezogen","sicher":false},
+  {"schritt":3,"stelle":"Am Trockner werden die Furnierlagen eingelegt, und ein Mann schiebt die Platten in den Ofen","sicher":false},
+  {"schritt":4,"stelle":"Gereinigt wird die Anlage vom Schichtführer, dabei wird mit Druckluft abgeblasen","sicher":true}
+ ]}

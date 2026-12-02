@@ -1,0 +1,28 @@
+{"id":"R025-15","name":"R025-15","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Lösemittel aus dem Kanister zum Bodenreinigen","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Autoklav","bereich":"Halle für Faserverbundteile","personen":2,"umgebung":["dunkel","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"vollautomat","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["loesemittel"]}
+  ]}],
+ "wuensche":[
+  {"text":"Bauteile, Verkleidungen aus Kohlefaser mit Harz, werden auf Trägern in Vakuumfolie eingepackt, auf Wägen gelegt und hineingeschoben","fehlt":"Material Faserverbundbauteil fehlt; Einpacken in Vakuumfolie als eigener Schritt fehlt"},
+  {"text":"Autoklav, Temperatur etwa hundertachtzig Grad, Druck sechs bar, Programm","fehlt":"Material Druckbehälter/Autoklav und Ausführung Druckbehälter fehlen"},
+  {"text":"Beim Entnehmen wird die Tür geöffnet, dabei strömt warme Luft heraus","fehlt":"Entnehmen als Schritt und Material heiße Tür/Heißluft passen nicht sicher"},
+  {"text":"Das Harz riecht süßlich","fehlt":"Dämpfe nicht eindeutig als Lösemittel oder Harz bestimmt, kein Material gesetzt"},
+  {"text":"Das Vakuum zieht eine Pumpe","fehlt":"Vakuumpumpe nicht in Stammdaten"},
+  {"text":"Lüftung gibt es nur über ein Fenster hoch oben","fehlt":"stickige Luft nicht ausdrücklich genannt, daher keine Umgebung"}
+ ],
+ "maengel":[
+  {"text":"die Schläuche liegen quer über den Boden, und einer davon ist am Anschluss geflickt","art":"arbeitsmittel_defekt","gegenstand":"Vakuumschlauch am Anschluss"},
+  {"text":"Die Schläuche liegen quer über den Boden","art":"weg_boden","gegenstand":"Schläuche im Verkehrsweg"},
+  {"text":"Lüftung gibt es nur über ein Fenster hoch oben","art":"lueftung","gegenstand":"Lüftung in der Halle"},
+  {"text":"Die Beleuchtung ist schwach","art":"beleuchtung","gegenstand":"Hallenbeleuchtung"},
+  {"text":"Lösemittel aus einem Kanister, den man auf dem Wagen stehen lässt","art":"stoff_lagerung","gegenstand":"Lösemittelkanister auf dem Wagen"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"auf Wägen gelegt und hineingeschoben","sicher":true},
+  {"schritt":2,"stelle":"Gestartet wird über ein Bedienpanel an der Seite; einer bedient","sicher":false},
+  {"schritt":3,"stelle":"Gereinigt wird der Boden mit Lösemittel aus einem Kanister","sicher":true}
+ ]}

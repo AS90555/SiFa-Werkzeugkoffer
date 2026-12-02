@@ -1,0 +1,24 @@
+{"id":"R025-05","name":"R025-05","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Säure der Beizbäder","material":"beize_saeure","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Gestelle behängen und Zinkasche abziehen","bereich":"Feuerverzinkerei","personen":3,"umgebung":["hitze","stickig","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["stahlgestell"]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["stahlgestell","metallschmelze","prozessrauch","brenngas","abgase"]},
+   {"vorgang":"giessen","ausfuehrung":"von_hand","material":["metallschmelze","prozessrauch"]}
+  ]}],
+ "wuensche":[
+  {"text":"wiegen mehrere Dutzend Kilo pro Gestell","fehlt":"Kein genauer Wert für die Last je Griff, Angabe last_kg bleibt offen"},
+  {"text":"Die abgezogene Asche wird dann von Hand in Fässer geschaufelt","fehlt":"Vorgang Schaufeln und Material Zinkasche fehlen"},
+  {"text":"Beim Herausheben steigt Dampf auf, und die Luft riecht stark nach Säure","fehlt":"Säuredämpfe aus den Beizbädern als Material"},
+  {"text":"Die Zinkasche, also der Schaum auf der Schmelze","fehlt":"Material Zinkasche und Zinkdampf"},
+  {"text":"Vor dem Becken steht ein Gasbrenner mit offener Flamme","fehlt":"Zündquelle und Wärmestrahlung am Kessel als eigene Umgebung"}
+ ],
+ "maengel":[
+  {"text":"Der Griff der Kelle ist aus Holz und schon angekohlt","art":"arbeitsmittel_defekt","gegenstand":"Stahlkelle zum Abziehen der Zinkasche"},
+  {"text":"die Luft unter der Decke steht","art":"lueftung","gegenstand":"Halle"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"dort hängt ein Mitarbeiter die Teile von Hand mit Draht auf","sicher":true},
+  {"schritt":2,"stelle":"Der Kollege am Kran hebt das Gestell an und setzt es in das Becken","sicher":true},
+  {"schritt":3,"stelle":"Die Zinkasche ... wird mit einer langen Stahlkelle abgezogen","sicher":false}
+ ]}

@@ -1,0 +1,25 @@
+{"id":"R025-06","name":"R025-06","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Rohrverlegung im Graben","bereich":"Baustelle Fernwärme","personen":4,"umgebung":["aussen","witterung","boden","bodenoeffnung","fahrverkehr"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["rohr_rundmaterial"]},
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":["rohr_rundmaterial"]},
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["rohr_rundmaterial","elektro_betriebsmittel"]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Bagger hebt die Stahlrohre aus dem Lager am Straßenrand in den Graben","fehlt":"Ausführung Bagger als Hebezeug (Anschlagen und Führen der Last im Graben)"},
+  {"text":"Die Dämmung wird mit einer Mischung aus Schaum auf die Rohre gespritzt","fehlt":"Ausführung für das Spritzen von Schaum und Material Dämmschaum"},
+  {"text":"Es regnet, der Graben steht unten voll Wasser","fehlt":"Wasser im Graben (Ersaufen, Nässe) als eigene Umgebung"},
+  {"text":"wiegen mehrere Tonnen","fehlt":"Kein genauer Wert, Last je Griff nicht angebbar"},
+  {"text":"Baggerfahrer, ein Vorarbeiter und zwei Rohrleger","fehlt":"Tätigkeit Baggerfahren nicht als Vorgang vorhanden"}
+ ],
+ "maengel":[
+  {"text":"die Wände sind senkrecht und stehen ohne Verbau","art":"arbeitsweise","gegenstand":"Graben ohne Verbau"},
+  {"text":"Sie stehen dabei direkt unter dem Bagger","art":"arbeitsweise","gegenstand":"Aufenthalt unter schwebender Last"},
+  {"text":"es liegen Kabel und Schläuche im nassen Lehm","art":"elektrik","gegenstand":"Kabel des Schweißgeräts"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Bagger hebt die Stahlrohre aus dem Lager am Straßenrand in den Graben","sicher":false},
+  {"schritt":2,"stelle":"richten die Rohrstücke von Hand aus, mit Hammer und Brechstange","sicher":true},
+  {"schritt":3,"stelle":"Die Schweißnähte werden mit einem Schweißgerät gemacht","sicher":true}
+ ]}

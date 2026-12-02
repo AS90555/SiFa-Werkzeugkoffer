@@ -1,0 +1,24 @@
+{"id":"R025-07","name":"R025-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Coil-Station","bereich":"Stahllager, Lagern und Öffnen von Blechcoils","personen":2,"umgebung":["lager","laerm_umgebung","kalt","boden","fahrverkehr","quetschstelle_wand"],"angaben":{},
+  "schritte":[
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":["bandstahl"]},
+   {"vorgang":"schneiden","ausfuehrung":"schneidzange","material":["packmittel"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"durchlaufmaschine","material":["bandstahl","oel_schmierstoff"]}
+  ]}],
+ "wuensche":[
+  {"text":"Zum Öffnen wird das Umreifungsband mit einer Schere von Hand durchgeschnitten, und die Bänder schnellen zurück","fehlt":"Ausführung Handschere für Umreifungsband, Gefahr zurückschnellender Bänder"},
+  {"text":"Die Bandkante läuft automatisch in den Richtapparat","fehlt":"Ausführung Richtapparat mit Haspel"},
+  {"text":"Die Kanten des Blechs sind scharf, an den Ballen liegen Grate","fehlt":"Merkmal scharfe Kanten und Grate am Material"},
+  {"text":"zwischen drei und acht Tonnen","fehlt":"Last je Griff nicht angebbar, Ladungssicherung Coil auf Kante im Ständer"}
+ ],
+ "maengel":[
+  {"text":"Auf dem Boden liegen Ölflecken, die von der Haspel tropfen","art":"weg_boden","gegenstand":"Boden an der Haspel"},
+  {"text":"Man steht beim Abladen oft zwischen Coil und Wand","art":"arbeitsweise","gegenstand":"Aufenthalt zwischen Coil und Wand"},
+  {"text":"die Bänder schnellen zurück","art":"arbeitsweise","gegenstand":"Durchschneiden des Umreifungsbands"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Coils kommen mit dem Gabelstapler von der Rampe","sicher":true},
+  {"schritt":2,"stelle":"das Umreifungsband mit einer Schere von Hand durchgeschnitten","sicher":false},
+  {"schritt":3,"stelle":"Die Bandkante läuft automatisch in den Richtapparat, und der Mitarbeiter steht daneben und zieht das Blech mit der Hand nach","sicher":false}
+ ]}

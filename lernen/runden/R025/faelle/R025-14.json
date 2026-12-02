@@ -1,0 +1,26 @@
+{"id":"R025-14","name":"R025-14","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Holzschutzmittel in Farbeimern","material":"impraegnierung","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Freilager","bereich":"Außenplatz hinter der Halle","personen":2,"umgebung":["aussen","fahrverkehr","boden","witterung","eng"],"angaben":{},
+  "schritte":[
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":["schnittholz"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","oel_schmierstoff"]}
+  ]}],
+ "wuensche":[
+  {"text":"ein Dieselstapler mit Gegengewicht","fehlt":"Ausführung Gabelstapler mit Dieselantrieb fehlt, nur Gabelstapler ohne bekannten Antrieb gewählt"},
+  {"text":"Bretterpakete und Balken ... auf Holzpaletten im Freilager","fehlt":"Material Bretterpaket/Balken auf Palette nur als Schnittholz erfasst"},
+  {"text":"Der Helfer ... weist mit einem Funkgerät den Lkw ein","fehlt":"Vorgang Einweisen fehlt, kein Schritt"},
+  {"text":"Eine Rampe zum Verladen gibt es nicht","fehlt":"keine Mangelart für fehlende Verladeeinrichtung"},
+  {"text":"Schnee wird mit dem Stapler geschoben","fehlt":"Vorgang Schneeräumen fehlt"},
+  {"text":"Ladung wird mit Gurten gesichert","fehlt":"Vorgang Ladungssichern fehlt, kein Schritt"},
+  {"text":"Mülltonne mit Holzabfällen, Farbeimer mit Holzschutzmittel unter einer Plane","fehlt":"Lagerung beschrieben, Abweichung nicht ausdrücklich, daher kein Mangel; Menge und Einstufung des Holzschutzmittels offen"}
+ ],
+ "maengel":[
+  {"text":"Der Helfer steht oft direkt zwischen Lkw und Stapler","art":"arbeitsweise","gegenstand":"Aufenthalt zwischen Lkw und Stapler"},
+  {"text":"Der Lkw-Fahrer steigt manchmal aus, während der Stapler noch rangiert.","art":"arbeitsweise","gegenstand":"Lkw-Fahrer im Rangierbereich"},
+  {"text":"Ladung wird mit Gurten gesichert, die Hälfte davon ist verschlissen.","art":"arbeitsmittel_defekt","gegenstand":"Sicherungsgurte"},
+  {"text":"Asphalt mit Schlaglöchern, und bei Regen steht Wasser in den Senken","art":"weg_boden","gegenstand":"Fahrweg im Freilager"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Fahrer holen Bretterpakete und Balken von den Lkw ... und setzen sie auf Holzpaletten im Freilager ab","sicher":true},
+  {"schritt":2,"stelle":"Die Stapler werden wöchentlich vom Werkstattmeister abgeschmiert","sicher":false}
+ ]}

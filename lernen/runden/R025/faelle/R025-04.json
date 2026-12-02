@@ -1,0 +1,26 @@
+{"id":"R025-04","name":"R025-04","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kühlmittel an der Presse","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Fertigungsinsel Abkantpresse mit Roboter","bereich":"Feinblechtechnik","personen":1,"umgebung":["alleinarbeit","laerm_umgebung","dunkel","gefahrbereich"],"angaben":{},
+  "schritte":[
+   {"vorgang":"maschine_bedienen","ausfuehrung":"vollautomat","material":["blech"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","blech"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["metallspaene"]}
+  ]}],
+ "wuensche":[
+  {"text":"Das Kühlmittel an der Presse wird nachgefüllt","fehlt":"Vorgang Nachfüllen; ob Kühlschmierstoff oder Kühlmittel, nicht klar; wassergemischt unbekannt"},
+  {"text":"Die Bleche haben scharfe Grate an den Kanten","fehlt":"Schnittgefahr durch Grate nicht als Material-Merkmal abbildbar"},
+  {"text":"Pro Nacht laufen rund vierhundert Teile durch","fehlt":"Keine Handgriffe je Stunde und kein Gewicht, Angabe bleibt offen"},
+  {"text":"Das Umrüsten auf andere Teile macht der Einrichter am Tag","fehlt":"Kein Schritt der Nachtschicht, nicht angelegt"},
+  {"text":"Ein Mitarbeiter ist allein in der Halle, von 22 Uhr bis 6 Uhr","fehlt":"Nachtarbeit als Umgebung fehlt"},
+  {"text":"Bei jedem Hub der Presse ist es so laut, dass man Ohrstöpsel braucht","fehlt":"Kein Pegel genannt"}],
+ "maengel":[
+  {"text":"Die Tür zur Zelle lässt sich öffnen, während der Roboter noch läuft.","art":"schutzeinrichtung","gegenstand":"Zauntür der Roboterzelle"},
+  {"text":"Der Schaltschrank neben der Anlage steht offen, weil der Schlüssel fehlt.","art":"elektrik","gegenstand":"Schaltschrank der Fertigungsinsel"},
+  {"text":"Nachts brennen nur zwei Leuchtstoffröhren über der Anlage, der Rest der Halle liegt im Dunkeln.","art":"beleuchtung","gegenstand":"Hallenbeleuchtung nachts"},
+  {"text":"Nachts ist man allein in der Halle, und wenn eine Störung kommt, muss man sofort reagieren.","art":"notfall","gegenstand":"Überwachung bei Alleinarbeit"},
+  {"text":"geht der Mitarbeiter hinein und zieht es heraus, mit der Hand","art":"arbeitsweise","gegenstand":"Eingreifen in die Zelle bei laufendem Roboter"},
+  {"text":"Späne liegen am Boden","art":"weg_boden","gegenstand":"Boden an der Anlage"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Abkantpresse, Roboter greift Bleche aus einem Stapel und legt sie in die Presse","sicher":true},
+  {"schritt":2,"stelle":"Bei Störungen, wenn ein Blech klemmt, geht der Mitarbeiter hinein und zieht es heraus","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird am Schichtende, Späne liegen am Boden","sicher":false}]}

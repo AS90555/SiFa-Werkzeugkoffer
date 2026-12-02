@@ -1,0 +1,21 @@
+{"id":"R025-10","name":"R025-10","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Abladen der Dachbinder","bereich":"Hof, Zufahrt","personen":3,"umgebung":["aussen","laerm_umgebung"],"angaben":{},
+"schritte":[
+{"vorgang":"anschlagen","ausfuehrung":"ladekran","material":[]},
+{"vorgang":"heben","ausfuehrung":"ladekran","material":[]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]}]}],
+"wuensche":[
+{"text":"Die Binder sind Brettschichtholz, bis zu zwölf Meter lang und gut dreihundert Kilo schwer","fehlt":"Material Brettschichtholz-Binder fehlt in den Stammdaten"},
+{"text":"Der zweite Zimmerer trägt die kleineren Stücke per Hand vom Lastwagen in den Lagerbereich","fehlt":"Material kleine Holzstücke fehlt; Gewicht und Griffe nicht genannt"},
+{"text":"Auf einer Seite begrenzt eine Böschung die Fläche","fehlt":"Böschung als Umgebung (Absturz- oder Rutschkante) fehlt; Gefälle nicht ausdrücklich genannt"},
+{"text":"Die Binder liegen auf der Ladefläche übereinander, zwei Lagen, mit Holzklötzen dazwischen","fehlt":"Kein Schritt; Lagerung auf der Ladefläche"},
+{"text":"Ladefläche liegt gut zwei Meter hoch","fehlt":"Arbeiten auf der Ladefläche als Höhenarbeit nicht als Schritt beschrieben"}],
+"maengel":[
+{"text":"Die Ladefläche selbst ist nicht geländergesichert und liegt gut zwei Meter hoch","art":"absturzsicherung","gegenstand":"Ladefläche des Lastwagens ohne Geländer"},
+{"text":"der Zimmerer steht dabei unter dem Hub und zieht am Ende mit der Hand nach","art":"arbeitsweise","gegenstand":"Aufenthalt unter der schwingenden Last"},
+{"text":"Die Gurte sind alt, einer hat Scheuerstellen","art":"arbeitsmittel_defekt","gegenstand":"Anschlaggurt mit Scheuerstellen"},
+{"text":"Das Ladegeschirr kontrolliert der Fahrer nicht, das macht niemand","art":"organisation","gegenstand":"Prüfung des Ladegeschirrs"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Ein Zimmerer steht am Boden, hängt die Gurte ein und gibt Zeichen","sicher":true},
+{"schritt":2,"stelle":"Abgeladen wird mit dem Kran des Lastwagens","sicher":true},
+{"schritt":3,"stelle":"Der zweite Zimmerer trägt die kleineren Stücke per Hand vom Lastwagen","sicher":true}]}

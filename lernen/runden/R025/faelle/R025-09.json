@@ -1,0 +1,32 @@
+{"id":"R025-09","name":"R025-09","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Wintergartenmontage","bereich":"Montagehalle","personen":3,"umgebung":["halle","kalt","dunkel","boden"],"angaben":{"last_kg":80},
+"schritte":[
+{"vorgang":"ziehen_schieben","ausfuehrung":"handhubwagen","material":["aluprofil"]},
+{"vorgang":"heben","ausfuehrung":"hebezeug","material":["isolierglas"]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":["isolierglas"]},
+{"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":[]},
+{"vorgang":"saegen","ausfuehrung":"handmaschine","material":[]},
+{"vorgang":"einsetzen","ausfuehrung":"von_hand","material":["dichtung"]}]}],
+"wuensche":[
+{"text":"Die Aluprofile kommen vom Lager auf einem Hubwagen","fehlt":"Ob der Hubwagen ohne Antrieb ist, steht nicht da; als Handhubwagen angenommen"},
+{"text":"Zum Verschrauben nehmen sie einen Akkuschrauber","fehlt":"Material beim Verschrauben nicht genannt"},
+{"text":"für die Kabeldurchführungen eine Stichsäge","fehlt":"Material, das gesägt wird, nicht genannt"},
+{"text":"Die Dichtungen werden mit einer Heißluftpistole eingepasst","fehlt":"Heißluftpistole als Ausführung oder heißes Werkzeug; Ausführung von Hand gewählt"},
+{"text":"Die Scheiben sind etwa eineinhalb mal drei Meter groß","fehlt":"Material große Scheibe von Hand zu zweit oder allein, als Isolierglas angenommen, nicht ausdrücklich genannt"},
+{"text":"Den Kran bedient der Lehrling vom Boden aus, die Monteure stehen währenddessen im Rahmen","fehlt":"Vorgang Kranbedienung durch Lehrling und Aufenthalt im Rahmen unter der Last; ob der Lehrling unter 18 ist, steht nicht da"},
+{"text":"Die Verpackungsfolien und Reste liegen in einer Ecke neben einem Gasflaschenkäfig","fehlt":"Kein Schritt; Lagerung von Abfall neben Gasflaschen"}],
+"maengel":[
+{"text":"die Monteure stehen währenddessen im Rahmen","art":"arbeitsweise","gegenstand":"Aufenthalt im Rahmen beim Kranhub der Scheibe"},
+{"text":"meistens zu zweit, manchmal aber auch allein, weil es eilig ist","art":"arbeitsweise","gegenstand":"Scheibe von 80 kg allein gehoben"},
+{"text":"Die Stichsäge hängt an einer Verlängerung, die quer über den Boden läuft","art":"elektrik","gegenstand":"Verlängerung quer über den Boden"},
+{"text":"an einer Stelle liegt Öl vom Schleifen","art":"weg_boden","gegenstand":"Öl auf dem Hallenboden"},
+{"text":"Die Verpackungsfolien und Reste liegen in einer Ecke neben einem Gasflaschenkäfig","art":"stoff_lagerung","gegenstand":"brennbare Folien neben Gasflaschenkäfig"},
+{"text":"eine davon flackert","art":"beleuchtung","gegenstand":"flackernde Leuchtstoffröhre"},
+{"text":"die Halle wischt niemand","art":"weg_boden","gegenstand":"Hallenboden mit Öl wird nicht gereinigt"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Die Aluprofile kommen vom Lager auf einem Hubwagen","sicher":false},
+{"schritt":2,"stelle":"die Glasscheiben kommen mit dem Hallenkran","sicher":true},
+{"schritt":3,"stelle":"Die Monteure heben sie von Hand in den Rahmen","sicher":true},
+{"schritt":4,"stelle":"Zum Verschrauben nehmen sie einen Akkuschrauber","sicher":true},
+{"schritt":5,"stelle":"für die Kabeldurchführungen eine Stichsäge","sicher":true},
+{"schritt":6,"stelle":"Die Dichtungen werden mit einer Heißluftpistole eingepasst","sicher":false}]}

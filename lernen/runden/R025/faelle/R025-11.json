@@ -1,0 +1,24 @@
+{"id":"R025-11","name":"R025-11","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Bleichlösung","material":"beize_saeure","sdb":null,"h":[]},{"id":"s2","name":"Reinigungsmittel in unbeschrifteten Kanistern","material":"kaltreiniger","sdb":null,"h":[]}],
+"stationen":[{"nr":1,"name":"Furnierbleiche","bereich":"Halle, Bleichanlage","personen":2,"umgebung":["hitze","boden"],"angaben":{},
+"schritte":[
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":["kantenmaterial"]},
+{"vorgang":"anmischen","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["kantenmaterial"]}]}],
+"wuensche":[
+{"text":"werden von Hand aus dem Stapel genommen und in offene Becken gelegt","fehlt":"Vorgang Bleichen im offenen Becken fehlt; nur Handhaben erfasst; Maße 2 mal 1,5 m, Gewicht und Griffe nicht genannt"},
+{"text":"Die Bleichlösung kommt aus einem Vorratsbehälter aus Kunststoff","fehlt":"Material Bleichlösung fehlt, Zusammensetzung unbekannt, vorläufig als Säure/Lauge/Beize eingetragen, Reinigungsmittel vorläufig als Kaltreiniger; Dämpfe mit stechendem Geruch nicht zugeordnet"},
+{"text":"nachgefüllt wird mit einem Eimer und einer Pumpe","fehlt":"Material Bleichlösung für Anmischen oder Umfüllen fehlt"},
+{"text":"abgespült mit einem Wasserschlauch","fehlt":"Ausführung Wasserschlauch fehlt; von Hand gewählt"},
+{"text":"Gereinigt und angesetzt wird die Anlage vom Mitarbeiter, der auch die Lösung herstellt","fehlt":"Kein Schritt: es steht nicht da, was an der Anlage getan wird"},
+{"text":"Die Becken haben keinen Deckel","fehlt":"Offene Becken mit Dämpfen als Umgebung oder Material nicht abbildbar"}],
+"maengel":[
+{"text":"darüber ist ein Absaugrohr, das an der Ecke abgeklemmt ist","art":"lueftung","gegenstand":"abgeklemmtes Absaugrohr über den Becken"},
+{"text":"die Lüftung läuft nur, wenn man sie einschaltet","art":"lueftung","gegenstand":"Hallenlüftung nicht dauernd in Betrieb"},
+{"text":"Handschuhe haben sie nur ab und zu an","art":"psa","gegenstand":"Handschuhe beim Umgang mit Bleichlösung"},
+{"text":"das Wasser läuft in den Hallenboden und steht dort in Pfützen","art":"weg_boden","gegenstand":"Pfützen auf dem Hallenboden"},
+{"text":"Auf dem Boden stehen Kanister mit Reinigungsmittel ohne Beschriftung","art":"stoff_lagerung","gegenstand":"unbeschriftete Kanister"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Die Furnierbögen werden von Hand aus dem Stapel genommen und in offene Becken gelegt","sicher":true},
+{"schritt":2,"stelle":"nachgefüllt wird mit einem Eimer und einer Pumpe","sicher":false},
+{"schritt":3,"stelle":"werden die Bögen mit einem Wasserschlauch abgespült","sicher":false}]}
