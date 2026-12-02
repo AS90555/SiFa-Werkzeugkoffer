@@ -69,3 +69,12 @@ main h2{margin-top:4px}
 .vorschlag>div{flex:1;min-width:0}
 details>summary{cursor:pointer;padding:8px 0;font-weight:600}
 details .chips{margin-top:6px}
+.fg.frei{border-left:4px solid var(--gut)}
+.fg.sperren{border-left:4px solid var(--pflicht)}
+.md{margin:4px 0}
+.md.t1{margin-left:14px}
+.md.t2{margin-left:28px}
+.md.zitat{font-size:14px;color:var(--leise);border-left:2px solid var(--linie);padding-left:8px}
+.md .wer{font-weight:600;color:var(--tinte)}
+.marke.gut{background:var(--gut-grund);color:var(--gut)}
+#fg-satz{width:100%;min-height:5em;font:inherit;padding:10px;border-radius:8px;border:1px solid var(--linie);background:var(--flaeche);color:var(--tinte)}

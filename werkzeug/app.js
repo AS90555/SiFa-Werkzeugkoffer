@@ -34,7 +34,7 @@
 
   // ---------- Sichten
   function sKopf() {
-    const f = fall(); const tabs = [['ablauf', 'Rundgang'], ['pflichten', 'Pflichten'], ['stoffe', 'Stoffe'], ['ergebnis', 'Ergebnis'], ['unterlagen', 'Unterlagen'], ['daten', 'Daten']];
+    const f = fall(); const tabs = [['ablauf', 'Rundgang'], ['pflichten', 'Pflichten'], ['stoffe', 'Stoffe'], ['ergebnis', 'Ergebnis'], ['unterlagen', 'Unterlagen'], ['freigabe', 'Freigabe'], ['daten', 'Daten']];
     return `<div class="betrieb"><h1>${esc(f.name)}</h1>${f.beispiel ? '<small>Beispiel aus dem Pilot</small>' : ''}</div>
       <nav>${tabs.map(([k, t]) => `<button data-a="sicht" data-v="${k}" aria-current="${Z.sicht === k || (k === 'ablauf' && Z.sicht === 'station')}">${t}</button>`).join('')}</nav>`;
   }
@@ -210,6 +210,44 @@
       zeichne(); } catch (e) { /* ohne Sprechen weiter */ }
   }
   let ablage = null; (async () => { try { if (window.claude && window.claude.use) ablage = await window.claude.use('downloads'); } catch (e) { ablage = null; } })();
+  // ---------- Freigabe-Pult: Andre entscheidet je Eintrag, heraus kommt der Satz für das Gespräch.
+  // Die Seite trägt nichts ein. Die Entscheidungen liegen nur in diesem Browser.
+  const FG_SCHL = 'sifa-freigabe-pult-v1';
+  let FG = {}; try { FG = JSON.parse(localStorage.getItem(FG_SCHL) || '{}'); } catch (e) { FG = {}; }
+  const fgSichern = () => { try { localStorage.setItem(FG_SCHL, JSON.stringify(FG)); } catch (e) { /* nur für diese Sitzung */ } };
+  const PAKETE = (typeof FREIGABE === 'undefined' ? [] : FREIGABE).map(p => { const teile = p.md.split(/\n(?=## )/); return { paket: p.paket, kopf: teile[0], eintraege: teile.slice(1).map(t => { const z = t.split('\n'); const m = /^## (\S+)\s+(.*)$/.exec(z[0]) || []; return { id: m[1], titel: m[2], text: z.slice(1).join('\n') }; }) }; });
+  function mdZuHtml(t) {
+    const inl = x => esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+    return t.split('\n').filter(z => z.trim()).map(z => { const m = /^(\s*)- (.*)$/.exec(z); if (!m) return `<p>${inl(z)}</p>`; const tief = Math.floor(m[1].length / 2);
+      const zit = /^(Prüfer|Gegenprüfer): (.*)$/.exec(m[2]); return `<div class="md t${tief}${zit ? ' zitat' : ''}">${zit ? `<span class="wer">${zit[1]}</span> ${inl(zit[2])}` : inl(m[2])}</div>`; }).join('');
+  }
+  function satzFuer(p) {
+    const d = FG[p.paket] || {}; const ids = p.eintraege.map(e => e.id); const frei = ids.filter(i => (d[i] || {}).w === 'frei'); const gesp = ids.filter(i => (d[i] || {}).w === 'sperren'); const offen = ids.filter(i => !d[i] || !d[i].w);
+    if (!frei.length && !gesp.length) return '';
+    const grund = i => (d[i].grund ? `, weil ${d[i].grund}` : ', Grund bitte nennen');
+    const teile = [];
+    if (!offen.length) teile.push(frei.length ? `${p.paket} frei${gesp.length ? ' außer ' + gesp.join(', ') : ''}.` : `${p.paket}: nichts frei.`);
+    else if (frei.length) teile.push(`Aus ${p.paket} frei: ${frei.join(', ')}. Noch offen: ${offen.join(', ')}.`);
+    gesp.forEach(i => teile.push(`${i} sperren${grund(i)}.`));
+    return teile.join(' ');
+  }
+  function sFreigabe() {
+    if (!PAKETE.length) return `<div class="blatt"><h2>Freigabe</h2><p class="leise">Gerade wartet kein Paket auf dich.</p></div>`;
+    const offenP = Z.fgPaket && PAKETE.find(p => p.paket === Z.fgPaket) || PAKETE[0];
+    const zaehl = p => { const d = FG[p.paket] || {}; return p.eintraege.filter(e => d[e.id] && d[e.id].w).length; };
+    const wahl = PAKETE.map(p => `<button class="chip" data-a="fg-paket" data-v="${p.paket}" aria-pressed="${p === offenP}">${p.paket} · ${zaehl(p)}/${p.eintraege.length}</button>`).join('');
+    const d = FG[offenP.paket] || {};
+    const karten = offenP.eintraege.map(e => { const x = d[e.id] || {}; const k = `${offenP.paket}|${e.id}`;
+      return `<div class="blatt fg ${x.w || ''}"><div class="gefkopf"><h3>${esc(e.id)} ${esc(e.titel)}</h3>${x.w ? `<span class="marke ${x.w === 'frei' ? 'gut' : 'pflicht'}">${x.w === 'frei' ? 'frei' : 'sperren'}</span>` : ''}</div>
+        <details${x.w ? '' : ' open'}><summary>Regel, Maßnahmen und Zitate</summary>${mdZuHtml(e.text)}</details>
+        <div class="reihe"><button class="knopf fest" data-a="fg-frei" data-v="${esc(k)}">Frei</button><button class="knopf zweit fest" data-a="fg-sperren" data-v="${esc(k)}">Sperren</button>${x.w ? `<button class="knopf zweit fest" data-a="fg-zurueck" data-v="${esc(k)}">Zurück</button>` : ''}</div>
+        ${x.w === 'sperren' ? `<label>Warum sperren? Kurz, so wie du es mir sagen würdest.<input type="text" data-a-change="fg-grund" data-k="${esc(k)}" value="${esc(x.grund || '')}" placeholder="zum Beispiel: Zitat deckt die Unterweisung nicht ab"></label>` : ''}</div>`; }).join('');
+    const saetze = PAKETE.map(satzFuer).filter(Boolean).join(' ');
+    return `<div class="blatt"><h2>Freigabe</h2><p class="leise">Lies jede Regel so, als müsstest du sie einem Kunden erklären: Stimmt die Bedingung, passen die Maßnahmen, deckt jedes Zitat alle Teile der Maßnahme? Eingetragen wird erst, wenn du mir den Satz unten im Gespräch schickst.</p>
+        <div class="chips">${wahl}</div>${mdZuHtml(offenP.kopf.split('\n').filter(z => /^\d+ Einträge|^\*\*Worauf/.test(z)).join('\n'))}</div>
+      ${karten}
+      <div class="blatt satzfeld"><h2>Dein Satz für das Gespräch</h2>${saetze ? `<textarea id="fg-satz" readonly>${esc(saetze)}</textarea><div class="reihe"><button class="knopf fest" data-a="fg-kopieren">Kopieren</button></div>` : '<p class="leise">Sobald du entscheidest, steht hier der Satz.</p>'}</div>`;
+  }
   function sDaten() {
     const f = fall(); const andere = Object.values(Z.faelle).map(x => `<button class="chip" data-a="fall" data-v="${esc(x.id)}" aria-pressed="${x.id === f.id}">${esc(x.name)}</button>`).join('');
     return `<div class="blatt"><h2>Betriebe</h2><div class="chips">${andere}</div>
@@ -225,7 +263,7 @@
     const erg = rechne();
     document.getElementById('kopf').innerHTML = sKopf();
     const m = document.getElementById('inhalt');
-    m.innerHTML = (Z.meldung ? `<div class="hinweis">${esc(Z.meldung)}</div>` : '') + ({ ablauf: sAblauf, station: sStation, pflichten: sPflichten, stoffe: sStoffe, ergebnis: sErgebnis, unterlagen: sUnterlagen, daten: sDaten }[Z.sicht])(erg);
+    m.innerHTML = (Z.meldung ? `<div class="hinweis">${esc(Z.meldung)}</div>` : '') + ({ ablauf: sAblauf, station: sStation, pflichten: sPflichten, stoffe: sStoffe, ergebnis: sErgebnis, unterlagen: sUnterlagen, freigabe: sFreigabe, daten: sDaten }[Z.sicht])(erg);
     Z.meldung = '';
     const v = document.getElementById('vorschau'); if (v) v.srcdoc = unterlagen();
   }
@@ -240,6 +278,11 @@
     'station-weg': () => { const f = fall(); const s = station(); if (!s.loeschen) { s.loeschen = true; Z.meldung = 'Zum Löschen noch einmal auf „Löschen“ tippen.'; return; } f.stationen = f.stationen.filter(x => x.nr !== s.nr); Z.sicht = 'ablauf'; },
     umgebung: v => { const s = station(); s.umgebung = s.umgebung || []; s.umgebung = s.umgebung.includes(v) ? s.umgebung.filter(x => x !== v) : [...s.umgebung, v]; },
     'entwurf-material': v => { const m = Z.entwurf.material; Z.entwurf.material = m.includes(v) ? m.filter(x => x !== v) : [...m, v]; },
+    'fg-paket': v => { Z.fgPaket = v; },
+    'fg-frei': v => { const [p, id] = v.split('|'); (FG[p] = FG[p] || {})[id] = { w: 'frei' }; fgSichern(); },
+    'fg-sperren': v => { const [p, id] = v.split('|'); (FG[p] = FG[p] || {})[id] = { w: 'sperren', grund: ((FG[p] || {})[id] || {}).grund || '' }; fgSichern(); },
+    'fg-zurueck': v => { const [p, id] = v.split('|'); if (FG[p]) delete FG[p][id]; fgSichern(); },
+    'fg-kopieren': () => { const t = document.getElementById('fg-satz'); try { navigator.clipboard.writeText(t.value).then(() => { Z.meldung = 'Kopiert. Jetzt im Gespräch einfügen.'; zeichne(); }, () => t.select()); } catch (e) { t.select(); } return 'ohne'; },
     erkennen: () => { const s = station(); const t = document.getElementById('diktat'); if (t) s.diktat = t.value; Z.erkannt = { station: s.nr, liste: KERN.diktat.erkenne(BIB, s.diktat || ''), fertig: {} }; if (!Z.erkannt.liste.length) Z.meldung = 'Noch kein Text im Diktat.'; },
     vorschlag: v => vorschlag(v),
     'alles-uebernehmen': () => { const E = Z.erkannt; E.liste.forEach((x, i) => { if (!x.erkannt || x.verneinung) return; x.schritte.forEach((y, j) => { if (y.ausfuehrung) vorschlag(`s${i}.${j}`); }); if (x.umgebung.length) vorschlag('u' + i); if (Object.keys(x.angaben).length) vorschlag('a' + i); }); Z.meldung = 'Eindeutige Vorschläge übernommen. Sätze mit Verneinung und Unvollständiges bitte einzeln prüfen.'; },
@@ -278,6 +321,7 @@
     'station-bereich': (v, w) => { station().bereich = w.trim() || undefined; },
     'station-personen': (v, w) => { if (w === '') delete station().personen; else station().personen = Number(w); },
     betrieb: (v, w) => { const f = fall(); f.betrieb = f.betrieb || {}; if (w === '') delete f.betrieb[v]; else f.betrieb[v] = Number(w); },
+    'fg-grund': (v, w, b) => { const [p, id] = b.dataset.k.split('|'); if (FG[p] && FG[p][id]) FG[p][id].grund = w.trim(); fgSichern(); },
     diktat: (v, w) => { const s = station(); if (s) s.diktat = w; return 'ohne'; },
     kopf: (v, w) => { const f = fall(); if (w.trim()) f[v] = w.trim(); else delete f[v]; return 'ohne'; },
     plan: (v, w, b) => { const f = fall(); const p = (f.massnahmenplan = f.massnahmenplan || {}); const z = (p[b.dataset.k] = p[b.dataset.k] || {}); if (w.trim()) z[v] = w.trim(); else delete z[v]; if (!Object.keys(z).length) delete p[b.dataset.k]; return b.tagName === 'SELECT' ? '' : 'ohne'; },
