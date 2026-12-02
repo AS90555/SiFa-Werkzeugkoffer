@@ -1,0 +1,20 @@
+{"id":"R023-06","name":"R023-06","betrieb":{},"angaben":{},
+"stoffe":[],
+"stationen":[{"nr":1,"name":"Rollengang hinter dem Blockeinschnitt","bereich":"Sägewerk","personen":1,"umgebung":["dunkel","laerm_umgebung","zwangshaltung","boden"],"angaben":{},
+"schritte":[
+{"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","holzstaub"]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+"wuensche":[
+{"text":"Auf der Rinde ist Schimmel zu sehen, im Sommer riecht es muffig","fehlt":"Material Schimmel, biologischer Arbeitsstoff, nicht in den Stammdaten"},
+{"text":"Er steigt über eine Leiter auf den Gitterrost am Rand","fehlt":"Aufstieg nicht als eigener Schritt angelegt, Höhe nicht genannt"},
+{"text":"Das Material wird in Big Bags gezogen und mit dem Radlader abgefahren","fehlt":"Vorgang und Ausführung für Big Bags und Radlader fehlen, Schritt weggelassen"},
+{"text":"Die Reinigung steht nicht im Plan, einmal am Tag","fehlt":"Häufigkeit nur als Hinweis, keine passende Angabe"}],
+"maengel":[
+{"text":"Der Rollengang läuft dabei weiter, weil er am Hauptschalter der Säge hängt und nicht einzeln abgeschaltet werden kann","art":"schutzeinrichtung","gegenstand":"Einzelabschaltung des Rollengangs"},
+{"text":"Die Lücke ist nicht abgedeckt, die Ketten der Rollen laufen direkt daneben","art":"schutzeinrichtung","gegenstand":"Abdeckung der Lücke zwischen den Rollen"},
+{"text":"eine Lampe gibt es nicht, er arbeitet mit der Taschenlampe am Helm","art":"beleuchtung","gegenstand":"Beleuchtung unter dem Rollengang"},
+{"text":"Die Reinigung unter dem Rollengang ... steht nicht im Plan","art":"organisation","gegenstand":"Reinigung ohne Planung"},
+{"text":"Unter dem Gang liegen Rinde, Sägemehl und nasse Späne etwa zwanzig Zentimeter hoch","art":"weg_boden","gegenstand":"Material unter dem Rollengang"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Die Reinigung unter dem Rollengang ... Der Rollengang läuft dabei weiter","sicher":true},
+{"schritt":2,"stelle":"Die Schaufel ist schwer, weil das Material nass ist","sicher":false}]}

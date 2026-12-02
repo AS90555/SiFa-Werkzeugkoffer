@@ -1,0 +1,26 @@
+{"id":"R023-05","name":"R023-05","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Leim aus der Kartusche","material":"leim","sdb":null,"h":[]}],
+"stationen":[{"nr":1,"name":"Eckverbindungspresse","bereich":"Fensterfertigung","personen":2,"umgebung":["laerm_umgebung","taktarbeit","boden"],"angaben":{"last_kg":30},
+"schritte":[
+{"vorgang":"leimen","ausfuehrung":"von_hand","material":["leim"]},
+{"vorgang":"pressen_verschrauben","ausfuehrung":"halbautomat","material":["rahmen"]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":["rahmen"]},
+{"vorgang":"sonderbetrieb","ausfuehrung":"presse","material":["anlage"]},
+{"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage","holzstaub"]}]}],
+"wuensche":[
+{"text":"Die Vorgabe läuft im Akkord, Dreischichtbetrieb","fehlt":"Akkord und Schichtmodell sind in den Stammdaten nicht eigens abgebildet (nur Taktarbeit)"},
+{"text":"Die Flügel wiegen je nach Größe zwischen zwölf und dreißig Kilo","fehlt":"Last je Griff ist als Spanne genannt, eingetragen wurde der obere Wert 30 kg"},
+{"text":"Takt liegt bei etwa vierzig Ecken pro Stunde","fehlt":"Griffe je Stunde nicht ausdrücklich genannt, daher nicht eingetragen"}],
+"maengel":[
+{"text":"die Zweihandschaltung hat er mit einem Klebeband überbrückt","art":"schutzeinrichtung","gegenstand":"Zweihandschaltung der Eckverbindungspresse"},
+{"text":"Die Absaugung am Tisch ist abgeschaltet","art":"lueftung","gegenstand":"Absaugung am Tisch"},
+{"text":"Späne und Staub liegen am Boden","art":"weg_boden","gegenstand":"Boden an der Presse"},
+{"text":"Beim Werkzeugwechsel steht die Maschine still, der Druck im Zylinder wird aber nicht abgelassen","art":"arbeitsweise","gegenstand":"Druck im Zylinder beim Werkzeugwechsel"},
+{"text":"Gereinigt wird am Schichtende mit Druckluft, dabei stehen Kollegen im selben Bereich","art":"arbeitsweise","gegenstand":"Reinigen mit Druckluft"},
+{"text":"der Pinsel liegt in einem offenen Becher auf dem Tisch","art":"stoff_lagerung","gegenstand":"Leim und Pinsel im offenen Becher"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Der Leim kommt aus einer Kartusche und wird mit einem Pinsel in die Bohrungen gegeben","sicher":true},
+{"schritt":2,"stelle":"Eine legt die Flügelrahmen ein ... Presse mit pneumatischem Zylinder","sicher":false},
+{"schritt":3,"stelle":"das wird den ganzen Tag von Hand gehoben und gedreht","sicher":true},
+{"schritt":4,"stelle":"Beim Werkzeugwechsel steht die Maschine still, der Druck im Zylinder wird aber nicht abgelassen","sicher":true},
+{"schritt":5,"stelle":"Gereinigt wird am Schichtende mit Druckluft","sicher":true}]}

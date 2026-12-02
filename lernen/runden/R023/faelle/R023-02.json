@@ -1,0 +1,27 @@
+{"id":"R023-02","name":"R023-02","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Harz zum Tränken der Wicklungen","material":"impraegnierung","sdb":null,"h":[]}],
+"stationen":[
+{"nr":1,"name":"Prüffeld Transformatorwicklungen","bereich":"Prüffeld","personen":2,"umgebung":["sommerwaerme"],"angaben":{},
+ "schritte":[
+ {"vorgang":"heben","ausfuehrung":"hebezeug","material":[]},
+ {"vorgang":"elektroarbeiten","ausfuehrung":"von_hand","material":["hochspannungspruefgeraet"]},
+ {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["hochspannungspruefgeraet"]},
+ {"vorgang":"impraegnieren","ausfuehrung":"von_hand","material":["impraegnierung"]}]}],
+"wuensche":[
+{"text":"Die Spule hebt der Kran ein","fehlt":"Material Wickelgut oder Spule"},
+{"text":"Die Wicklungen werden mit Harz getränkt, das am Tisch im selben Raum aushärtet","fehlt":"Material Tränkharz; Vorgang Tränken und Aushärten im selben Raum"},
+{"text":"Riecht es im Raum nach verbranntem Lack, ist eine Probe durchgeschlagen","fehlt":"Material Rauch oder Geruch aus durchgeschlagener Wicklung"},
+{"text":"auch die Reinigung des Standes macht er am Ende der Schicht","fehlt":"Schritt Reinigung nicht beschrieben, was getan wird"},
+{"text":"Der Raum hat außer dem Fenster keine Lüftung","fehlt":"Umgebung ohne Lüftung, nicht stickig ausdrücklich genannt"}],
+"maengel":[
+{"text":"Die Tür geht auf, wenn man sie nicht richtig zuzieht","art":"schutzeinrichtung","gegenstand":"Käfigtür am Prüfstand"},
+{"text":"der Schalter ist mit einem Draht überbrückt","art":"schutzeinrichtung","gegenstand":"Sicherheitsschalter der Käfigtür"},
+{"text":"Ein Lichtsignal über der Tür zeigt Spannung an, es ist aber vom Platz vor dem Stand kaum zu sehen","gegenstand":"Spannungsanzeige über der Tür"},
+{"text":"Die Lackdrähte liegen in Ringen auf dem Boden","art":"weg_boden","gegenstand":"Boden im Prüffeld"},
+{"text":"Der Raum hat außer dem Fenster keine Lüftung","art":"lueftung","gegenstand":"Prüffeldraum"},
+{"text":"ein Nachweis zur letzten Prüfung der Erdung fehlt","art":"organisation","gegenstand":"Prüfnachweis Erdung"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Die Spule hebt der Kran ein","sicher":true},
+{"schritt":2,"stelle":"angeschlossen wird sie von Hand über Krokodilklemmen","sicher":true},
+{"schritt":3,"stelle":"Die Spannungsprüfung führt der Prüfer selbst durch","sicher":true},
+{"schritt":4,"stelle":"Die Wicklungen werden mit Harz getränkt","sicher":false}]}

@@ -1,0 +1,25 @@
+{"id":"R023-08","name":"R023-08","betrieb":{},"angaben":{},
+"stoffe":[],
+"stationen":[{"nr":1,"name":"Abfüllung und Siebung","bereich":"Pulverherstellung","personen":2,"umgebung":["laerm_umgebung","boden"],"angaben":{"last_kg":30},
+"schritte":[
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+{"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]}],
+"wuensche":[
+{"text":"ein feines graues Metallpulver, es staubt sichtbar","fehlt":"Als Stoff nicht eingetragen, da kein Material passt. Metallpulver ohne Angabe der Art (Aluminium nicht genannt), kein passendes Material"},
+{"text":"Abgefüllt wird in Kunststofffässer ... von Hand über einen Schlauch befüllt","fehlt":"Abfüllen über Schlauch und Waage, Vorgang für Abfüllen fehlt, Schritt weggelassen"},
+{"text":"Die Siebmaschine ist ein Vibrationssieb mit Lüfter, sie läuft bei offener Klappe","fehlt":"Ausführung für Vibrationssieb fehlt, Schritt Sieben weggelassen"},
+{"text":"Silo und Schnecke zur Abfüllstation","fehlt":"Fördern von Pulver über Schnecke nicht eindeutig abbildbar"},
+{"text":"Staubsauger, der für brennbaren Staub nicht zugelassen ist","fehlt":"Staubexplosion und Zündquellen als Material nicht abgebildet"}],
+"maengel":[
+{"text":"der Abzug über dem Sieb ist verstopft und ein Kollege hat ihn mit Karton abgedeckt","art":"lueftung","gegenstand":"Abzug über dem Sieb"},
+{"text":"sie läuft bei offener Klappe","art":"schutzeinrichtung","gegenstand":"Klappe des Vibrationssiebs"},
+{"text":"Die Schläuche und Fässer sind nicht über eine Erdungsleiste verbunden, an den Schläuchen sieht man keinen Erdungsdraht","art":"schutzeinrichtung","gegenstand":"Erdung von Schläuchen und Fässern"},
+{"text":"Gereinigt wird mit ... einem Staubsauger, der für brennbaren Staub nicht zugelassen ist","art":"arbeitsmittel_defekt","gegenstand":"nicht zugelassener Staubsauger"},
+{"text":"dafür muss die Anlage geöffnet werden, während im Inneren noch Pulver liegt","art":"arbeitsweise","gegenstand":"Sieb wechseln bei Restpulver"},
+{"text":"Schutzkleidung trägt man nur, wenn man daran denkt","art":"psa","gegenstand":"Schutzkleidung"},
+{"text":"auf den Stahlplatten und am Boden liegt eine dünne Schicht","art":"weg_boden","gegenstand":"Pulverschicht am Boden"}],
+"zuordnung":[
+{"schritt":1,"stelle":"das volle Fass wird von Hand angehoben, es wiegt um die dreißig Kilo","sicher":true},
+{"schritt":2,"stelle":"Die Instandhaltung wechselt die Siebe, dafür muss die Anlage geöffnet werden","sicher":true},
+{"schritt":3,"stelle":"Gereinigt wird mit einem Besen und einem Staubsauger","sicher":false}]}

@@ -1,0 +1,27 @@
+{"id":"R023-04","name":"R023-04","betrieb":{},"angaben":{},
+"stoffe":[],
+"stationen":[
+{"nr":1,"name":"Hackschnitzelfeuerung","bereich":"Heizwerk, Raum vor dem Kessel","personen":2,"umgebung":["laerm_umgebung","bodenoeffnung"],"angaben":{},
+ "schritte":[
+ {"vorgang":"foerdern","ausfuehrung":"stetigfoerderer","material":["holzstaub"]},
+ {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["heisses_maschinenteil","prozessrauch"]},
+ {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":[]},
+ {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+ {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+"wuensche":[
+{"text":"Die Hackschnitzel rutschen über das Förderband","fehlt":"Material Hackschnitzel"},
+{"text":"Die Asche ist noch warm und glüht manchmal. Sie kommt in einen Container auf Rädern","fehlt":"Material heiße Asche; Container auf Rädern"},
+{"text":"Beim Öffnen der Kesseltür riecht es nach Rauch","fehlt":"Vorgang Kesseltür öffnen; Rauch nur als Material der Aschenklappe zugeordnet"},
+{"text":"bildet sich Schimmel an der Oberfläche, den man beim Schaufeln sieht","fehlt":"Material Schimmel oder biologische Einwirkung"},
+{"text":"einer fährt den Radlader am Bunker, der andere bedient die Feuerung","fehlt":"Ausführung Radlader und Feuerung; Vorgang Maschine bedienen ohne passende Ausführung weggelassen"},
+{"text":"Den Kessel wartet der Heizungsbauer alle halbe Jahre","fehlt":"Wartung nicht beschrieben, Fremdfirma"},
+{"text":"Im Raum ist es staubig","fehlt":"Umgebung Staub in der Raumluft"}],
+"maengel":[
+{"text":"manchmal bleiben Stücke hängen. Dann greift der Mitarbeiter am laufenden Band nach, mit einer Holzstange in der Hand","art":"arbeitsweise","gegenstand":"Nachgreifen am laufenden Förderband"},
+{"text":"Den Bunker sichert ein Geländer, aber das Gitter darüber ist lose","art":"absturzsicherung","gegenstand":"Gitter über dem Bunker"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Das Brennmaterial kommt mit einem Förderband aus dem Bunker","sicher":true},
+{"schritt":2,"stelle":"Die Aschenklappe am Kessel macht er von Hand auf","sicher":false},
+{"schritt":3,"stelle":"den zieht man über den Hof","sicher":false},
+{"schritt":4,"stelle":"den man beim Schaufeln sieht","sicher":false},
+{"schritt":5,"stelle":"das Gebläse reinigt das Betriebspersonal, wenn es verstopft ist","sicher":false}]}

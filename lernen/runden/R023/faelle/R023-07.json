@@ -1,0 +1,24 @@
+{"id":"R023-07","name":"R023-07","betrieb":{},"angaben":{},
+"stoffe":[],
+"stationen":[{"nr":1,"name":"Montageplatz Schaltschrank","bereich":"Montage Schaltschränke","personen":5,"umgebung":["zwangshaltung","zeitdruck","boden"],"angaben":{},
+"schritte":[
+{"vorgang":"heben","ausfuehrung":"hebezeug","material":["elektrische_anlage"]},
+{"vorgang":"zerspanen_metall","ausfuehrung":"handmaschine","material":["blech","metallspaene"]},
+{"vorgang":"elektroarbeiten","ausfuehrung":"von_hand","material":["elektrische_anlage","elektro_betriebsmittel"]},
+{"vorgang":"abblasen","ausfuehrung":"von_hand","material":["metallspaene"]}]}],
+"wuensche":[
+{"text":"Hutschienen gesetzt","fehlt":"Setzen der Hutschienen nicht eindeutig einem Vorgang zugeordnet, als Teil der Montage nicht eigens angelegt"},
+{"text":"Der Schrank ist ein Stahlblechgehäuse von etwa zwei Metern Höhe und bis zu achthundert Kilo schwer","fehlt":"passendes Material für schweres Schaltschrankgehäuse nur über elektrische Anlage abgebildet"},
+{"text":"bei Verzögerungen wird am Freitag oft bis spät gearbeitet","fehlt":"Mehrarbeit und lange Arbeitszeit nicht abgebildet"},
+{"text":"Teils stehen die Verteiler am Prüfplatz unter Spannung","fehlt":"Prüfen unter Spannung als eigener Schritt nicht eindeutig beschrieben, weggelassen"},
+{"text":"Der Vorgesetzte richtet die Montageplätze ein und führt eine Liste über die Werkzeuge","fehlt":"Organisation, keine Tätigkeit der Station"}],
+"maengel":[
+{"text":"Teils stehen die Verteiler am Prüfplatz unter Spannung, die Hauptschalter sind nicht verriegelt","art":"elektrik","gegenstand":"Verteiler am Prüfplatz, Hauptschalter nicht verriegelt"},
+{"text":"Die Blechkanten sind nicht entgratet, man sieht Schnittspuren an den Händen der Kollegen","gegenstand":"Blechkanten am Gehäuse"},
+{"text":"Der Hallenboden ist unter den Tischen glatt, weil die Späne vom Bohren dort liegen bleiben","art":"weg_boden","gegenstand":"Hallenboden unter den Tischen"},
+{"text":"Gereinigt wird mit Pressluft","art":"arbeitsweise","gegenstand":"Reinigen mit Pressluft"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Er wird mit dem Hallenkran auf den Montageplatz gehoben","sicher":true},
+{"schritt":2,"stelle":"mit einem Akkuschrauber die Bohrungen für die Komponenten gebohrt, die Späne bleiben auf dem Boden liegen","sicher":true},
+{"schritt":3,"stelle":"Verdrahtet wird mit Kabelbündeln","sicher":false},
+{"schritt":4,"stelle":"Gereinigt wird mit Pressluft","sicher":true}]}

@@ -1,0 +1,28 @@
+{"id":"R023-01","name":"R023-01","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Kühlschmierstoff-Konzentrat (Emulsion)","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+"stationen":[
+{"nr":1,"name":"Kühlschmierstoffanlage, wöchentliche Reinigung","bereich":"Keller, Kühlschmierstoffanlage","personen":1,"umgebung":["boden"],"angaben":{},
+ "schritte":[
+ {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","kuehlschmierstoff"]},
+ {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":["anlage"]}]},
+{"nr":2,"name":"Neue Emulsion ansetzen","bereich":"Keller, Kühlschmierstoffanlage","personen":1,"umgebung":["boden"],"angaben":{},
+ "schritte":[
+ {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["kuehlschmierstoff"]}]}],
+"wuensche":[
+{"text":"Den Schlammkübel zieht er mit einer Handkurbel über eine Rolle hoch und kippt ihn in eine Mulde","fehlt":"Vorgang oder Ausführung für Handwinde mit Rolle; Material Schlamm aus Kühlschmierstoffanlage"},
+{"text":"Die Emulsion riecht stark, der Geruch hängt bis in die Werkstatt","fehlt":"Material oder Umgebung für Geruch und Dämpfe von Kühlschmierstoff-Emulsion"},
+{"text":"dabei steht er über dem offenen Tank und atmet den Dampf ein","fehlt":"Material für Dampf aus Emulsion (Dämpfe Lösemittel passt nicht)"},
+{"text":"Der Deckel ist nicht ganz abgedeckt, an der Kante liegt Schlamm","fehlt":"Umgebung offener Tank oder Behälter mit Absturzgefahr; Material Schlamm"},
+{"text":"Die Wartung macht der Instandhaltungsmann","fehlt":"Schritt Wartung nicht beschrieben, was getan wird"}],
+"maengel":[
+{"text":"Der Deckel ist nicht ganz abgedeckt","art":"absturzsicherung","gegenstand":"Tankdeckel der Kühlschmierstoffanlage"},
+{"text":"Die Plattform hat auf der Seite zum Tank kein Geländer","art":"absturzsicherung","gegenstand":"Plattform am Tank"},
+{"text":"Bei der Reinigung trägt er keine Handschuhe, weil er sonst die Hände nicht zum Greifen spürt","art":"psa","gegenstand":"Handschuhe bei der Reinigung"},
+{"text":"Im Keller ist es feucht und der Boden glatt, überall stehen Pfützen","art":"weg_boden","gegenstand":"Kellerboden"},
+{"text":"die Abdeckung eines Schranks fehlt","art":"elektrik","gegenstand":"Schaltschrank der Pumpen"},
+{"text":"Der Wartungsplan hängt an der Tür, ist aber vom letzten Jahr","art":"organisation","gegenstand":"Wartungsplan"},
+{"text":"dabei steht er über dem offenen Tank und atmet den Dampf ein","art":"arbeitsweise","gegenstand":"Ansetzen der Emulsion über dem offenen Tank"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Die Reinigung macht ein Mitarbeiter einmal pro Woche","sicher":true},
+{"schritt":2,"stelle":"Beim Wechsel des Filterbandes steht er auf einer Leiter","sicher":false},
+{"schritt":3,"stelle":"Das Konzentrat mischt er von Hand mit Wasser aus dem Schlauch","sicher":true}]}

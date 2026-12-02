@@ -1,0 +1,21 @@
+{"id":"R023-03","name":"R023-03","betrieb":{},"angaben":{},
+"stoffe":[],
+"stationen":[
+{"nr":1,"name":"Bremsenprüfstand Lkw","bereich":"Nutzfahrzeugwerkstatt","personen":4,"umgebung":["laerm_umgebung","boden","bodenoeffnung","treppe"],"angaben":{},
+ "schritte":[
+ {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":[]},
+ {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]}],
+"wuensche":[
+{"text":"Auf die Rollen fährt den Lkw der Prüfer selbst, bedient wird die Anlage von der Seite","fehlt":"Ausführung für Rollenprüfstand; Material Lkw oder Fahrzeug"},
+{"text":"Hinter dem Fahrzeug steht meistens ein Helfer, der die Unterlegkeile setzt","fehlt":"Material Unterlegkeile"},
+{"text":"Öl vom Motor tropft auf die Rollen","fehlt":"Zuordnung Öl als Material der Prüfung; Stoff ohne Schritt"},
+{"text":"die Anlage rüstet der Prüfer selbst","fehlt":"Schritt Rüsten nicht beschrieben, was getan wird"},
+{"text":"Die Wartung macht eine Fremdfirma einmal im Jahr","fehlt":"Wartung nicht beschrieben, Umgebung Fremdfirma nur zeitweise"}],
+"maengel":[
+{"text":"Die Rollen laufen unten nicht abgedeckt, von oben sieht man in den Schacht","art":"schutzeinrichtung","gegenstand":"Rollen des Bremsenprüfstands"},
+{"text":"Die Keile liegen herum, einer davon ist gebrochen","art":"arbeitsmittel_defekt","gegenstand":"Unterlegkeile"},
+{"text":"Bei Feuchtigkeit wird der Boden rutschig, und Öl vom Motor tropft auf die Rollen","art":"weg_boden","gegenstand":"Boden am Prüfstand"},
+{"text":"es sind zwei Stufen nach unten ohne Handlauf","art":"absturzsicherung","gegenstand":"Stufen nach dem Ausfahren"}],
+"zuordnung":[
+{"schritt":1,"stelle":"ein Helfer, der die Unterlegkeile setzt","sicher":false},
+{"schritt":2,"stelle":"Gereinigt wird am Ende der Schicht vom Helfer mit dem Besen","sicher":true}]}
