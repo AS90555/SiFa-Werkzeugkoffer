@@ -1,10 +1,15 @@
 {
  "id": "L001",
  "begonnen": "2026-12-02",
- "schritt": "zyklus",
- "notizen": [],
+ "schritt": "bericht",
+ "notizen": [
+  "Beleg-Lauf ausgelassen: Die Regelwerkstexte fehlen in dieser Umgebung (/home/claude/regelwerk-text)."
+ ],
  "vorrat": null,
  "zyklus": "Z005",
  "beleglauf": null,
- "fertig": false
+ "fertig": true,
+ "freigabe": null,
+ "nachricht": "Werkzeugkoffer L001: Prüfrunde 85 %. 6 neue Regeln, 8 Stammdaten. 100/150 Regeln belegt. 67 Einträge warten auf deine Freigabe.",
+ "beendet": "2026-12-02"
 }

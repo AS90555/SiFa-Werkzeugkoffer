@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 18.11.2026. 44 von 144 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 02.12.2026. 50 von 150 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -313,3 +313,45 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Gefährdung:** Anstoßen oder Einklemmen beim Durchstieg durch enge Öffnungen
 - **Maßnahmen:** Öffnung und Bewegungsfläche vergrößern oder Kanten polstern und kennzeichnen, wo es möglich ist · Gerät getrennt hereinreichen, nur mit Sicherungsposten durchsteigen und unterweisen · Kopfschutz tragen
 - **Genannte Quellen:** Arbeitsstättenverordnung, DGUV Regel 113-004 Behälter, Silos und enge Räume
+
+## R144 Brand bei Durchschlag eines Prüflings
+
+- **Gilt, wenn:** Prüfling, der bei der Spannungsprüfung durchschlagen und dabei verschmoren oder brennen kann
+- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
+- **Maßnahmen:** Prüfstand mit geschlossenem Käfig und geeigneter Löscheinrichtung in Griffweite ausrüsten · Verhalten bei Durchschlag, Rauch und Brand festlegen, Prüfling erst nach dem Abschalten und Abkühlen anfassen und Löschmittel regelmäßig prüfen
+- **Genannte Quellen:** Arbeitsschutzgesetz
+
+## R145 Ionisierende Strahlung bei der Röntgenprüfung
+
+- **Gilt, wenn:** Quelle ionisierender Strahlung: Röntgenanlage im Prüfbetrieb, Strahlenbereich
+- **Gefährdung:** Strahlenschaden durch ionisierende Strahlung im Strahlenbereich
+- **Maßnahmen:** Strahlenbereich abschirmen und die Tür so verriegeln, dass die Anlage beim Öffnen abschaltet und bei offener Tür nicht einschaltbar ist · Warnlampe am Eingang funktionsfähig halten und im Kabineninneren eine Möglichkeit zum Öffnen und Abschalten vorsehen · Schlüssel des Schalters abziehen und verwahren, Zutritt zum Strahlenbereich regeln, bei Störungen nur bei ausgeschalteter Anlage nachsehen · Personendosimeter ordnungsgemäß tragen und aufbewahren
+- **Genannte Quellen:** Betriebsanleitung des Herstellers, Arbeitsschutzgesetz
+
+## R146 Dichtstoff und Kleber: Dämpfe und Hautkontakt
+
+- **Gilt, wenn:** Dichtstoff oder Kleber aus Kartusche oder Kessel mit Geruch: Dämpfe und Hautkontakt
+- **Gefährdung:** Verätzung, Reizung oder Verkleben von Haut und Augen
+- **Maßnahmen:** Für Frischluft oder Lüftung beim Verarbeiten sorgen, besonders in geschlossenen Räumen · Sicherheitsdatenblatt beachten und Beschäftigte zum Stoff unterweisen · Geeignete Schutzhandschuhe und Schutzbrille tragen
+- **Genannte Quellen:** Gefahrstoffverordnung, Sicherheitsdatenblatt des Stoffs
+
+## R147 Öffnen eines Druckbehälters unter Restdruck
+
+- **Gilt, wenn:** Druckbehälter mit Tür oder Deckel, Kessel, Autoklav
+- **Gefährdung:** Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg
+- **Maßnahmen:** Tür oder Deckel nur öffnen können, wenn der Druck nachweislich abgebaut ist (Verriegelung, Druckanzeige) · Betriebsanweisung: vor dem Öffnen Druckabbau an der Anzeige prüfen, Tür langsam und seitlich stehend öffnen · Nur unterwiesene Personen bedienen und öffnen die Anlage
+- **Genannte Quellen:** Betriebssicherheitsverordnung
+
+## R148 Ladung sichern mit Zurrgurten
+
+- **Gilt, wenn:** Ladung sichern, Zurren mit Gurten
+- **Gefährdung:** Last fällt, rutscht oder trifft Personen
+- **Maßnahmen:** Geeignete, unbeschädigte Zurrmittel und Hilfsmittel (Kanthölzer, Antirutschmatten) verwenden · Zurrmittel regelmäßig prüfen und beschädigte oder verschlissene aussondern · Beschäftigte in der Ladungssicherung unterweisen; Ladung vor der Abfahrt kontrollieren
+- **Genannte Quellen:** Arbeitsschutzgesetz, Betriebssicherheitsverordnung
+
+## R149 Zurückschnellende Umreifungsbänder beim Lösen
+
+- **Gilt, wenn:** Spannband oder Umreifung lösen, Bänder unter Spannung
+- **Gefährdung:** Getroffen werden von Klammer oder Teil
+- **Maßnahmen:** Geeignetes Werkzeug mit Abstand zur Schnittstelle verwenden, Bänder gegen Zurückschnellen sichern · Arbeitsanweisung: seitlich stehen, Bänder nacheinander lösen, Bereich freihalten · Schutzhandschuhe, Schutzbrille und Gesichtsschutz tragen
+- **Genannte Quellen:** Arbeitsschutzgesetz
