@@ -1,0 +1,66 @@
+{"runde": "R025",
+ "merkmale": [
+  {"id": "a.druckbehaelter", "name": "Druckbehälter mit Tür oder Deckel, Kessel, Autoklav"},
+  {"id": "v.ladung_sichern", "name": "Ladung sichern, Zurren mit Gurten"},
+  {"id": "v.band_loesen", "name": "Spannband oder Umreifung lösen, Bänder unter Spannung"}
+ ],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "ausfuehrung", "id": "druckbehaelter", "name": "Druckbehälter, Autoklav, Kessel mit Tür", "merkmale": ["a.druckbehaelter"],
+   "anlass": [{"kennung": "R025-15", "stelle": "vor einem Autoklav, einem großen liegenden Druckbehälter aus Stahl"}]},
+  {"typ": "vorgang", "id": "ladung_sichern", "name": "Ladung sichern, verzurren", "merkmale": ["v.ladung_sichern"],
+   "anlass": [{"kennung": "R025-16", "stelle": "mit Spanngurten verzurrt"}]},
+  {"typ": "vorgang", "id": "band_loesen", "name": "Umreifungsband lösen, Spannband durchschneiden", "merkmale": ["v.band_loesen"],
+   "anlass": [{"kennung": "R025-07", "stelle": "Zum Öffnen wird das Umreifungsband mit einer Schere von Hand durchgeschnitten"}]},
+  {"typ": "ausfuehrung", "id": "bagger_heben", "name": "Bagger als Hebezeug", "merkmale": ["a.hebezeug"],
+   "anlass": [{"kennung": "R025-06", "stelle": "Der Bagger hebt die Stahlrohre aus dem Lager am Straßenrand in den Graben"}]}
+ ],
+ "woerter": [
+  {"worte": ["autoklav", "kesseltür"], "ausfuehrung": "druckbehaelter"},
+  {"worte": ["spanngurte", "spanngurten", "verzurrt", "gezurrt", "ladungssicherung"], "vorgang": "ladung_sichern"},
+  {"worte": ["zurückschnellen", "schnellen zurück"], "vorgang": "band_loesen"},
+  {"worte": ["bagger", "baggerfahrer"], "ausfuehrung": "bagger_heben"}
+ ],
+ "regeln": [
+  {"name": "Öffnen eines Druckbehälters unter Restdruck", "wenn": "a.druckbehaelter",
+   "entsteht": "Beim Öffnen der Tür oder des Deckels steht noch Druck im Behälter; Teile, Dichtungen oder Medium können herausschleudern",
+   "gefaehrdung": "g-druck",
+   "massnahmen": [
+    {"art": "T", "text": "Tür oder Deckel nur öffnen können, wenn der Druck nachweislich abgebaut ist (Verriegelung, Druckanzeige)"},
+    {"art": "O", "text": "Betriebsanweisung: vor dem Öffnen Druckabbau an der Anzeige prüfen, Tür langsam und seitlich stehend öffnen"},
+    {"art": "O", "text": "Nur unterwiesene Personen bedienen und öffnen die Anlage"}
+   ],
+   "quellen": ["betrsichv"],
+   "anlass": [{"kennung": "R017-01", "stelle": "Danach wird die Tür verschlossen"}, {"kennung": "R025-15", "stelle": "Beim Entnehmen wird die Tür geöffnet, dabei strömt warme Luft heraus."}]},
+  {"name": "Ladung sichern mit Zurrgurten", "wenn": "v.ladung_sichern",
+   "entsteht": "Ungesicherte oder schlecht gezurrte Ladung verrutscht oder kippt, Gurte reißen oder sind verschlissen",
+   "gefaehrdung": "g-last-faellt",
+   "massnahmen": [
+    {"art": "T", "text": "Geeignete, unbeschädigte Zurrmittel und Hilfsmittel (Kanthölzer, Antirutschmatten) verwenden"},
+    {"art": "O", "text": "Zurrmittel regelmäßig prüfen und beschädigte oder verschlissene aussondern"},
+    {"art": "O", "text": "Beschäftigte in der Ladungssicherung unterweisen; Ladung vor der Abfahrt kontrollieren"}
+   ],
+   "quellen": ["arbschg", "betrsichv"],
+   "anlass": [{"kennung": "R025-02", "stelle": "von Hand mit Gurten gezurrt"}, {"kennung": "R025-14", "stelle": "Ladung wird mit Gurten gesichert, die Hälfte davon ist verschlissen."}, {"kennung": "R025-16", "stelle": "mit Spanngurten verzurrt"}]},
+  {"name": "Zurückschnellende Umreifungsbänder beim Lösen", "wenn": "v.band_loesen",
+   "entsteht": "Gespannte Stahl- oder Kunststoffbänder schnellen beim Durchtrennen zurück und treffen Hände, Arme oder Gesicht",
+   "gefaehrdung": "g-geschoss",
+   "massnahmen": [
+    {"art": "T", "text": "Geeignetes Werkzeug mit Abstand zur Schnittstelle verwenden, Bänder gegen Zurückschnellen sichern"},
+    {"art": "O", "text": "Arbeitsanweisung: seitlich stehen, Bänder nacheinander lösen, Bereich freihalten"},
+    {"art": "P", "text": "Schutzhandschuhe, Schutzbrille und Gesichtsschutz tragen"}
+   ],
+   "quellen": ["arbschg"],
+   "anlass": [{"kennung": "R015-07", "stelle": "die beim Lösen zurückschnellen können"}, {"kennung": "R025-07", "stelle": "und die Bänder schnellen zurück"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Heiße Klebepistole ohne Halter auf dem Holztisch: Brand", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R025-03", "stelle": "liegt die Pistole auf dem Holztisch, ohne Halter"}]},
+  {"thema": "Alleinarbeit bei Nacht und Störung: psychischer Druck", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R025-04", "stelle": "muss man sofort reagieren"}]},
+  {"thema": "Staub der Zinkasche beim Abziehen und Schaufeln", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R025-05", "stelle": "dabei liegt überall Staub auf dem Boden"}]},
+  {"thema": "Dämmschaum spritzen: Haut und Atemwege", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R025-06", "stelle": "mit einer Mischung aus Schaum auf die Rohre gespritzt"}]}
+ ],
+ "erledigt": ["Restdruck beim Öffnen einer Kesseltür nach Druckphase", "Zurückschnellende Umreifungsbänder beim Lösen am Coil"]}

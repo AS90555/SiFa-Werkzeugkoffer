@@ -1,0 +1,31 @@
+{
+ "runde": "R025",
+ "uebernommen": {
+  "merkmale": [
+   "a.druckbehaelter",
+   "v.ladung_sichern",
+   "v.band_loesen"
+  ],
+  "gefaehrdungen": [],
+  "stammdaten": [
+   "ausfuehrung/druckbehaelter",
+   "vorgang/ladung_sichern",
+   "vorgang/band_loesen",
+   "ausfuehrung/bagger_heben"
+  ],
+  "woerter": [
+   "autoklav, kesseltür",
+   "spanngurte, spanngurten, verzurrt, gezurrt, ladungssicherung",
+   "zurückschnellen, schnellen zurück",
+   "bagger, baggerfahrer"
+  ],
+  "regeln": [
+   "R147 Öffnen eines Druckbehälters unter Restdruck",
+   "R148 Ladung sichern mit Zurrgurten",
+   "R149 Zurückschnellende Umreifungsbänder beim Lösen"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 39
+}

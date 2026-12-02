@@ -1334,6 +1334,20 @@
    "merkmale": [
     "v.aufpumpen"
    ]
+  },
+  {
+   "id": "ladung_sichern",
+   "name": "Ladung sichern, verzurren",
+   "merkmale": [
+    "v.ladung_sichern"
+   ]
+  },
+  {
+   "id": "band_loesen",
+   "name": "Umreifungsband lösen, Spannband durchschneiden",
+   "merkmale": [
+    "v.band_loesen"
+   ]
   }
  ],
  "ausfuehrung": [
@@ -1589,6 +1603,20 @@
    "merkmale": [
     "a.fuehrungsgeraet",
     "a.maschine"
+   ]
+  },
+  {
+   "id": "druckbehaelter",
+   "name": "Druckbehälter, Autoklav, Kessel mit Tür",
+   "merkmale": [
+    "a.druckbehaelter"
+   ]
+  },
+  {
+   "id": "bagger_heben",
+   "name": "Bagger als Hebezeug",
+   "merkmale": [
+    "a.hebezeug"
    ]
   }
  ],

@@ -6595,5 +6595,108 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R147",
+  "name": "Öffnen eines Druckbehälters unter Restdruck",
+  "wenn": "a.druckbehaelter",
+  "entsteht": "Beim Öffnen der Tür oder des Deckels steht noch Druck im Behälter; Teile, Dichtungen oder Medium können herausschleudern",
+  "gefaehrdung": "g-druck",
+  "massnahmen": [
+   {
+    "id": "R147-M1",
+    "art": "T",
+    "text": "Tür oder Deckel nur öffnen können, wenn der Druck nachweislich abgebaut ist (Verriegelung, Druckanzeige)"
+   },
+   {
+    "id": "R147-M2",
+    "art": "O",
+    "text": "Betriebsanweisung: vor dem Öffnen Druckabbau an der Anzeige prüfen, Tür langsam und seitlich stehend öffnen"
+   },
+   {
+    "id": "R147-M3",
+    "art": "O",
+    "text": "Nur unterwiesene Personen bedienen und öffnen die Anlage"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R148",
+  "name": "Ladung sichern mit Zurrgurten",
+  "wenn": "v.ladung_sichern",
+  "entsteht": "Ungesicherte oder schlecht gezurrte Ladung verrutscht oder kippt, Gurte reißen oder sind verschlissen",
+  "gefaehrdung": "g-last-faellt",
+  "massnahmen": [
+   {
+    "id": "R148-M1",
+    "art": "T",
+    "text": "Geeignete, unbeschädigte Zurrmittel und Hilfsmittel (Kanthölzer, Antirutschmatten) verwenden"
+   },
+   {
+    "id": "R148-M2",
+    "art": "O",
+    "text": "Zurrmittel regelmäßig prüfen und beschädigte oder verschlissene aussondern"
+   },
+   {
+    "id": "R148-M3",
+    "art": "O",
+    "text": "Beschäftigte in der Ladungssicherung unterweisen; Ladung vor der Abfahrt kontrollieren"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbschg",
+    "stelle": null
+   },
+   {
+    "id": "betrsichv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R149",
+  "name": "Zurückschnellende Umreifungsbänder beim Lösen",
+  "wenn": "v.band_loesen",
+  "entsteht": "Gespannte Stahl- oder Kunststoffbänder schnellen beim Durchtrennen zurück und treffen Hände, Arme oder Gesicht",
+  "gefaehrdung": "g-geschoss",
+  "massnahmen": [
+   {
+    "id": "R149-M1",
+    "art": "T",
+    "text": "Geeignetes Werkzeug mit Abstand zur Schnittstelle verwenden, Bänder gegen Zurückschnellen sichern"
+   },
+   {
+    "id": "R149-M2",
+    "art": "O",
+    "text": "Arbeitsanweisung: seitlich stehen, Bänder nacheinander lösen, Bereich freihalten"
+   },
+   {
+    "id": "R149-M3",
+    "art": "P",
+    "text": "Schutzhandschuhe, Schutzbrille und Gesichtsschutz tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]
