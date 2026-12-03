@@ -8,16 +8,16 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 
 ## Gruppen und bisherige Zahl der Aufträge
 
-- t01: 16
-- t02: 18
-- t03: 16
-- t04: 15
-- t05: 22
-- t06: 18
-- t07: 19
-- t08: 17
-- t09: 17
-- t10: 18
+- t01: 22
+- t02: 22
+- t03: 23
+- t04: 21
+- t05: 26
+- t06: 22
+- t07: 22
+- t08: 22
+- t09: 22
+- t10: 22
 
 ## Die elf Gefährdungsfaktoren
 
@@ -33,7 +33,7 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 10. Psychische Belastung
 11. Sonstige Gefährdungen
 
-## Vorgemerkte Themen, die einen zweiten Fall brauchen (33)
+## Vorgemerkte Themen, die einen zweiten Fall brauchen (39)
 
 - Blei an Auswuchtgewichten: Hautkontakt und Staub
 - Elektrolyt aus beschädigten oder offenen Akkus
@@ -44,21 +44,16 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Warme Luft ohne Fenster
 - Wasserstoff und Kurzschluss bei Altbatterien ohne Lüftung
 - Wegspringende Ventilfeder beim Spannen von Hand
-- Zurückschnellende Umreifungsbänder beim Lösen am Coil
 - Unbeteiligte am Durchgang im Gefahrenbereich einer Säge
 - Bremsbelagstaub aus dem Ausblasen
-- Ionisierende Strahlung bei der Röntgenprüfung
 - Erfassen der Hände an Drahtführung und Werkzeug eines Federwindeautomaten
 - Schwingendes Rohr beim Einheben mit dem Bagger in den Graben
-- Restdruck beim Öffnen einer Kesseltür nach Druckphase
 - Wegrollen eines Fahrzeugs auf dem Rollenprüfstand bei versagender Gurtsicherung
-- Dämpfe und Hautkontakt bei Schmelzkleber
 - Herabfallendes Werkzeug aus dem Korb auf Passanten
 - Kippende schwere Drahtrolle quetscht Füße oder Hände
 - Schweres Brett rutscht vom Rollengang
 - Gabelhubwagen ohne Angabe zum Antrieb
 - Wasserstoffperoxid-Kanister ohne Auffangwanne
-- Brand bei Durchschlag eines Prüflings im Prüffeld
 - Verkehrsunfall bei der Probefahrt im Straßenverkehr
 - Kippen eines schweren Stapels beim Schichten
 - Absturz von wackeligem Bock
@@ -68,6 +63,17 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Fehlende Rettungsausrüstung beim Behältereinstieg
 - Aufwirbelndes feines Restpulver im Silo
 - Absturz auf steiler Leiter im Behälter
+- Glühende Asche entzündet brennbares Material
+- Handkurbel und Schlammkübel überlasten Schultern und Rücken
+- Beschädigte Akkuzellen: Brand beim Öffnen und Löten
+- Seitenschneider von Hand: Schnitt an Drahtenden
+- Chemikalien in Kanistern an der Dunkelkammer
+- Quetschen der Hand beim Entnehmen von Angüssen am Spritzgießwerkzeug
+- Kippen eines Behälters auf Böcken
+- Heiße Klebepistole ohne Halter auf dem Holztisch: Brand
+- Alleinarbeit bei Nacht und Störung: psychischer Druck
+- Staub der Zinkasche beim Abziehen und Schaufeln
+- Dämmschaum spritzen: Haut und Atemwege
 
 ## Schon vorhanden (Branche: Bereich), nicht wiederholen
 
@@ -279,5 +285,53 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Fenster in Serie: Beschlagmontage am Band
 - Türen in Serie: Leimpresse und Plattenzuschnitt im Takt
 - Plattenwerk: Instandhaltung an der Kontipresse
+- Metall, Ventilatorenbau: Auswuchten von Laufrädern mit Gewichten
+- Metall, Elektrowerkzeug-Reparatur: Akkupacks öffnen und Zellen tauschen
+- Metall, Pulverherstellung: Abfüllen und Sieben von Metallpulver
+- Metall, Waggon-Instandsetzung: Richten von Rahmenteilen am Richtplatz
+- Kunststoff, Gummiteile: Entgraten von Spritzlingen am Stanzwerkzeug
+- Holz, Zimmerei: Ablängen von Sparren an der Kappsäge
+- Metall, Wärmetauscherbau: Löten in einem fensterlosen Fertigungsraum
+- Metall, Autoverwertung: Demontage von Altfahrzeugen auf der Bühne
+- Kfz, Federungsservice: Federbeine zerlegen und zusammenbauen
+- Metall, Stahlhandel: Lagern und Öffnen von Blechcoils
+- Metall, Stahlhandel: Trennen von Profilstahl an der Kaltkreissäge im Hof
+- Metall, Industriebremsen: Wartung von Kranbremsen in der Werkstatt
+- Metall, Gießerei: Durchstrahlungsprüfung von Gussteilen
+- Metall, Drahtbiegeteile: Formfedern am Biegeautomaten
+- Metall, Fernwärmebau: Rohrverlegung im Graben
+- Kunststoff, Faserverbund: Aushärten im Autoklav
+- Kfz, Nutzfahrzeugwerkstatt: Bremsenprüfstand für Lkw
+- Holz, Verpackungsbau: Kistenbau mit Heißkleber
+- Metall, Beleuchtungstechnik: Mastleuchten wechseln mit dem Hubsteiger auf dem Betriebshof
+- Metall, Zaunbau: Rollenlager für Drahtgeflecht und Zuschnitt
+- Holz, Hobelwerk: Sortieren und Abstapeln am Rollengang
+- Holz, Möbelhandel: Kommissionieren mit dem Hubwagen im Lager
+- Holz, Furnierbetrieb: Bleichen von Furnier
+- Metall, Transformatorenbau: Prüffeld für Wicklungen
+- Metall, Rohrleitungsbau: Vorfertigung von Rohrspulen in der Halle
+- Metall, Federnfertigung: Reinigung und Rüsten an der Entfettungsanlage
+- Holz, Sägewerk: Reinigung unter dem Rollengang
+- Holz, Zimmerei: Ausliefern und Abladen von Binderteilen
+- Holz, Tischlerei: Versand und Verpacken von Fensterelementen
+- Metall, Gießerei: Pfannentransport mit dem Hallenkran
+- Metall, Schlosserei: Einlagern und Entnehmen im Langgutregal
+- Holz, Möbelfertigung: Rüsten der Plattenaufteilanlage und Messerwechsel
+- Metall, Stahlhandel: Beladen von Lastwagen mit dem Kran
+- Holz, Holzhandel: Platzarbeiten mit dem Gabelstapler im Freien
+- Metall, Anlagenbau: Montage von Rohrbrücken im Freien
+- Metall, Maschinenbau: Reinigung und Wartung der Kühlschmierstoffanlage
+- Holz, Parkettverlegung: Verlegen und Schleifen beim Kunden
+- Holz, Möbelfertigung: Kommissionieren im Hochregallager
+- Metall, Behälterbau: Sandstrahlen und Beschichten im Freien
+- Metall, Kleinteilefertigung: Vibrationsentgraten und Trommeln
+- Metall, Maschinenbau: Montage von Schaltschränken in der Fertigung
+- Metall, Aufzugsbau: Fertigung von Kabinen und Verladen
+- Metall, Feinblechtechnik: Nachtschicht an automatisierter Fertigungsinsel
+- Holz, Fensterbau: Schichtbetrieb an der Eckverbindung im Akkord
+- Metall, Werkzeugschleiferei: Schleifen von Hartmetallwerkzeugen
+- Holz, Furnierschälerei: Schälen von Rundholz und Trockner
+- Metall, Brückenbau: Montage von Stahlteilen am Wasser
+- Holz, Biomasseheizwerk: Beschicken der Hackschnitzelfeuerung und Aschentsorgung
 
 Ändere nichts außer deiner Vorschlagsdatei. Antworte am Ende nur mit einer Zeile: Zahl der Aufträge, davon zu vorgemerkten Themen.
