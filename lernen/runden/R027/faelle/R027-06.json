@@ -1,0 +1,23 @@
+{"id":"R027-06","name":"R027-06","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Emailschlicker","material":"lack","sdb":null,"h":[]},{"id":"s2","name":"Emailpulver","material":"pulverlack","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Emaillierstraße und Montage","bereich":"Grillgerätefertigung, Emaillieren und Montage","personen":3,"umgebung":["hitze","sommerwaerme"],"angaben":{},
+  "schritte":[
+   {"vorgang":"einbrennen","ausfuehrung":"von_hand","material":["blech","heisses_werkstueck"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["heisses_werkstueck"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["blech"]}]}],
+ "wuensche":[
+  {"text":"Ein Teil wird entfettet und in einem Tauchbecken mit Emailschlicker überzogen","fehlt":"Vorgang Emaillieren durch Tauchen fehlt, Ausführung unklar; Schritt weggelassen"},
+  {"text":"Im Sprühbereich wird Emailpulver mit Druckluft aufgetragen","fehlt":"Ausführung (Sprühen mit Druckluft in Kabine) und Material Emailpulver fehlen; Schritt weggelassen"},
+  {"text":"Der Schlicker wird von einer Person angesetzt und nachgefüllt","fehlt":"Material Emailschlicker fehlt; Schritt Anmischen weggelassen"},
+  {"text":"Emailschlicker und Emailpulver als Stoffe","fehlt":"Kein Material Email; nächstliegend Lack und Pulverlack eingetragen, Zuordnung unsicher"},
+  {"text":"Es hängt Pulver in der Luft","fehlt":"Material Pulverstaub in der Atemluft fehlt"},
+  {"text":"Die Tauchbecken werden einmal die Woche gereinigt","fehlt":"Nicht beschrieben, was beim Reinigen getan wird; kein Schritt"}],
+ "maengel":[
+  {"text":"Die Kabine hat eine Absaugung, die aber sichtbar schwach zieht","art":"lueftung","gegenstand":"Absaugung der Sprühkabine"},
+  {"text":"Ein Gasschlauch liegt sichtbar über dem Tisch, und die Schläuche sind an einer Stelle eingeklemmt","art":"arbeitsmittel_defekt","gegenstand":"Gasschläuche"},
+  {"text":"Die Ofentür schließt nicht ganz, an der Seite strömt Wärme heraus","art":"arbeitsmittel_defekt","gegenstand":"Ofentür"},
+  {"text":"die Lüftung läuft nur auf einer Stufe","art":"lueftung","gegenstand":"Hallenlüftung"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"hängt die Teile an einen Haken und schiebt sie per Hand in den Ofen","sicher":false},
+  {"schritt":2,"stelle":"Aus dem Ofen werden die Teile mit einer langen Zange wieder herausgeholt","sicher":true},
+  {"schritt":3,"stelle":"mit Schrauben am Gasanschluss befestigt, mit einem Akkuschrauber","sicher":true}]}

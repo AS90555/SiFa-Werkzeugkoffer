@@ -1,0 +1,19 @@
+{"id":"R027-05","name":"R027-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Lager für Langgut","bereich":"Schlosserei, Lager für Langgut","personen":2,"umgebung":["lager","fahrverkehr","boden","dunkel"],"angaben":{},
+  "schritte":[
+   {"vorgang":"lagern_regal","ausfuehrung":"gabelstapler","material":["stahlprofil","rohr_rundmaterial"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["stahlprofil","rohr_rundmaterial"]}]}],
+ "wuensche":[
+  {"text":"Bund mit dem Stapler auf die Auflage ziehen, Stange mit einem Haken herausziehen","fehlt":"Kein eigener Vorgang für Ziehen mit Haken; hier als Handhaben von Hand angelegt"},
+  {"text":"Bündel wiegen teilweise mehrere hundert Kilo","fehlt":"Kein Gewicht je Griff genannt, daher keine Angabe eingetragen"}],
+ "maengel":[
+  {"text":"Die Regale sind nicht gegen Umkippen gesichert","art":"last_ungesichert","gegenstand":"Langgutregal"},
+  {"text":"Ein Ausleger ist leicht verbogen","art":"arbeitsmittel_defekt","gegenstand":"Ausleger am Regal"},
+  {"text":"Der Boden ist an dieser Stelle uneben, mit Pfützen von der Anlieferung","art":"weg_boden","gegenstand":"Boden am Regal"},
+  {"text":"Beim Entnehmen kommt es immer wieder vor, dass einzelne Stangen rollen","art":"last_ungesichert","gegenstand":"Stangen"},
+  {"text":"Handschuhe trägt nur ein Teil","art":"psa","gegenstand":"Handschuhe"},
+  {"text":"Die Beleuchtung ist im hinteren Teil schwach, man hält sich mit einer Taschenlampe","art":"beleuchtung","gegenstand":"Beleuchtung im hinteren Lager"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Stapler fährt mit der Gabel unter das Bund, dann wird es vorsichtig auf die Auflage gezogen","sicher":true},
+  {"schritt":2,"stelle":"der Mann am Boden zieht die Stange mit einem Haken heraus","sicher":false}]}

@@ -1,0 +1,28 @@
+{"id":"R027-04","name":"R027-04","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Nitrolack","material":"lack","sdb":null,"h":[]},
+  {"id":"s2","name":"Lösemittel zum Reinigen","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Lackierstand für Gitarrenkörper","bereich":"Lackieren und Polieren","personen":1,"umgebung":["eng","dunkel"],"angaben":{},
+  "schritte":[
+   {"vorgang":"lackieren","ausfuehrung":"handmaschine","material":["lack"]},
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"schleifen_hand","ausfuehrung":"von_hand","material":["holzstaub"]},
+   {"vorgang":"polieren","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["loesemittel","oelige_lappen"]}]}],
+ "wuensche":[
+  {"text":"Die Körper werden auf Drehspieße gesteckt und von Hand gedreht","fehlt":"Material Gitarrenkörper aus Holz, nicht sperrig"},
+  {"text":"Polierpaste","fehlt":"Material und Stoff für Polierpaste; Gefahrstoff unklar"},
+  {"text":"Gespritzt wird mit einer Handpistole","fehlt":"Ausführung handgeführte Spritzpistole; eingetragen ist handgeführte Maschine"},
+  {"text":"im Nebenraum stehen zwei weitere an der Holzbearbeitung","fehlt":"keine eigene Station, nur Hinweis auf Nachbarraum"}],
+ "maengel":[
+  {"text":"das Gitter ist zur Hälfte mit Staub und Lackresten zugesetzt","art":"lueftung","gegenstand":"Absauggitter am Spritzstand"},
+  {"text":"die Dosen stehen offen auf dem Tisch neben der Pistole","art":"stoff_lagerung","gegenstand":"offene Lackdosen"},
+  {"text":"Zündquellen sind nicht geprüft, an der Wand hängen eine Heizung und ein Kabelhaspel","art":"stoff_lagerung","gegenstand":"Zündquellen im Spritzstand"},
+  {"text":"das Fenster bleibt meist zu","art":"lueftung","gegenstand":"Fenster im Lackierraum"},
+  {"text":"die Lampe ist schwach","art":"beleuchtung","gegenstand":"Lampe im Lackierraum"},
+  {"text":"Handschuhe trägt er keine","art":"psa","gegenstand":"Handschuhe beim Lackieren"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Gespritzt wird mit einer Handpistole Nitrolack aus Dosen","sicher":true},
+  {"schritt":2,"stelle":"Die Körper werden auf Drehspieße gesteckt und von Hand gedreht","sicher":false},
+  {"schritt":3,"stelle":"mit Schleifpapier ... von Hand nachgearbeitet, dabei fliegt der Staub in die Luft","sicher":true},
+  {"schritt":4,"stelle":"Polierpaste von Hand nachgearbeitet","sicher":true},
+  {"schritt":5,"stelle":"Gereinigt wird der Spritzstand am Feierabend mit Lappen und Lösemittel","sicher":true}]}

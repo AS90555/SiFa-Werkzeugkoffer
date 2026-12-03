@@ -1,0 +1,26 @@
+{"id":"R027-07","name":"R027-07","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Holzschutzmittel auf Wasserbasis","material":"impraegnierung","sdb":null,"h":[]}],
+ "stationen":[
+  {"nr":1,"name":"Imprägnierung","bereich":"Zaunbau, Imprägnieren","personen":1,"umgebung":["werkstatt"],"angaben":{},
+   "schritte":[
+    {"vorgang":"saegen","ausfuehrung":"stationaer_handvorschub","material":["kantel","holzstaub"]},
+    {"vorgang":"heben","ausfuehrung":"hebezeug","material":["kantel","impraegnierung"]}]},
+  {"nr":2,"name":"Aufstellen im Freien","bereich":"Zaunbau, Aufstellen","personen":1,"umgebung":["aussen","witterung","kalt","boden","laerm_umgebung"],"angaben":{},
+   "schritte":[
+    {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":[]}]}],
+ "wuensche":[
+  {"text":"Das Holz kommt in eine Tauchwanne mit Holzschutzmittel, man riecht das Mittel im ganzen Raum","fehlt":"Imprägnieren in offener Tauchwanne: Ausführung fehlt; Schritt weggelassen. Material Dämpfe in der Atemluft nicht eingetragen"},
+  {"text":"Pfosten werden mit einem benzinbetriebenen Erdbohrer in den Boden gesetzt","fehlt":"Vorgang Erdbohren fehlt (Bohren in Stein ist anderes), Ausführung Erdbohrer fehlt; Benzin als Material fehlt im Schritt; Schritt weggelassen"},
+  {"text":"Die Zaunfelder werden zu zweit angehoben","fehlt":"Material Zaunfeld fehlt; Schritt Handhaben von Hand ohne Material weggelassen"},
+  {"text":"Der Bohrmotor läuft laut, und der Mann muss sich mit dem ganzen Körper dagegenstemmen","fehlt":"Belastung durch Rückstoß und Körperkraft nicht abbildbar"},
+  {"text":"Zaunfelder, Gitterrost zum Abtropfen","fehlt":"Material Zaunfeld, Abtropfen fehlt"},
+  {"text":"Der Chef rüstet die Säge und füllt das Mittel nach","fehlt":"Nicht beschrieben, was getan wird; kein Schritt"}],
+ "maengel":[
+  {"text":"eine Tischkreissäge, die an der Seite keine Absaugung hat, man sieht den Holzstaub direkt auf dem Boden liegen","art":"lueftung","gegenstand":"Tischkreissäge"},
+  {"text":"Die Wanne ist offen, der Deckel liegt daneben","art":"stoff_lagerung","gegenstand":"Tauchwanne mit Holzschutzmittel"},
+  {"text":"Der Boden ist matschig, die Schuhe sind nicht immer wasserdicht","art":"psa","gegenstand":"Schuhe"},
+  {"text":"Der Boden ist matschig","art":"weg_boden","gegenstand":"Boden im Freien"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"wird das Holz abgelängt, mit einer Tischkreissäge","sicher":true},
+  {"schritt":2,"stelle":"Das Holz wird mit einem Kran aus der Wanne gehoben","sicher":true},
+  {"schritt":3,"stelle":"mit einem Akkuschrauber verschraubt","sicher":true}]}

@@ -1,0 +1,17 @@
+{"id":"R027-02","name":"R027-02","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Stanze für Anguss und Grat","bereich":"Fertigung Haushaltswaren","personen":1,"umgebung":["laerm_umgebung","sommerwaerme"],"angaben":{},
+  "schritte":[
+   {"vorgang":"umformen","ausfuehrung":"presse","material":[]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Die Teile kommen noch warm aus dem Werkzeug, etwa 40 Grad","fehlt":"Material für Kunststoffteil aus Polypropylen, handwarm"},
+  {"text":"Der Automat läuft im Takt von zwölf Sekunden","fehlt":"unklar, ob die Arbeit an der Stanze taktgebunden ist; nicht als gleichförmig eingetragen"}],
+ "maengel":[
+  {"text":"Der Schutzbügel am Stanzwerkzeug ist hochgeklappt, weil er beim Einlegen stört, und wird selten wieder herunter gesetzt","art":"schutzeinrichtung","gegenstand":"Schutzbügel der Stanze"},
+  {"text":"Beim Einlegen liegen die Finger des Mitarbeiters unter dem Stempel","art":"arbeitsweise","gegenstand":"Finger unter dem Stempel"},
+  {"text":"an der Stanze trägt sie niemand","art":"psa","gegenstand":"Schutzbrille an der Stanze"},
+  {"text":"ein Ventilator steht ohne Wirkung daneben"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Anguss und Grat werden an einer Stanze abgetrennt ... Fußpedal ... von Hand eingelegt","sicher":true},
+  {"schritt":2,"stelle":"gereinigt wird der Grat am Feierabend mit dem Besen","sicher":true}]}

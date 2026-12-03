@@ -1,0 +1,21 @@
+{"id":"R027-01","name":"R027-01","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Batteriesäure-Reste","material":"beize_saeure","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Sammelcontainer für Altbatterien","bereich":"Annahme Schrotthof","personen":1,"umgebung":["boden"],"angaben":{"last_kg":25},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["akku_beschaedigt","beize_saeure"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["schweres_geraet"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"sortiert Zellen aus Haushaltsgeräten und Knopfzellen und legt sie nach Größe in Gitterboxen","fehlt":"Material für Altbatterien und Knopfzellen allgemein"},
+  {"text":"zu Spitzenzeiten kommt eine zweite Person dazu","fehlt":"wechselnde Personenzahl; eingetragen ist eine Person"},
+  {"text":"Autobatterien hebt er von Hand aus dem Container, teils über Schulterhöhe","fehlt":"Umgebung oder Angabe für Heben über Schulterhöhe; Griffe je Stunde nicht genannt"}],
+ "maengel":[
+  {"text":"Handschuhe trägt er keine","art":"psa","gegenstand":"Handschuhe beim Sortieren"},
+  {"text":"Zwischen den Kartons liegt eine angeschlagene Lithiumzelle, die verformt aussieht"},
+  {"text":"Der Boden ist mit Schmutz und Batteriesäure-Resten verschmiert","art":"weg_boden","gegenstand":"Boden am Container"},
+  {"text":"ein Wasserhahn steht etwa zehn Meter entfernt, ein Augenspülset sehe ich nicht","art":"rettung_verstellt","gegenstand":"Augenspülset"},
+  {"text":"Rauchen ist am Container nicht verboten, ein Aschenbecher steht direkt daneben","art":"stoff_lagerung","gegenstand":"Aschenbecher am Container"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"sortiert Zellen aus Haushaltsgeräten und Knopfzellen; angeschlagene Lithiumzelle; Batteriesäure-Reste","sicher":false},
+  {"schritt":2,"stelle":"Autobatterien hebt er von Hand aus dem Container ... etwa 25 Kilogramm","sicher":true},
+  {"schritt":3,"stelle":"gereinigt wird am Ende der Schicht mit Besen und Wasser aus dem Schlauch","sicher":true}]}

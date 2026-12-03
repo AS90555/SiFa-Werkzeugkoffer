@@ -1,0 +1,29 @@
+{"id":"R027-08","name":"R027-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[
+  {"nr":1,"name":"Ufer","bereich":"Brückenbau, Ufer","personen":2,"umgebung":["aussen","witterung","kalt","laerm_umgebung"],"angaben":{},
+   "schritte":[
+    {"vorgang":"heben","ausfuehrung":"hebezeug","material":["stahlprofil","blech"]}]},
+  {"nr":2,"name":"Ponton","bereich":"Brückenbau, Montage auf dem Ponton","personen":2,"umgebung":["aussen","witterung","kalt","boden"],"angaben":{},
+   "schritte":[
+    {"vorgang":"montieren","ausfuehrung":"von_hand","material":["stahlprofil","blech"]},
+    {"vorgang":"zerspanen_metall","ausfuehrung":"handmaschine","material":["stahlprofil"]},
+    {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":["stahlprofil"]},
+    {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["stahlprofil","prozessrauch"]}]}],
+ "wuensche":[
+  {"text":"Das Ponton schwankt, wenn jemand über die Platte geht","fehlt":"Arbeiten auf schwimmender Plattform am Wasser nicht in Umgebung abbildbar"},
+  {"text":"der Wasserspiegel steigt bei Regen schnell an","fehlt":"Umgebung Wasser, Ertrinkungsgefahr, Hochwasser fehlt"},
+  {"text":"Der Strom kommt von einem Generator am Ufer, der laut läuft und Abgase bläst","fehlt":"Generator als Arbeitsmittel und Abgase ohne Schritt; kein Vorgang"},
+  {"text":"Der Vorarbeiter richtet den Kran und den Ponton jeden Morgen ein","fehlt":"Nicht beschrieben, was getan wird; kein Schritt"},
+  {"text":"Gereinigt werden die Geräte einmal im Monat","fehlt":"Nicht beschrieben, was getan wird; kein Schritt"},
+  {"text":"Träger wiegen zwischen dreihundert Kilo und mehreren Tonnen","fehlt":"Kein Gewicht je Griff; Anschlagen der Last nicht beschrieben"}],
+ "maengel":[
+  {"text":"an einer Seite fehlen die Geländer","art":"absturzsicherung","gegenstand":"Geländer am Ponton"},
+  {"text":"das Kabel läuft über den Boden, der nass ist","art":"elektrik","gegenstand":"Kabel des Schweißgeräts"},
+  {"text":"die Monteure tragen teilweise keine Schutzhelme","art":"psa","gegenstand":"Schutzhelme"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Ein Autokran hebt die Teile vom Lkw auf den Ponton","sicher":true},
+  {"schritt":2,"stelle":"Die Monteure setzen die Teile mit Schraubverbindungen und Bolzen zusammen","sicher":true},
+  {"schritt":3,"stelle":"für Bohrungen nehmen sie einen Akkuschrauber","sicher":false},
+  {"schritt":4,"stelle":"und einen Winkelschleifer","sicher":false},
+  {"schritt":5,"stelle":"die Nähte mit einem Schweißgerät geschweißt","sicher":true}]}

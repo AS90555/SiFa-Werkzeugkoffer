@@ -1,0 +1,22 @@
+{"id":"R027-03","name":"R027-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Prüfung der Kranbahn von der Arbeitsbühne","bereich":"Montagehalle","personen":2,"umgebung":["gefahrbereich","kalt","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"hoehenarbeit","ausfuehrung":"hubarbeitsbuehne","material":[]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["oel_schmierstoff"]},
+   {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]}]}],
+ "wuensche":[
+  {"text":"Der Prüfer kontrolliert mit Taschenlampe und Messschieber die Schienenstöße und Befestigungen","fehlt":"Material Kranschiene und Befestigung"},
+  {"text":"Die Bühne wird von Hand geschoben, dafür ist ein Schieber am Radsatz angebracht","fehlt":"Ausführung fahrbare Arbeitsbühne mit Handantrieb; eingetragen ist Hubarbeitsbühne"}],
+ "maengel":[
+  {"text":"auf einer Seite ist eine Kette gespannt, an einer Ecke fehlt die Fußleiste","art":"absturzsicherung","gegenstand":"Geländer der Arbeitsbühne"},
+  {"text":"eine Leiter, die oben nicht festgeschraubt ist","art":"absturzsicherung","gegenstand":"Leiter zur Bühne"},
+  {"text":"Während er arbeitet, fährt der Kran über ihm, nur ein Warnschild hängt am Hallenpfosten","art":"arbeitsweise","gegenstand":"Kranfahrt über dem Prüfer"},
+  {"text":"Die Schienen sind staubig und mit Ölresten verschmiert, auf der Bühne liegen Späne","art":"weg_boden","gegenstand":"Schienen und Bühne"},
+  {"text":"der Sicherheitsgurt hängt am Geländer, wird aber nicht eingehängt","art":"psa","gegenstand":"Sicherheitsgurt"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Prüfer arbeitet auf einer fahrbaren Arbeitsbühne etwa acht Meter hoch","sicher":false},
+  {"schritt":2,"stelle":"kontrolliert mit Taschenlampe und Messschieber ... klopft mit einem Hammer auf die Klammern; Ölreste","sicher":true},
+  {"schritt":3,"stelle":"Die Bühne wird von Hand geschoben","sicher":true},
+  {"schritt":4,"stelle":"Zum Hochsteigen klettert er über eine Leiter","sicher":true}]}
