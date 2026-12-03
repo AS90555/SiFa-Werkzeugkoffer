@@ -1,0 +1,93 @@
+{
+ "id": "R026-03",
+ "gefaehrdungen": [
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Fahr- und Gehwege trennen und kennzeichnen",
+    "Sicht schaffen, Spiegel an unübersichtlichen Stellen"
+   ],
+   "entsteht": [
+    "Fahrzeuge kreuzen den Arbeitsplatz"
+   ]
+  },
+  {
+   "gefaehrdung": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Arbeit und Arbeitsabläufe so gestalten, dass eine Gefährdung der psychischen Gesundheit möglichst vermieden wird",
+    "Psychische Belastung in der Gefährdungsbeurteilung erfassen"
+   ],
+   "entsteht": [
+    "Arbeiten in Hektik"
+   ]
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Abschirmung der Wärmequelle, Lüftung",
+    "Trinkpausen, Aufenthalt begrenzen"
+   ],
+   "entsteht": [
+    "Wärmestrahlung, hohe Raumtemperatur"
+   ]
+  },
+  {
+   "gefaehrdung": "Störender Lärm beeinträchtigt Konzentration und Verständigung",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Schalldruckpegel so niedrig halten, wie es nach der Art des Betriebes möglich ist"
+   ],
+   "entsteht": [
+    "Geräusche stören Konzentration und Verständigung"
+   ]
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Vor dem Probelauf den Gefahrbereich räumen und absperren",
+    "Verständigung und Zuständigkeit festlegen: Wer fährt, wer gibt Zeichen, wer hält an",
+    "Not-Halt für die Person am Bedienteil erreichbar"
+   ],
+   "entsteht": [
+    "Maschine, Kran oder Tor wird zum Test gefahren, während Personen in der Nähe sind"
+   ]
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Last gegen Kippen, Rollen und Rutschen sichern; bis dahin den Bereich räumen"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: Die Werkzeugkiste steht noch hinten im Wohnbereich, nicht gesichert, sie ist offen"
+   ]
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Arbeit unterbrechen, sichere Arbeitsweise festlegen und unterweisen"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: Das Handy liegt in der Ablage neben dem Lenkrad, und ab und zu klingelt es während der Fahrt"
+   ]
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Lüftung oder Absaugung instand setzen und die Wirksamkeit prüfen"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: es gibt hier keine Abgasabsaugung"
+   ]
+  }
+ ],
+ "rueckfragen": [
+  "Hand-Arm-Beschwerden durch gleichförmige Arbeit"
+ ]
+}

@@ -1,0 +1,21 @@
+{"id":"R026-06","name":"R026-06","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Lösemittel für Ölreste","material":"loesemittel","sdb":null,"h":[]},
+  {"id":"s2","name":"Heizöl","material":"diesel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Schacht über dem Heizöltank","bereich":"Reinigung eines erdverlegten Heizöltanks","personen":3,"umgebung":["enger_durchstieg","bodenoeffnung","silo","stickig","boden"],"angaben":{"einstieg":true},
+  "schritte":[
+   {"vorgang":"maschine_bedienen","ausfuehrung":"von_hand","material":["diesel"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"hochdruckreiniger","material":["loesemittel","diesel"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["loesemittel"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["diesel"]}]}],
+ "wuensche":[
+  {"text":"Danach steigt eine Person mit einer Leiter in den Tank","fehlt":"Vorgang Einsteigen in einen Behälter mit Leiter fehlt"},
+  {"text":"den Rest saugt man mit einer Handpumpe über einen Schlauch ab","fehlt":"Vorgang Abpumpen mit Handpumpe fehlt; als Bedienen angenähert"},
+  {"text":"Den Ölschlamm schiebt man mit einem Schaufelstock in Eimer und zieht sie nach oben","fehlt":"Material Ölschlamm und Vorgang Schaufeln und Hochziehen fehlen; Gewicht der Eimer nicht genannt"},
+  {"text":"die Beleuchtung ist eine Handleuchte auf einem Kabel","fehlt":"Handleuchte am Kabel im Tank als Material fehlt; Beleuchtung nicht als schwach beschrieben"}],
+ "maengel":[
+  {"text":"Im Schacht steht Wasser mit einem Ölfilm auf dem Boden","art":"weg_boden","gegenstand":"Boden im Schacht"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"den Rest saugt man mit einer Handpumpe über einen Schlauch ab","sicher":false},
+  {"schritt":2,"stelle":"Gereinigt wird mit einem Hochdruckreiniger und einem Lösemittel aus einem Kanister","sicher":true},
+  {"schritt":3,"stelle":"anschließend wird von Hand mit einem Tuch nachgewischt","sicher":true},
+  {"schritt":4,"stelle":"Den Ölschlamm schiebt man ... in Eimer und zieht sie nach oben","sicher":false}]}

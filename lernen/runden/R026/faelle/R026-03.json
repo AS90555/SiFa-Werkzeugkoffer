@@ -1,0 +1,13 @@
+{"id":"R026-03","name":"R026-03","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Probefahrt nach Reparatur","bereich":"Probefahrt in der Wohnmobilwerkstatt","personen":1,"umgebung":["werkstatt","fahrverkehr","sommerwaerme","zeitdruck","stoerlaerm"],"angaben":{},
+"schritte":[{"vorgang":"probelauf","ausfuehrung":"von_hand","material":[]}]}],
+"wuensche":[
+{"text":"fährt zuerst über den Hof und dann auf die öffentliche Straße, etwa zehn Minuten Stadtverkehr","fehlt":"Vorgang Probefahrt mit Fahrzeug und Ausführung Fahrzeug fahren"},
+{"text":"der Motor läuft noch einige Minuten in der Halle","fehlt":"Vorgang Motor laufen lassen in der Halle; Material Abgase wäre vorhanden"},
+{"text":"eine Gasflasche, die Anlage für Herd und Heizung ist angeschlossen","fehlt":"Material Flüssiggasanlage im Fahrzeug"},
+{"text":"Die Vorbereitung des Fahrzeugs übernimmt der Meister","fehlt":"Keine Beschreibung, was getan wird"}],
+"maengel":[
+{"text":"Die Werkzeugkiste steht noch hinten im Wohnbereich, nicht gesichert, sie ist offen","art":"last_ungesichert","gegenstand":"Werkzeugkiste im Wohnbereich"},
+{"text":"es gibt hier keine Abgasabsaugung","art":"lueftung","gegenstand":"Abgasabsaugung in der Halle"},
+{"text":"Das Handy liegt in der Ablage neben dem Lenkrad, und ab und zu klingelt es während der Fahrt","art":"arbeitsweise","gegenstand":"Handy während der Fahrt"}],
+"zuordnung":[{"schritt":1,"stelle":"setzt sich allein ans Steuer und fährt zuerst über den Hof und dann auf die öffentliche Straße","sicher":false}]}

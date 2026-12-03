@@ -1,0 +1,21 @@
+{"id":"R026-01","name":"R026-01","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Ascheleerung am Späneofen","bereich":"Ascheleerung","personen":1,"umgebung":["werkstatt","boden","laerm_umgebung","eng"],"angaben":{},
+"schritte":[
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]},
+{"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+"wuensche":[
+{"text":"Die Asche fällt in einen offenen Metallbehälter auf Rollen und wird von Hand mit einer Schaufel befüllt","fehlt":"Material Asche (heiße, glimmende Holzasche)"},
+{"text":"Zwischen der Asche glimmt es manchmal noch","fehlt":"Material oder Umgebung für Glutnester in der Asche"},
+{"text":"Beim Schaufeln wirbelt ein Teil der Asche auf und steht in der Luft","fehlt":"Material Aschestaub in der Atemluft"},
+{"text":"Die Asche wird in einen Container im Hof gebracht, der Weg ist nicht überdacht","fehlt":"Vorgang für den Transport des Behälters ist nicht beschrieben; Umgebung Außenweg ohne Dach nicht ausdrücklich bei Regen oder Wind"},
+{"text":"Der Ofen selbst ist außen warm","fehlt":"Ofen als Verbrennungsanlage mit warmer Oberfläche; keine Hitze ausdrücklich genannt"}],
+"maengel":[
+{"text":"Die Klappe am Rost schließt nicht ganz dicht","art":"arbeitsmittel_defekt","gegenstand":"Klappe am Rost"},
+{"text":"an der Tür hängt ein Hinweis, der halb abgeblättert ist","art":"organisation","gegenstand":"Hinweisschild an der Ofentür"},
+{"text":"Der Boden um den Behälter ist mit Asche und Späneresten bedeckt","art":"weg_boden","gegenstand":"Boden um den Aschebehälter"},
+{"text":"eine Absaugung gibt es hier nicht","art":"lueftung","gegenstand":"Absaugung an der Ascheleerung"}],
+"zuordnung":[
+{"schritt":1,"stelle":"wird von Hand mit einer Schaufel befüllt, zweimal am Tag","sicher":true},
+{"schritt":2,"stelle":"Gereinigt wird einmal pro Schicht mit dem Besen","sicher":true},
+{"schritt":3,"stelle":"er wird dafür kurz heruntergefahren und der Rost abgeklopft","sicher":true}]}

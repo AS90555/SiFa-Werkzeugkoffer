@@ -1,0 +1,24 @@
+{"id":"R026-05","name":"R026-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Dampfbiegung neben dem Kessel","bereich":"Dauben biegen mit Dampf","personen":2,"umgebung":["hitze","boden"],"angaben":{"hartholz":true,"last_kg":6},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["schnittholz"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"druckbehaelter","material":["heisswasser_dampf","brenngas"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["schnittholz","heisswasser_dampf"]},
+   {"vorgang":"umformen","ausfuehrung":"von_hand","material":["schnittholz"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Sie werden in einen gemauerten Dampfkasten gelegt, der mit einem Schlauch am Kessel hängt. Nach etwa zwanzig Minuten","fehlt":"Vorgang Dämpfen im Dampfkasten und Ausführung für einen gasbefeuerten Dampfkessel mit Schlauch fehlen; als Bedienen eines Druckbehälters angenähert"},
+  {"text":"Pro Schicht werden etwa vierzig Dauben gebogen","fehlt":"Griffe je Stunde oder je Tag sind nicht ausdrücklich genannt, daher keine Angabe"},
+  {"text":"ein Handschuh liegt auf dem Bock","fehlt":"Handschuhe sind kein sicherer Mangel: unklar, ob sie getragen werden"},
+  {"text":"an der Decke steht Kondenswasser","fehlt":"Umgebung Nässe oder Kondenswasser fehlt"}],
+ "maengel":[
+  {"text":"der Brenner ist ungeschützt zugänglich","art":"schutzeinrichtung","gegenstand":"Brenner des Kessels"},
+  {"text":"Der Boden ist rutschig","art":"weg_boden","gegenstand":"Boden an der Dampfbiegung"},
+  {"text":"es gibt keinen Hitzeschutz an der Form","art":"schutzeinrichtung","gegenstand":"Hitzeschutz an der Biegeform"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"die andere legt die Dauben ein und nimmt sie wieder heraus. Die Dauben sind Eichenbretter ... sechs Kilo schwer","sicher":true},
+  {"schritt":2,"stelle":"eine bedient den Kessel ... Der Kessel wird mit Gas befeuert; Dampfkasten mit Schlauch am Kessel","sicher":false},
+  {"schritt":3,"stelle":"zieht man sie mit einer Zange heraus","sicher":true},
+  {"schritt":4,"stelle":"spannt sie sofort in die Biegeform, die mit einer Spindel von Hand festgezogen wird","sicher":true},
+  {"schritt":5,"stelle":"gereinigt wird am Schichtende mit Wasser und Bürste","sicher":false}]}

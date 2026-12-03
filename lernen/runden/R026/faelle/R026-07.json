@@ -1,0 +1,19 @@
+{"id":"R026-07","name":"R026-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Laserkabine","bereich":"Beschriften von Metallteilen mit Faserlaser","personen":1,"umgebung":["laerm_umgebung","boden"],"angaben":{"last_kg":0.5},
+  "schritte":[
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["blech"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"halbautomat","material":["blech","prozessrauch"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Der Laser markiert die Oberfläche","fehlt":"Material Laserstrahlung fehlt"},
+  {"text":"neben der Kabine verläuft eine Druckluftleitung","fehlt":"Druckluftleitung als Material fehlt; kein Mangel beschrieben"},
+  {"text":"Der Filter wird alle paar Wochen gewechselt","fehlt":"Filterwechsel mit Metallstaub als Material fehlt; als Sonderbetrieb angenähert"},
+  {"text":"Über dem Bedienpult hängt eine Schalttafel mit vielen Kabeln","fehlt":"Kein Mangel beschrieben, Zustand der Schalttafel unklar"}],
+ "maengel":[
+  {"text":"Eine Sichtscheibe aus Kunststoff zeigt in die Kabine, sie ist an einer Ecke angekratzt","art":"schutzeinrichtung","gegenstand":"Sichtscheibe der Laserkabine"},
+  {"text":"ein Schlauch liegt auf dem Boden","art":"weg_boden","gegenstand":"Schlauch am Boden neben der Kabine"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Sie legt die Teile von Hand auf einen Tisch in der Kabine","sicher":true},
+  {"schritt":2,"stelle":"schließt die Tür und startet das Programm am Bedienpult; dabei entstehen Rauchfäden","sicher":false},
+  {"schritt":3,"stelle":"Der Filter wird alle paar Wochen gewechselt ... die Linse wird einmal im Monat gewechselt","sicher":false}]}

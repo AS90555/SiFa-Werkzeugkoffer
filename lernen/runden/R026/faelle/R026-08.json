@@ -1,0 +1,107 @@
+{
+ "id": "R026-08",
+ "name": "R026-08",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Gerüst an Stützen und Querträgern",
+   "bereich": "Montage einer Rohrbrücke",
+   "personen": 4,
+   "umgebung": [
+    "aussen",
+    "boden",
+    "kalt",
+    "hitze"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": [
+      "rohr_rundmaterial"
+     ]
+    },
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rohr_rundmaterial"
+     ]
+    },
+    {
+     "vorgang": "schweissen",
+     "ausfuehrung": "schweissgeraet",
+     "material": [
+      "stahlprofil",
+      "druckgasflasche"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Person auf dem Gerüst arbeitet in drei Metern Höhe",
+   "fehlt": "Vorgang Arbeiten auf dem Gerüst; Höhenarbeit passt nur für Decke, Dach oder Tor"
+  },
+  {
+   "text": "ein Helfer, der die Teile anreicht",
+   "fehlt": "Anreichen der Teile mit Gewicht nicht genannt, daher kein Schritt"
+  },
+  {
+   "text": "Das Gerüst und den Kran richtet der Vorarbeiter her",
+   "fehlt": "Auf- und Umbau von Gerüst und Kran ohne beschriebene Tätigkeit, kein Schritt"
+  },
+  {
+   "text": "Daneben liegen Gasflaschen mit Sauerstoff und Acetylen am Gerüst",
+   "fehlt": "Kein Mangel sicher: Sicherung der Flaschen nicht beschrieben"
+  },
+  {
+   "text": "Gasflaschen mit Sauerstoff und Acetylen",
+   "fehlt": "Acetylen und Sauerstoff sind als Stoff nur über Material Druckgasflasche vorhanden, nicht als Gefahrstoff mit Datenblatt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "das Geländer ist nur an einer Seite angebracht",
+   "art": "absturzsicherung",
+   "gegenstand": "Geländer am Gerüst"
+  },
+  {
+   "text": "Der Boden ist aufgeweicht, in Senken steht Regenwasser",
+   "art": "weg_boden",
+   "gegenstand": "Boden an den Stützen"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Sie werden mit einem Mobilkran angehoben",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "die Monteure die Schrauben von Hand ansetzen und ziehen die Verbindungen mit einem Drehmomentschlüssel an",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Der Schweißer arbeitet mit einem Elektrodenhalter und einem Schweißgerät",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "am Feierabend wird der Platz mit einem Besen gereinigt",
+   "sicher": true
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{"id":"R026-04","name":"R026-04","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Rückbau Akkus aus Elektrorollern","bereich":"Rückbau von Akkus aus Elektrorollern","personen":2,"umgebung":["werkstatt","kalt","boden"],"angaben":{"last_kg":8},
+"schritte":[
+{"vorgang":"montieren","ausfuehrung":"handmaschine","material":[]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"lagern_regal","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]}]}],
+"wuensche":[
+{"text":"Roller werden zerlegt, Akku-Pack herausgehoben, Zellen riechen chemisch","fehlt":"Material Lithium-Akku von Elektrorollern; Hochvolt-Batterie ist nicht sicher"},
+{"text":"Der Stecker wird mit einer Zange abgezogen, weil das Kabel fest sitzt","fehlt":"Vorgang Stecker abziehen am Akku ohne Zuordnung zu Elektroarbeiten"},
+{"text":"Einige Packs haben Beulen oder sind schon warm","fehlt":"Material beschädigter oder warmer Akku"},
+{"text":"Gereinigt wird am Ende der Schicht mit Druckluft","fehlt":"Material Staub und Kunststoffreste"},
+{"text":"Das Rüsten der Werkzeuge übernimmt der Meister","fehlt":"Keine Beschreibung, was getan wird"}],
+"maengel":[
+{"text":"Die Akkus legt man dann in eine Kunststoffkiste, die offen neben dem Heizkörper steht","art":"stoff_lagerung","gegenstand":"Akkukiste neben dem Heizkörper"},
+{"text":"Einige Packs haben Beulen oder sind schon warm, sie liegen dann im Regal bei den anderen","art":"stoff_lagerung","gegenstand":"beschädigte Akkus im Regal"},
+{"text":"Ein Feuerlöscher hängt weit weg an der Tür","gegenstand":"Feuerlöscher"},
+{"text":"der Hallenboden ist mit Staub und Kunststoffresten bedeckt","art":"weg_boden","gegenstand":"Hallenboden"}],
+"zuordnung":[
+{"schritt":1,"stelle":"von Hand zerlegt, Verkleidung ab, Schrauben heraus, mit Akkuschrauber und Schlüssel","sicher":true},
+{"schritt":2,"stelle":"der Akku-Pack herausgehoben, er wiegt etwa acht Kilo","sicher":true},
+{"schritt":3,"stelle":"liegen dann im Regal bei den anderen","sicher":false},
+{"schritt":4,"stelle":"Gereinigt wird am Ende der Schicht mit Druckluft","sicher":true}]}

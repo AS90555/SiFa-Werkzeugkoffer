@@ -1,0 +1,23 @@
+{"id":"R026-02","name":"R026-02","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Inbetriebnahme Förderband beim Kunden","bereich":"Inbetriebnahme eines Förderbands","personen":3,"umgebung":["halle","fremdfirma","kalt","fahrverkehr","boden"],"angaben":{"last_kg":20},
+"schritte":[
+{"vorgang":"montieren","ausfuehrung":"handmaschine","material":["stahlgestell"]},
+{"vorgang":"heben","ausfuehrung":"hebezeug","material":["stahlgestell"]},
+{"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+{"vorgang":"probelauf","ausfuehrung":"stetigfoerderer","material":["packgut"]},
+{"vorgang":"kehren","ausfuehrung":"von_hand","material":["metallspaene"]}]}],
+"wuensche":[
+{"text":"Der Schaltschrank ist gesetzt, aber noch nicht angeschlossen","fehlt":"Kein Schritt Elektroarbeiten beschrieben, nur Zustand"},
+{"text":"Das Einstellen der Steuerung übernimmt unser Vorarbeiter","fehlt":"Keine Beschreibung, was dabei getan wird"},
+{"text":"Das Band ist zwölf Meter lang, Antrieb mit offener Kette","fehlt":"Material Förderband mit Antrieb und Kette"}],
+"maengel":[
+{"text":"die Kollegen stehen dabei teilweise unter der Last","art":"arbeitsweise","gegenstand":"Aufenthalt unter der angehobenen Last"},
+{"text":"die Anschlussleitung hängt lose am Rahmen","art":"elektrik","gegenstand":"Anschlussleitung am Schaltschrank"},
+{"text":"An der Umlenkrolle fehlt die Schutzabdeckung der Kette, sie liegt daneben auf dem Boden","art":"schutzeinrichtung","gegenstand":"Schutzabdeckung der Kette"},
+{"text":"Auf dem Boden liegen außerdem Metallspäne vom Bohren der Halterungen","art":"weg_boden","gegenstand":"Boden mit Metallspänen"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Die Montage geschieht von Hand mit Akkuschrauber, Ringschlüssel und Wasserwaage","sicher":true},
+{"schritt":2,"stelle":"Die Rahmenteile wurden mit einem Hallenkran eingehoben","sicher":true},
+{"schritt":3,"stelle":"steigt einer auf eine Leiter, die etwa drei Meter hoch reicht","sicher":true},
+{"schritt":4,"stelle":"Beim Probelauf wird das Band eingeschaltet, und Kartons mit etwa zwanzig Kilo werden aufgelegt","sicher":true},
+{"schritt":5,"stelle":"Gereinigt wird am Ende der Montage mit dem Besen","sicher":false}]}
