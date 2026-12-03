@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 02.12.2026. 50 von 150 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 03.12.2026. 59 von 159 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -355,3 +355,66 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Gefährdung:** Getroffen werden von Klammer oder Teil
 - **Maßnahmen:** Geeignetes Werkzeug mit Abstand zur Schnittstelle verwenden, Bänder gegen Zurückschnellen sichern · Arbeitsanweisung: seitlich stehen, Bänder nacheinander lösen, Bereich freihalten · Schutzhandschuhe, Schutzbrille und Gesichtsschutz tragen
 - **Genannte Quellen:** Arbeitsschutzgesetz
+
+## R150 Glühende Asche entzündet brennbares Material
+
+- **Gilt, wenn:** Glimmende oder glühende Reste: Asche mit Glutnestern
+- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
+- **Maßnahmen:** Asche nur in nicht brennbare, geschlossene Behälter füllen · Asche vor dem Abtransport auskühlen lassen und Behälter nicht neben brennbaren Stoffen abstellen · Hitzebeständige Handschuhe und Schutzkleidung beim Umgang mit Asche tragen
+- **Genannte Quellen:** Arbeitsschutzgesetz, ASR A2.2 Maßnahmen gegen Brände
+
+## R151 Beschädigter oder warmer Akku: Brand
+
+- **Gilt, wenn:** Beschädigter, verbeulter oder warmer Akku, offene Batteriezelle
+- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
+- **Maßnahmen:** Beschädigte oder warme Akkus getrennt von anderen Akkus in nicht brennbaren Behältern lagern · Beschädigte Akkus kennzeichnen, nicht neben Heizkörpern lagern und Löschmittel in Reichweit halten
+- **Genannte Quellen:** Arbeitsschutzgesetz, Gefahrstoffverordnung
+
+## R152 Beschädigter Akku: Elektrolyt und Dämpfe
+
+- **Gilt, wenn:** Beschädigter, verbeulter oder warmer Akku, offene Batteriezelle
+- **Gefährdung:** Verätzung, Reizung oder Verkleben von Haut und Augen
+- **Maßnahmen:** Offene oder beschädigte Akkus in dichten Auffangbehältern lagern · Beschädigte Akkus nur in gelüfteten Bereichen öffnen und handhaben · Schutzhandschuhe und Schutzbrille beim Umgang mit beschädigten Akkus tragen
+- **Genannte Quellen:** Gefahrstoffverordnung, Arbeitsschutzgesetz
+
+## R153 Fahrt im öffentlichen Straßenverkehr
+
+- **Gilt, wenn:** Fahrt auf öffentlicher Straße im Verkehr
+- **Gefährdung:** Verkehrsunfall im öffentlichen Straßenverkehr bei der Fahrt
+- **Maßnahmen:** Nur geeignete Personen mit gültiger Fahrerlaubnis fahren lassen · Vor der Fahrt auf öffentlicher Straße Bremsen und Lenkung auf dem Betriebsgelände prüfen und Ladung sichern
+- **Genannte Quellen:** Arbeitsschutzgesetz, DGUV Vorschrift 1 Grundsätze der Prävention
+
+## R154 Offene Tauchwanne: Hautkontakt und Dämpfe
+
+- **Gilt, wenn:** Offene Tauchwanne oder offenes Tauchbecken mit Stoff: Hautkontakt und Dämpfe beim Eintauchen, Ansetzen und Nachfüllen
+- **Gefährdung:** Verätzung, Reizung oder Verkleben von Haut und Augen
+- **Maßnahmen:** Wanne außerhalb der Benutzung abdecken, Ansetzen und Nachfüllen so einrichten, dass nichts spritzt · Betriebsanweisung nach Sicherheitsdatenblatt und Unterweisung zum Ansetzen und Nachfüllen · Schutzhandschuhe und Augenschutz, die zum Stoff passen
+- **Genannte Quellen:** Gefahrstoffverordnung, TRGS 401 Gefährdung durch Hautkontakt
+
+## R155 Nachlauf nach dem Abschalten
+
+- **Gilt, wenn:** Antrieb oder Werkzeug läuft nach dem Abschalten noch nach
+- **Gefährdung:** Kontakt mit laufendem Werkzeug
+- **Maßnahmen:** Zuhaltung oder Verriegelung, die Klappen und Abdeckungen erst nach Stillstand freigibt · Nachlaufzeit ermitteln, an der Maschine kennzeichnen und in der Betriebsanweisung nennen; erst nach sicherem Stillstand eingreifen
+- **Genannte Quellen:** Betriebssicherheitsverordnung, TRBS 2111 Mechanische Gefährdungen
+
+## R156 Zündquelle im Bereich entzündbarer Dämpfe
+
+- **Gilt, wenn:** Mögliche Zündquelle im Bereich von Dämpfen, Gasen oder Stäuben: Handy, Glühlampe, Heizlüfter
+- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
+- **Maßnahmen:** Im gefährdeten Bereich nur dafür geeignete Leuchten und Betriebsmittel einsetzen, Heizgeräte und Mehrfachsteckdosen entfernen · Zündquellen im Bereich ausschließen: Handy, Feuerzeug und offene Flamme draußen lassen; Bereich in der Gefährdungsbeurteilung festlegen und kennzeichnen
+- **Genannte Quellen:** Gefahrstoffverordnung, TRGS 800 Brandschutzmaßnahmen
+
+## R157 Arbeit am Wasser: Absturz und Ertrinken
+
+- **Gilt, wenn:** Arbeit am oder über Wasser: Ponton, Schleuse, Steg, Bühne am Ufer
+- **Gefährdung:** Ertrinken nach Sturz ins Wasser bei Arbeit am Wasser
+- **Maßnahmen:** Geländer an allen offenen Seiten; Rettungsring mit freiem, einsatzbereitem Seil bereithalten · Rettungsmittel vor Arbeitsbeginn prüfen, Rettung üben, bei steigendem Wasser oder Glätte die Arbeit unterbrechen · Rettungsweste tragen, wo Geländer nicht möglich sind
+- **Genannte Quellen:** Arbeitsschutzgesetz, TRBS 2121 Gefährdung von Beschäftigten durch Absturz
+
+## R158 Schweres Langgut rutscht beim Auflegen
+
+- **Gilt, wenn:** Schweres Langgut von Hand auf Auflage oder Rollengang legen, kann abrutschen oder herabfallen
+- **Gefährdung:** Last fällt, rutscht oder trifft Personen
+- **Maßnahmen:** Auflage mit Anschlag oder Ablaufsicherung, Hebehilfe oder Rollenbock für schwere Teile · Schwere Teile zu zweit oder mit Hebehilfe legen, Füße aus dem Fallbereich halten · Sicherheitsschuhe tragen
+- **Genannte Quellen:** Betriebssicherheitsverordnung, DGUV Vorschrift 1 Grundsätze der Prävention
