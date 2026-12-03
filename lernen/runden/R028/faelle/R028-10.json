@@ -1,0 +1,28 @@
+{"id":"R028-10","name":"R028-10","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Prüfstand Hochdruckreiniger","bereich":"Endprüfung von Hochdruckreinigern","personen":2,"umgebung":["boden","laerm_umgebung","kalt"],"angaben":{},
+"schritte":[
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"druckpruefen","ausfuehrung":"hochdruckgeraet","material":["elektrische_anlage","heisses_maschinenteil"]},
+{"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+{"vorgang":"verpacken","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]}],
+"wuensche":[
+{"text":"Das Gerät wird von Hand auf eine Palette gestellt","fehlt":"Material Hochdruckreiniger ohne Gewichtsangabe; keine Last eingetragen"},
+{"text":"Geprüft werden etwa vierzig Geräte pro Schicht","fehlt":"Unklar, ob das Hebe- oder Umsetzvorgänge je Tag sind; keine Angabe eingetragen"},
+{"text":"Der Mitarbeiter hält dabei den Sprühstrahl auf eine Blechwand","fehlt":"Vorgang Prüfen mit Strahl; Material Wasserstrahl unter Hochdruck"},
+{"text":"eine zweite kommt zum Verpacken dazu","fehlt":"Es steht nicht im Protokoll, was verpackt wird oder wie; Schritt ohne Material"},
+{"text":"Gerüstet wird die Anlage von der Schichtleitung","fehlt":"Nur Hinweis, kein eigener Schritt"},
+{"text":"Gereinigt wird der Boden am Ende mit Besen und Wasserschlauch","fehlt":"Nasses Reinigen; Material Wasser"}],
+"maengel":[
+{"text":"Der Schaltkasten hat eine Klappe, die nicht schließt","art":"elektrik","gegenstand":"Schaltkasten"},
+{"text":"ein Kabel liegt über den Boden","art":"elektrik","gegenstand":"Kabel am Prüfstand"},
+{"text":"der Boden ist nass und mit Pfützen bedeckt","art":"weg_boden","gegenstand":"Boden am Prüfstand"},
+{"text":"Das Wasser spritzt oft aus den Verschraubungen","art":"arbeitsmittel_defekt","gegenstand":"Verschraubungen"},
+{"text":"dazwischen wird der Motor mit der Hand angefasst, er ist sehr heiß","art":"arbeitsweise","gegenstand":"heißer Motor"},
+{"text":"Ein Lärmschutz gibt es nicht, der Motor ist laut"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Das Gerät wird von Hand auf eine Palette gestellt","sicher":true},
+{"schritt":2,"stelle":"Dann wird der Motor gestartet, und der Druck wird am Manometer abgelesen, bis zweihundert Bar","sicher":true},
+{"schritt":3,"stelle":"die Düse wird von Hand gewechselt","sicher":false},
+{"schritt":4,"stelle":"eine zweite kommt zum Verpacken dazu","sicher":false},
+{"schritt":5,"stelle":"Gereinigt wird der Boden am Ende mit Besen","sicher":true}]}

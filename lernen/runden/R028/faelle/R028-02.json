@@ -1,0 +1,108 @@
+{
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Hammermühle Mahlwerk",
+   "bereich": "Mahlwerk reinigen und warten",
+   "personen": 2,
+   "umgebung": [
+    "eng",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "hartholz": true
+   },
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "holzstaub"
+     ]
+    },
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter",
+     "material": []
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "oel_schmierstoff"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Der Trichter oben ist drei Meter hoch, dort steigt man mit einer Leiter hin",
+   "fehlt": "Angabe, was dort getan wird, und Material dafür"
+  },
+  {
+   "text": "Auf dem Boden liegt ein Kabel, nass vom Abspritzen",
+   "fehlt": "Material Kabel nur als elektro_betriebsmittel ohne Schritt; Abspritzen ist kein Vorgang"
+  },
+  {
+   "text": "Das Mahlwerk läuft nach dem Abschalten noch etwa zwei Minuten aus",
+   "fehlt": "Vorgang oder Angabe für Nachlaufzeit"
+  },
+  {
+   "text": "Fett (Kanne bzw. Dose)",
+   "fehlt": "Material oel_schmierstoff ist kein Gefahrstoff-Stammdatum, daher nicht unter stoffe"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Absaugung ist geflickt, der Schlauch hat Klebeband",
+   "art": "lueftung",
+   "gegenstand": "Absaugschlauch"
+  },
+  {
+   "text": "Auf dem Boden liegt ein Kabel, es ist nass",
+   "art": "elektrik",
+   "gegenstand": "nasses Kabel am Boden"
+  },
+  {
+   "text": "Staub wird mit Druckluftpistole ausgeblasen, dabei wirbelt er hoch in den Raum",
+   "art": "arbeitsweise",
+   "gegenstand": "Ausblasen von Holzstaub"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Wer die Mühle reinigt ... öffnet der Schlosser die Revisionsklappe",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Er wird mit einer Druckluftpistole ausgeblasen",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "dort steigt man mit einer Leiter hin",
+   "sicher": false
+  },
+  {
+   "schritt": 4,
+   "stelle": "Eine Schmierstelle am Getriebe wird wöchentlich mit Fett versorgt",
+   "sicher": false
+  }
+ ],
+ "id": "R028-02",
+ "name": "R028-02",
+ "betrieb": {}
+}

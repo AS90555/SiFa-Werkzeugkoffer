@@ -1,0 +1,25 @@
+{"id":"R028-09","name":"R028-09","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Klingen schleifen und härten","bereich":"Schleifen und Härten","personen":1,"umgebung":["funkenflug","boden"],"angaben":{},
+"schritte":[
+{"vorgang":"schleifen","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck"]},
+{"vorgang":"maschine_bedienen","ausfuehrung":"von_hand","material":["heisses_werkstueck","oelbad_offen","prozessrauch"]},
+{"vorgang":"schleifen","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck"]},
+{"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage"]}]}],
+"wuensche":[
+{"text":"Die Klinge wird glühend aus dem Gasofen genommen und in einen Ölbehälter getaucht","fehlt":"Vorgang Härten und Abschrecken; Ausführung Zange; Material Brenngas am Ofen"},
+{"text":"Funken fliegen deutlich, der Boden ist voll Metallstaub und Schleifstaub","fehlt":"Material Metallstaub und Schleifstaub (nur Metallspäne, Holzstaub vorhanden)"},
+{"text":"Kühlwasser aus einer Flasche auf das Band gespritzt","fehlt":"Material Kühlwasser (kein Kühlschmierstoff laut Protokoll)"},
+{"text":"Die Luft ist warm, und das Fenster bleibt zu, weil es zieht","fehlt":"Umgebung warm ohne Hitze oder Schwüle ausdrücklich genannt; nicht als Hitze gewertet"},
+{"text":"oft zwanzig Stück am Tag","fehlt":"Keine Angabe zu Gewicht oder Griffen je Stunde, daher keine Angabe eingetragen"},
+{"text":"Gerüstet und gereinigt wird der Platz vom Mitarbeiter selbst","fehlt":"Kein Schritt, da nicht beschrieben, was getan wird"}],
+"maengel":[
+{"text":"die Schutzhaube hat einen Riss, der mit Klebeband geflickt ist","art":"schutzeinrichtung","gegenstand":"Schutzhaube des Bandschleifers"},
+{"text":"Ölbehälter, der offen steht und nach Rauch riecht","art":"stoff_lagerung","gegenstand":"Ölbehälter am Härteofen"},
+{"text":"Staubmaske, die mehrfach benutzt wird, eine Schutzbrille liegt auf dem Regal","art":"psa","gegenstand":"Staubmaske und Schutzbrille"},
+{"text":"der Boden ist voll Metallstaub und Schleifstaub","art":"weg_boden","gegenstand":"Boden am Schleifer"},
+{"text":"Feuerlöscher, dessen Prüfplakette abgelaufen ist","art":"organisation","gegenstand":"Feuerlöscher"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Am Bandschleifer mit Schleifband, Körnung neunzig, wird die Schneide grob vorgeschliffen","sicher":true},
+{"schritt":2,"stelle":"Härteofen, einem Gasofen, den man mit einer Zange beschickt ... in einen Ölbehälter getaucht","sicher":false},
+{"schritt":3,"stelle":"zurück an den Schleifer zum Feinschliff","sicher":true},
+{"schritt":4,"stelle":"am Ende der Schicht wird mit Druckluft ausgeblasen","sicher":false}]}

@@ -1,0 +1,26 @@
+{"id":"R028-16","name":"R028-16","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Parkettkleber aus dem Kanister","material":"kleber_1k","sdb":null,"h":[]}],
+"stationen":[{"nr":1,"name":"Parkett verlegen und schleifen beim Kunden","bereich":"Baustelle Wohnung","personen":2,"umgebung":["zwangshaltung","zeitdruck","stickig","treppe"],"angaben":{"last_kg":25},
+"schritte":[
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":["packgut"]},
+{"vorgang":"kleben","ausfuehrung":"von_hand","material":["daempfe_loesemittel"]},
+{"vorgang":"schleifen","ausfuehrung":"handmaschine","material":["holzstaub"]},
+{"vorgang":"schleifen","ausfuehrung":"handmaschine","material":["holzstaub"]},
+{"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+"wuensche":[
+{"text":"Kleber aus dem Kanister","fehlt":"Art des Klebers unbekannt; kleber_1k nur als Platzhalter"},
+{"text":"Stabparkett mit Nut und Feder","fehlt":"Material Parkett"},
+{"text":"große Bandschleifmaschine mit Sackanschluss","fehlt":"Ausführung fahrbare Bodenschleifmaschine; handmaschine unsicher"},
+{"text":"Das Parkett kommt in Paketen ... Verlegen auf dem Estrich","fehlt":"Vorgang Verlegen von Parkett"},
+{"text":"Der Bauschutt vom alten Boden liegt zum Teil noch im Treppenhaus","fehlt":"Material Bauschutt"}],
+"maengel":[
+{"text":"Der Kunde hat keinen Industriestaubsauger, und der Schleifstaub verteilt sich in der ganzen Wohnung","art":"lueftung","gegenstand":"Staubabsaugung der Bandschleifmaschine"},
+{"text":"eine Verlängerung angesteckt, die ohne Fehlerstromschutz läuft","art":"elektrik","gegenstand":"Verlängerung der Schleifmaschine"},
+{"text":"Die Kanister stehen im Flur, der Kunde hat die Fenster bei Kälte geschlossen","art":"lueftung","gegenstand":"Raumlüftung beim Kleben"},
+{"text":"Der Bauschutt liegt zum Teil noch im Treppenhaus","art":"weg_boden","gegenstand":"Treppenhaus"}],
+"zuordnung":[
+{"schritt":1,"stelle":"eine Lage wiegt etwa 25 Kilo, und wird vom Transporter in die Wohnung getragen","sicher":true},
+{"schritt":2,"stelle":"geklebt mit einem Kleber aus dem Kanister, der stark riecht","sicher":false},
+{"schritt":3,"stelle":"Geschliffen wird mit einer großen Bandschleifmaschine","sicher":false},
+{"schritt":4,"stelle":"Zum Kanten wird eine Handmaschine genommen","sicher":true},
+{"schritt":5,"stelle":"der Staub wird mit Besen und Kehrblech aufgenommen","sicher":true}]}

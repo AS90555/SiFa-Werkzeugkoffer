@@ -1,0 +1,28 @@
+{"id":"R028-08","name":"R028-08","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Waschbenzin","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Prüfbank am Hallenrand","bereich":"Prüfen und Befüllen von Feuerlöschern","personen":2,"umgebung":["werkstatt","kalt","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"montieren","ausfuehrung":"handmaschine","material":[]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"druckpruefen","ausfuehrung":"hochdruckgeraet","material":[]},
+   {"vorgang":"entleeren","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["loesemittel"]}]}],
+ "wuensche":[
+  {"text":"Pulverlöscher mit sechs Kilo, Wasserlöscher mit neun Litern","fehlt":"Material Feuerlöscher fehlt; Löschpulver fehlt; Last je Griff nicht eindeutig, Griffe je Stunde fehlen"},
+  {"text":"Zuerst wird der Löscher entleert","fehlt":"Entleeren des Löschers ohne passenden Vorgang, kein Schritt"},
+  {"text":"das alte Ventil mit dem Schlagschlüssel gelöst, der Druck bleibt manchmal im Behälter","fehlt":"Restdruck im Behälter als Material fehlt; Vorgang Ventil lösen nur als Montieren angenähert"},
+  {"text":"Zur Druckprüfung wird der Behälter in das Wasserbad gehoben, elektrische Pumpe im Wasser","fehlt":"Material Wasserbad mit elektrischer Pumpe fehlt; Ausführung Druckprüfung im Wasserbad nur als Hochdruckgerät angenähert"},
+  {"text":"Das Pulver wird mit einem Trichter eingefüllt, dabei staubt es sehr","fehlt":"Material Löschpulver und Pulverstaub fehlen"},
+  {"text":"Kohlendioxid-Flaschen stehen an der Wand","fehlt":"kein Schritt beschrieben, nur Lagerung"}],
+ "maengel":[
+  {"text":"eine elektrische Pumpe, die im Wasser schwimmt, das Kabel führt über den Boden","art":"elektrik","gegenstand":"Pumpe und Kabel am Wasserbad"},
+  {"text":"der Absaugkasten daneben ist leer","art":"lueftung","gegenstand":"Absaugkasten am Einfüllplatz"},
+  {"text":"Waschbenzin aus einer offenen Kanne","art":"stoff_lagerung","gegenstand":"offene Kanne mit Waschbenzin"},
+  {"text":"eine davon ist nicht gesichert","art":"last_ungesichert","gegenstand":"Kohlendioxid-Flasche an der Wand"},
+  {"text":"Der Boden ist um das Wasserbad herum nass und nicht abgezogen","art":"weg_boden","gegenstand":"Boden am Wasserbad"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"das alte Ventil mit dem Schlagschlüssel gelöst","sicher":false},
+  {"schritt":2,"stelle":"wird der Behälter in das Wasserbad gehoben","sicher":true},
+  {"schritt":3,"stelle":"Zur Druckprüfung","sicher":false},
+  {"schritt":4,"stelle":"Das Pulver wird mit einem Trichter eingefüllt","sicher":false},
+  {"schritt":5,"stelle":"Die Dichtungen werden mit Waschbenzin aus einer offenen Kanne gereinigt","sicher":true}]}

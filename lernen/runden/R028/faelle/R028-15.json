@@ -1,0 +1,24 @@
+{"id":"R028-15","name":"R028-15","betrieb":{},"angaben":{},
+"stoffe":[],
+"stationen":[{"nr":1,"name":"Inspektion Löschwasserbehälter","bereich":"Freigelände","personen":2,"umgebung":["aussen","witterung","enger_durchstieg","bodenoeffnung","sommerwaerme"],"angaben":{"einstieg":true},
+"schritte":[
+{"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"pruefen","ausfuehrung":"von_hand","material":["elektro_betriebsmittel"]}]}],
+"wuensche":[
+{"text":"Der Schachtdeckel des Entnahmeschachts ist schwer","fehlt":"Material Schachtdeckel; Gewicht nicht genannt"},
+{"text":"im Behälter riecht es nach alter Beschichtung","fehlt":"Material Beschichtungsdämpfe unsicher"},
+{"text":"es wird mit einem Werkzeug gekratzt","fehlt":"Vorgang Kratzen, Abtragen von Beschichtung"},
+{"text":"Gereinigt wird der Behälter nur bei größeren Arbeiten","fehlt":"Reinigung nicht beschrieben, kein Schritt"}],
+"maengel":[
+{"text":"Steigleiter innen, deren Stufen mit Schlamm belegt sind","art":"weg_boden","gegenstand":"Steigleiter innen"},
+{"text":"Der Zugang über die Außenleiter ist ohne Rückenschutz","art":"absturzsicherung","gegenstand":"Außenleiter"},
+{"text":"Arbeitsleuchte, deren Kabel am feuchten Boden liegt","art":"elektrik","gegenstand":"Kabel der Arbeitsleuchte"},
+{"text":"Die Lüftung über das Mannloch ist nicht angeschlossen","art":"lueftung","gegenstand":"Lüftung am Mannloch"},
+{"text":"Das Werkzeug liegt danach auf dem Mannloch","art":"last_ungesichert","gegenstand":"Werkzeug auf dem Mannloch"},
+{"text":"Rettungsgerät gibt es vor Ort nicht, das Telefon liegt im Auto","art":"notfall","gegenstand":"Rettung und Notruf"},
+{"text":"dazu steht man auf einem Stück Blech im Gras","art":"arbeitsweise","gegenstand":"Standort beim Anheben des Schachtdeckels"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Zum Hinabsteigen dient eine Steigleiter innen","sicher":true},
+{"schritt":2,"stelle":"wird von Hand angehoben","sicher":true},
+{"schritt":3,"stelle":"Die Inspektion umfasst Schweißnähte, Korrosion und die Beschichtung","sicher":false}]}

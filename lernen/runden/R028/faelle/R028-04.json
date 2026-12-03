@@ -1,0 +1,101 @@
+{
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Kühlflüssigkeit",
+   "material": "kuehlschmierstoff",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Kaltkreissäge",
+   "bereich": "Trennen von Profilstahl",
+   "personen": 1,
+   "umgebung": [
+    "aussen",
+    "fahrverkehr",
+    "laerm_umgebung",
+    "boden"
+   ],
+   "angaben": {
+    "last_kg": 100
+   },
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "stahlprofil"
+     ]
+    },
+    {
+     "vorgang": "saegen_metall",
+     "ausfuehrung": "stationaer_handvorschub",
+     "material": [
+      "stahlprofil",
+      "metallspaene",
+      "kuehlschmierstoff"
+     ]
+    },
+    {
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallwerkstueck"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Gereinigt und gerüstet wird das Blatt vom Betriebsschlosser, einmal im Monat",
+   "fehlt": "nicht Schritt dieser Station; Beschreibung der Tätigkeit fehlt"
+  },
+  {
+   "text": "Der Hof ist im Winter rutschig, Eis und Schlamm",
+   "fehlt": "Umgebung für Winterglätte nur als Boden erfasst"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "ein Schutzbügel ist aufgeklappt, weil das Blatt sonst hängen bleibt",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzbügel der Kaltkreissäge"
+  },
+  {
+   "text": "Späne und Kühlflüssigkeit laufen auf den Hof, dort bilden sich Pfützen",
+   "art": "weg_boden",
+   "gegenstand": "Pfützen auf dem Hof"
+  },
+  {
+   "text": "Die Handschuhe sind bei den Profilen oft im Weg",
+   "art": "psa",
+   "gegenstand": "Schutzhandschuhe"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "werden von Hand auf die Auflage gelegt",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Das Sägeblatt wird per Hebel nach unten gedrückt",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "legt man auf einen Rollwagen, den man zu Fuß schiebt",
+   "sicher": false
+  }
+ ],
+ "id": "R028-04",
+ "name": "R028-04",
+ "betrieb": {}
+}

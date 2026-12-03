@@ -1,0 +1,85 @@
+{
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Wartung am Webautomaten",
+   "bereich": "Wartung beim Kunden an laufenden Anlagen",
+   "personen": 2,
+   "umgebung": [
+    "halle",
+    "laerm_umgebung",
+    "dunkel",
+    "gefahrbereich"
+   ],
+   "angaben": {
+    "last_kg": 2
+   },
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Luft ist voller Flusen",
+   "fehlt": "Umgebung oder Material für Faserflug und Staub in der Weberei"
+  },
+  {
+   "text": "Spule aus Baumwollmischgewebe, etwa zwei Kilo",
+   "fehlt": "Material Spule oder Textilware"
+  },
+  {
+   "text": "Maschine läuft weiter, weil der Kunde sie nicht anhalten kann",
+   "fehlt": "Umgebung oder Vorgang für Eingriff an laufender Maschine"
+  },
+  {
+   "text": "Schmiermittel (Kanne bzw. Dose)",
+   "fehlt": "Material oel_schmierstoff ist kein Gefahrstoff-Stammdatum, daher nicht unter stoffe"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "die Verkleidung ist an dieser Stelle abgeschraubt",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Verkleidung am Webautomaten"
+  },
+  {
+   "text": "greift er mit der Hand zwischen Schutzabdeckung und Gestell, Maschine läuft weiter",
+   "art": "arbeitsweise",
+   "gegenstand": "Eingriff an laufender Lade"
+  },
+  {
+   "text": "Eine Kanne mit Schmiermittel steht offen auf dem Boden",
+   "art": "stoff_lagerung",
+   "gegenstand": "Kanne mit Schmiermittel"
+  },
+  {
+   "text": "Die Beleuchtung über der Lade ist schwach, eine Leuchte ist ausgefallen",
+   "art": "beleuchtung",
+   "gegenstand": "Leuchte über der Lade"
+  },
+  {
+   "text": "trägt Sicherheitsschuhe, aber keine Schutzbrille, weil sie ihn beim Schauen stört",
+   "art": "psa",
+   "gegenstand": "Schutzbrille"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "wechselt von Hand eine Spule am Greifer; die Monteure kommen nur zur Störung",
+   "sicher": true
+  }
+ ],
+ "id": "R028-01",
+ "name": "R028-01",
+ "betrieb": {}
+}

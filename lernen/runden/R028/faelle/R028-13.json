@@ -1,0 +1,29 @@
+{"id":"R028-13","name":"R028-13","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Zweikomponenten-Lack","material":"lack","sdb":null,"h":[]}],
+"stationen":[{"nr":1,"name":"Fräsen und Lackieren Modellwerkstatt","bereich":"Modellwerkstatt","personen":2,"umgebung":["werkstatt"],"angaben":{},
+"schritte":[
+{"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["massivholzteil"]},
+{"vorgang":"fraesen","ausfuehrung":"vollautomat","material":["massivholzteil","holzstaub"]},
+{"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+{"vorgang":"schleifen","ausfuehrung":"handmaschine","material":["holzstaub"]},
+{"vorgang":"lackieren","ausfuehrung":"von_hand","material":["lack","nebel_aerosol"]},
+{"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+"wuensche":[
+{"text":"Kunststoffplatten","fehlt":"Material Kunststoffplatte"},
+{"text":"Späne und Lackreste landen zusammen in einer Tonne","fehlt":"Vorgang Entsorgen/Sammeln von Abfall"},
+{"text":"Die Lüftung der Halle ist im Sommer kaum spürbar","fehlt":"Umgebung schwache Hallenlüftung (sommerwaerme nicht ausdrücklich genannt)"},
+{"text":"CNC-Portalfräse","fehlt":"Ausführung CNC-gesteuerte Fräse; vollautomat unsicher"}],
+"maengel":[
+{"text":"Haube aus Lochblech, die man öffnen kann","art":"schutzeinrichtung","gegenstand":"Haube der CNC-Portalfräse"},
+{"text":"schiebt der Mitarbeiter den Schlitten meistens mit der Hand nach","art":"arbeitsweise","gegenstand":"Schlitten der Fräse"},
+{"text":"der Absaugstutzen am Schleifteller ist abgenommen und liegt im Regal","art":"lueftung","gegenstand":"Absaugstutzen der Handschleifmaschine"},
+{"text":"Der Zweikomponenten-Lack steht in offenen Gebinden auf einer Ablage","art":"stoff_lagerung","gegenstand":"Lackgebinde"},
+{"text":"Spritzkabine ist eine einfache Absaugwand ohne Filter, der Ventilator läuft nur, wenn man daran denkt","art":"lueftung","gegenstand":"Spritzkabine"},
+{"text":"Späne und Lackreste landen zusammen in einer Tonne","art":"stoff_lagerung","gegenstand":"Tonne für Späne und Lackreste"}],
+"zuordnung":[
+{"schritt":1,"stelle":"werden von Hand mit Spannpratzen festgeschraubt","sicher":false},
+{"schritt":2,"stelle":"an der CNC-Portalfräse","sicher":false},
+{"schritt":3,"stelle":"Wenn ein Werkstück festsitzt, schiebt der Mitarbeiter den Schlitten meistens mit der Hand nach","sicher":false},
+{"schritt":4,"stelle":"Kanten von Hand mit einer Handschleifmaschine nachgearbeitet","sicher":true},
+{"schritt":5,"stelle":"mit einer Spritzpistole aus einem Druckbehälter besprüht","sicher":true},
+{"schritt":6,"stelle":"die Späne werden mit einem Besen zusammengekehrt","sicher":true}]}

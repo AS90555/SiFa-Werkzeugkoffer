@@ -1,0 +1,24 @@
+{"id":"R028-11","name":"R028-11","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Kabelgraben","bereich":"Kabeltiefbau auf der Baustelle","personen":3,"umgebung":["aussen","witterung","bodenoeffnung"],"angaben":{"last_kg":20},
+"schritte":[
+{"vorgang":"heben","ausfuehrung":"bagger_heben","material":["rohr_rundmaterial"]},
+{"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["rohr_rundmaterial"]},
+{"vorgang":"kehren","ausfuehrung":"von_hand","material":["rohr_rundmaterial"]}]}],
+"wuensche":[
+{"text":"Die Grubenwand ist lose, Erde rutscht nach","fehlt":"Material und Vorgang Erdarbeiten, Grubenverbau"},
+{"text":"Im Bereich der Straße liegt eine Stromleitung, die nur auf einem alten Plan eingezeichnet ist","fehlt":"Material erdverlegte Leitung, Leitungsauskunft"},
+{"text":"Das Wetter ist kalt und windig, der Boden ist nass vom Regen","fehlt":"Kälte nicht getrennt von Witterung wählbar; nur witterung gewählt"},
+{"text":"Der Baggerfahrer rüstet den Bagger selbst","fehlt":"Kein Schritt, da nicht beschrieben, was getan wird"},
+{"text":"Ein Helfer steht unten in der Grube und zieht das Rohr mit der Hand in die richtige Lage","fehlt":"Zusammenarbeit von Fahrer und Helfer, Verständigung"},
+{"text":"die Helfer tragen Handschuhe aus Leder","fehlt":"Keine Abweichung genannt, kein Mangel"}],
+"maengel":[
+{"text":"dabei steht er direkt unter der Last","art":"arbeitsweise","gegenstand":"Helfer unter der Last"},
+{"text":"Die Baggerschaufel steht am Grubenrand, der Fahrer sieht den Helfer nicht gut","art":"arbeitsweise","gegenstand":"Sicht des Baggerfahrers"},
+{"text":"Die Grubenwand ist lose, Erde rutscht an einer Stelle nach","art":"arbeitsweise","gegenstand":"Grubenwand"},
+{"text":"Es gibt eine Absperrung aus rot-weißem Band, sie liegt aber zusammengerollt im Baucontainer","gegenstand":"Absperrung der Baugrube"},
+{"text":"Der Bagger hebt die Rohre mit einem Seil und einer Kette an, die Lasten schwingen dabei","art":"last_ungesichert","gegenstand":"Rohre am Seil"},
+{"text":"Stromleitung, die nur auf einem alten Plan eingezeichnet ist","art":"organisation","gegenstand":"Leitungsplan"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Der Bagger hebt die Rohre mit einem Seil und einer Kette an","sicher":true},
+{"schritt":2,"stelle":"zieht das Rohr mit der Hand in die richtige Lage","sicher":true},
+{"schritt":3,"stelle":"die Helfer reinigen die Rohre am Ende der Schicht mit einem Besen","sicher":false}]}

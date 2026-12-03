@@ -1,0 +1,30 @@
+{"id":"R028-06","name":"R028-06","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Anstrich (lösemittelhaltig)","material":"lack","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Stahltor an der Schleusenkammer mit Arbeitsbühne","bereich":"Wartung von Schleusentoren am Wasser","personen":3,"umgebung":["laerm_umgebung","witterung","boden"],"angaben":{"last_kg":100},
+  "schritte":[
+   {"vorgang":"strahlen","ausfuehrung":"handmaschine","material":["strahlmittel"]},
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["prozessrauch"]},
+   {"vorgang":"lackieren","ausfuehrung":"von_hand","material":["lack","daempfe_loesemittel"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["oel_schmierstoff"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["strahlmittel"]}]}],
+ "wuensche":[
+  {"text":"Das Tor hebt und senkt sich über den Hubzylinder, gesteuert wird die Hydraulik vom Kollegen am Kran","fehlt":"Vorgang Tor heben und senken mit Hydraulik, Steuerung vom Kranführer, fehlt; kein Schritt angelegt"},
+  {"text":"Anstrich mit Rolle und Spritze","fehlt":"Rolle und Spritzen zugleich; Spritzgerät ohne Ausführung genannt, Ausführung von Hand gewählt (unsicher)"},
+  {"text":"Die Stahlplatten zum Auswechseln wiegen über hundert Kilo, die tragen wir zu zweit mit der Hand","fehlt":"Material Stahlplatte schwer fehlt; Last genau unbekannt (mindestens 100 kg), Griffe je Stunde fehlen"},
+  {"text":"Druckluft-Strahlgerät","fehlt":"Ausführung Strahlgerät mit Druckluft fehlt (Handmaschine gewählt, unsicher)"},
+  {"text":"Arbeitsbühne am Tor, Geländer fehlt an einer Seite","fehlt":"Arbeiten in der Höhe auf der Bühne nicht als Schritt beschrieben"},
+  {"text":"Ufermauer glatt, bei Regen und Frost wird weitergearbeitet","fehlt":"Umgebung glatter Boden am Wasser (Nässe, Frost) nicht genau vorhanden"}],
+ "maengel":[
+  {"text":"Die Bühne hat ein Geländer, das an einer Seite fehlt","art":"absturzsicherung","gegenstand":"Geländer der Arbeitsbühne"},
+  {"text":"die Absaugung dafür ist ein Schlauch am Kabel, der gerade nicht läuft","art":"lueftung","gegenstand":"Absaugung beim Schweißen"},
+  {"text":"Ein Rettungsring hängt am Geländer, sein Seil ist aber verknotet","gegenstand":"Rettungsring"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"abgestrahlt mit einem Druckluft-Strahlgerät","sicher":false},
+  {"schritt":2,"stelle":"Roststellen mit dem Schweißgerät ausgebessert","sicher":true},
+  {"schritt":3,"stelle":"neue Anstrich mit Rolle und Spritze, das riecht stark nach Lösemittel","sicher":false},
+  {"schritt":4,"stelle":"die tragen wir zu zweit mit der Hand über die Bühne","sicher":true},
+  {"schritt":5,"stelle":"Gerüstet wird der Kran morgens","sicher":false},
+  {"schritt":6,"stelle":"die Hydraulik wird aus einem Kanister nachgefüllt","sicher":true},
+  {"schritt":7,"stelle":"Gereinigt wird die Bühne mit dem Besen, wenn der Strahlstaub liegen bleibt","sicher":true}]}

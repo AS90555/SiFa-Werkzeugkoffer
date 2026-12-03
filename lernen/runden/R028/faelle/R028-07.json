@@ -1,0 +1,28 @@
+{"id":"R028-07","name":"R028-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Montageplatz für Plattformwaagen","bereich":"Eichung und Montage großer Plattformwaagen","personen":3,"umgebung":["werkstatt","kalt","dunkel","zeitdruck","boden"],"angaben":{"last_kg":50},
+  "schritte":[
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["prozessrauch"]},
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"anschlagen","ausfuehrung":"hebezeug","material":[]},
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Die Plattform wird aus Stahl geschweißt","fehlt":"Material Stahlplatte oder Stahlbauteil der Plattform fehlt"},
+  {"text":"Prüfgewichte, jedes etwa fünfzig Kilo","fehlt":"Material Prüfgewicht fehlt"},
+  {"text":"Wägezellen ausrichten","fehlt":"Material Wägezelle, Waage fehlt"},
+  {"text":"Gerüstet wird das Fundament mit der Wasserwaage, die Wägezellen stellt der Meister ein","fehlt":"Rüsten ohne Maschine, kein Sonderbetrieb; Schritt weggelassen"},
+  {"text":"Gereinigt wird die Plattform mit einem Lappen, Staub vom Schweißen","fehlt":"Material Schweißstaub fehlt"},
+  {"text":"Zum Eichen kommen Prüfgewichte auf die Plattform, Gewichte aus dem Regal","fehlt":"Entnahme aus dem Regal nicht als eigener Schritt beschrieben; Griffe je Stunde fehlen"},
+  {"text":"Die Eichung muss bis morgen früh fertig sein, der Kunde ruft zweimal am Tag an","fehlt":"Umgebung Zeitdruck gewählt, Telefonstörung nicht genau vorhanden"}],
+ "maengel":[
+  {"text":"dabei steht man zwischen Last und Stahlkante","art":"arbeitsweise","gegenstand":"Standort zwischen Prüfgewicht und Stahlkante"},
+  {"text":"Die Kabel der Wägezellen liegen quer über den Boden zum Schaltschrank","art":"elektrik","gegenstand":"Kabel der Wägezellen"},
+  {"text":"der Deckel des Anschlusskastens steht offen","art":"elektrik","gegenstand":"Anschlusskasten"},
+  {"text":"eine von den Leuchtstoffröhren ist ausgefallen","art":"beleuchtung","gegenstand":"Leuchtstoffröhre"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Plattform wird aus Stahl geschweißt","sicher":true},
+  {"schritt":2,"stelle":"dann mit den Wägezellen ausgerichtet","sicher":false},
+  {"schritt":3,"stelle":"mit dem Kran angehängt","sicher":true},
+  {"schritt":4,"stelle":"dann werden sie von Hand auf der Plattform positioniert","sicher":true},
+  {"schritt":5,"stelle":"Gereinigt wird die Plattform am Ende mit einem Lappen","sicher":true}]}

@@ -1,0 +1,25 @@
+{"id":"R028-14","name":"R028-14","betrieb":{},"angaben":{},
+"stoffe":[],
+"stationen":[{"nr":1,"name":"Abdrückstation Prüfhalle","bereich":"Prüfhalle","personen":2,"umgebung":["werkstatt","boden"],"angaben":{},
+"schritte":[
+{"vorgang":"heben","ausfuehrung":"hebezeug","material":["stahlbehaelter"]},
+{"vorgang":"verschrauben","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"druckpruefen","ausfuehrung":"hochdruckgeraet","material":["stahlbehaelter"]},
+{"vorgang":"pruefen","ausfuehrung":"von_hand","material":["stahlbehaelter"]},
+{"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+"wuensche":[
+{"text":"Die Blindscheiben sind schwer und werden zum Teil zu zweit aufgelegt","fehlt":"Material Blindscheibe; Gewicht nicht genannt"},
+{"text":"bei manchen Behältern mit Druckluft","fehlt":"Material Druckluft als Prüfmedium"},
+{"text":"Das Hallentor steht offen","fehlt":"Kälte nicht ausdrücklich genannt"},
+{"text":"Ein Schlauch führt zur Druckpumpe","fehlt":"Ausführung Druckpumpe; hochdruckgeraet unsicher"}],
+"maengel":[
+{"text":"Druckpumpe, die über eine Steckdose neben dem Abfluss läuft","art":"elektrik","gegenstand":"Steckdose der Druckpumpe"},
+{"text":"alte Analoguhr mit kaum lesbarer Skala","art":"arbeitsmittel_defekt","gegenstand":"Druckmessgerät"},
+{"text":"Zur Absperrung liegt ein Seil am Boden, ein Schild fehlt","art":"organisation","gegenstand":"Absperrung des Prüfbereichs"},
+{"text":"das Wasser wird über einen Schlauch auf den Boden gelassen, der Boden ist danach nass","art":"weg_boden","gegenstand":"Boden der Prüfstation"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Der Behälter wird mit dem Kran auf den Prüfbock gesetzt","sicher":true},
+{"schritt":2,"stelle":"die Schrauben von Hand angezogen","sicher":true},
+{"schritt":3,"stelle":"Geprüft wird meist mit Wasser ... bleibt der Behälter 15 Minuten unter Druck","sicher":false},
+{"schritt":4,"stelle":"Die Prüfer gehen um den Behälter herum und schauen auf die Nähte","sicher":true},
+{"schritt":5,"stelle":"Gereinigt wird die Prüfstation vom Schichtführer mit dem Wasserschlauch","sicher":true}]}

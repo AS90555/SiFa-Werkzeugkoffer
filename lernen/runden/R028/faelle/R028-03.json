@@ -1,0 +1,103 @@
+{
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "lösemittelhaltiger Klarlack",
+   "material": "lack",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Lackierkabine",
+   "bereich": "Fertigung und Oberflächenbehandlung",
+   "personen": 1,
+   "umgebung": [
+    "werkstatt",
+    "laerm_umgebung",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "lackieren",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "lack",
+      "massivholzteil"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "oelige_lappen"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Nach dem Spritzen wird der Lack an der Luft getrocknet, dazu steht ein Ofen bereit",
+   "fehlt": "unklar, ob Lufttrocknung oder Ofen; Schritt weggelassen"
+  },
+  {
+   "text": "Ein Heizlüfter steht im Raum, er hängt an einer Mehrfachsteckdose",
+   "fehlt": "Material Heizlüfter nur als elektro_betriebsmittum ohne Schritt"
+  },
+  {
+   "text": "Lappen liegen in einem offenen Eimer",
+   "fehlt": "Material für lösemittelgetränkte Lappen nicht sicher passend"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Lösungsmittelhaltige Lacke stehen in der Ecke, die Gebinde sind offen",
+   "art": "stoff_lagerung",
+   "gegenstand": "offene Lackgebinde"
+  },
+  {
+   "text": "Die Kabine hat einen Ventilator, der läuft heute nicht",
+   "art": "lueftung",
+   "gegenstand": "Ventilator der Lackierkabine"
+  },
+  {
+   "text": "Die Lampe in der Kabine ist eine Glühbirne, direkt neben dem Spritzbereich",
+   "gegenstand": "Lampe neben dem Spritzbereich"
+  },
+  {
+   "text": "Heizlüfter hängt an einer Mehrfachsteckdose, die auf dem Boden liegt",
+   "art": "elektrik",
+   "gegenstand": "Mehrfachsteckdose am Boden"
+  },
+  {
+   "text": "die Lappen liegen in einem offenen Eimer",
+   "art": "stoff_lagerung",
+   "gegenstand": "offener Eimer mit Lappen"
+  },
+  {
+   "text": "Der Fußboden ist mit Holzspänen bedeckt",
+   "art": "weg_boden",
+   "gegenstand": "Boden mit Spänen"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "sprüht den Klarlack von Hand mit einer druckluftbetriebenen Spritzpistole auf die Teile",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Aufräumen und Lappen entsorgen macht der Lackierer",
+   "sicher": false
+  }
+ ],
+ "id": "R028-03",
+ "name": "R028-03",
+ "betrieb": {}
+}

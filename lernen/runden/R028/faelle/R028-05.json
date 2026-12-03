@@ -1,0 +1,27 @@
+{"id":"R028-05","name":"R028-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Eckschweißstation mit Verputztisch","bereich":"Schweißen und Verputzen von Profilen in der Fensterfertigung","personen":2,"umgebung":["werkstatt","boden","dunkel"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"spritzgiessen","ausfuehrung":"halbautomat","material":["heisses_maschinenteil","prozessrauch"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["heisses_werkstueck"]},
+   {"vorgang":"entgraten","ausfuehrung":"handmaschine","material":[]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","heisses_maschinenteil"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Profile aus PVC, vier Meter lang, werden auf Maß abgelängt","fehlt":"Material Kunststoffprofil (PVC) fehlt; Ablängen ohne genannte Säge oder Ausführung, deshalb kein Schritt"},
+  {"text":"Beim Verputzen staubt es, Schweißwulst mit Handfräse weggeschliffen","fehlt":"Material Kunststoffstaub und Kunststoffprofil fehlen; Vorgang Verputzen von Schweißwulst nicht genau vorhanden (Entgraten gewählt)"},
+  {"text":"Eckschweißmaschine hydraulisch mit zwei Heizplatten, man legt die Profile ein, zieht den Hebel, dann läuft der Vorgang automatisch ab","fehlt":"Vorgang Kunststoff schweißen mit Heizplatte fehlt (Spritzgießen gewählt, unsicher)"},
+  {"text":"Es riecht süßlich-scharf nach dem Schweißen","fehlt":"Material Schweißdämpfe aus Kunststoff nicht eindeutig (Prozessrauch gewählt)"},
+  {"text":"Die Person steht den ganzen Tag","fehlt":"Umgebung Steharbeit fehlt"}],
+ "maengel":[
+  {"text":"ein Schutzgitter gibt es nicht","art":"schutzeinrichtung","gegenstand":"Schutzgitter an den Heizplatten der Eckschweißmaschine"},
+  {"text":"Die Absaugung am Fräsplatz ist ein Schlauch, der halb abgerissen ist","art":"lueftung","gegenstand":"Absaugung am Fräsplatz"},
+  {"text":"Späne liegen auf dem Boden, und der Boden ist rutschig","art":"weg_boden","gegenstand":"Boden am Verputztisch"},
+  {"text":"Der Stuhl am Tisch ist kaputt","art":"einrichtung","gegenstand":"Stuhl am Verputztisch"},
+  {"text":"Die Beleuchtung ist eher schwach, die Fenster sind verschmiert","art":"beleuchtung","gegenstand":"Beleuchtung"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Eckschweißmaschine ist eine hydraulische Maschine mit zwei Heizplatten, die man von Hand beschickt","sicher":false},
+  {"schritt":2,"stelle":"Danach nimmt man den Rahmen heraus, die Naht ist noch weich","sicher":true},
+  {"schritt":3,"stelle":"Dort wird der Schweißwulst mit einer Handfräse weggeschliffen, das nennt man Verputzen","sicher":false},
+  {"schritt":4,"stelle":"schabt man sie noch warm ab","sicher":true},
+  {"schritt":5,"stelle":"der Meister stellt die Maschine auf den Winkel ein","sicher":true}]}

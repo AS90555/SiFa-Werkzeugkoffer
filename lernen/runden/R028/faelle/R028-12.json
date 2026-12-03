@@ -1,0 +1,32 @@
+{"id":"R028-12","name":"R028-12","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Saunakabine montieren","bereich":"Montageraum Saunabau","personen":2,"umgebung":["eng","boden"],"angaben":{"last_kg":90},
+"schritte":[
+{"vorgang":"ziehen_schieben","ausfuehrung":"handhubwagen","material":["massivholzteil"]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":["massivholzteil"]},
+{"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["massivholzteil"]},
+{"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+{"vorgang":"montieren","ausfuehrung":"von_hand","material":["mineralwolle"]},
+{"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+"wuensche":[
+{"text":"Die Wandelemente aus Fichtenholz ... zwei auf zwei Meter","fehlt":"Material Wandelement aus Holz, sperrig und schwer; als Massivholzteil eingetragen"},
+{"text":"Geschraubt wird mit einer Akku-Schlagbohrmaschine","fehlt":"Ausführung Schlagbohrmaschine; als handgeführte Maschine eingetragen"},
+{"text":"Die Kabine wird mit Glaswolle ausgekleidet","fehlt":"Material Glaswolle; als Mineralwolle eingetragen"},
+{"text":"Das Licht kommt von Leuchtstoffröhren, eine davon flackert","fehlt":"Umgebung flackerndes Licht, nicht als schwache Beleuchtung gewertet"},
+{"text":"Im Raum ist es staubig, die Lüftung läuft nicht","fehlt":"Umgebung staubig ohne Angabe, dass der Raum nicht lüftbar ist; nicht als stickig gewertet"},
+{"text":"Die Montageleute rüsten die Werkzeuge selbst","fehlt":"Kein Schritt, da nicht beschrieben, was getan wird"}],
+"maengel":[
+{"text":"Eine Leiter mit drei Stufen steht zum Aufsetzen der Decke bereit, sie wackelt","art":"absturzsicherung","gegenstand":"Leiter"},
+{"text":"Die Steckdosen an der Wand haben keine Abdeckung","art":"elektrik","gegenstand":"Steckdosen"},
+{"text":"ein Verlängerungskabel liegt über den Boden","art":"elektrik","gegenstand":"Verlängerungskabel"},
+{"text":"die Lüftung läuft nicht","art":"lueftung","gegenstand":"Lüftung im Montageraum"},
+{"text":"Handschuhe liegen bereit, Atemschutz nicht","art":"psa","gegenstand":"Atemschutz"},
+{"text":"Auf dem Boden liegen Holzspäne und Abschnitte","art":"weg_boden","gegenstand":"Boden im Montageraum"},
+{"text":"eine davon flackert","art":"beleuchtung","gegenstand":"Leuchtstoffröhre"},
+{"text":"die Wolle liegt in offenen Säcken","gegenstand":"Glaswolle"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Sie werden mit einem Hubwagen zum Platz gefahren","sicher":true},
+{"schritt":2,"stelle":"dann wird von Hand gedreht und an die Bodenplatte gesetzt","sicher":true},
+{"schritt":3,"stelle":"Geschraubt wird mit einer Akku-Schlagbohrmaschine","sicher":true},
+{"schritt":4,"stelle":"Eine Leiter mit drei Stufen steht zum Aufsetzen der Decke bereit","sicher":false},
+{"schritt":5,"stelle":"Die Kabine wird mit Glaswolle ausgekleidet","sicher":false},
+{"schritt":6,"stelle":"gereinigt wird der Raum einmal am Tag mit dem Staubsauger","sicher":true}]}
