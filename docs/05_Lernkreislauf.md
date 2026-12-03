@@ -155,6 +155,8 @@ Ein Durchgang (`node lernen/routine.js weiter`, so oft aufrufen, bis FERTIG ersc
 
 **Bremse.** Die Routine hält das Lernen an (`lernen/bremse.json`), wenn zwei Prüfrunden hintereinander unter 80 % liegen oder die Stichprobe weniger als 7 von 10 Treffer-Urteilen bestätigt. Dann laufen nur noch Belege und Listen. Lösen darf die Bremse nur Andre: `node lernen/routine.js bremse-loesen` erst nach seinem ausdrücklichen Wort.
 
+**Beleg-Stau (seit 03.12.2026).** Stehen mehr als 80 Regeln ohne Beleg in der Bibliothek, lernt die Routine nicht weiter, bis Beleg-Läufe aufgeholt haben. Fällt das Belegen aus, steht das als Warnung in der Nachricht aufs Handy.
+
 **Was die Routine nie tut:** Freigaben setzen, `grundlage: erfahrung` setzen, Schranken lockern, Protokolle ändern, weitere geplante Aufgaben anlegen.
 
 **Kosten.** Ein Durchgang rund 3 bis 4 Millionen Tokens, 30 bis 60 Minuten.

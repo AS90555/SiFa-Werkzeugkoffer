@@ -21,6 +21,9 @@ const node = (...a) => run('node', ...a);
 const MODELLE = lies(path.join(__dirname, 'modelle.json')); const { ORT } = require('../beleg/text');
 // Belegte, aber noch nicht freigegebene Regeln und Pflichten. Wächst der Stau über die Grenze, lernt die Routine nicht weiter.
 const STAU_MAX = 100;
+// Regeln ohne Beleg: Fallen die Beleg-Läufe aus, darf die Bibliothek nicht unbelegt weiterwachsen.
+const ENTWURF_MAX = 80;
+const ohneBeleg = () => lies(path.join(W, 'bibliothek', 'regeln.json')).filter(x => x.beleg !== 'geprueft').length;
 function freigabeStau() { const bib = n => lies(path.join(W, 'bibliothek', n + '.json'));
   return [...bib('regeln'), ...bib('pflichten')].filter(x => x.beleg === 'geprueft' && x.freigabe !== 'geprueft').length; }
 const VORRAT_MIN = 40, VORRAT_NEU = 48, BELEG_MAX = 40, JE_PAKET = 5;
@@ -40,7 +43,8 @@ function start() {
   const a = aktuell(); if (a && !a.fertig) { console.log(`Durchgang ${a.id} läuft noch. Weiter mit: node lernen/routine.js weiter`); return a; }
   fs.mkdirSync(ORDNER, { recursive: true }); const id = 'L' + String(fs.readdirSync(ORDNER).filter(x => /^L\d{3}\.json$/.test(x)).length + 1).padStart(3, '0');
   const r = { id, begonnen: heute(), schritt: 'vorrat', notizen: [], vorrat: null, zyklus: null, beleglauf: null, fertig: false };
-  const stau = freigabeStau(); if (!gibt(BREMSE) && stau > STAU_MAX) { r.notizen.push(`Freigabe-Stau: ${stau} belegte Einträge warten auf Andres Freigabe (Grenze ${STAU_MAX}). Gelernt wird wieder, wenn er nachgekommen ist. Belege und Listen laufen weiter.`); r.schritt = 'belege'; }
+  const offenB = ohneBeleg(); if (!gibt(BREMSE) && offenB > ENTWURF_MAX) { r.notizen.push(`Beleg-Stau: ${offenB} Regeln ohne Beleg (Grenze ${ENTWURF_MAX}). Gelernt wird erst wieder, wenn Beleg-Läufe aufgeholt haben.`); r.schritt = 'belege'; }
+  else { const stau = freigabeStau(); if (!gibt(BREMSE) && stau > STAU_MAX) { r.notizen.push(`Freigabe-Stau: ${stau} belegte Einträge warten auf Andres Freigabe (Grenze ${STAU_MAX}). Gelernt wird wieder, wenn er nachgekommen ist. Belege und Listen laufen weiter.`); r.schritt = 'belege'; } }
   if (gibt(BREMSE)) { r.notizen.push(`Bremse angezogen seit ${de(lies(BREMSE).seit)}: ${lies(BREMSE).grund} Gelernt wird erst wieder, wenn Andre sie löst. Belege und Freigabe-Listen laufen weiter.`); r.schritt = 'belege'; }
   speichern(r); console.log(`Durchgang ${id} angelegt. Weiter mit: node lernen/routine.js weiter`); return r;
 }
@@ -126,7 +130,8 @@ function bericht(r) {
     'Listen: `freigabe/Regeln-ohne-Beleg.md`, `freigabe/Massnahmen-ohne-Fundstelle.md`.', gibt(BREMSE) ? `**Bremse angezogen:** ${lies(BREMSE).grund}` : '', '',
     ...(r.notizen.length ? ['## Hinweise', '', ...r.notizen.map(n => '- ' + n), ''] : [])];
   schreib(path.join(ORDNER, r.id + '.md'), zeilen.filter((x, i, a) => !(x === '' && a[i - 1] === '')).join('\n'));
-  r.nachricht = [`Werkzeugkoffer ${r.id}:`, pruef ? `Prüfrunde ${pruef.quote} %.` : (z ? '' : 'Kein Lernzyklus.'), z ? `${neu.regeln} neue Regeln, ${neu.stammdaten} Stammdaten.` : '',
+  const belegAus = r.notizen.some(n => /Beleg-Lauf ausgelassen|Regelwerkstexte holen ging nicht/.test(n)); const stauText = r.notizen.find(n => /Stau:/.test(n));
+  r.nachricht = [`Werkzeugkoffer ${r.id}:`, belegAus ? 'ACHTUNG: Belege ausgefallen, Regelwerkstexte fehlten.' : '', stauText ? stauText.split('.')[0] + '.' : '', pruef ? `Prüfrunde ${pruef.quote} %.` : (z ? '' : 'Kein Lernzyklus.'), z ? `${neu.regeln} neue Regeln, ${neu.stammdaten} Stammdaten.` : '',
     `${bs.regeln.doppelt}/${bs.regeln.alle} Regeln belegt.`, wartetN ? `${wartetN} Einträge warten auf deine Freigabe.` : '', gibt(BREMSE) ? 'BREMSE angezogen, bitte ansehen.' : ''].filter(Boolean).join(' ');
   const lb = path.join(W, 'LERNBUCH.md'); fs.appendFileSync(lb, `- **${de(heute())}:** Routine ${r.id}: ${r.nachricht.replace(/^Werkzeugkoffer \S+ /, '')}${r.notizen.length ? ' Hinweise: ' + r.notizen.join(' ') : ''}\n`);
 }
