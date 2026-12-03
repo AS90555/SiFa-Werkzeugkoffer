@@ -1,0 +1,84 @@
+{
+ "id": "R028-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Hand nahe am Sägeblatt bei aufgeklapptem Schutzbügel, Schutzeinrichtung benutzen."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Herabfallen eines Profils beim Auflegen wird von keinem Eintrag gemeint."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Gabelstapler auf dem Hof, Fahr- und Gehwege trennen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Von Hand aufgelegte Profile bis 100 kg, Hebehilfe einsetzen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Säge über den ganzen Hof zu hören, Gehörschutz."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Eis und Schlamm auf dem Hof, rutschhemmende Schuhe und Verunreinigungen beseitigen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "grund": "Kühlflüssigkeit auf dem Hof, Hautschutz und Handschuhe."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Schutzbügel ist aufgeklappt."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Handschuhe sind bei den Profilen oft im Weg."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "berechtigt",
+   "grund": "Rollwagen wird zu Fuß geschoben."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Späne und Kanten beim Trennen von Stahl."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Säge: Unterweisung und Betriebsanweisung."
+  },
+  {
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine drehende Spindel oder Welle."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "unbegruendet",
+   "grund": "Kaltkreissäge mit Kühlung, Staub wird nicht genannt."
+  }
+ ]
+}

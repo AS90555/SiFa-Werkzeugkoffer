@@ -1,0 +1,84 @@
+{
+ "id": "R028-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nachlauf des Mahlwerks ist etwas anderes als unerwarteter Anlauf; die Maßnahmen betreffen das Wiedereinschalten, nicht den Nachlauf."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Eine nur mit Schrauben gehaltene Klappe ohne Zuhaltung wird von keinem Eintrag gemeint."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Leiter am drei Meter hohen Trichter, Maßnahmen zu Leiter und Absturzsicherung."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Aufgewirbelter trockener Holzstaub, Maßnahmen Reinigungsplan und Zündquellen vermeiden."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Nasses Kabel auf dem Boden, Maßnahme: beschädigte Betriebsmittel der Benutzung entziehen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Holzstaub im Inneren und beim Ausblasen, Abblasen unzulässig."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Mühle sehr laut, Gehörschutz und Lärmminderung."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Reinigung und Wartung an einer Mühle gehört typischerweise zur Prüfung auf Abschalten und Sichern."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Holzstaub fingerdick und beim Ausblasen aufgewirbelt."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine Last oder Werkzeug über Personen."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Kabel auf dem Boden, nass vom Abspritzen."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Wöchentliches Schmieren mit Fett, Hautkontakt ist dabei typisch."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Staub wird mit Druckluftpistole ausgeblasen und wirbelt in den Raum."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Die Absaugung ist geflickt, der Schlauch hat Klebeband."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "R028-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heiße Heizplatten, hitzebeständige Handschuhe und Schutzkleidung."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Dämpfe beim Schweißen und Absaugung am Fräsplatz halb abgerissen."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Verletzung an der Handfräse wird von keinem Eintrag gemeint."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Späne und rutschiger Boden, Verunreinigungen beseitigen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Stehen den ganzen Tag, kaputter Stuhl, Arbeitsplatz ergonomisch anpassen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Ein Schutzgitter gibt es nicht."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "berechtigt",
+   "grund": "Die Naht wird etwa hundertmal am Tag verputzt."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Beleuchtung eher schwach, Fenster verschmiert."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Hydraulische Maschine, von Hand beschickt, Hand im Bereich der Heizplatten."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Heizplatten werden warm abgeschabt und die Maschine eingerichtet."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Hydraulische Eckschweißmaschine: Unterweisung und Betriebsanweisung."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt kein Heben oder Tragen schwerer Lasten."
+  }
+ ]
+}

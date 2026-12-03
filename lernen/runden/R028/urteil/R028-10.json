@@ -1,0 +1,16 @@
+{"id":"R028-10",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Mangeleinträge zu Schaltkasten-Klappe und Kabel am Boden; Betriebsmittel instand setzen und Schaltschränke geschlossen halten passt."},
+  {"nr":2,"urteil":"getroffen","system":"Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg","grund":"Hochdruckstrahl und Schläuche unter Druck; Strahl nie auf Personen und Schlauchprüfung passen. Der nasse Boden steht unter Stolpern."},
+  {"nr":3,"urteil":"getroffen","system":"Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf","grund":"Der heiße Motor wird mit der Hand angefasst; hitzebeständige Handschuhe passen."},
+  {"nr":4,"urteil":"getroffen","system":"Gehörschaden durch Lärm","grund":"Lärm am Motor ohne Lärmschutz; Kapselung und Gehörschutz passen."},
+  {"nr":5,"urteil":"getroffen","system":"Belastung durch Kälte, Hitze oder Zugluft","grund":"Kalte Halle und offene Tür; Heizen und Kälteschutzkleidung passen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","urteil":"berechtigt","grund":"Das Gerät wird von Hand auf eine Palette gestellt, etwa vierzig Geräte pro Schicht."},
+  {"gefaehrdung":"Unerwarteter Anlauf im Sonderbetrieb","urteil":"typisch","grund":"Düsenwechsel von Hand am Motorprüfstand gehört typischerweise zum Abschalten und Sichern."},
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"Der Boden ist nass und mit Pfützen bedeckt, ein Kabel liegt über dem Boden."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"Am Prüfstand mit Motor und Hochdruck gehören Unterweisung und Betriebsanweisung zur Prüfung."},
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"Der Motor wird zwischendurch mit der Hand angefasst, obwohl er sehr heiß ist."},
+  {"gefaehrdung":"Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel","urteil":"berechtigt","grund":"Das Wasser spritzt oft aus den Verschraubungen."}
+ ]}

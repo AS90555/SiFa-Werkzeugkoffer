@@ -1,0 +1,14 @@
+{"id":"R028-14",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Schwebende Last fällt herab","grund":"Der Behälter wird mit dem Hallenkran gesetzt; Niemand unter der Last und Prüfung der Anschlagmittel passen."},
+  {"nr":2,"urteil":"getroffen","system":"Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg","grund":"Druckprüfung mit Wasser und Druckluft; Prüfling abschirmen oder aus sicherem Abstand prüfen passt."},
+  {"nr":3,"urteil":"getroffen","system":"Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung","grund":"Der Mangeleintrag nennt das Seil statt einer Absperrung und das fehlende Schild; Kennzeichnung nachholen passt."},
+  {"nr":4,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Der Mangeleintrag nennt die Druckpumpe an der Steckdose neben dem Abfluss; Betriebsmittel prüfen und instand setzen passt."},
+  {"nr":5,"urteil":"getroffen","system":"Stolpern, Rutschen, Stürzen","grund":"Der Mangeleintrag nennt den nassen Boden nach dem Ablassen des Wassers."},
+  {"nr":6,"urteil":"getroffen","system":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","grund":"Schwere Blindscheiben werden von Hand aufgelegt; Hebehilfe passt zur Rückenbelastung. Finger-Quetschung steht zusätzlich."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Quetschen und Scheren an bewegten Teilen","urteil":"berechtigt","grund":"Die Blindscheiben sind schwer und werden zu zweit aufgelegt, dabei können Finger gequetscht werden."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"Hallenkran und Druckpumpe sind kraftbetriebene Geräte mit Unterweisungspflicht."},
+  {"gefaehrdung":"Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel","urteil":"berechtigt","grund":"Das Druckmessgerät ist eine alte Analoguhr mit kaum lesbarer Skala."}
+ ]}

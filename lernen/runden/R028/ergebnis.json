@@ -1,0 +1,230 @@
+{
+ "runde": "R028",
+ "blind": true,
+ "regeln": 155,
+ "quote": 87,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 78,
+  "schritte": 69,
+  "maengel": 80
+ },
+ "faelle": [
+  {
+   "id": "R028-01",
+   "arbeitsplatz": "Wartung beim Kunden an laufenden Anlagen: Spulenwechsel am Webautomaten",
+   "branche": "Metall, Textilmaschinenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-02",
+   "arbeitsplatz": "Mahlwerk reinigen und warten an der Hammermühle",
+   "branche": "Holz, Mühlenbetrieb für Holzmehl",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-03",
+   "arbeitsplatz": "Fertigung und Oberflächenbehandlung: Klarlackieren in der Lackierkabine",
+   "branche": "Holz, Sargtischlerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-04",
+   "arbeitsplatz": "Trennen von Profilstahl an der Kaltkreissäge im Hof",
+   "branche": "Metall, Stahlhandel",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-05",
+   "arbeitsplatz": "Eckschweißstation mit Verputztisch",
+   "branche": "Kunststoff, Fensterprofile",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-06",
+   "arbeitsplatz": "Stahltor an der Schleusenkammer mit Arbeitsbühne",
+   "branche": "Metall, Wasserbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-07",
+   "arbeitsplatz": "Montageplatz mit Stahlfundament für Plattformwaagen",
+   "branche": "Metall, Waagenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-08",
+   "arbeitsplatz": "Werkstatt mit Prüfbank und Wasserbad für Feuerlöscher",
+   "branche": "Metall, Feuerlöscherservice",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-09",
+   "arbeitsplatz": "Schleifer und Härteofen für Klingen",
+   "branche": "Metall, Messerschmiede",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-10",
+   "arbeitsplatz": "Prüfstand für Hochdruckreiniger",
+   "branche": "Metall, Reinigungsgerätebau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-11",
+   "arbeitsplatz": "Baugrube beim Einheben von Schutzrohren mit dem Bagger",
+   "branche": "Metall, Kabeltiefbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-12",
+   "arbeitsplatz": "Montageraum für Saunakabinen",
+   "branche": "Holz, Saunabau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-13",
+   "arbeitsplatz": "Modelle fräsen und lackieren: CNC-Portalfräse, Drehtisch und Spritzkabine",
+   "branche": "Holz, Gießereimodellbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-14",
+   "arbeitsplatz": "Abdrücken von Behältern an der Prüfstation in der Prüfhalle",
+   "branche": "Metall, Druckbehälterprüfung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-15",
+   "arbeitsplatz": "Inspektion eines Löschwasserbehälters: Einstieg über Außenleiter und Mannloch, Entnahmeschacht",
+   "branche": "Metall, Wasserbehälterbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R028-16",
+   "arbeitsplatz": "Verlegen und Schleifen von Parkett in der Wohnung des Kunden",
+   "branche": "Holz, Parkettverlegung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 23,
+   "verfehlt": 8
+  },
+  "2": {
+   "getroffen": 9,
+   "verfehlt": 1
+  },
+  "3": {
+   "getroffen": 15,
+   "verfehlt": 0
+  },
+  "5": {
+   "getroffen": 6,
+   "verfehlt": 1
+  },
+  "6": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 8,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 9,
+   "verfehlt": 1
+  },
+  "9": {
+   "getroffen": 8,
+   "verfehlt": 1
+  },
+  "10": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "11": {
+   "getroffen": 1,
+   "verfehlt": 1
+  }
+ },
+ "schiedsrichter": {
+  "quote": 87,
+  "getroffen": 84,
+  "rueckfrage": 0,
+  "verfehlt": 13,
+  "unbegruendet": 0,
+  "zBerechtigt": 47,
+  "zTypisch": 42,
+  "zUnbegruendet": 10
+ }
+}

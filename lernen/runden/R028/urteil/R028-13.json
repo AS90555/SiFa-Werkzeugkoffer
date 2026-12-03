@@ -1,0 +1,19 @@
+{"id":"R028-13",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Kontakt mit laufendem Werkzeug","grund":"Hand am Fräswerkzeug beim Nachschieben; wirksame Schutzeinrichtungen passen, ergänzt durch den Mangeleintrag zur offenen Haube."},
+  {"nr":2,"urteil":"getroffen","system":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","grund":"Der Mangeleintrag nennt die Spritzkabine ohne Filter mit unzuverlässigem Ventilator; Lüftung oder Absaugung instand setzen passt."},
+  {"nr":3,"urteil":"getroffen","system":"Atemwegserkrankung durch Holzstaub","grund":"Staub beim Handschleifen; Absaugung an der Entstehungsstelle und Betrieb nur mit eingeschalteter Absaugung passen."},
+  {"nr":4,"urteil":"getroffen","system":"Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe","grund":"Der Mangeleintrag nennt Späne und Lackreste zusammen in einer Tonne; Zündquellen fernhalten und geschlossene Behälter passen zum Brand."},
+  {"nr":5,"urteil":"verfehlt","system":null,"grund":"Nichts in der Systemliste meint Hitze oder stickige Hallenluft im Sommer."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Gehörschaden durch Lärm","urteil":"typisch","grund":"CNC-Fräse und Handschleifmaschine sind typischerweise laut."},
+  {"gefaehrdung":"Handverletzung durch Splitter und Kanten","urteil":"typisch","grund":"Massivholz, Kunststoffplatten und Kantenarbeit bergen Splitter und Kanten."},
+  {"gefaehrdung":"Unerwarteter Anlauf im Sonderbetrieb","urteil":"typisch","grund":"Gerüstet und gereinigt wird die Fräse vom Bediener am Schalter."},
+  {"gefaehrdung":"Brand oder Staubexplosion","urteil":"typisch","grund":"Holzstaub beim Schleifen und Lackieren sind typische Brand- und Staubquellen."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"An der älteren CNC-Fräse gehören Unterweisung und Betriebsanweisung zur Prüfung."},
+  {"gefaehrdung":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","urteil":"berechtigt","grund":"Die Haube aus Lochblech lässt sich öffnen."},
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"Der Mitarbeiter schiebt den Schlitten meistens mit der Hand nach."},
+  {"gefaehrdung":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","urteil":"unbegruendet","grund":"Das Protokoll nennt kein Gewicht; die Rohlinge liegen auf einem Wagen."},
+  {"gefaehrdung":"Quetschen und Scheren an bewegten Teilen","urteil":"unbegruendet","grund":"Das Protokoll nennt kein Absetzen oder Ausrichten schwerer Teile."}
+ ]}

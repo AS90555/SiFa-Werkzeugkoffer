@@ -1,0 +1,14 @@
+{"id":"R028-11",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Schwebende Last fällt herab","grund":"Der Helfer steht unter der schwingenden Last; die Maßnahme Niemand unter der schwebenden Last passt."},
+  {"nr":2,"urteil":"verfehlt","system":null,"grund":"Nichts meint das Verschütten durch die lose Grubenwand; der allgemeine Eintrag zur Arbeitsweise nennt keinen Verbau oder Böschung."},
+  {"nr":3,"urteil":"getroffen","system":"Unfall durch eine gefährliche Arbeitsweise oder Lage","grund":"Der Mangeleintrag nennt ausdrücklich, dass die Baggerschaufel am Grubenrand steht und der Fahrer den Helfer nicht gut sieht; Einweisung und sichere Arbeitsweise passen."},
+  {"nr":4,"urteil":"verfehlt","system":null,"grund":"Der Eintrag zur fehlenden Anweisung und Kennzeichnung meint nicht den Stromschlag durch Treffen der Leitung; kein elektrischer Eintrag und keine Maßnahme zur Leitungsortung."},
+  {"nr":5,"urteil":"getroffen","system":"Belastung und Unfallgefahr durch Witterung im Freien","grund":"Kälte, Wind und Nässe im Freien; Schutz gegen Witterung und Schutzausrüstung passen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Absturz aus der Höhe","urteil":"berechtigt","grund":"Die zwei Meter tiefe Grube hat keine Absperrung, das Band liegt im Container."},
+  {"gefaehrdung":"Last fällt, rutscht oder trifft Personen","urteil":"berechtigt","grund":"Der Bagger hebt die Rohre mit Seil und Kette, die Lasten schwingen; die Rohre liegen auf einer Palette am Rand."},
+  {"gefaehrdung":"Quetschen und Scheren an bewegten Teilen","urteil":"typisch","grund":"Der Helfer zieht das Rohr von Hand in die Lage, das gehört typischerweise zu Quetschen zwischen Last und festem Teil."},
+  {"gefaehrdung":"Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung","urteil":"berechtigt","grund":"Die Stromleitung ist nur auf einem alten Plan eingezeichnet."}
+ ]}

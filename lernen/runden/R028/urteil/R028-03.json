@@ -1,0 +1,58 @@
+{
+ "id": "R028-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Lappen im offenen Eimer, Maßnahme: Behälter geschlossen halten, von Zündquellen fernhalten."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Lösemitteldämpfe bei Lüftungsausfall, Maßnahmen Explosionsschutz und Zündquellen fernhalten."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Der einzige passende Eintrag Brand oder Explosion ist schon der Dämpfe-Gefährdung zugeordnet; die Glühbirne als Zündquelle wird nicht eigens gemeint."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Mehrfachsteckdose mit Heizlüfter auf dem Boden, Betriebsmittel prüfen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lösemitteldämpfe beim Spritzen, Ventilator läuft nicht, Lüftung instand setzen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laute Schleifmaschine nebenan, Lärm von Nachbarplätzen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Fußboden mit Holzspänen bedeckt, Mehrfachsteckdose auf dem Boden."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Maschinen wie Formatkreissäge und Spritzpistole: Unterweisung und Betriebsanweisung."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Von Hand Lack spritzen, Hautkontakt und Spritzer sind typisch."
+  }
+ ]
+}

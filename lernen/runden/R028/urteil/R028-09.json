@@ -1,0 +1,18 @@
+{"id":"R028-09",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","grund":"Der Mangeleintrag meint die geflickte, gerissene Schutzhaube am Bandschleifer und verlangt eine wirksame Schutzeinrichtung."},
+  {"nr":2,"urteil":"getroffen","system":"Atemwegserkrankung durch Staub","grund":"Metall- und Schleifstaub am Boden; Absaugung und Saugen statt Abblasen passen zur Ursache."},
+  {"nr":3,"urteil":"getroffen","system":"Brand oder Explosion durch entzündbare Stoffe oder Gase","grund":"Das offene Ölbad mit glühender Klinge und Funken ist abgedeckt, ferngehalten von Zündquellen und mit Löschmittel erfasst."},
+  {"nr":4,"urteil":"getroffen","system":"Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf","grund":"Heiße Teile und glühende Klingen; hitzebeständige Handschuhe und Ablageplatz passen."},
+  {"nr":5,"urteil":"getroffen","system":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","grund":"Rauch vom Ölbad bei geschlossenem Fenster; Erfassen an der Entstehungsstelle oder Lüften passt."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Gehörschaden durch Lärm","urteil":"typisch","grund":"Ein alter Bandschleifer ist typischerweise laut, auch wenn das Protokoll Lärm nicht nennt."},
+  {"gefaehrdung":"Einzug von Hand oder Arm","urteil":"berechtigt","grund":"Die Klingen werden am Schleifband von Hand geführt (zwanzig Stück am Tag)."},
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"Der Boden ist voll Metallstaub und Schleifstaub."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"An der alten Standmaschine gehören Unterweisung und Betriebsanweisung zur Prüfung."},
+  {"gefaehrdung":"Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe","urteil":"berechtigt","grund":"Der Ölbehälter steht offen und riecht nach Rauch."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"Die Staubmaske wird mehrfach benutzt, die Schutzbrille liegt auf dem Regal."},
+  {"gefaehrdung":"Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung","urteil":"berechtigt","grund":"Die Prüfplakette des Feuerlöschers ist abgelaufen."},
+  {"gefaehrdung":"Verätzung, Reizung oder Verkleben von Haut und Augen","urteil":"unbegruendet","grund":"Das Protokoll nennt keinen Hautkontakt mit Stoffen; Öl und Kühlwasser werden nur mit Zange oder Flasche gehandhabt."}
+ ]}

@@ -1,0 +1,74 @@
+{
+ "id": "R028-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "grund": "Restdruck im Behälter beim Lösen des Ventils, Druck vor Arbeiten ablassen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Ungesicherte Gasflasche, Maßnahme: gegen Kippen sichern."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Pulverstaub beim Einfüllen, Absaugkasten leer, Absaugung instand setzen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Waschbenzin aus offener Kanne, Behälter geschlossen halten, Zündquellen fernhalten."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Pumpe im Wasserbad mit Kabel über dem Boden, Betriebsmittel prüfen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Nasser, nicht abgezogener Boden, Verunreinigungen beseitigen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Löscher mehrmals täglich von Hand hochgehoben, Hebehilfe."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "berechtigt",
+   "grund": "Waschbenzin aus offener Kanne."
+  },
+  {
+   "gefaehrdung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "urteil": "berechtigt",
+   "grund": "Löschpulver und Waschbenzin sind Gefahrstoffe."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Die Halle ist kühl, die Heizung läuft nicht."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Reinigen mit Waschbenzin: Hautkontakt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Schlagschlüssel und Druckprüfung: Unterweisung und Betriebsanweisung."
+  }
+ ]
+}

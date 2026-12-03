@@ -1,0 +1,22 @@
+{"id":"R028-12",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","grund":"Die 90 kg schweren Wandelemente werden von Hand gedreht; Hebehilfe passt."},
+  {"nr":2,"urteil":"getroffen","system":"Absturz aus der Höhe","grund":"Wackelnde Leiter beim Aufsetzen der Decke; sicheres Arbeitsmittel und Absturzsicherung passen."},
+  {"nr":3,"urteil":"getroffen","system":"Stolpern, Rutschen, Stürzen","grund":"Späne und Abschnitte am Boden im engen Gang; Verunreinigungen beseitigen und Verkehrswege freihalten passen."},
+  {"nr":4,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Steckdosen ohne Abdeckung und Kabel am Boden; Betriebsmittel instand setzen passt."},
+  {"nr":5,"urteil":"getroffen","system":"Atemwegserkrankung durch Holzstaub","grund":"Staub im Raum; Aufsaugen mit Sauger statt Abblasen passt, der fehlende Atemschutz steht zusätzlich unter Schutzausrüstung."},
+  {"nr":6,"urteil":"getroffen","system":"Verätzung, Reizung oder Verkleben von Haut und Augen","grund":"Fasern der Glaswolle auf Haut und Augen; Abdecken, Hautschutz und Handschuhe passen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Handverletzung durch Splitter und Kanten","urteil":"typisch","grund":"Montage von Holzelementen birgt typischerweise Splitter und Kanten; Handschuhe liegen bereit."},
+  {"gefaehrdung":"Brand oder Staubexplosion","urteil":"typisch","grund":"Holzstaub und Späne am Boden gehören zu brennbarem Staub."},
+  {"gefaehrdung":"Person wird von Fahrzeug angefahren oder überrollt","urteil":"typisch","grund":"Die Elemente werden mit dem Hubwagen zum Platz gefahren, der Gang ist eng."},
+  {"gefaehrdung":"Quetschen und Scheren an bewegten Teilen","urteil":"typisch","grund":"Die 90 kg schweren Elemente werden von Hand gedreht und an die Bodenplatte gesetzt."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"Akku-Schlagbohrmaschine und Hubwagen sind kraftbetriebene Geräte mit Unterweisungspflicht."},
+  {"gefaehrdung":"Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten","urteil":"typisch","grund":"Der Hubwagen mit dem 90 kg schweren Element wird von Hand bewegt."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"Handschuhe liegen bereit, Atemschutz nicht."},
+  {"gefaehrdung":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","urteil":"berechtigt","grund":"Die Lüftung läuft nicht."},
+  {"gefaehrdung":"Unfall oder Fehlgriff durch unzureichende Beleuchtung","urteil":"berechtigt","grund":"Eine Leuchtstoffröhre flackert."},
+  {"gefaehrdung":"Hand-Arm-Beschwerden durch gleichförmige Arbeit","urteil":"unbegruendet","grund":"Das Protokoll nennt nur das Schrauben mit Akkuschrauber ohne Hinweis auf gleichförmige, zahlreiche Bewegung."},
+  {"gefaehrdung":"Last fällt, rutscht oder trifft Personen","urteil":"unbegruendet","grund":"Das Protokoll nennt keine Arbeit unter oder über Personen mit Werkzeug oder Bauteilen."}
+ ]}

@@ -1,0 +1,17 @@
+{"id":"R028-16",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","grund":"Die 25 kg schweren Parkettpakete werden getragen; Hebehilfe und Tätigkeitswechsel passen."},
+  {"nr":2,"urteil":"getroffen","system":"Muskel-Skelett-Beschwerden durch Zwangshaltung","grund":"Den ganzen Tag knien und hocken; Zwangshaltungen vermeiden passt."},
+  {"nr":3,"urteil":"getroffen","system":"Atemwegserkrankung durch Holzstaub","grund":"Schleifstaub in der Wohnung; Aufsaugen mit Sauger Staubklasse M statt Kehren passt."},
+  {"nr":4,"urteil":"getroffen","system":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","grund":"Kleber mit starkem Geruch bei geschlossenen Fenstern; Erfassen oder wirksam Lüften passt."},
+  {"nr":5,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Der Mangeleintrag nennt die Verlängerung ohne Fehlerstromschutz; Betriebsmittel entziehen und instand setzen passt."},
+  {"nr":6,"urteil":"verfehlt","system":null,"grund":"Kein Eintrag meint die Handverletzung durch das schnell laufende Schleifband; der Eintrag zur falschen Bedienung meint eine andere Ursache."},
+  {"nr":7,"urteil":"getroffen","system":"Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge","grund":"Zeitdruck durch den Kunden; Arbeitsabläufe gestalten und Belastung erfassen passt."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Gehörschaden durch Lärm","urteil":"typisch","grund":"Große Bandschleifmaschine und Handschleifer sind typischerweise laut."},
+  {"gefaehrdung":"Brand oder Staubexplosion","urteil":"typisch","grund":"Schleifstaub von Holz und lösemittelhaltiger Kleber gehören typischerweise zu Brandgefahr."},
+  {"gefaehrdung":"Belastung durch verbrauchte oder stickige Luft","urteil":"berechtigt","grund":"Der Kunde hat die Fenster bei Kälte geschlossen, die Kleberkanister stehen im Flur."},
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"Der Bauschutt liegt zum Teil noch im Treppenhaus, das Parkett wird die Treppe getragen."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"Die große Bandschleifmaschine ist ein kraftbetriebenes Gerät mit Unterweisungspflicht."}
+ ]}
