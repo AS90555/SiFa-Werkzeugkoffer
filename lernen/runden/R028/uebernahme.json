@@ -1,0 +1,42 @@
+{
+ "runde": "R028",
+ "uebernommen": {
+  "merkmale": [
+   "a.nachlauf",
+   "u.zuendquelle",
+   "u.wasser",
+   "v.auflegen_hand"
+  ],
+  "gefaehrdungen": [
+   "g-ertrinken"
+  ],
+  "stammdaten": [
+   "ausfuehrung/nachlauf_antrieb",
+   "umgebung/zuendquelle",
+   "umgebung/am_wasser",
+   "vorgang/auflegen_hand",
+   "umgebung/hallenlueftung_schwach",
+   "material/pruefgewicht",
+   "material/stahlplatte_schwer",
+   "umgebung/erdleitung_unbekannt",
+   "umgebung/bewegtes_tor"
+  ],
+  "woerter": [
+   "glühbirne, glühlampe, heizlüfter",
+   "handfräse",
+   "prüfgewicht, prüfgewichte",
+   "hubzylinder",
+   "rettungsring, ponton",
+   "nachlauf"
+  ],
+  "regeln": [
+   "R155 Nachlauf nach dem Abschalten",
+   "R156 Zündquelle im Bereich entzündbarer Dämpfe",
+   "R157 Arbeit am Wasser: Absturz und Ertrinken",
+   "R158 Schweres Langgut rutscht beim Auflegen"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 38
+}

@@ -7269,5 +7269,143 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R155",
+  "name": "Nachlauf nach dem Abschalten",
+  "wenn": "a.nachlauf",
+  "entsteht": "Nach dem Abschalten laufen Mahlwerk, Motor oder Werkzeug noch weiter; wer zu früh eingreift oder eine Klappe öffnet, kann erfasst werden",
+  "gefaehrdung": "g-werkzeug",
+  "massnahmen": [
+   {
+    "id": "R155-M1",
+    "art": "T",
+    "text": "Zuhaltung oder Verriegelung, die Klappen und Abdeckungen erst nach Stillstand freigibt"
+   },
+   {
+    "id": "R155-M2",
+    "art": "O",
+    "text": "Nachlaufzeit ermitteln, an der Maschine kennzeichnen und in der Betriebsanweisung nennen; erst nach sicherem Stillstand eingreifen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   },
+   {
+    "id": "trbs-2111",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R156",
+  "name": "Zündquelle im Bereich entzündbarer Dämpfe",
+  "wenn": "u.zuendquelle",
+  "entsteht": "Eine Zündquelle im Spritz- oder Tankbereich kann Dämpfe oder Gase entzünden",
+  "gefaehrdung": "g-brand-ex-stoff",
+  "massnahmen": [
+   {
+    "id": "R156-M1",
+    "art": "T",
+    "text": "Im gefährdeten Bereich nur dafür geeignete Leuchten und Betriebsmittel einsetzen, Heizgeräte und Mehrfachsteckdosen entfernen"
+   },
+   {
+    "id": "R156-M2",
+    "art": "O",
+    "text": "Zündquellen im Bereich ausschließen: Handy, Feuerzeug und offene Flamme draußen lassen; Bereich in der Gefährdungsbeurteilung festlegen und kennzeichnen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   },
+   {
+    "id": "trgs-800",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R157",
+  "name": "Arbeit am Wasser: Absturz und Ertrinken",
+  "wenn": "u.wasser",
+  "entsteht": "Wer am oder über Wasser arbeitet und stürzt, kann ertrinken, wenn Geländer fehlen oder Rettungsmittel nicht einsatzbereit sind",
+  "gefaehrdung": "g-ertrinken",
+  "massnahmen": [
+   {
+    "id": "R157-M1",
+    "art": "T",
+    "text": "Geländer an allen offenen Seiten; Rettungsring mit freiem, einsatzbereitem Seil bereithalten"
+   },
+   {
+    "id": "R157-M2",
+    "art": "O",
+    "text": "Rettungsmittel vor Arbeitsbeginn prüfen, Rettung üben, bei steigendem Wasser oder Glätte die Arbeit unterbrechen"
+   },
+   {
+    "id": "R157-M3",
+    "art": "P",
+    "text": "Rettungsweste tragen, wo Geländer nicht möglich sind"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbschg",
+    "stelle": null
+   },
+   {
+    "id": "trbs-2121",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R158",
+  "name": "Schweres Langgut rutscht beim Auflegen",
+  "wenn": "v.auflegen_hand",
+  "entsteht": "Schweres Langgut, das von Hand auf Auflage oder Rollengang gelegt wird, kann abrutschen oder herabfallen und Füße oder Hände treffen",
+  "gefaehrdung": "g-last-faellt",
+  "massnahmen": [
+   {
+    "id": "R158-M1",
+    "art": "T",
+    "text": "Auflage mit Anschlag oder Ablaufsicherung, Hebehilfe oder Rollenbock für schwere Teile"
+   },
+   {
+    "id": "R158-M2",
+    "art": "O",
+    "text": "Schwere Teile zu zweit oder mit Hebehilfe legen, Füße aus dem Fallbereich halten"
+   },
+   {
+    "id": "R158-M3",
+    "art": "P",
+    "text": "Sicherheitsschuhe tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   },
+   {
+    "id": "dguv-v1",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

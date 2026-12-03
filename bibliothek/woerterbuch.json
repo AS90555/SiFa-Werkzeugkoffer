@@ -2354,5 +2354,54 @@
    "tauchbecken"
   ],
   "ausfuehrung": "tauchwanne_offen"
+ },
+ {
+  "worte": [
+   "glühbirne",
+   "glühlampe",
+   "heizlüfter"
+  ],
+  "umgebung": [
+   "zuendquelle"
+  ]
+ },
+ {
+  "worte": [
+   "handfräse"
+  ],
+  "vorgang": "fraesen",
+  "ausfuehrung": "handmaschine"
+ },
+ {
+  "worte": [
+   "prüfgewicht",
+   "prüfgewichte"
+  ],
+  "material": [
+   "pruefgewicht"
+  ]
+ },
+ {
+  "worte": [
+   "hubzylinder"
+  ],
+  "umgebung": [
+   "bewegtes_tor"
+  ]
+ },
+ {
+  "worte": [
+   "rettungsring",
+   "ponton"
+  ],
+  "umgebung": [
+   "am_wasser"
+  ]
+ },
+ {
+  "worte": [
+   "nachlauf"
+  ],
+  "ausfuehrung": "nachlauf_antrieb"
  }
 ]

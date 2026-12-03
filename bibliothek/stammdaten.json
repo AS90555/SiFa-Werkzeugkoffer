@@ -840,6 +840,21 @@
    "merkmale": [
     "m.sperrig"
    ]
+  },
+  {
+   "id": "pruefgewicht",
+   "name": "Prüfgewicht, Gewichtsstück von etwa fünfzig Kilo",
+   "merkmale": [
+    "m.schwer"
+   ]
+  },
+  {
+   "id": "stahlplatte_schwer",
+   "name": "Schwere Stahlplatte über hundert Kilo",
+   "merkmale": [
+    "m.metall",
+    "m.schwer"
+   ]
   }
  ],
  "vorgang": [
@@ -1407,6 +1422,13 @@
    "merkmale": [
     "v.laut"
    ]
+  },
+  {
+   "id": "auflegen_hand",
+   "name": "Schweres Langgut von Hand auf die Auflage legen",
+   "merkmale": [
+    "v.auflegen_hand"
+   ]
   }
  ],
  "ausfuehrung": [
@@ -1692,6 +1714,13 @@
     "a.handmaschine",
     "a.maschine"
    ]
+  },
+  {
+   "id": "nachlauf_antrieb",
+   "name": "Maschine mit Nachlauf nach dem Abschalten",
+   "merkmale": [
+    "a.nachlauf"
+   ]
   }
  ],
  "umgebung": [
@@ -1922,6 +1951,42 @@
    "name": "Enger Durchstieg, Mannloch oder enge Kabinenöffnung",
    "merkmale": [
     "u.enger_durchstieg"
+   ]
+  },
+  {
+   "id": "zuendquelle",
+   "name": "Zündquelle im Spritz- oder Ex-Bereich (Handy, Glühlampe, Heizlüfter)",
+   "merkmale": [
+    "u.zuendquelle"
+   ]
+  },
+  {
+   "id": "am_wasser",
+   "name": "Arbeit am oder über Wasser",
+   "merkmale": [
+    "u.wasser"
+   ]
+  },
+  {
+   "id": "hallenlueftung_schwach",
+   "name": "Halle mit kaum spürbarer Lüftung, im Sommer warm",
+   "merkmale": [
+    "u.lueftung",
+    "u.hitze"
+   ]
+  },
+  {
+   "id": "erdleitung_unbekannt",
+   "name": "Erdverlegte Stromleitung, Lage nur auf altem Plan",
+   "merkmale": [
+    "u.freileitung"
+   ]
+  },
+  {
+   "id": "bewegtes_tor",
+   "name": "Hydraulisch bewegtes Tor mit Quetschstelle zur Mauer",
+   "merkmale": [
+    "u.quetschstelle"
    ]
   }
  ]

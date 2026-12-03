@@ -10,16 +10,6 @@
   ]
  },
  {
-  "thema": "Zündquellen im explosionsgefährdeten Bereich",
-  "seit": "R010",
-  "anlass": [
-   {
-    "kennung": "R010-01",
-    "stelle": "das Handy liegt auf der Säule"
-   }
-  ]
- },
- {
   "thema": "Nachschlagen mit dem Hammer in Zwangshaltung beim Richten von Stahl",
   "seit": "R011",
   "anlass": [
@@ -36,26 +26,6 @@
    {
     "kennung": "R011-08",
     "stelle": "Der Angussrest wird mit einem Stanzwerkzeug abgetrennt."
-   }
-  ]
- },
- {
-  "thema": "Nachlaufender Motor nach dem Abschalten",
-  "seit": "R012",
-  "anlass": [
-   {
-    "kennung": "R012-02",
-    "stelle": "aber der Motor läuft nach, bis er ausgedreht ist"
-   }
-  ]
- },
- {
-  "thema": "Warme Luft ohne Fenster",
-  "seit": "R012",
-  "anlass": [
-   {
-    "kennung": "R012-02",
-    "stelle": "Es ist warm, der Raum hat kein Fenster."
    }
   ]
  },
@@ -150,16 +120,6 @@
    {
     "kennung": "R019-08",
     "stelle": "Die Drahtrollen sind schwer, rund 300 Kilo, die setzt man mit dem Hubwagen ein"
-   }
-  ]
- },
- {
-  "thema": "Schweres Brett rutscht vom Rollengang",
-  "seit": "R019",
-  "anlass": [
-   {
-    "kennung": "R019-07",
-    "stelle": "einzelne wiegen bis zu vierzig Kilo"
    }
   ]
  },
@@ -388,12 +348,42 @@
   ]
  },
  {
-  "thema": "Absturz ins Wasser und Hochwasser beim Arbeiten auf dem Ponton",
-  "seit": "R027",
+  "thema": "Notaus sitzt seitlich und wird im Störfall nicht genutzt",
+  "seit": "R028",
   "anlass": [
    {
-    "kennung": "R027-08",
-    "stelle": "der Wasserspiegel steigt bei Regen schnell an"
+    "kennung": "R028-01",
+    "stelle": "dorthin greife man im Eifer selten"
+   }
+  ]
+ },
+ {
+  "thema": "Revisionsklappe nur mit Schrauben gehalten, ohne Zuhaltung",
+  "seit": "R028",
+  "anlass": [
+   {
+    "kennung": "R028-02",
+    "stelle": "sie ist nur mit zwei Schrauben gehalten"
+   }
+  ]
+ },
+ {
+  "thema": "Lose Grubenwand ohne Verbau: Verschütten",
+  "seit": "R028",
+  "anlass": [
+   {
+    "kennung": "R028-11",
+    "stelle": "Die Grubenwand ist lose, Erde rutscht an einer Stelle nach."
+   }
+  ]
+ },
+ {
+  "thema": "Schnell laufendes Schleifband der Handmaschine: Handverletzung",
+  "seit": "R028",
+  "anlass": [
+   {
+    "kennung": "R028-16",
+    "stelle": "deren Schleifband schnell läuft"
    }
   ]
  }

@@ -1,0 +1,103 @@
+{"runde": "R028",
+ "merkmale": [
+  {"id": "a.nachlauf", "name": "Antrieb oder Werkzeug läuft nach dem Abschalten noch nach"},
+  {"id": "u.zuendquelle", "name": "Mögliche Zündquelle im Bereich von Dämpfen, Gasen oder Stäuben: Handy, Glühlampe, Heizlüfter"},
+  {"id": "u.wasser", "name": "Arbeit am oder über Wasser: Ponton, Schleuse, Steg, Bühne am Ufer"},
+  {"id": "v.auflegen_hand", "name": "Schweres Langgut von Hand auf Auflage oder Rollengang legen, kann abrutschen oder herabfallen"}
+ ],
+ "gefaehrdungen": [
+  {"id": "g-ertrinken", "faktor": 11, "name": "Ertrinken nach Sturz ins Wasser bei Arbeit am Wasser",
+   "anlass": [
+    {"kennung": "R027-08", "stelle": "der Wasserspiegel steigt bei Regen schnell an"},
+    {"kennung": "R028-06", "stelle": "Ein Rettungsring hängt am Geländer, sein Seil ist aber verknotet."}
+   ]}
+ ],
+ "stammdaten": [
+  {"typ": "ausfuehrung", "id": "nachlauf_antrieb", "name": "Maschine mit Nachlauf nach dem Abschalten", "merkmale": ["a.nachlauf"],
+   "anlass": [{"kennung": "R028-02", "stelle": "dann läuft das Mahlwerk noch etwa zwei Minuten aus"}]},
+  {"typ": "umgebung", "id": "zuendquelle", "name": "Zündquelle im Spritz- oder Ex-Bereich (Handy, Glühlampe, Heizlüfter)", "merkmale": ["u.zuendquelle"],
+   "anlass": [{"kennung": "R028-03", "stelle": "Die Lampe in der Kabine ist eine Glühbirne, direkt neben dem Spritzbereich."}]},
+  {"typ": "umgebung", "id": "am_wasser", "name": "Arbeit am oder über Wasser", "merkmale": ["u.wasser"],
+   "anlass": [{"kennung": "R028-06", "stelle": "ein Stahltor an einer Schleusenkammer mit Arbeitsbühne"}]},
+  {"typ": "vorgang", "id": "auflegen_hand", "name": "Schweres Langgut von Hand auf die Auflage legen", "merkmale": ["v.auflegen_hand"],
+   "anlass": [{"kennung": "R028-04", "stelle": "sie werden von Hand auf die Auflage gelegt"}]},
+  {"typ": "umgebung", "id": "hallenlueftung_schwach", "name": "Halle mit kaum spürbarer Lüftung, im Sommer warm", "merkmale": ["u.lueftung", "u.hitze"],
+   "anlass": [{"kennung": "R028-13", "stelle": "Die Lüftung der Halle ist im Sommer kaum spürbar"}, {"kennung": "R012-02", "stelle": "Es ist warm, der Raum hat kein Fenster."}]},
+  {"typ": "material", "id": "pruefgewicht", "name": "Prüfgewicht, Gewichtsstück von etwa fünfzig Kilo", "merkmale": ["m.schwer"],
+   "anlass": [{"kennung": "R028-07", "stelle": "jedes hat etwa fünfzig Kilo"}]},
+  {"typ": "material", "id": "stahlplatte_schwer", "name": "Schwere Stahlplatte über hundert Kilo", "merkmale": ["m.metall", "m.schwer"],
+   "anlass": [{"kennung": "R028-06", "stelle": "wiegen über hundert Kilo"}]},
+  {"typ": "umgebung", "id": "erdleitung_unbekannt", "name": "Erdverlegte Stromleitung, Lage nur auf altem Plan", "merkmale": ["u.freileitung"],
+   "anlass": [{"kennung": "R028-11", "stelle": "Im Bereich der Straße liegt eine Stromleitung"}]},
+  {"typ": "umgebung", "id": "bewegtes_tor", "name": "Hydraulisch bewegtes Tor mit Quetschstelle zur Mauer", "merkmale": ["u.quetschstelle"],
+   "anlass": [{"kennung": "R028-06", "stelle": "Es hebt und senkt sich über den Hubzylinder"}]}
+ ],
+ "woerter": [
+  {"worte": ["glühbirne", "glühlampe", "heizlüfter"], "umgebung": ["zuendquelle"]},
+  {"worte": ["handfräse"], "vorgang": "fraesen", "ausfuehrung": "handmaschine"},
+  {"worte": ["prüfgewicht", "prüfgewichte"], "material": ["pruefgewicht"]},
+  {"worte": ["hubzylinder"], "umgebung": ["bewegtes_tor"]},
+  {"worte": ["rettungsring", "ponton"], "umgebung": ["am_wasser"]},
+  {"worte": ["nachlauf"], "ausfuehrung": "nachlauf_antrieb"}
+ ],
+ "regeln": [
+  {"name": "Nachlauf nach dem Abschalten", "wenn": "a.nachlauf", "entsteht": "Nach dem Abschalten laufen Mahlwerk, Motor oder Werkzeug noch weiter; wer zu früh eingreift oder eine Klappe öffnet, kann erfasst werden",
+   "gefaehrdung": "g-werkzeug",
+   "massnahmen": [
+    {"art": "T", "text": "Zuhaltung oder Verriegelung, die Klappen und Abdeckungen erst nach Stillstand freigibt"},
+    {"art": "O", "text": "Nachlaufzeit ermitteln, an der Maschine kennzeichnen und in der Betriebsanweisung nennen; erst nach sicherem Stillstand eingreifen"}
+   ],
+   "quellen": ["betrsichv", "trbs-2111"],
+   "anlass": [
+    {"kennung": "R012-02", "stelle": "aber der Motor läuft nach, bis er ausgedreht ist"},
+    {"kennung": "R028-02", "stelle": "dann läuft das Mahlwerk noch etwa zwei Minuten aus"}
+   ]},
+  {"name": "Zündquelle im Bereich entzündbarer Dämpfe", "wenn": "u.zuendquelle", "entsteht": "Eine Zündquelle im Spritz- oder Tankbereich kann Dämpfe oder Gase entzünden",
+   "gefaehrdung": "g-brand-ex-stoff",
+   "massnahmen": [
+    {"art": "T", "text": "Im gefährdeten Bereich nur dafür geeignete Leuchten und Betriebsmittel einsetzen, Heizgeräte und Mehrfachsteckdosen entfernen"},
+    {"art": "O", "text": "Zündquellen im Bereich ausschließen: Handy, Feuerzeug und offene Flamme draußen lassen; Bereich in der Gefährdungsbeurteilung festlegen und kennzeichnen"}
+   ],
+   "quellen": ["gefstoffv", "trgs-800"],
+   "anlass": [
+    {"kennung": "R010-01", "stelle": "das Handy liegt auf der Säule"},
+    {"kennung": "R028-03", "stelle": "Die Lampe in der Kabine ist eine Glühbirne, direkt neben dem Spritzbereich."}
+   ]},
+  {"name": "Arbeit am Wasser: Absturz und Ertrinken", "wenn": "u.wasser", "entsteht": "Wer am oder über Wasser arbeitet und stürzt, kann ertrinken, wenn Geländer fehlen oder Rettungsmittel nicht einsatzbereit sind",
+   "gefaehrdung": "g-ertrinken",
+   "massnahmen": [
+    {"art": "T", "text": "Geländer an allen offenen Seiten; Rettungsring mit freiem, einsatzbereitem Seil bereithalten"},
+    {"art": "O", "text": "Rettungsmittel vor Arbeitsbeginn prüfen, Rettung üben, bei steigendem Wasser oder Glätte die Arbeit unterbrechen"},
+    {"art": "P", "text": "Rettungsweste tragen, wo Geländer nicht möglich sind"}
+   ],
+   "quellen": ["arbschg", "trbs-2121"],
+   "anlass": [
+    {"kennung": "R027-08", "stelle": "der Wasserspiegel steigt bei Regen schnell an"},
+    {"kennung": "R028-06", "stelle": "Ein Rettungsring hängt am Geländer, sein Seil ist aber verknotet."}
+   ]},
+  {"name": "Schweres Langgut rutscht beim Auflegen", "wenn": "v.auflegen_hand", "entsteht": "Schweres Langgut, das von Hand auf Auflage oder Rollengang gelegt wird, kann abrutschen oder herabfallen und Füße oder Hände treffen",
+   "gefaehrdung": "g-last-faellt",
+   "massnahmen": [
+    {"art": "T", "text": "Auflage mit Anschlag oder Ablaufsicherung, Hebehilfe oder Rollenbock für schwere Teile"},
+    {"art": "O", "text": "Schwere Teile zu zweit oder mit Hebehilfe legen, Füße aus dem Fallbereich halten"},
+    {"art": "P", "text": "Sicherheitsschuhe tragen"}
+   ],
+   "quellen": ["betrsichv", "dguv-v1"],
+   "anlass": [
+    {"kennung": "R019-07", "stelle": "einzelne wiegen bis zu vierzig Kilo"},
+    {"kennung": "R028-04", "stelle": "sie werden von Hand auf die Auflage gelegt"}
+   ]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Notaus sitzt seitlich und wird im Störfall nicht genutzt", "grund": "Einzelfall", "anlass": [{"kennung": "R028-01", "stelle": "dorthin greife man im Eifer selten"}]},
+  {"thema": "Revisionsklappe nur mit Schrauben gehalten, ohne Zuhaltung", "grund": "Einzelfall", "anlass": [{"kennung": "R028-02", "stelle": "sie ist nur mit zwei Schrauben gehalten"}]},
+  {"thema": "Lose Grubenwand ohne Verbau: Verschütten", "grund": "Einzelfall", "anlass": [{"kennung": "R028-11", "stelle": "Die Grubenwand ist lose, Erde rutscht an einer Stelle nach."}]},
+  {"thema": "Schnell laufendes Schleifband der Handmaschine: Handverletzung", "grund": "Einzelfall", "anlass": [{"kennung": "R028-16", "stelle": "deren Schleifband schnell läuft"}]}
+ ],
+ "erledigt": [
+  "Nachlaufender Motor nach dem Abschalten",
+  "Zündquellen im explosionsgefährdeten Bereich",
+  "Schweres Brett rutscht vom Rollengang",
+  "Absturz ins Wasser und Hochwasser beim Arbeiten auf dem Ponton",
+  "Warme Luft ohne Fenster"
+ ]}
