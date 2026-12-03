@@ -1,0 +1,46 @@
+{"runde": "R027",
+ "merkmale": [{"id": "a.tauchwanne_offen", "name": "Offene Tauchwanne oder offenes Tauchbecken mit Stoff: Hautkontakt und Dämpfe beim Eintauchen, Ansetzen und Nachfüllen"}],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "ausfuehrung", "id": "tauchwanne_offen", "name": "Offene Tauchwanne oder offenes Tauchbecken mit Stoff", "merkmale": ["a.tauchwanne_offen"],
+   "anlass": [{"kennung": "R027-07", "stelle": "Die Wanne ist offen, der Deckel liegt daneben"}, {"kennung": "R027-06", "stelle": "in einem Tauchbecken mit Emailschlicker überzogen"}]},
+  {"typ": "material", "id": "emailschlicker", "name": "Emailschlicker", "merkmale": ["m.gefahrstoff"],
+   "anlass": [{"kennung": "R027-06", "stelle": "in einem Tauchbecken mit Emailschlicker überzogen"}]},
+  {"typ": "material", "id": "emailpulver", "name": "Emailpulver", "merkmale": ["m.gefahrstoff", "m.staub"],
+   "anlass": [{"kennung": "R027-06", "stelle": "wird Emailpulver mit Druckluft aufgetragen"}]},
+  {"typ": "vorgang", "id": "emaillieren", "name": "Emaillieren durch Tauchen oder Sprühen", "merkmale": ["v.stoff_auftragen", "v.beschichten"],
+   "anlass": [{"kennung": "R027-06", "stelle": "in einem Tauchbecken mit Emailschlicker überzogen"}]},
+  {"typ": "material", "id": "zaunfeld", "name": "Zaunfeld", "merkmale": ["m.sperrig"],
+   "anlass": [{"kennung": "R027-07", "stelle": "Die Zaunfelder sind etwa eineinhalb Meter hoch und zwei Meter breit"}]},
+  {"typ": "vorgang", "id": "erdbohren", "name": "Erdbohren mit motorbetriebenem Erdbohrer", "merkmale": ["v.laut"],
+   "anlass": [{"kennung": "R027-07", "stelle": "mit einem benzinbetriebenen Erdbohrer in den Boden gesetzt"}]},
+  {"typ": "ausfuehrung", "id": "erdbohrer", "name": "Erdbohrer mit Motor, von Hand geführt", "merkmale": ["a.handmaschine", "a.maschine"],
+   "anlass": [{"kennung": "R027-07", "stelle": "Der Bohrer hat einen Handgriff"}]}
+ ],
+ "woerter": [
+  {"worte": ["zaunfeld", "zaunfelder"], "material": ["zaunfeld"]},
+  {"worte": ["emailschlicker", "schlicker"], "material": ["emailschlicker"]},
+  {"worte": ["emailpulver"], "material": ["emailpulver"]},
+  {"worte": ["emaillieren", "emaillierstraße"], "vorgang": "emaillieren"},
+  {"worte": ["erdbohrer"], "vorgang": "erdbohren", "ausfuehrung": "erdbohrer"},
+  {"worte": ["tauchwanne", "tauchbecken"], "ausfuehrung": "tauchwanne_offen"}
+ ],
+ "regeln": [
+  {"name": "Offene Tauchwanne: Hautkontakt und Dämpfe", "wenn": "a.tauchwanne_offen",
+   "entsteht": "Beim Eintauchen, Ansetzen und Nachfüllen aus der offenen Wanne gelangt der Stoff auf Haut und Augen, Dämpfe oder Nebel gelangen in die Raumluft",
+   "gefaehrdung": "g-haut-augen",
+   "massnahmen": [
+    {"art": "T", "text": "Wanne außerhalb der Benutzung abdecken, Ansetzen und Nachfüllen so einrichten, dass nichts spritzt"},
+    {"art": "O", "text": "Betriebsanweisung nach Sicherheitsdatenblatt und Unterweisung zum Ansetzen und Nachfüllen"},
+    {"art": "P", "text": "Schutzhandschuhe und Augenschutz, die zum Stoff passen"}
+   ],
+   "quellen": ["gefstoffv", "trgs-401"],
+   "anlass": [{"kennung": "R027-07", "stelle": "Die Wanne ist offen, der Deckel liegt daneben"}, {"kennung": "R027-06", "stelle": "in einem Tauchbecken mit Emailschlicker überzogen"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Rückschlag eines motorbetriebenen Erdbohrers", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R027-07", "stelle": "der Mann muss sich mit dem ganzen Körper dagegenstemmen"}]},
+  {"thema": "Absturz ins Wasser und Hochwasser beim Arbeiten auf dem Ponton", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R027-08", "stelle": "der Wasserspiegel steigt bei Regen schnell an"}]}
+ ],
+ "erledigt": []}

@@ -2307,5 +2307,52 @@
   "material": [
    "brenngas"
   ]
+ },
+ {
+  "worte": [
+   "zaunfeld",
+   "zaunfelder"
+  ],
+  "material": [
+   "zaunfeld"
+  ]
+ },
+ {
+  "worte": [
+   "emailschlicker",
+   "schlicker"
+  ],
+  "material": [
+   "emailschlicker"
+  ]
+ },
+ {
+  "worte": [
+   "emailpulver"
+  ],
+  "material": [
+   "emailpulver"
+  ]
+ },
+ {
+  "worte": [
+   "emaillieren",
+   "emaillierstraße"
+  ],
+  "vorgang": "emaillieren"
+ },
+ {
+  "worte": [
+   "erdbohrer"
+  ],
+  "vorgang": "erdbohren",
+  "ausfuehrung": "erdbohrer"
+ },
+ {
+  "worte": [
+   "tauchwanne",
+   "tauchbecken"
+  ],
+  "ausfuehrung": "tauchwanne_offen"
  }
 ]

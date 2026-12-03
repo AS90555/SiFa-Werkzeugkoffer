@@ -1,0 +1,32 @@
+{
+ "runde": "R027",
+ "uebernommen": {
+  "merkmale": [
+   "a.tauchwanne_offen"
+  ],
+  "gefaehrdungen": [],
+  "stammdaten": [
+   "ausfuehrung/tauchwanne_offen",
+   "material/emailschlicker",
+   "material/emailpulver",
+   "vorgang/emaillieren",
+   "material/zaunfeld",
+   "vorgang/erdbohren",
+   "ausfuehrung/erdbohrer"
+  ],
+  "woerter": [
+   "zaunfeld, zaunfelder",
+   "emailschlicker, schlicker",
+   "emailpulver",
+   "emaillieren, emaillierstraße",
+   "erdbohrer",
+   "tauchwanne, tauchbecken"
+  ],
+  "regeln": [
+   "R154 Offene Tauchwanne: Hautkontakt und Dämpfe"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 39
+}

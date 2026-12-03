@@ -818,6 +818,28 @@
    "merkmale": [
     "m.akku_beschaedigt"
    ]
+  },
+  {
+   "id": "emailschlicker",
+   "name": "Emailschlicker",
+   "merkmale": [
+    "m.gefahrstoff"
+   ]
+  },
+  {
+   "id": "emailpulver",
+   "name": "Emailpulver",
+   "merkmale": [
+    "m.gefahrstoff",
+    "m.staub"
+   ]
+  },
+  {
+   "id": "zaunfeld",
+   "name": "Zaunfeld",
+   "merkmale": [
+    "m.sperrig"
+   ]
   }
  ],
  "vorgang": [
@@ -1370,6 +1392,21 @@
    "merkmale": [
     "v.strassenfahrt"
    ]
+  },
+  {
+   "id": "emaillieren",
+   "name": "Emaillieren durch Tauchen oder Sprühen",
+   "merkmale": [
+    "v.stoff_auftragen",
+    "v.beschichten"
+   ]
+  },
+  {
+   "id": "erdbohren",
+   "name": "Erdbohren mit motorbetriebenem Erdbohrer",
+   "merkmale": [
+    "v.laut"
+   ]
   }
  ],
  "ausfuehrung": [
@@ -1639,6 +1676,21 @@
    "name": "Bagger als Hebezeug",
    "merkmale": [
     "a.hebezeug"
+   ]
+  },
+  {
+   "id": "tauchwanne_offen",
+   "name": "Offene Tauchwanne oder offenes Tauchbecken mit Stoff",
+   "merkmale": [
+    "a.tauchwanne_offen"
+   ]
+  },
+  {
+   "id": "erdbohrer",
+   "name": "Erdbohrer mit Motor, von Hand geführt",
+   "merkmale": [
+    "a.handmaschine",
+    "a.maschine"
    ]
   }
  ],

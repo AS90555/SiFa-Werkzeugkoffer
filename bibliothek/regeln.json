@@ -7232,5 +7232,42 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R154",
+  "name": "Offene Tauchwanne: Hautkontakt und Dämpfe",
+  "wenn": "a.tauchwanne_offen",
+  "entsteht": "Beim Eintauchen, Ansetzen und Nachfüllen aus der offenen Wanne gelangt der Stoff auf Haut und Augen, Dämpfe oder Nebel gelangen in die Raumluft",
+  "gefaehrdung": "g-haut-augen",
+  "massnahmen": [
+   {
+    "id": "R154-M1",
+    "art": "T",
+    "text": "Wanne außerhalb der Benutzung abdecken, Ansetzen und Nachfüllen so einrichten, dass nichts spritzt"
+   },
+   {
+    "id": "R154-M2",
+    "art": "O",
+    "text": "Betriebsanweisung nach Sicherheitsdatenblatt und Unterweisung zum Ansetzen und Nachfüllen"
+   },
+   {
+    "id": "R154-M3",
+    "art": "P",
+    "text": "Schutzhandschuhe und Augenschutz, die zum Stoff passen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   },
+   {
+    "id": "trgs-401",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]
