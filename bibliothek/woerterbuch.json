@@ -2273,5 +2273,39 @@
    "baggerfahrer"
   ],
   "ausfuehrung": "bagger_heben"
+ },
+ {
+  "worte": [
+   "stadtverkehr",
+   "straßenverkehr"
+  ],
+  "vorgang": "strassenfahrt"
+ },
+ {
+  "worte": [
+   "holzasche",
+   "glutnester",
+   "asche"
+  ],
+  "material": [
+   "asche_glut"
+  ]
+ },
+ {
+  "worte": [
+   "handleuchte",
+   "schalttafel"
+  ],
+  "material": [
+   "elektro_betriebsmittel"
+  ]
+ },
+ {
+  "worte": [
+   "gasanlage"
+  ],
+  "material": [
+   "brenngas"
+  ]
  }
 ]

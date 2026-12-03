@@ -803,6 +803,21 @@
    "merkmale": [
     "m.dichtstoff"
    ]
+  },
+  {
+   "id": "asche_glut",
+   "name": "Heiße oder glimmende Asche, Glutnester",
+   "merkmale": [
+    "m.glut",
+    "m.heiss"
+   ]
+  },
+  {
+   "id": "akku_beschaedigt",
+   "name": "Beschädigter, verbeulter oder warmer Akku, Batteriezelle",
+   "merkmale": [
+    "m.akku_beschaedigt"
+   ]
   }
  ],
  "vorgang": [
@@ -1347,6 +1362,13 @@
    "name": "Umreifungsband lösen, Spannband durchschneiden",
    "merkmale": [
     "v.band_loesen"
+   ]
+  },
+  {
+   "id": "strassenfahrt",
+   "name": "Fahrt auf öffentlicher Straße im Verkehr",
+   "merkmale": [
+    "v.strassenfahrt"
    ]
   }
  ],

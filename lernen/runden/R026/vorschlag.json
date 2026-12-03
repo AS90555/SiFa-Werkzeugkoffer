@@ -1,0 +1,75 @@
+{"runde": "R026",
+ "merkmale": [
+  {"id": "m.glut", "name": "Glimmende oder glühende Reste: Asche mit Glutnestern"},
+  {"id": "m.akku_beschaedigt", "name": "Beschädigter, verbeulter oder warmer Akku, offene Batteriezelle"},
+  {"id": "v.strassenfahrt", "name": "Fahrt auf öffentlicher Straße im Verkehr"}
+ ],
+ "gefaehrdungen": [
+  {"id": "g-strassenverkehr", "faktor": 11, "name": "Verkehrsunfall im öffentlichen Straßenverkehr bei der Fahrt",
+   "anlass": [{"kennung": "R021-03", "stelle": "über die Straße zur Hauptstraße, wo viel Verkehr ist"},
+              {"kennung": "R026-03", "stelle": "dann auf die öffentliche Straße"}]}
+ ],
+ "stammdaten": [
+  {"typ": "material", "id": "asche_glut", "name": "Heiße oder glimmende Asche, Glutnester", "merkmale": ["m.glut", "m.heiss"],
+   "anlass": [{"kennung": "R026-01", "stelle": "Zwischen der Asche glimmt es manchmal noch"}]},
+  {"typ": "material", "id": "akku_beschaedigt", "name": "Beschädigter, verbeulter oder warmer Akku, Batteriezelle", "merkmale": ["m.akku_beschaedigt"],
+   "anlass": [{"kennung": "R026-04", "stelle": "Einige Packs haben Beulen oder sind schon warm"}]},
+  {"typ": "vorgang", "id": "strassenfahrt", "name": "Fahrt auf öffentlicher Straße im Verkehr", "merkmale": ["v.strassenfahrt"],
+   "anlass": [{"kennung": "R026-03", "stelle": "dann auf die öffentliche Straße"}]}
+ ],
+ "woerter": [
+  {"worte": ["stadtverkehr", "straßenverkehr"], "vorgang": "strassenfahrt"},
+  {"worte": ["holzasche", "glutnester", "asche"], "material": ["asche_glut"]},
+  {"worte": ["handleuchte", "schalttafel"], "material": ["elektro_betriebsmittel"]},
+  {"worte": ["gasanlage"], "material": ["brenngas"]}
+ ],
+ "regeln": [
+  {"name": "Glühende Asche entzündet brennbares Material", "wenn": "m.glut",
+   "entsteht": "Glutnester in der Asche können Späne, Staub und andere brennbare Stoffe in der Umgebung entzünden",
+   "gefaehrdung": "g-brand-ex-stoff",
+   "massnahmen": [
+    {"art": "T", "text": "Asche nur in nicht brennbare, geschlossene Behälter füllen"},
+    {"art": "O", "text": "Asche vor dem Abtransport auskühlen lassen und Behälter nicht neben brennbaren Stoffen abstellen"},
+    {"art": "P", "text": "Hitzebeständige Handschuhe und Schutzkleidung beim Umgang mit Asche tragen"}],
+   "quellen": ["arbschg", "asr-a2-2"],
+   "anlass": [{"kennung": "R023-04", "stelle": "die Asche ist noch warm und glüht manchmal"},
+              {"kennung": "R026-01", "stelle": "Zwischen der Asche glimmt es manchmal noch"}]},
+  {"name": "Beschädigter oder warmer Akku: Brand", "wenn": "m.akku_beschaedigt",
+   "entsteht": "Beschädigte Zellen können sich erhitzen, in Brand geraten oder beim Öffnen und Löten durchgehen",
+   "gefaehrdung": "g-brand-ex-stoff",
+   "massnahmen": [
+    {"art": "T", "text": "Beschädigte oder warme Akkus getrennt von anderen Akkus in nicht brennbaren Behältern lagern"},
+    {"art": "O", "text": "Beschädigte Akkus kennzeichnen, nicht neben Heizkörpern lagern und Löschmittel in Reichweit halten"}],
+   "quellen": ["arbschg", "gefstoffv"],
+   "anlass": [{"kennung": "R024-01", "stelle": "einige haben Schäden an der Hülle"},
+              {"kennung": "R026-04", "stelle": "Einige Packs haben Beulen oder sind schon warm"}]},
+  {"name": "Beschädigter Akku: Elektrolyt und Dämpfe", "wenn": "m.akku_beschaedigt",
+   "entsteht": "Aus offenen oder beschädigten Zellen können Elektrolyt und Dämpfe austreten und Haut, Augen und Atemwege reizen",
+   "gefaehrdung": "g-haut-augen",
+   "massnahmen": [
+    {"art": "T", "text": "Offene oder beschädigte Akkus in dichten Auffangbehältern lagern"},
+    {"art": "O", "text": "Beschädigte Akkus nur in gelüfteten Bereichen öffnen und handhaben"},
+    {"art": "P", "text": "Schutzhandschuhe und Schutzbrille beim Umgang mit beschädigten Akkus tragen"}],
+   "quellen": ["gefstoffv", "arbschg"],
+   "anlass": [{"kennung": "R009-02", "stelle": "teilweise liegen sie ohne Gehäuse im Regal"},
+              {"kennung": "R026-04", "stelle": "Die Zellen riechen manchmal leicht chemisch"}]},
+  {"name": "Fahrt im öffentlichen Straßenverkehr", "wenn": "v.strassenfahrt",
+   "entsteht": "Bei der Fahrt auf öffentlicher Straße kann es zu einem Unfall mit anderen Verkehrsteilnehmern kommen",
+   "gefaehrdung": "g-strassenverkehr",
+   "massnahmen": [
+    {"art": "O", "text": "Nur geeignete Personen mit gültiger Fahrerlaubnis fahren lassen"},
+    {"art": "O", "text": "Vor der Fahrt auf öffentlicher Straße Bremsen und Lenkung auf dem Betriebsgelände prüfen und Ladung sichern"}],
+   "quellen": ["arbschg", "dguv-v1"],
+   "anlass": [{"kennung": "R021-03", "stelle": "über die Straße zur Hauptstraße, wo viel Verkehr ist"},
+              {"kennung": "R026-03", "stelle": "dann auf die öffentliche Straße"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Stromschlag an Handleuchte oder Schweißgerät bei Nässe", "grund": "Im Wörterbuch ergänzt; die vorhandene Regel zu elektrischen Betriebsmitteln greift, keine neue Regel nötig",
+   "anlass": [{"kennung": "R026-06", "stelle": "die Beleuchtung ist eine Handleuchte auf einem Kabel"}]},
+  {"thema": "Absturz auf steiler Leiter im Behälter", "zu": "Absturz auf steiler Leiter im Behälter", "grund": "Zweiter Anlass nur Leiter ohne Behälterbezug; vorhandene Leiter-Regel deckt es, kein neues Muster",
+   "anlass": [{"kennung": "R026-06", "stelle": "steigt eine Person mit einer Leiter in den Tank"}]},
+  {"thema": "Verbrennen an warmer Ofentür", "grund": "Einzelfall; Wort Ofentür ist schon im Wörterbuch",
+   "anlass": [{"kennung": "R026-01", "stelle": "Der Ofen selbst ist außen warm"}]}
+ ],
+ "erledigt": ["Glühende Asche entzündet brennbares Material", "Beschädigte Akkuzellen: Brand beim Öffnen und Löten", "Elektrolyt aus beschädigten oder offenen Akkus", "Verkehrsunfall bei der Probefahrt im Straßenverkehr"]
+}

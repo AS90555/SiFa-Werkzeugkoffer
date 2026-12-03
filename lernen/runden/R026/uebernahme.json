@@ -1,0 +1,33 @@
+{
+ "runde": "R026",
+ "uebernommen": {
+  "merkmale": [
+   "m.glut",
+   "m.akku_beschaedigt",
+   "v.strassenfahrt"
+  ],
+  "gefaehrdungen": [
+   "g-strassenverkehr"
+  ],
+  "stammdaten": [
+   "material/asche_glut",
+   "material/akku_beschaedigt",
+   "vorgang/strassenfahrt"
+  ],
+  "woerter": [
+   "stadtverkehr, straßenverkehr",
+   "holzasche, glutnester, asche",
+   "handleuchte, schalttafel",
+   "gasanlage"
+  ],
+  "regeln": [
+   "R150 Glühende Asche entzündet brennbares Material",
+   "R151 Beschädigter oder warmer Akku: Brand",
+   "R152 Beschädigter Akku: Elektrolyt und Dämpfe",
+   "R153 Fahrt im öffentlichen Straßenverkehr"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 37
+}

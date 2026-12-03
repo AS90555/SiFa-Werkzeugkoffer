@@ -7094,5 +7094,143 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R150",
+  "name": "Glühende Asche entzündet brennbares Material",
+  "wenn": "m.glut",
+  "entsteht": "Glutnester in der Asche können Späne, Staub und andere brennbare Stoffe in der Umgebung entzünden",
+  "gefaehrdung": "g-brand-ex-stoff",
+  "massnahmen": [
+   {
+    "id": "R150-M1",
+    "art": "T",
+    "text": "Asche nur in nicht brennbare, geschlossene Behälter füllen"
+   },
+   {
+    "id": "R150-M2",
+    "art": "O",
+    "text": "Asche vor dem Abtransport auskühlen lassen und Behälter nicht neben brennbaren Stoffen abstellen"
+   },
+   {
+    "id": "R150-M3",
+    "art": "P",
+    "text": "Hitzebeständige Handschuhe und Schutzkleidung beim Umgang mit Asche tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbschg",
+    "stelle": null
+   },
+   {
+    "id": "asr-a2-2",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R151",
+  "name": "Beschädigter oder warmer Akku: Brand",
+  "wenn": "m.akku_beschaedigt",
+  "entsteht": "Beschädigte Zellen können sich erhitzen, in Brand geraten oder beim Öffnen und Löten durchgehen",
+  "gefaehrdung": "g-brand-ex-stoff",
+  "massnahmen": [
+   {
+    "id": "R151-M1",
+    "art": "T",
+    "text": "Beschädigte oder warme Akkus getrennt von anderen Akkus in nicht brennbaren Behältern lagern"
+   },
+   {
+    "id": "R151-M2",
+    "art": "O",
+    "text": "Beschädigte Akkus kennzeichnen, nicht neben Heizkörpern lagern und Löschmittel in Reichweit halten"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbschg",
+    "stelle": null
+   },
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R152",
+  "name": "Beschädigter Akku: Elektrolyt und Dämpfe",
+  "wenn": "m.akku_beschaedigt",
+  "entsteht": "Aus offenen oder beschädigten Zellen können Elektrolyt und Dämpfe austreten und Haut, Augen und Atemwege reizen",
+  "gefaehrdung": "g-haut-augen",
+  "massnahmen": [
+   {
+    "id": "R152-M1",
+    "art": "T",
+    "text": "Offene oder beschädigte Akkus in dichten Auffangbehältern lagern"
+   },
+   {
+    "id": "R152-M2",
+    "art": "O",
+    "text": "Beschädigte Akkus nur in gelüfteten Bereichen öffnen und handhaben"
+   },
+   {
+    "id": "R152-M3",
+    "art": "P",
+    "text": "Schutzhandschuhe und Schutzbrille beim Umgang mit beschädigten Akkus tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   },
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R153",
+  "name": "Fahrt im öffentlichen Straßenverkehr",
+  "wenn": "v.strassenfahrt",
+  "entsteht": "Bei der Fahrt auf öffentlicher Straße kann es zu einem Unfall mit anderen Verkehrsteilnehmern kommen",
+  "gefaehrdung": "g-strassenverkehr",
+  "massnahmen": [
+   {
+    "id": "R153-M1",
+    "art": "O",
+    "text": "Nur geeignete Personen mit gültiger Fahrerlaubnis fahren lassen"
+   },
+   {
+    "id": "R153-M2",
+    "art": "O",
+    "text": "Vor der Fahrt auf öffentlicher Straße Bremsen und Lenkung auf dem Betriebsgelände prüfen und Ladung sichern"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbschg",
+    "stelle": null
+   },
+   {
+    "id": "dguv-v1",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]
