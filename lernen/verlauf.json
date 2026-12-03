@@ -1457,5 +1457,65 @@
    }
   },
   "geschlossen": true
+ },
+ {
+  "runde": "R026",
+  "art": "lern",
+  "datum": "2026-12-03",
+  "plaetze": 8,
+  "blind": true,
+  "feld": "bghm",
+  "mass": "schiedsrichter",
+  "quote": 78,
+  "getroffen": 36,
+  "gewertet": 46,
+  "wahrheitUnbegruendet": 0,
+  "zusatzBerechtigt": 21,
+  "zusatzTypisch": 7,
+  "zusatzUnbegruendet": 14,
+  "regeln": 150,
+  "jeFaktor": {
+   "1": {
+    "getroffen": 11,
+    "verfehlt": 1
+   },
+   "2": {
+    "getroffen": 1,
+    "verfehlt": 4
+   },
+   "3": {
+    "getroffen": 6,
+    "verfehlt": 1
+   },
+   "5": {
+    "getroffen": 5,
+    "verfehlt": 1
+   },
+   "6": {
+    "getroffen": 2,
+    "verfehlt": 2
+   },
+   "7": {
+    "getroffen": 3,
+    "verfehlt": 0
+   },
+   "8": {
+    "getroffen": 3,
+    "verfehlt": 0
+   },
+   "9": {
+    "getroffen": 4,
+    "verfehlt": 0
+   },
+   "10": {
+    "getroffen": 1,
+    "verfehlt": 0
+   },
+   "11": {
+    "getroffen": 0,
+    "verfehlt": 1
+   }
+  },
+  "geschlossen": false
  }
 ]

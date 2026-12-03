@@ -1,0 +1,17 @@
+{"id":"R026-02",
+ "wahrheit":[
+ {"nr":1,"urteil":"getroffen","system":"Schwebende Last fällt herab","grund":"Kollegen stehen unter der Kranlast; Niemand unter der Last passt."},
+ {"nr":2,"urteil":"getroffen","system":"Einzug von Hand oder Arm","grund":"Ungeschützte Kette an der Umlenkrolle; Einzugsstellen verkleiden passt."},
+ {"nr":3,"urteil":"getroffen","system":"Absturz aus der Höhe","grund":"Leiter drei Meter hoch; Leiter nur für kurze Arbeiten, Bühne vor Leiter passt."},
+ {"nr":4,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Lose Anschlussleitung; beschädigte Betriebsmittel entziehen passt."},
+ {"nr":5,"urteil":"getroffen","system":"Belastung durch Kälte, Hitze oder Zugluft","grund":"Kalte Halle, offenes Tor; Heizen und Kälteschutzkleidung passen."}],
+ "zusaetzlich":[
+ {"gefaehrdung":"Schnitt- und Stichverletzung","urteil":"typisch","grund":"Metallspäne vom Bohren auf dem Boden, Metallmontage von Hand."},
+ {"gefaehrdung":"Unfall durch fehlende Abstimmung mit Fremden","urteil":"berechtigt","grund":"Arbeit beim Kunden, zeitweise kommt dessen Elektriker dazu."},
+ {"gefaehrdung":"Person wird von Fahrzeug angefahren oder überrollt","urteil":"berechtigt","grund":"Gabelstapler fahren am offenen Rolltor vorbei."},
+ {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"Metallspäne und lose hängende Leitung am Boden bzw. Rahmen."},
+ {"gefaehrdung":"Last fällt, rutscht oder trifft Personen","urteil":"unbegruendet","grund":"Werkzeug oder Bauteile über Personen werden nicht genannt; der Kran ist schon anderweitig erfasst."},
+ {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"Antrieb mit Motor, Probelauf und Einstellen der Steuerung."},
+ {"gefaehrdung":"Quetschen und Scheren an bewegten Teilen","urteil":"berechtigt","grund":"Beim Probelauf wird das Band eingeschaltet und beladen."},
+ {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"Die Kollegen stehen teilweise unter der Last."},
+ {"gefaehrdung":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","urteil":"berechtigt","grund":"An der Umlenkrolle fehlt die Schutzabdeckung der Kette."}]}

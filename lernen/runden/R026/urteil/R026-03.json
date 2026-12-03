@@ -1,0 +1,13 @@
+{"id":"R026-03",
+ "wahrheit":[
+ {"nr":1,"urteil":"verfehlt","system":null,"grund":"Unfall im Straßenverkehr bei der Probefahrt wird nicht erfasst; Fahr- und Gehwege trennen passt nicht zur Fahrt auf öffentlicher Straße."},
+ {"nr":2,"urteil":"getroffen","system":"Last fällt, rutscht oder trifft Personen","grund":"Ungesicherte Werkzeugkiste im Wohnbereich; Last sichern passt."},
+ {"nr":3,"urteil":"verfehlt","system":null,"grund":"Nichts in der Systemliste meint Gas aus der Gasanlage."},
+ {"nr":4,"urteil":"getroffen","system":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","grund":"Motor läuft in der Halle ohne Abgasabsaugung; Absaugung instand setzen passt."},
+ {"nr":5,"urteil":"getroffen","system":"Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge","grund":"Kunde wartet und will heute abholen; Arbeitsabläufe gestalten passt."}],
+ "zusaetzlich":[
+ {"gefaehrdung":"Belastung durch Kälte, Hitze oder Zugluft","urteil":"berechtigt","grund":"Die Sonne heizt das Fahrerhaus auf."},
+ {"gefaehrdung":"Störender Lärm beeinträchtigt Konzentration und Verständigung","urteil":"unbegruendet","grund":"Das Protokoll sagt, es ist ruhig."},
+ {"gefaehrdung":"Quetschen und Scheren an bewegten Teilen","urteil":"unbegruendet","grund":"Keine Personen im Gefahrbereich genannt, nur eine Person fährt allein."},
+ {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"Das Handy klingelt während der Fahrt."},
+ {"gefaehrdung":"Person wird von Fahrzeug angefahren oder überrollt","urteil":"unbegruendet","grund":"Personen am Hof oder in der Halle werden nicht genannt."}]}

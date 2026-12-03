@@ -1,0 +1,14 @@
+{"id":"R026-08",
+ "wahrheit":[
+ {"nr":1,"urteil":"getroffen","system":"Absturz aus der Höhe","grund":"Mangeleintrag zum einseitigen Geländer, Absturzsicherung herstellen passt."},
+ {"nr":2,"urteil":"getroffen","system":"Schwebende Last fällt herab","grund":"Rohre bis eine Tonne am Mobilkran; Niemand unter der Last passt."},
+ {"nr":3,"urteil":"getroffen","system":"Stolpern, Rutschen, Stürzen","grund":"Aufgeweichter Boden mit Regenwasser; Verkehrswege und Verunreinigungen passt."},
+ {"nr":4,"urteil":"verfehlt","system":null,"grund":"Stromschlag am Schweißgerät steht nicht in der Systemliste."},
+ {"nr":5,"urteil":"getroffen","system":"Brand oder Explosion durch entzündbare Stoffe oder Gase","grund":"Sauerstoff und Acetylen am Gerüst beim Schweißen; Funkenbereich freimachen und Feuerlöscher passen."},
+ {"nr":6,"urteil":"getroffen","system":"Atemwegserkrankung durch Schweißrauch","grund":"Schweißen mit Elektrodenhalter; Absaugung und Atemschutz passen."},
+ {"nr":7,"urteil":"getroffen","system":"Belastung durch Kälte, Hitze oder Zugluft","grund":"Frost im Winter, Hitze im Sommer; Kälteschutz und Trinkpausen passen."}],
+ "zusaetzlich":[
+ {"gefaehrdung":"Augen- und Hautschaden durch optische Strahlung","urteil":"typisch","grund":"Elektrodenschweißen mit Lichtbogen."},
+ {"gefaehrdung":"Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf","urteil":"typisch","grund":"Schweißer, Funken und heiße Teile gehören zum Schweißen."},
+ {"gefaehrdung":"Umfallende Druckgasflasche, abgerissenes Ventil","urteil":"berechtigt","grund":"Gasflaschen mit Sauerstoff und Acetylen liegen am Gerüst."},
+ {"gefaehrdung":"Last fällt, rutscht oder trifft Personen","urteil":"unbegruendet","grund":"Lose gelagerte Rohre sind nicht beschrieben, die Rohre hängen am Kran."}]}

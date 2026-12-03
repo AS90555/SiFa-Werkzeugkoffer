@@ -1,0 +1,15 @@
+{"id":"R026-06",
+ "wahrheit":[
+ {"nr":1,"urteil":"getroffen","system":"Gesundheitsschaden durch Gefahrstoff nach Einstufung","grund":"Lösemittel aus Kanister, Dämpfe und Hautkontakt; Sicherheitsdatenblatt und Handschuhe passen."},
+ {"nr":2,"urteil":"getroffen","system":"Verschüttung, Sauerstoffmangel oder Absturz in Silos, Behältern und engen Räumen","grund":"Stickige Luft im engen Tank; Erlaubnisschein und Sicherungsposten passen."},
+ {"nr":3,"urteil":"getroffen","system":"Brand oder Explosion durch entzündbare Stoffe oder Gase","grund":"Lösemitteldämpfe und Handleuchte als Zündquelle; Zündquellen fernhalten passt."},
+ {"nr":4,"urteil":"verfehlt","system":null,"grund":"Stromschlag an der Handleuchte im nassen Schacht steht nicht in der Systemliste."},
+ {"nr":5,"urteil":"verfehlt","system":null,"grund":"Absturz aus der Höhe nennt nur Öffnungen abdecken, nicht Leiterabsturz beim Einsteigen."},
+ {"nr":6,"urteil":"getroffen","system":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","grund":"Volle Eimer nach oben ziehen; Hebehilfe passt."}],
+ "zusaetzlich":[
+ {"gefaehrdung":"Verätzung, Reizung oder Verkleben von Haut und Augen","urteil":"berechtigt","grund":"Lösemittel und Ölreste, von Hand mit Tuch nachwischen."},
+ {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"Im Schacht steht Wasser mit Ölfilm auf dem Boden."},
+ {"gefaehrdung":"Belastung durch verbrauchte oder stickige Luft","urteil":"berechtigt","grund":"Die Luft im Tank ist stickig."},
+ {"gefaehrdung":"Absturz aus der Höhe","urteil":"unbegruendet","grund":"Offene oder ungesicherte Öffnung im Boden wird nicht genannt."},
+ {"gefaehrdung":"Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg","urteil":"berechtigt","grund":"Gereinigt wird mit einem Hochdruckreiniger."},
+ {"gefaehrdung":"Anstoßen oder Einklemmen beim Durchstieg durch enge Öffnungen","urteil":"berechtigt","grund":"Mannloch von fünfzig Zentimetern Durchmesser, Einstieg mit Leiter."}]}

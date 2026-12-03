@@ -1,0 +1,150 @@
+{
+ "runde": "R026",
+ "blind": true,
+ "regeln": 150,
+ "quote": 78,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 34,
+  "schritte": 29,
+  "maengel": 23
+ },
+ "faelle": [
+  {
+   "id": "R026-01",
+   "arbeitsplatz": "Aschebehälter am Späneofen",
+   "branche": "Holz, Spanplattenwerk",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R026-02",
+   "arbeitsplatz": "Förderband beim Kunden in der Produktionshalle",
+   "branche": "Metall, Fördertechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R026-03",
+   "arbeitsplatz": "Probefahrt nach der Reparatur",
+   "branche": "Kfz, Wohnmobilwerkstatt",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R026-04",
+   "arbeitsplatz": "Rückbau von Akkus aus Elektrorollern am Demontageplatz",
+   "branche": "Metall, Fahrzeugumbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R026-05",
+   "arbeitsplatz": "Dampfbiegung der Dauben neben dem Kessel",
+   "branche": "Holz, Fassbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R026-06",
+   "arbeitsplatz": "Schacht über dem Erdtank beim Reinigen",
+   "branche": "Metall, Heizöltankbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R026-07",
+   "arbeitsplatz": "Laserkabine mit Faserlaser und Bedienpult",
+   "branche": "Metall, Beschriftungstechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R026-08",
+   "arbeitsplatz": "Gerüst an der Rohrbrücke auf der offenen Baustelle",
+   "branche": "Metall, Anlagenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 11,
+   "verfehlt": 1
+  },
+  "2": {
+   "getroffen": 1,
+   "verfehlt": 4
+  },
+  "3": {
+   "getroffen": 6,
+   "verfehlt": 1
+  },
+  "5": {
+   "getroffen": 5,
+   "verfehlt": 1
+  },
+  "6": {
+   "getroffen": 2,
+   "verfehlt": 2
+  },
+  "7": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "10": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "11": {
+   "getroffen": 0,
+   "verfehlt": 1
+  }
+ },
+ "schiedsrichter": {
+  "quote": 78,
+  "getroffen": 36,
+  "rueckfrage": 0,
+  "verfehlt": 10,
+  "unbegruendet": 0,
+  "zBerechtigt": 21,
+  "zTypisch": 7,
+  "zUnbegruendet": 14
+ }
+}
