@@ -1,0 +1,142 @@
+{
+ "runde": "R027",
+ "blind": true,
+ "regeln": 154,
+ "quote": 93,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 31,
+  "schritte": 27,
+  "maengel": 37
+ },
+ "faelle": [
+  {
+   "id": "R027-01",
+   "arbeitsplatz": "Sortieren von Altbatterien im Sammelcontainer",
+   "branche": "Metall, Schrotthandel",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R027-02",
+   "arbeitsplatz": "Abtrennen der Anguss an der Stanze neben dem Spritzgießautomaten",
+   "branche": "Kunststoff, Haushaltswaren",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R027-03",
+   "arbeitsplatz": "Prüfung der Laufschienen von der Arbeitsbühne",
+   "branche": "Metall, Kranbahnservice",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R027-04",
+   "arbeitsplatz": "Lackieren und Polieren von Gitarrenkörpern",
+   "branche": "Holz, Musikinstrumentenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R027-05",
+   "arbeitsplatz": "Einlagern und Entnehmen im Langgutregal",
+   "branche": "Metall, Schlosserei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R027-06",
+   "arbeitsplatz": "Emaillieren und Montage von Brennerteilen",
+   "branche": "Metall, Grillgerätefertigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R027-07",
+   "arbeitsplatz": "Imprägnieren und Aufstellen von Zaunfeldern",
+   "branche": "Holz, Zaunbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R027-08",
+   "arbeitsplatz": "Montage von Stahlteilen am Wasser",
+   "branche": "Metall, Brückenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 13,
+   "verfehlt": 1
+  },
+  "2": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 7,
+   "verfehlt": 1
+  },
+  "5": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "6": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 7,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 3,
+   "verfehlt": 1
+  }
+ },
+ "schiedsrichter": {
+  "quote": 93,
+  "getroffen": 38,
+  "rueckfrage": 0,
+  "verfehlt": 3,
+  "unbegruendet": 0,
+  "zBerechtigt": 26,
+  "zTypisch": 16,
+  "zUnbegruendet": 10
+ }
+}

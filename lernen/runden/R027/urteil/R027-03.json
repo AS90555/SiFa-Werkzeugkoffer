@@ -1,0 +1,62 @@
+{
+ "id": "R027-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Absturz in 8 m Höhe, Gurt am Anschlagpunkt passt zum nicht eingehängten Gurt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Leiter oben nicht festgeschraubt, Mangelanlass derselbe, Leitern prüfen und Leitereinsatz begrenzen passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel: Kran fährt über ihm, sichere Arbeitsweise festlegen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel: Ölreste und Späne auf der Bühne, Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Kälte und Zugluft, Heizen und Kälteschutz passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Der Sicherheitsgurt wird nicht eingehängt."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "berechtigt",
+   "grund": "Die Bühne wird von Hand geschoben, Schieber am Radsatz."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Werkzeug (Hammer) in 8 m Höhe, zweiter Mann am Boden."
+  },
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "urteil": "typisch",
+   "grund": "Fahrbare Arbeitsbühne in 8 m Höhe, Standsicherheit gehört dazu."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "unbegruendet",
+   "grund": "Nur Ölreste auf Schienen, kein Umgang mit Stoffen genannt."
+  }
+ ]
+}

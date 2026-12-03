@@ -1,0 +1,56 @@
+{
+ "id": "R027-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Säurefeste Handschuhe, Schutzbrille und Augenspülung passen zur Säure am Boden."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Beschädigte Akkus getrennt in nicht brennbaren Behältern passt zur verformten Lithiumzelle."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Meint das Heben schwerer Lasten, Hebehilfe passt zu den 25-kg-Batterien über Schulterhöhe."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Mangelanlass Rauchen am Container, Zündquellen fernhalten passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Boden mit Schmutz und Batteriesäure-Resten verschmiert."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Boden mit Schmutz und Batteriesäure-Resten verschmiert."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt kein Quetschen an bewegten Teilen."
+  },
+  {
+   "gefaehrdung": "Im Brandfall sind Fluchtweg oder Löschmittel nicht erreichbar",
+   "urteil": "unbegruendet",
+   "grund": "Anlass ist das fehlende Augenspülset, nicht ein Brandfall; Maßnahme Zugang freimachen passt nicht."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Handschuhe trägt er keine."
+  }
+ ]
+}
