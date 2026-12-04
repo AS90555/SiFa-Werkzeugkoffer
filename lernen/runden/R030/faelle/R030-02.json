@@ -1,0 +1,22 @@
+{"id":"R030-02","name":"R030-02","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Spray mit Entfetter","material":"kaltreiniger","sdb":null,"h":[]}],
+"stationen":[{"nr":1,"name":"Wartung Lüftungsanlage auf dem Hallendach","bereich":"Betriebsdienste","personen":2,"umgebung":["witterung","kalt","zeitdruck"],"angaben":{},
+"schritte":[
+{"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+{"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+{"vorgang":"sonderbetrieb","ausfuehrung":"hochdruckreiniger","material":["anlage","kaltreiniger"]}]}],
+"wuensche":[
+{"text":"Der Zugang führt über eine Steigleiter an der Hallenwand, die oben in eine schmale Dachluke mündet","fehlt":"Umgebung schmale Dachluke nur vermutlich ein enger Durchstieg, nicht gewählt"},
+{"text":"sie sind staubig und mit Taubenkot verklebt","fehlt":"Material Taubenkot, Filterstaub mit Krankheitserregern"},
+{"text":"Neue Kassetten kommen aus einem Karton, der auf dem Dach liegt","fehlt":"Material Filterkassette und Einsetzen der Kassetten nicht eigener Schritt"},
+{"text":"Die Motoren werden am Schaltkasten an der Hallenwand abgeschaltet, oben am Lüfter gibt es keinen Schalter","fehlt":"Vorgang Freischalten und Sichern gegen Wiedereinschalten"},
+{"text":"Die Wartung dauert den ganzen Tag","fehlt":"Dauer der Arbeit"}],
+"maengel":[
+{"text":"an zwei Stellen fehlt es, dort liegen nur Holzbohlen","art":"absturzsicherung","gegenstand":"Geländer an der Dachkante fehlt an zwei Stellen"},
+{"text":"Gurte und Sicherungen liegen im Auto, nicht auf dem Dach","art":"psa","gegenstand":"Auffangausrüstung nicht auf dem Dach"},
+{"text":"oben am Lüfter gibt es keinen Schalter","gegenstand":"kein Schalter am Lüfter, Abschaltung nur unten am Schaltkasten"},
+{"text":"Der Helfer steht meist an der Luke, ein Telefon hat er nicht dabei","art":"notfall","gegenstand":"Helfer ohne Telefon"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Der Zugang führt über eine Steigleiter an der Hallenwand","sicher":true},
+{"schritt":2,"stelle":"Die Filter werden von Hand herausgezogen","sicher":false},
+{"schritt":3,"stelle":"Zum Reinigen der Gehäuse nimmt man einen Druckreiniger aus dem Lager und ein Spray mit Entfetter","sicher":false}]}

@@ -1,0 +1,120 @@
+{
+ "id": "R030-03",
+ "name": "R030-03",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Lösemittel zum Entfetten",
+   "material": "loesemittel",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Wartung Kranbremse am Werkstatttisch",
+   "bereich": "Wartung von Kranbremsen",
+   "personen": 2,
+   "umgebung": [
+    "laerm_umgebung",
+    "kalt"
+   ],
+   "angaben": {
+    "last_kg": 90
+   },
+   "schritte": [
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine",
+     "material": []
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "loesemittel"
+     ]
+    },
+    {
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "oel_schmierstoff"
+     ]
+    },
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Bremse hat einen Federspeicher, die Federn stehen unter Spannung",
+   "fehlt": "Material Federspeicher unter Spannung, Bremse als Bauteil"
+  },
+  {
+   "text": "beim Abschleifen der Reste entsteht schwarzer Staub, der in der Luft liegt",
+   "fehlt": "Material Bremsbelagstaub; Ausführung des Schleifens (Maschine oder Hand) nicht genannt, Schritt weggelassen"
+  },
+  {
+   "text": "Für die Federspannung gibt es eine Vorrichtung, die aber klemmt, deshalb wird mit einem Hebel nachgeholfen",
+   "fehlt": "Vorgang Federn spannen oder entspannen mit Hebel"
+  },
+  {
+   "text": "die Lasten liegen zwischen fünfzig und neunzig Kilo",
+   "fehlt": "Material der gehobenen Bauteile; nur die schwerste Last (90 kg) als Angabe"
+  },
+  {
+   "text": "der Takt bestimmt der Auftrag des Kunden",
+   "fehlt": "Taktarbeit nicht eindeutig, keine Umgebung gewählt"
+  },
+  {
+   "text": "Gereinigt wird die Werkstatt von der Schicht, gerüstet wird vom Lager",
+   "fehlt": "kein Schritt, da nicht an der Maschine beschrieben"
+  },
+  {
+   "text": "aus einem Kanister mit Bremsflüssigkeit nachgefüllt",
+   "fehlt": "Bremsflüssigkeit ist im Material, aber kein Gefahrstoff-Stammdatum; daher nicht unter stoffe"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "das in einer offenen Schale steht",
+   "art": "stoff_lagerung",
+   "gegenstand": "Lösemittel in offener Schale"
+  },
+  {
+   "text": "eine Vorrichtung, die aber klemmt, deshalb wird mit einem Hebel nachgeholfen",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "klemmende Spannvorrichtung für die Federn"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Zum Lösen der Schrauben wird ein Druckluftschlagschrauber benutzt",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Danach wird mit einem Lösemittel entfettet",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Die Hydraulikleitungen werden aus einem Kanister mit Bremsflüssigkeit nachgefüllt",
+   "sicher": false
+  },
+  {
+   "schritt": 4,
+   "stelle": "Die Teile hebt man mit einem Hallenkran",
+   "sicher": true
+  }
+ ]
+}

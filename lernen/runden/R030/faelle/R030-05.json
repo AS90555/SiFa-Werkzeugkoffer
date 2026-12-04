@@ -1,0 +1,24 @@
+{"id":"R030-05","name":"R030-05","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Entfetter, Lösemittelgemisch","material":"kaltreiniger","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Bremsklötze tauschen und Drehgestell reinigen","bereich":"Wartungshalle für Schienenfahrzeuge","personen":2,"umgebung":["kalt","dunkel","bodenoeffnung","boden"],"angaben":{"last_kg":5,"griffe_tag":40},
+  "schritte":[
+   {"vorgang":"montieren","ausfuehrung":"handmaschine"},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand"},
+   {"vorgang":"reinigen_hand","ausfuehrung":"hochdruckreiniger","material":["kaltreiniger"]},
+   {"vorgang":"trennschleifen","ausfuehrung":"handmaschine"},
+   {"vorgang":"kehren","ausfuehrung":"von_hand"}]}],
+ "wuensche":[
+  {"text":"Bremsklötze werden mit Schlagschrauber und Hebel gelöst und mit Hammer in die Halterung geschoben","fehlt":"Material Bremsklotz, Drehgestell, Bremsteil"},
+  {"text":"Drehgestell steht auf einer Grube, Wagen auf Böcken aufgebockt","fehlt":"Umgebung oder Material für aufgebockten Wagen / Arbeiten in der Grube"},
+  {"text":"Rost und alte Beläge mit Drahtbürste an der Winkelschleifmaschine abschaben","fehlt":"Material Rost und Altbelag, Vorgang Bürsten mit Winkelschleifer"},
+  {"text":"Bremsklötze aus einer Kiste, Stapel auf dem Boden","fehlt":"Material Bremsklotz"}],
+ "maengel":[
+  {"text":"Der Entfetter ist ein Lösemittelgemisch in einem Kanister neben der Grube, der Deckel steht offen","art":"stoff_lagerung","gegenstand":"Kanister mit Entfetter"},
+  {"text":"Die Beleuchtung über der Grube ist schwach, eine Lampe ist kaputt","art":"beleuchtung","gegenstand":"Lampe über der Grube"},
+  {"text":"Kabel vom Schleifer liegen quer über den Hallenboden","art":"elektrik","gegenstand":"Kabel der Winkelschleifmaschine"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"löst die alten Bremsklötze mit einem Schlagschrauber und einem Hebel, dann schiebt er die neuen Klötze mit einem Hammer in die Halterung","sicher":false},
+  {"schritt":2,"stelle":"Gewicht je Klotz etwa fünf Kilo, um die vierzig Stück gewechselt","sicher":true},
+  {"schritt":3,"stelle":"Hochdruckreiniger mit Wasser und einem Entfetter","sicher":true},
+  {"schritt":4,"stelle":"schabt Rost und alte Beläge mit einer Drahtbürste an einer Winkelschleifmaschine ab","sicher":false},
+  {"schritt":5,"stelle":"gereinigt wird am Ende der Schicht vom Helfer mit einem Besen","sicher":true}]}

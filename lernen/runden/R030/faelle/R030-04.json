@@ -1,0 +1,19 @@
+{"id":"R030-04","name":"R030-04","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Rennkraftstoff im Kanister","material":"benzin","sdb":null,"h":[]}],
+"stationen":[{"nr":1,"name":"Rollenprüfstand Leistungsmessung","bereich":"Leistungsmessung auf dem Rollenprüfstand","personen":2,"umgebung":["laerm_umgebung","boden"],"angaben":{},
+"schritte":[
+{"vorgang":"ladung_sichern","ausfuehrung":"von_hand","material":[]}]}],
+"wuensche":[
+{"text":"Der Motor läuft unter Volllast hoch bis fast neunzehntausend Umdrehungen","fehlt":"Ausführung Rollenprüfstand für Probelauf oder Maschine bedienen; Schritt Messung weggelassen"},
+{"text":"Ein zweiter Mann steht am Laptop an der Seite","fehlt":"Ausführung für Bildschirmarbeit im Stehen, Schritt weggelassen"},
+{"text":"Abgasabsaugung ... es riecht im Raum nach Abgas","fehlt":"Abgase als Material, da der Messschritt fehlt"},
+{"text":"zwei Rollen im Boden, auf denen die Hinterräder des Rennwagens laufen","fehlt":"Umgebung Rollen im Boden, nicht sicher eine Bodenöffnung"},
+{"text":"Vor dem Kühler steht ein großer Ventilator, der noch läuft, während man daneben arbeitet","fehlt":"laufender Ventilator als Gefahrenstelle, keine passende Umgebung"},
+{"text":"Die Fahrer wechseln je nach Termin","fehlt":"wechselnde Fahrer"}],
+"maengel":[
+{"text":"die Gurte sind alt und an einer Stelle ausgefranst","art":"arbeitsmittel_defekt","gegenstand":"ausgefranste Zurrgurte"},
+{"text":"Die Abgasabsaugung ist nur ein flexibler Schlauch, der nicht ganz am Auspuff sitzt","art":"lueftung","gegenstand":"Abgasabsaugung sitzt nicht am Auspuff"},
+{"text":"Der Rennkraftstoff steht in einem Kanister neben dem Prüfstand, offen abgestellt","art":"stoff_lagerung","gegenstand":"offener Kraftstoffkanister"},
+{"text":"Die Messkabel laufen quer über den Boden zum Laptop","art":"elektrik","gegenstand":"Messkabel quer über den Boden"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Das Auto wird mit Zurrgurten an den Ösen festgebunden","sicher":true}]}

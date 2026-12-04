@@ -1,0 +1,25 @@
+{"id":"R030-08","name":"R030-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Auswuchtmaschine","bereich":"Auswuchten der Laufräder, Montage Ventilatorenbau","personen":1,"umgebung":["laerm_umgebung","sommerwaerme"],"angaben":{"last_kg":60},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug"},
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand"},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"halbautomat"},
+   {"vorgang":"montieren","ausfuehrung":"von_hand"},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Das Laufrad, Durchmesser etwa achtzig Zentimeter, wiegt um die sechzig Kilo","fehlt":"Material Laufrad / Ventilatorlaufrad aus Blech"},
+  {"text":"Die Gewichte sind kleine Bleiklötze, die mit Hammer und Zange auf die Schaufeln geklemmt oder geklebt werden","fehlt":"Material Blei oder Auswuchtgewicht"},
+  {"text":"Blei liegt offen herum und wird beim Arbeiten angefasst und abgekratzt","fehlt":"Stoff Blei mit Material; Vorgang Abkratzen"},
+  {"text":"die Maschine läuft hoch auf Drehzahl","fehlt":"Ausführung Auswuchtmaschine mit hochlaufendem freiem Rad; Halbautomat nur als Näherung gewählt"}],
+ "maengel":[
+  {"text":"Die Schutzhaube der Maschine ist aus Blech und hat vorne einen Ausschnitt","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Auswuchtmaschine"},
+  {"text":"Die Maschine ist nicht eingehaust, das Laufrad dreht frei daneben","art":"schutzeinrichtung","gegenstand":"fehlende Einhausung der Auswuchtmaschine"},
+  {"text":"Die Laufräder sind scharfkantig an den Blechen, man fasst ohne Handschuhe an","art":"psa","gegenstand":"Schnittschutzhandschuhe"},
+  {"text":"Blei liegt offen herum und wird beim Arbeiten angefasst und abgekratzt","art":"stoff_lagerung","gegenstand":"Bleigewichte"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"es wird mit einem Hallenkran aufgesetzt","sicher":true},
+  {"schritt":2,"stelle":"und von Hand ausgerichtet","sicher":true},
+  {"schritt":3,"stelle":"die Maschine läuft hoch auf Drehzahl, dann zeigt sie, wo das Gewicht fehlt","sicher":false},
+  {"schritt":4,"stelle":"mit Hammer und Zange auf die Schaufeln geklemmt oder geklebt","sicher":false},
+  {"schritt":5,"stelle":"Abends wird die Maschine mit einem Lappen abgewischt","sicher":true}]}

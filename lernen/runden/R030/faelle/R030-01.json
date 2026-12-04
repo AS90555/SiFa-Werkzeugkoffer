@@ -1,0 +1,129 @@
+{
+ "id": "R030-01",
+ "name": "R030-01",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Montage Edelstahlmöbel vor Ort in Großküche",
+   "bereich": "Montage von Edelstahlmöbeln vor Ort",
+   "personen": 2,
+   "umgebung": [
+    "boden",
+    "hitze",
+    "zeitdruck"
+   ],
+   "angaben": {
+    "last_kg": 80
+   },
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine",
+     "material": []
+    },
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter",
+     "material": []
+    },
+    {
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "silikon_dichtstoff"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Teile kommen als Bausätze auf einer Sackkarre an",
+   "fehlt": "Ausführung Sackkarre für Ziehen und Schieben; Schritt weggelassen"
+  },
+  {
+   "text": "Arbeitsplatte fast drei Meter lang, gut achtzig Kilo, Schränke knapp fünfzig Kilo",
+   "fehlt": "Material Edelstahl-Arbeitsplatte oder Möbelteil aus Edelstahl; zwei Lasten, nur die schwerste (80 kg) als Angabe"
+  },
+  {
+   "text": "Die Platte wird auf Kanthölzern abgelegt, die aus dem Lager des Kunden stammen",
+   "fehlt": "Auflage auf Kanthölzern als eigener Schritt oder Material nicht passend"
+  },
+  {
+   "text": "Geschnitten wird mit einer Handkreissäge auf einem Montagebock im Gang, dabei fallen Späne",
+   "fehlt": "Material des Schnittguts nicht genannt (Holz oder Metall), Schritt weggelassen"
+  },
+  {
+   "text": "Im Raum laufen zwei Kühlgeräte und ein Dampfgarer, die Luft ist warm und feucht",
+   "fehlt": "Umgebung warm und feucht ist nur mit Hitze angenähert"
+  },
+  {
+   "text": "Großküche eines Kundenbetriebs",
+   "fehlt": "Umgebung Arbeit im fremden Betrieb des Kunden"
+  },
+  {
+   "text": "Pausen sind nicht eingeplant. Die Monteure sind seit zwei Stunden hier",
+   "fehlt": "Pausen und Arbeitszeit"
+  },
+  {
+   "text": "Reinigung und Rüsten übernimmt der Betrieb, der auch den Reiniger stellt",
+   "fehlt": "kein Schritt, da nicht von den Monteuren ausgeführt"
+  },
+  {
+   "text": "Die Fugen werden mit Silikon abgedichtet",
+   "fehlt": "Silikon ist im Material, aber kein Gefahrstoff-Stammdatum; daher nicht unter stoffe"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Der Boden ist nass, weil gerade gereinigt wurde, und ein Warnschild gibt es nicht",
+   "art": "weg_boden",
+   "gegenstand": "nasser Boden ohne Warnschild"
+  },
+  {
+   "text": "Geschnitten wird mit einer Handkreissäge auf einem Montagebock im Gang, dabei fallen Späne auf den Boden",
+   "art": "weg_boden",
+   "gegenstand": "Späne auf dem Boden im Gang"
+  },
+  {
+   "text": "steht man auf einer wackeligen Trittleiter",
+   "art": "absturzsicherung",
+   "gegenstand": "wackelige Trittleiter"
+  },
+  {
+   "text": "Gehoben wird von Hand, zu zweit, ohne Hebehilfe, denn eine Hebebühne ist nicht da",
+   "art": "hilfsmittel",
+   "gegenstand": "Hebehilfe fehlt"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Gehoben wird von Hand, zu zweit, ohne Hebehilfe",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Festgeschraubt wird mit einem Akkuschrauber",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "die Wandregale hängen hoch, deshalb steht man auf einer wackeligen Trittleiter",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Die Fugen werden mit Silikon abgedichtet",
+   "sicher": false
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{"id":"R030-07","name":"R030-07","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Desinfektionsmittel zum Spülen der Leitung","material":"desinfektionsmittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Pressen und Spülen der Leitungen","bereich":"Rohrleitungsbau, Keller Neubaustelle","personen":2,"umgebung":["eng","boden","zeitdruck"],"angaben":{"last_kg":8},
+  "schritte":[
+   {"vorgang":"pressen_verschrauben","ausfuehrung":"handmaschine","material":["rohr_rundmaterial"]},
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":["rohr_rundmaterial"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["rohr_rundmaterial"]}]}],
+ "wuensche":[
+  {"text":"Zum Spülen wird Trinkwasser durch die Leitung gedrückt","fehlt":"Vorgang Spülen von Leitungen"},
+  {"text":"Danach wird mit einem Desinfektionsmittel gespült, das aus einem Kanister mit Pumpe kommt","fehlt":"Vorgang Desinfizieren von Leitungen durch Spülen"},
+  {"text":"Es riecht nach Lötmittel und Fett","fehlt":"Material oder Umgebung für Geruch von Lötmittel und Fett in der frischen Leitung"},
+  {"text":"die Decke ist niedrig, man stößt sich oft den Kopf","fehlt":"Umgebung niedrige Decke (hier als Enge gewählt)"}],
+ "maengel":[
+  {"text":"der Kanister steht ungesichert unter dem Waschbecken","art":"stoff_lagerung","gegenstand":"Kanister mit Desinfektionsmittel"},
+  {"text":"Der Boden ist nass, Wasser vom Spülen steht überall","art":"weg_boden","gegenstand":"nasser Boden im Keller"},
+  {"text":"Die Presszange hängt am Schlauch an einer Ladesäule und liegt auf dem Boden, wenn sie nicht gebraucht wird","art":"hilfsmittel","gegenstand":"Presszange"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"gepresst wird mit einer Akkupressmaschine mit Presszange, Durchmesser bis fünfzig Millimeter","sicher":true},
+  {"schritt":2,"stelle":"Auf einer Leiter stehend werden die Rohre an der Decke befestigt","sicher":true},
+  {"schritt":3,"stelle":"die Rohrlängen wiegen bis zu acht Kilo","sicher":false}]}

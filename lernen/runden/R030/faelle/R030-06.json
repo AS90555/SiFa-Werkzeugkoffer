@@ -1,0 +1,28 @@
+{"id":"R030-06","name":"R030-06","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Nagelanlage","bereich":"Palettenbau","personen":1,"umgebung":["laerm_umgebung","boden"],"angaben":{"last_kg":20,"griffe_tag":1000,"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"maschine_bedienen","ausfuehrung":"vollautomat","material":["schnittholz"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"vollautomat","material":["anlage"]},
+   {"vorgang":"foerdern","ausfuehrung":"von_hand"},
+   {"vorgang":"lagern_gestapelt","ausfuehrung":"von_hand"},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"vollautomat","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Fertige Paletten werden per Hand vom Band genommen und gestapelt","fehlt":"Material Holzpalette (leer)"},
+  {"text":"Nagelabfall wird am Ende der Schicht zusammengekehrt","fehlt":"Material Nagelabfall"},
+  {"text":"Der Staub vom Sägen hängt in der Luft","fehlt":"Umgebung Staub in der Luft"},
+  {"text":"Das Licht ist ordentlich, nur hinten ist es dunkel","fehlt":"Unklar, ob Beleuchtung an der Station betroffen ist, daher keine Umgebung gewählt"}],
+ "maengel":[
+  {"text":"Die Anlage ist eingehaust, aber die Klappe vorne ist offen, weil sie sonst klemmt","art":"schutzeinrichtung","gegenstand":"Klappe der Einhausung der Nagelanlage"},
+  {"text":"Wer eine verklemmte Palette lösen muss, greift mit der Hand von vorne rein, während die Anlage noch im Takt ist","art":"arbeitsweise","gegenstand":"Eingreifen in die laufende Nagelanlage"},
+  {"text":"oben steht der Stapel teils schräg","art":"last_ungesichert","gegenstand":"Palettenstapel"},
+  {"text":"Die Druckluftschläuche liegen auf dem Boden neben dem Tisch","art":"weg_boden","gegenstand":"Druckluftschläuche"},
+  {"text":"Der Staub vom Sägen hängt in der Luft und liegt auf dem Boden","art":"weg_boden","gegenstand":"Staub auf dem Boden"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Eine Anlage bedient eine Person. Die Bretter kommen per Förderband, eine Presse drückt die Nagelplatten in das Holz","sicher":true},
+  {"schritt":2,"stelle":"Wer eine verklemmte Palette lösen muss, greift mit der Hand von vorne rein, während die Anlage noch im Takt ist","sicher":true},
+  {"schritt":3,"stelle":"Die fertigen Paletten werden per Hand vom Band genommen","sicher":true},
+  {"schritt":4,"stelle":"und gestapelt, einzelne Paletten wiegen gut zwanzig Kilo, mehr als tausend am Tag","sicher":true},
+  {"schritt":5,"stelle":"den Nagelabfall kehrt man am Ende der Schicht zusammen","sicher":false},
+  {"schritt":6,"stelle":"Rüsten macht der Schichtführer, wenn die Nagelkassette leer ist, dazu fasst er in die Maschine","sicher":true}]}
