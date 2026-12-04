@@ -1,10 +1,16 @@
 {
  "id": "L003",
  "begonnen": "2026-12-04",
- "schritt": "zyklus",
- "notizen": [],
+ "schritt": "bericht",
+ "notizen": [
+  "Regelwerkstexte holen ging nicht: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+  "Beleg-Lauf ausgelassen: Die Regelwerkstexte fehlen in dieser Umgebung (/home/claude/regelwerk-text)."
+ ],
  "vorrat": null,
  "zyklus": "Z007",
  "beleglauf": null,
- "fertig": false
+ "fertig": true,
+ "freigabe": null,
+ "nachricht": "Werkzeugkoffer L003: ACHTUNG: Belege ausgefallen, Regelwerkstexte fehlten. Prüfrunde 94 %. 7 neue Regeln, 14 Stammdaten. 100/166 Regeln belegt.",
+ "beendet": "2026-12-04"
 }

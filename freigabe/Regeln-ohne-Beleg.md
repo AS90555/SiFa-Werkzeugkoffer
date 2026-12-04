@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 03.12.2026. 59 von 159 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 04.12.2026. 66 von 166 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -418,3 +418,52 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Gefährdung:** Last fällt, rutscht oder trifft Personen
 - **Maßnahmen:** Auflage mit Anschlag oder Ablaufsicherung, Hebehilfe oder Rollenbock für schwere Teile · Schwere Teile zu zweit oder mit Hebehilfe legen, Füße aus dem Fallbereich halten · Sicherheitsschuhe tragen
 - **Genannte Quellen:** Betriebssicherheitsverordnung, DGUV Vorschrift 1 Grundsätze der Prävention
+
+## R159 Schleifen mit Handmaschine: Hand am laufenden Schleifmittel
+
+- **Gilt, wenn:** Schleifen UND Handgeführte Maschine
+- **Gefährdung:** Kontakt mit laufendem Werkzeug
+- **Maßnahmen:** Schleifmaschine mit Schalter einsetzen, der beim Loslassen abschaltet, und mit möglichst weit abgedecktem Schleifmittel · Werkstück sicher auflegen und festlegen, damit es beim Schleifen nicht nachgreift oder wegrutscht · Arbeitsplatz so einrichten, dass die Maschine ohne Einklemmen der Hand zwischen Werkstück, Wand und Kante geführt werden kann · Beschäftigte zum sicheren Führen der Maschine unterweisen
+- **Genannte Quellen:** Betriebssicherheitsverordnung, Arbeitsschutzgesetz
+
+## R160 Gebinde mit Flüssigkeit ohne Auffangwanne
+
+- **Gilt, wenn:** Flüssiger Gefahrstoff in Gebinden ohne Auffangwanne gelagert
+- **Gefährdung:** Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe
+- **Maßnahmen:** Gebinde mit flüssigen Gefahrstoffen auf geeignete Auffangwannen stellen · Stoffe, die miteinander reagieren können, getrennt lagern · Ausgelaufenen Stoff sofort mit geeignetem Bindemittel aufnehmen und Beschäftigte dazu unterweisen
+- **Genannte Quellen:** Gefahrstoffverordnung, TRGS 510 Lagerung von Gefahrstoffen in ortsbeweglichen Behältern
+
+## R161 Wegfliegende Späne und Splitter
+
+- **Gilt, wenn:** Vorgang, bei dem Späne, Splitter oder Grate wegfliegen können
+- **Gefährdung:** Augen- und Gesichtsverletzung durch wegfliegende Späne und Splitter
+- **Maßnahmen:** Spritz- oder Splitterschutz an der Arbeitsstelle anbringen · Tragen der Schutzbrille bereitstellen, anweisen und überwachen · Schutzbrille oder Gesichtsschutz tragen
+- **Genannte Quellen:** PSA-Benutzungsverordnung, Arbeitsschutzgesetz
+
+## R162 Blei an Auswuchtgewichten
+
+- **Gilt, wenn:** Blei oder bleihaltiger Werkstoff: Hautkontakt, Abrieb und Staub beim Anfassen und Abkratzen
+- **Gefährdung:** Gesundheitsschaden durch Gefahrstoff nach Einstufung
+- **Maßnahmen:** Bleigewichte in geschlossenen, beschrifteten Behältern aufbewahren, nicht offen liegen lassen · Gefährdungsbeurteilung für den Umgang mit Blei erstellen und Beschäftigte unterweisen; vor Pausen und Arbeitsende Hände waschen, nicht am Arbeitsplatz essen · Handschuhe tragen, Abrieb und Staub nicht einatmen
+- **Genannte Quellen:** Gefahrstoffverordnung
+
+## R163 Bremsbelagstaub
+
+- **Gilt, wenn:** Bremsbelagstaub, der beim Schleifen oder Ausblasen in der Luft liegt
+- **Gefährdung:** Atemwegserkrankung durch Staub
+- **Maßnahmen:** Staub an der Entstehungsstelle absaugen, nicht trocken ausblasen · Staub feucht oder mit geeignetem Sauger aufnehmen, nicht kehren; Arbeitsbereich abgrenzen · Atemschutz nach Gefährdungsbeurteilung tragen
+- **Genannte Quellen:** Gefahrstoffverordnung
+
+## R164 Feder unter Spannung
+
+- **Gilt, wenn:** Feder oder Federspeicher unter Spannung, kann beim Lösen oder Spannen unkontrolliert freiwerden
+- **Gefährdung:** Getroffen werden von Klammer oder Teil
+- **Maßnahmen:** Vorgesehene Spannvorrichtung benutzen und funktionsfähig halten, nicht mit Hebel nachhelfen · Arbeitsanweisung des Herstellers beachten, Beschäftigte unterweisen, Unbeteiligte fernhalten · Gesichtsschutz und Handschuhe tragen
+- **Genannte Quellen:** Betriebssicherheitsverordnung
+
+## R165 Arbeiten auf Holzböcken mit Bohle
+
+- **Gilt, wenn:** Holzböcke mit Bohle oder Bock als Standplatz über dem Boden
+- **Gefährdung:** Absturz aus der Höhe
+- **Maßnahmen:** Standsicheres Gerüst oder Arbeitsbühne mit Seitenschutz statt Böcken mit Bohle einsetzen · Standplatz vor Arbeitsbeginn auf Standsicherheit prüfen, nur für kurze Arbeiten dulden · Unterweisung der Beschäftigten zu sicheren Standplätzen
+- **Genannte Quellen:** TRBS 2121 Teil 2 Gefährdung bei der Verwendung von Leitern
