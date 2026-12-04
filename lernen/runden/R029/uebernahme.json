@@ -1,0 +1,34 @@
+{
+ "runde": "R029",
+ "uebernommen": {
+  "merkmale": [
+   "v.wegfliegend",
+   "u.ohne_auffangwanne"
+  ],
+  "gefaehrdungen": [
+   "g-augen-splitter"
+  ],
+  "stammdaten": [
+   "material/heisses_bad",
+   "material/schild_alu",
+   "material/schleifstaub",
+   "vorgang/meisseln",
+   "umgebung/ohne_auffangwanne"
+  ],
+  "woerter": [
+   "grad beheizt",
+   "riecht stechend, stechender geruch",
+   "portalschild, portalschilder, aluminiumschild",
+   "schleifstaub",
+   "druckluftmeißel"
+  ],
+  "regeln": [
+   "R159 Schleifen mit Handmaschine: Hand am laufenden Schleifmittel",
+   "R160 Gebinde mit Flüssigkeit ohne Auffangwanne",
+   "R161 Wegfliegende Späne und Splitter"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 36
+}

@@ -2403,5 +2403,47 @@
    "nachlauf"
   ],
   "ausfuehrung": "nachlauf_antrieb"
+ },
+ {
+  "worte": [
+   "grad beheizt"
+  ],
+  "material": [
+   "heisses_bad"
+  ]
+ },
+ {
+  "worte": [
+   "riecht stechend",
+   "stechender geruch"
+  ],
+  "material": [
+   "prozessrauch"
+  ]
+ },
+ {
+  "worte": [
+   "portalschild",
+   "portalschilder",
+   "aluminiumschild"
+  ],
+  "material": [
+   "schild_alu"
+  ]
+ },
+ {
+  "worte": [
+   "schleifstaub"
+  ],
+  "material": [
+   "schleifstaub"
+  ]
+ },
+ {
+  "worte": [
+   "druckluftmeißel"
+  ],
+  "vorgang": "meisseln",
+  "ausfuehrung": "handmaschine"
  }
 ]

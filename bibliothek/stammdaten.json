@@ -855,6 +855,29 @@
     "m.metall",
     "m.schwer"
    ]
+  },
+  {
+   "id": "heisses_bad",
+   "name": "Beheiztes Bad, heiße Badflüssigkeit",
+   "merkmale": [
+    "m.heiss"
+   ]
+  },
+  {
+   "id": "schild_alu",
+   "name": "Großes Schild aus Aluminium, Portalschild",
+   "merkmale": [
+    "m.alu",
+    "m.metall",
+    "m.sperrig"
+   ]
+  },
+  {
+   "id": "schleifstaub",
+   "name": "Feiner Schleifstaub, der sich auf Flächen ablagert",
+   "merkmale": [
+    "m.staub"
+   ]
   }
  ],
  "vorgang": [
@@ -1429,6 +1452,14 @@
    "merkmale": [
     "v.auflegen_hand"
    ]
+  },
+  {
+   "id": "meisseln",
+   "name": "Abschlagen, Meißeln, Gussputzen mit Meißel",
+   "merkmale": [
+    "v.abtragend",
+    "v.wegfliegend"
+   ]
   }
  ],
  "ausfuehrung": [
@@ -1987,6 +2018,13 @@
    "name": "Hydraulisch bewegtes Tor mit Quetschstelle zur Mauer",
    "merkmale": [
     "u.quetschstelle"
+   ]
+  },
+  {
+   "id": "ohne_auffangwanne",
+   "name": "Gebinde mit Flüssigkeit ohne Auffangwanne",
+   "merkmale": [
+    "u.ohne_auffangwanne"
    ]
   }
  ]

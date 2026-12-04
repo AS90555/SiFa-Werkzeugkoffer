@@ -1,0 +1,63 @@
+{"runde": "R029",
+ "merkmale": [
+  {"id": "v.wegfliegend", "name": "Vorgang, bei dem Späne, Splitter oder Grate wegfliegen können"},
+  {"id": "u.ohne_auffangwanne", "name": "Flüssiger Gefahrstoff in Gebinden ohne Auffangwanne gelagert"}
+ ],
+ "gefaehrdungen": [
+  {"id": "g-augen-splitter", "faktor": 1, "name": "Augen- und Gesichtsverletzung durch wegfliegende Späne und Splitter",
+   "anlass": [{"kennung": "R029-08", "stelle": "Die Schutzbrille hängt an einem Haken"}, {"kennung": "R029-06", "stelle": "die Sägespäne fliegen bis herüber"}]}
+ ],
+ "stammdaten": [
+  {"typ": "material", "id": "heisses_bad", "name": "Beheiztes Bad, heiße Badflüssigkeit", "merkmale": ["m.heiss"],
+   "anlass": [{"kennung": "R029-01", "stelle": "Das Bad ist auf etwa 60 Grad beheizt"}, {"kennung": "R022-13", "stelle": "Das Bad ist auf etwa fünfzig Grad beheizt"}]},
+  {"typ": "material", "id": "schild_alu", "name": "Großes Schild aus Aluminium, Portalschild", "merkmale": ["m.alu", "m.metall", "m.sperrig"],
+   "anlass": [{"kennung": "R029-03", "stelle": "Die Schilder sind aus Aluminium"}]},
+  {"typ": "material", "id": "schleifstaub", "name": "Feiner Schleifstaub, der sich auf Flächen ablagert", "merkmale": ["m.staub"],
+   "anlass": [{"kennung": "R029-06", "stelle": "der Schleifstaub liegt überall auf den Regalen"}]},
+  {"typ": "vorgang", "id": "meisseln", "name": "Abschlagen, Meißeln, Gussputzen mit Meißel", "merkmale": ["v.abtragend", "v.wegfliegend"],
+   "anlass": [{"kennung": "R029-08", "stelle": "Angüsse und Grate mit dem Druckluftmeißel abgeschlagen"}]},
+  {"typ": "umgebung", "id": "ohne_auffangwanne", "name": "Gebinde mit Flüssigkeit ohne Auffangwanne", "merkmale": ["u.ohne_auffangwanne"],
+   "anlass": [{"kennung": "R029-07", "stelle": "Eine Auffangwanne fehlt"}, {"kennung": "R020-01", "stelle": "teilweise ohne Auffangwanne"}]}
+ ],
+ "woerter": [
+  {"worte": ["grad beheizt"], "material": ["heisses_bad"]},
+  {"worte": ["riecht stechend", "stechender geruch"], "material": ["prozessrauch"]},
+  {"worte": ["portalschild", "portalschilder", "aluminiumschild"], "material": ["schild_alu"]},
+  {"worte": ["schleifstaub"], "material": ["schleifstaub"]},
+  {"worte": ["druckluftmeißel"], "vorgang": "meisseln", "ausfuehrung": "handmaschine"}
+ ],
+ "regeln": [
+  {"name": "Schleifen mit Handmaschine: Hand am laufenden Schleifmittel", "wenn": {"alle": ["v.schleifen", "a.handmaschine"]},
+   "entsteht": "Bei der handgeführten Schleifmaschine kann die Hand an das laufende Schleifmittel geraten, besonders wenn der Platz eng ist und das Werkstück nah an Wand oder Kante liegt",
+   "gefaehrdung": "g-werkzeug",
+   "massnahmen": [
+    {"art": "T", "text": "Schleifmaschine mit Schalter einsetzen, der beim Loslassen abschaltet, und mit möglichst weit abgedecktem Schleifmittel"},
+    {"art": "T", "text": "Werkstück sicher auflegen und festlegen, damit es beim Schleifen nicht nachgreift oder wegrutscht"},
+    {"art": "O", "text": "Arbeitsplatz so einrichten, dass die Maschine ohne Einklemmen der Hand zwischen Werkstück, Wand und Kante geführt werden kann"},
+    {"art": "O", "text": "Beschäftigte zum sicheren Führen der Maschine unterweisen"}],
+   "quellen": ["betrsichv", "arbschg"],
+   "anlass": [{"kennung": "R029-04", "stelle": "Der Schleifplatz ist eng, die Stufen stehen nah an der Wand"}, {"kennung": "R028-16", "stelle": "deren Schleifband schnell läuft"}]},
+  {"name": "Gebinde mit Flüssigkeit ohne Auffangwanne", "wenn": "u.ohne_auffangwanne",
+   "entsteht": "Läuft ein Gebinde aus oder tropft es, gelangt der Stoff auf den Boden und zu Personen, weil nichts ihn auffängt",
+   "gefaehrdung": "g-stoff-unkontrolliert",
+   "massnahmen": [
+    {"art": "T", "text": "Gebinde mit flüssigen Gefahrstoffen auf geeignete Auffangwannen stellen"},
+    {"art": "O", "text": "Stoffe, die miteinander reagieren können, getrennt lagern"},
+    {"art": "O", "text": "Ausgelaufenen Stoff sofort mit geeignetem Bindemittel aufnehmen und Beschäftigte dazu unterweisen"}],
+   "quellen": ["gefstoffv", "trgs-510"],
+   "anlass": [{"kennung": "R029-07", "stelle": "Eine Auffangwanne fehlt"}, {"kennung": "R020-01", "stelle": "teilweise ohne Auffangwanne"}]},
+  {"name": "Wegfliegende Späne und Splitter", "wenn": "v.wegfliegend",
+   "entsteht": "Beim Abschlagen oder Sägen fliegen Späne, Grate oder Splitter weg und können Augen und Gesicht treffen",
+   "gefaehrdung": "g-augen-splitter",
+   "massnahmen": [
+    {"art": "T", "text": "Spritz- oder Splitterschutz an der Arbeitsstelle anbringen"},
+    {"art": "O", "text": "Tragen der Schutzbrille bereitstellen, anweisen und überwachen"},
+    {"art": "P", "text": "Schutzbrille oder Gesichtsschutz tragen"}],
+   "quellen": ["psa-bv", "arbschg"],
+   "anlass": [{"kennung": "R029-08", "stelle": "Die Schutzbrille hängt an einem Haken"}, {"kennung": "R029-06", "stelle": "die Sägespäne fliegen bis herüber"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "In den Durchgang ragende Palette mit Rohren: Anstoßen und Herabfallen", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R029-02", "stelle": "die in den Durchgang ragt"}]}
+ ],
+ "erledigt": ["Verbrühen am heißen Bad beim Einhängen", "Wasserstoffperoxid-Kanister ohne Auffangwanne", "Schnell laufendes Schleifband der Handmaschine: Handverletzung"]}

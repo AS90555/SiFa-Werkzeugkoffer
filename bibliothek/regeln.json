@@ -7407,5 +7407,126 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R159",
+  "name": "Schleifen mit Handmaschine: Hand am laufenden Schleifmittel",
+  "wenn": {
+   "alle": [
+    "v.schleifen",
+    "a.handmaschine"
+   ]
+  },
+  "entsteht": "Bei der handgeführten Schleifmaschine kann die Hand an das laufende Schleifmittel geraten, besonders wenn der Platz eng ist und das Werkstück nah an Wand oder Kante liegt",
+  "gefaehrdung": "g-werkzeug",
+  "massnahmen": [
+   {
+    "id": "R159-M1",
+    "art": "T",
+    "text": "Schleifmaschine mit Schalter einsetzen, der beim Loslassen abschaltet, und mit möglichst weit abgedecktem Schleifmittel"
+   },
+   {
+    "id": "R159-M2",
+    "art": "T",
+    "text": "Werkstück sicher auflegen und festlegen, damit es beim Schleifen nicht nachgreift oder wegrutscht"
+   },
+   {
+    "id": "R159-M3",
+    "art": "O",
+    "text": "Arbeitsplatz so einrichten, dass die Maschine ohne Einklemmen der Hand zwischen Werkstück, Wand und Kante geführt werden kann"
+   },
+   {
+    "id": "R159-M4",
+    "art": "O",
+    "text": "Beschäftigte zum sicheren Führen der Maschine unterweisen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   },
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R160",
+  "name": "Gebinde mit Flüssigkeit ohne Auffangwanne",
+  "wenn": "u.ohne_auffangwanne",
+  "entsteht": "Läuft ein Gebinde aus oder tropft es, gelangt der Stoff auf den Boden und zu Personen, weil nichts ihn auffängt",
+  "gefaehrdung": "g-stoff-unkontrolliert",
+  "massnahmen": [
+   {
+    "id": "R160-M1",
+    "art": "T",
+    "text": "Gebinde mit flüssigen Gefahrstoffen auf geeignete Auffangwannen stellen"
+   },
+   {
+    "id": "R160-M2",
+    "art": "O",
+    "text": "Stoffe, die miteinander reagieren können, getrennt lagern"
+   },
+   {
+    "id": "R160-M3",
+    "art": "O",
+    "text": "Ausgelaufenen Stoff sofort mit geeignetem Bindemittel aufnehmen und Beschäftigte dazu unterweisen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   },
+   {
+    "id": "trgs-510",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R161",
+  "name": "Wegfliegende Späne und Splitter",
+  "wenn": "v.wegfliegend",
+  "entsteht": "Beim Abschlagen oder Sägen fliegen Späne, Grate oder Splitter weg und können Augen und Gesicht treffen",
+  "gefaehrdung": "g-augen-splitter",
+  "massnahmen": [
+   {
+    "id": "R161-M1",
+    "art": "T",
+    "text": "Spritz- oder Splitterschutz an der Arbeitsstelle anbringen"
+   },
+   {
+    "id": "R161-M2",
+    "art": "O",
+    "text": "Tragen der Schutzbrille bereitstellen, anweisen und überwachen"
+   },
+   {
+    "id": "R161-M3",
+    "art": "P",
+    "text": "Schutzbrille oder Gesichtsschutz tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "psa-bv",
+    "stelle": null
+   },
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]
