@@ -1,0 +1,42 @@
+{
+  "id": "R031-10",
+  "branche": "Gerätebau",
+  "arbeitsplatz": "Säulenbohrmaschine für Bohren und Gewindeschneiden",
+  "gefaehrdungen": [
+    {
+      "text": "Das Werkstück löst sich aus dem lose stehenden Schraubstock und reißt Hand oder Finger in den Bohrer oder quetscht sie.",
+      "faktor": 1,
+      "anlass": "der lose auf dem Tisch steht"
+    },
+    {
+      "text": "Die Hand wird am drehenden Bohrer erfasst, wenn Späne von Hand vom Bohrer gezogen werden.",
+      "faktor": 1,
+      "anlass": "die man mit der Hand vom Bohrer zieht"
+    },
+    {
+      "text": "Späne oder Bohrsplitter fliegen in die Augen, weil keine Schutzbrille getragen wird.",
+      "faktor": 1,
+      "anlass": "Die Person hat keine Schutzbrille auf, die hängt ungenutzt am Haken"
+    },
+    {
+      "text": "Der Kühlschmierstoff gelangt über die Haut in den Körper und kann Hautreizungen verursachen, weil er von Hand mit dem Pinsel aufgetragen wird.",
+      "faktor": 3,
+      "anlass": "Auf der Maschine liegt Kühlschmierstoff in einer Flasche"
+    },
+    {
+      "text": "Bei schlechter Beleuchtung übersieht man Bohrer und Hand am Werkstück und verletzt sich.",
+      "faktor": 8,
+      "anlass": "Die Lampe über der Maschine ist kaputt, es ist dunkel"
+    },
+    {
+      "text": "Der Lärm des Kompressors führt bei dauerhafter Einwirkung zu Gehörschäden.",
+      "faktor": 7,
+      "anlass": "Nebenan läuft der Kompressor für die Schlagschrauber, er ist laut"
+    },
+    {
+      "text": "Man rutscht auf den Schmierresten am Boden aus und stürzt.",
+      "faktor": 11,
+      "anlass": "Auf dem Boden liegen Schmierreste, die erst am Schichtende aufgewischt werden"
+    }
+  ]
+}

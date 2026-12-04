@@ -1,0 +1,42 @@
+{
+  "id": "R031-09",
+  "branche": "Metall, Landmaschinenbau",
+  "arbeitsplatz": "Richtplatz für Pflugrahmen",
+  "gefaehrdungen": [
+    {
+      "text": "Ein Rahmen oder die Last rutscht von der provisorisch gesicherten Kette und quetscht Hände oder Füße des Richters oder Helfers.",
+      "faktor": 1,
+      "anlass": "die Anschlagpunkte sind provisorisch mit Draht gesichert"
+    },
+    {
+      "text": "Splitter oder Späne fliegen beim Schlagen in die Augen, weil die Schutzbrille nicht getragen wird.",
+      "faktor": 1,
+      "anlass": "Eine Schutzbrille liegt auf dem Schaltkasten, sie wird nicht immer getragen"
+    },
+    {
+      "text": "Der Propanbrenner entzündet Späne oder Ölreste am Boden, und die ungesicherte Gasflasche kann in Brand geraten oder bersten.",
+      "faktor": 5,
+      "anlass": "der Richter erwärmt verzogene Stellen mit einem Propanbrenner, die Gasflasche steht ungesichert neben dem Platz"
+    },
+    {
+      "text": "Der Richter verbrennt sich an den durch die Brennerhitze erwärmten Stellen des Stahls.",
+      "faktor": 6,
+      "anlass": "der Richter erwärmt verzogene Stellen mit einem Propanbrenner"
+    },
+    {
+      "text": "Der Lärm beim Schlagen führt bei dauerhafter Einwirkung zu Gehörschäden.",
+      "faktor": 7,
+      "anlass": "Es ist laut, wenn der Hammer auf den Stahl trifft, man muss die Stimme heben"
+    },
+    {
+      "text": "Kälte im Winter und Hitze im Sommer unter dem Dach belasten Kreislauf und Konzentration beim Richten.",
+      "faktor": 8,
+      "anlass": "Die Halle ist zugig und im Winter kalt, im Sommer heiß unter dem Dach"
+    },
+    {
+      "text": "Man rutscht auf Spänen und Ölresten aus und stürzt, auch neben dem Richtplatz.",
+      "faktor": 11,
+      "anlass": "Auf dem Boden liegen Späne, Schweißschlacke und Ölreste"
+    }
+  ]
+}

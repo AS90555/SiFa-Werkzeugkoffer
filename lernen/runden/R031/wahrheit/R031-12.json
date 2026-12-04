@@ -1,0 +1,42 @@
+{
+  "id": "R031-12",
+  "branche": "Holz, Spielplatzgerätebau",
+  "arbeitsplatz": "Zuschnitt und Montage im Freien",
+  "gefaehrdungen": [
+    {
+      "text": "Ohne Schutzhaube kann das Sägeblatt Hände oder Finger verletzen, und das Holz kann zurückschlagen.",
+      "faktor": 1,
+      "anlass": "Die Handkreissäge hat keine Schutzhaube, die liegt im Auto"
+    },
+    {
+      "text": "Holzstaub wird eingeatmet und reizt Atemwege und Haut.",
+      "faktor": 3,
+      "anlass": "Die Säge macht Staub, man steht im Sägemehl"
+    },
+    {
+      "text": "Lösemittel aus der Lasur gelangen über Atemluft oder Haut in den Körper und reizen Schleimhäute.",
+      "faktor": 3,
+      "anlass": "Die Lasur auf Lösemittelbasis riecht stark"
+    },
+    {
+      "text": "Der Dauerlärm der Säge schädigt auf Dauer das Gehör.",
+      "faktor": 7,
+      "anlass": "Die Säge ist laut, man hört sie bis zum Parkplatz"
+    },
+    {
+      "text": "Hitze im Sommer belastet Kreislauf und Konzentration, ohne Schatten auch den Schutz vor Sonne.",
+      "faktor": 8,
+      "anlass": "Im Sommer ist es sehr heiß, Mittag gibt es keinen Schatten"
+    },
+    {
+      "text": "Das Heben und Tragen schwerer Balken zu zweit belastet Rücken und Schultern.",
+      "faktor": 9,
+      "anlass": "Die Balken werden zu zweit angehoben, sie wiegen dreißig bis vierzig Kilogramm"
+    },
+    {
+      "text": "Man stolpert über die Stolperkanten im Hof und stürzt, auch mit schweren Balken in den Armen.",
+      "faktor": 11,
+      "anlass": "bei der Palette stehen Stolperkanten hervor"
+    }
+  ]
+}

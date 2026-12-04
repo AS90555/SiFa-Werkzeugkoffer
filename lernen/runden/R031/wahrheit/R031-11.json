@@ -1,0 +1,42 @@
+{
+  "id": "R031-11",
+  "branche": "Holz, Baustoffhandel",
+  "arbeitsplatz": "Lagerplatz für Kanthölzer",
+  "gefaehrdungen": [
+    {
+      "text": "Ein unzureichend abgestützter Stapel kippt oder stürzt um und erschlägt oder quetscht die Personen am Stapel.",
+      "faktor": 1,
+      "anlass": "Ein Stapel wird teilweise ohne Abstützung gebaut, die Seitenstützen fehlen"
+    },
+    {
+      "text": "Das Stahlband springt beim Durchschneiden hoch und verletzt Hände oder Gesicht.",
+      "faktor": 1,
+      "anlass": "das Band wird mit einer Zange durchgeschnitten, dabei springt es manchmal hoch"
+    },
+    {
+      "text": "Das Holzschutzmittel gelangt über die Haut in den Körper und kann Hautreizungen auslösen.",
+      "faktor": 3,
+      "anlass": "das Mittel riecht stark, und an den Händen bleibt es kleben"
+    },
+    {
+      "text": "Das wiederholte Heben und Stapeln der Kanthölzer bis in Schulterhöhe belastet Rücken und Schultern.",
+      "faktor": 9,
+      "anlass": "Gestapelt wird von Hand in Lagen"
+    },
+    {
+      "text": "Ein Mann stürzt vom Stapel in die Tiefe, wenn er oben beim Heranziehen der Hölzer das Gleichgewicht verliert.",
+      "faktor": 11,
+      "anlass": "Ein Mann steht oben auf dem Stapel und zieht die Hölzer heran"
+    },
+    {
+      "text": "Man rutscht auf dem nassen Platz aus und stürzt, besonders bei Regen.",
+      "faktor": 11,
+      "anlass": "Der Platz ist im Regen rutschig"
+    },
+    {
+      "text": "Fahrzeuge auf der Straße erfassen Personen am Lagerplatz, weil der Platz nicht abgesperrt ist.",
+      "faktor": 11,
+      "anlass": "Es gibt keine Absperrung zur Straße, Autos fahren vorbei"
+    }
+  ]
+}
