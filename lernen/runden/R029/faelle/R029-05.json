@@ -1,0 +1,23 @@
+{"id":"R029-05","name":"R029-05","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Lösungsmittelkleber","material":"leim","sdb":null,"h":[]}],
+"stationen":[{"nr":1,"name":"Leimpresse mit Plattenzuschnitt","bereich":"Türenfertigung","personen":2,"umgebung":["taktarbeit","sommerwaerme","boden","dunkel","zwangshaltung"],"angaben":{"last_kg":30,"gleichfoermig":true},
+"schritte":[
+{"vorgang":"maschine_bedienen","ausfuehrung":"halbautomat","material":["plattenware","rahmen","leim","daempfe_loesemittel"]},
+{"vorgang":"saegen","ausfuehrung":"stationaer_handvorschub","material":["plattenware"]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":["plattenware"]},
+{"vorgang":"abblasen","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+"wuensche":[
+{"text":"Der Leim wird vorher mit einer Auftragsmaschine aufgebracht","fehlt":"Ausführung für die Leim-Auftragsmaschine; Schritt Leim auftragen weggelassen"},
+{"text":"hydraulische Etagenpresse mit vier Ebenen, Bediener drückt Start, während die Hand zwischen den Platten liegt","fehlt":"Ausführung Etagenpresse mit Handeingriff; als Halbautomat mit Einlegen von Hand angenähert"},
+{"text":"Rüsten macht der Vorarbeiter","fehlt":"Keine Beschreibung der Tätigkeit, daher kein Schritt"}],
+"maengel":[
+{"text":"Der Schutzkasten ist hochgeklappt, weil er beim Einrichten stört","art":"schutzeinrichtung","gegenstand":"Schutzkasten der Formatkreissäge"},
+{"text":"während die Hand noch zwischen den Platten liegt, drückt der Bediener den Start","art":"arbeitsweise","gegenstand":"Start der Presse mit der Hand zwischen den Platten"},
+{"text":"Die Absaugung läuft, aber der Abzug sitzt weit weg von der Auflage","art":"lueftung","gegenstand":"Absaugung an der Presse"},
+{"text":"auf dem Boden liegt Holzstaub und Späne","art":"weg_boden","gegenstand":"Boden an der Presse"},
+{"text":"über der Presse ist die Beleuchtung schwach","art":"beleuchtung","gegenstand":"Beleuchtung über der Presse"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Die Platten werden von Hand eingelegt ... dann fährt die Presse zu","sicher":false},
+{"schritt":2,"stelle":"Am Zuschnitt läuft eine Formatkreissäge, die Platten schiebt man von Hand über den Tisch","sicher":true},
+{"schritt":3,"stelle":"Die Platten wiegen um die dreißig Kilo, gelegentlich hebt man sie über Kopf in die Presse","sicher":true},
+{"schritt":4,"stelle":"die Reinigung am Schichtende machen die Bediener selbst mit Druckluft","sicher":true}]}

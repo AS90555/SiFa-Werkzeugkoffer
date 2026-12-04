@@ -1,0 +1,24 @@
+{"id":"R029-07","name":"R029-07","betrieb":{},"angaben":{},
+"stoffe":[{"id":"s1","name":"Salpetersäure-Mischung","material":"beize_saeure","sdb":null,"h":[]},
+{"id":"s2","name":"Säuren und Laugen im Chemikalienschrank","material":"beize_saeure","sdb":null,"h":[]}],
+"stationen":[{"nr":1,"name":"Passivierbad","bereich":"Metallbau","personen":2,"umgebung":["werkstatt"],"angaben":{},
+"schritte":[
+{"vorgang":"beizen","ausfuehrung":"tauchwanne_offen","material":["beize_saeure","metallwerkstueck"]},
+{"vorgang":"heben","ausfuehrung":"hebezeug","material":["metallwerkstueck"]},
+{"vorgang":"anmischen","ausfuehrung":"von_hand","material":["beize_saeure"]},
+{"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["metallwerkstueck"]}]}],
+"wuensche":[
+{"text":"die Dämpfe steigen auf, es riecht stechend","fehlt":"Material Säuredämpfe in der Atemluft (vorhanden ist nur Lösemitteldampf)"},
+{"text":"Edelstahltanks","fehlt":"Genaues Material Edelstahltank; als Metallwerkstück angenähert"},
+{"text":"die Säurekonzentration wird einmal in der Woche geprüft","fehlt":"Keine Beschreibung der Prüfung, daher kein Schritt"}],
+"maengel":[
+{"text":"die Absaugung über dem Becken ist schwach eingestellt","art":"lueftung","gegenstand":"Absaugung über dem Passivierbad"},
+{"text":"Säuren und Laugen stehen zusammen, die Gebinde sind nicht getrennt","art":"stoff_lagerung","gegenstand":"Chemikalienschrank"},
+{"text":"einige stehen direkt am Boden","art":"stoff_lagerung","gegenstand":"Gebinde am Boden"},
+{"text":"Eine Auffangwanne fehlt","art":"stoff_lagerung","gegenstand":"Auffangwanne am Chemikalienlager"},
+{"text":"Schutzhandschuhe liegen im Regal, Schürze und Gesichtsschutz hängen daneben, ob sie benutzt werden, hängt vom Kollegen ab","art":"psa","gegenstand":"Schutzhandschuhe, Schürze und Gesichtsschutz"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Edelstahltanks ... in einem Bad behandelt","sicher":true},
+{"schritt":2,"stelle":"Der Tank wird mit einem Kran eingehängt und eingetaucht","sicher":true},
+{"schritt":3,"stelle":"die man von Hand aus Gebinden nachfüllt","sicher":true},
+{"schritt":4,"stelle":"Gespült wird in einem Becken daneben mit einem Schlauch","sicher":false}]}

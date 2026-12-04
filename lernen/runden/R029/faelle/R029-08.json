@@ -1,0 +1,127 @@
+{
+ "id": "R029-08",
+ "name": "R029-08",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Gussputztisch",
+   "bereich": "Gießerei, Gussputzen",
+   "personen": 2,
+   "umgebung": [
+    "laerm_umgebung",
+    "dunkel",
+    "boden",
+    "vibration"
+   ],
+   "angaben": {
+    "last_kg": 20
+   },
+   "schritte": [
+    {
+     "vorgang": "entgraten",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "metallwerkstueck",
+      "formsand",
+      "heisses_werkstueck"
+     ]
+    },
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": [
+      "metallwerkstueck",
+      "formsand"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallwerkstueck"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "formsand"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "formsand"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Das Ausleeren geschieht mit einem Kran und einem Rütteltisch",
+   "fehlt": "Ausführung Rütteltisch; nur der Kran ist als Schritt erfasst"
+  },
+  {
+   "text": "Rüsten und Druckluftwartung macht die Instandhaltung",
+   "fehlt": "Keine Beschreibung der Tätigkeit, daher kein Schritt"
+  },
+  {
+   "text": "Bei jedem Schlag fliegt Quarzsand hoch",
+   "fehlt": "Quarzsand ist nur als Material, nicht als Gefahrstoff mit Datenblatt erfassbar"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "getragen werden sie nur, wenn es unangenehm wird",
+   "art": "psa",
+   "gegenstand": "Gehörschützer"
+  },
+  {
+   "text": "die Absaugung ist eine alte Haube über dem Tisch, sie ist oft verstopft",
+   "art": "lueftung",
+   "gegenstand": "Absaughaube über dem Tisch"
+  },
+  {
+   "text": "Der Meißel hängt an einem Schlauch, der über den Boden läuft",
+   "art": "weg_boden",
+   "gegenstand": "Druckluftschlauch am Boden"
+  },
+  {
+   "text": "Die Beleuchtung ist gelb und in den Ecken dunkel",
+   "art": "beleuchtung",
+   "gegenstand": "Beleuchtung in der Halle"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Angüsse und Grate mit dem Druckluftmeißel abgeschlagen",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Das Ausleeren geschieht mit einem Kran",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "bei jedem Wechsel hebt man sie von Hand auf den Tisch",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Reinigung nach der Schicht mit Besen und Druckluft",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Reinigung nach der Schicht mit Besen und Druckluft",
+   "sicher": true
+  }
+ ]
+}

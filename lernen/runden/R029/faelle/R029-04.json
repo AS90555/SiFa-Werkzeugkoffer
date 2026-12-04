@@ -1,0 +1,15 @@
+{"id":"R029-04","name":"R029-04","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Lacke im Schrank neben dem Schleifplatz","material":"lack","sdb":null,"h":[]},
+  {"id":"s2","name":"Leime im Schrank neben dem Schleifplatz","material":"leim","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Schleifplatz Treppenstufen","bereich":"Tischlerei, Treppenbau","personen":1,"umgebung":["eng","dunkel","boden"],"angaben":{"hartholz":true},
+  "schritte":[
+   {"vorgang":"schleifen","ausfuehrung":"handmaschine","material":["treppenteil","holzstaub"]},
+   {"vorgang":"schleifen_hand","ausfuehrung":"von_hand","material":["treppenteil","holzstaub"]}]}],
+ "wuensche":[{"text":"jede Stufe ist etwa einen Meter lang und ziemlich schwer","fehlt":"Kein Gewicht genannt, keine Angabe eingetragen"},
+  {"text":"Die Maschine und die Absaugung reinigt der Schreiner selbst am Ende der Woche","fehlt":"Keine Beschreibung der Tätigkeit, Schritt weggelassen"}],
+ "maengel":[{"text":"Den Staub saugt eine kleine Absaugung an der Maschine ab, aber nur wenn sie eingeschaltet ist, und sie ist oft aus.","art":"lueftung","gegenstand":"Absaugung am Schleifer"},
+  {"text":"Der Staub liegt auf dem Boden, auf den Böcken und auf den Regalen.","art":"weg_boden","gegenstand":"Boden und Ablagen"},
+  {"text":"die Beleuchtung ist eine einzelne Lampe, die flackert","art":"beleuchtung","gegenstand":"Lampe am Schleifplatz"},
+  {"text":"den Filter wechselt niemand regelmäßig","art":"organisation","gegenstand":"Filterwechsel der Absaugung"}],
+ "zuordnung":[{"schritt":1,"stelle":"Geschliffen wird mit einem Exzenterschleifer","sicher":true},
+  {"schritt":2,"stelle":"zum Feinschliff von Hand mit Schleifklotz und Papier","sicher":true}]}

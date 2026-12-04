@@ -1,0 +1,24 @@
+{"id":"R029-06","name":"R029-06","betrieb":{},"angaben":{},
+"stoffe":[],
+"stationen":[{"nr":1,"name":"Gattersäge","bereich":"Sägewerk","personen":3,"umgebung":["laerm_umgebung","kalt","boden"],"angaben":{},
+"schritte":[
+{"vorgang":"heben","ausfuehrung":"hebezeug","material":["rundholz"]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":["schnittholz"]},
+{"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage","schneidwerkzeug"]},
+{"vorgang":"schleifen","ausfuehrung":"stationaer_handvorschub","material":["schneidwerkzeug"]},
+{"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+"wuensche":[
+{"text":"einer bedient die Säge am Steuerstand, die Stämme werden mit dem Wagen durch die Säge gefahren","fehlt":"Ausführung für Gattersäge mit Wagenvorschub; Schritt Säge bedienen weggelassen"},
+{"text":"der Schleifstaub liegt überall auf den Regalen","fehlt":"Material Metallschleifstaub"},
+{"text":"die Sägespäne fliegen bis herüber","fehlt":"Kein sicheres Material für Späne aus dem Sägen von Rundholz; Holzstaub nicht ausdrücklich genannt"}],
+"maengel":[
+{"text":"Dafür wird die Säge nur am Hauptschalter abgeschaltet, ein Sperrschloss gibt es nicht","art":"schutzeinrichtung","gegenstand":"Sperrschloss am Hauptschalter der Gattersäge"},
+{"text":"Der Abstand zum Rahmen ist knapp","art":"arbeitsweise","gegenstand":"Standplatz am Steuerstand"},
+{"text":"Bretter und Schwarten ... die man von Hand wegnehmen muss, während die Säge noch läuft","art":"arbeitsweise","gegenstand":"Wegnehmen von Brettern bei laufender Säge"},
+{"text":"der Bodenbelag ist nass und mit Öl verschmiert","art":"weg_boden","gegenstand":"Boden in der Halle"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Die Stämme werden mit einem Kran aufgelegt","sicher":true},
+{"schritt":2,"stelle":"Bretter und Schwarten auf dem Boden, die man von Hand wegnehmen muss","sicher":true},
+{"schritt":3,"stelle":"Der Blattwechsel ... Die Blätter werden von Hand gespannt","sicher":true},
+{"schritt":4,"stelle":"Geschärft wird in der Werkstatt nebenan an einer Schleifmaschine","sicher":false},
+{"schritt":5,"stelle":"die Reinigung der Säge macht die Schicht mit Schlauch und Wasser","sicher":true}]}
