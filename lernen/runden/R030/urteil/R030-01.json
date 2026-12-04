@@ -1,0 +1,70 @@
+{
+ "id": "R030-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Abrutschen der Last mit Quetschen wird nicht gemeint; die Maßnahmen von 'Last fällt' (absperren, Werkzeug sichern) passen nicht zum Heben von Hand."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Überlastung beim Heben der 80-kg-Platte, Hebehilfe als Maßnahme."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Absturz von der wackeligen Leiter, Maßnahmen zu Leiter und Absturzsicherung."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Ausrutschen auf nassem Boden, Maßnahmen Verunreinigung beseitigen."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Verletzung an der Handkreissäge wird nicht gemeint; 'falsche Bedienung' ist eine andere Gefahr."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Dämpfe und Hautkontakt beim Silikon, Lüftung und Handschuhe passen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Warme feuchte Luft, Lüftung und Trinkpausen passen."
+  },
+  {
+   "nr": 8,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Zeitdruck, Maßnahmen zur Gestaltung der Arbeitsabläufe."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Handkreissäge und Akkuschrauber sind kraftbetriebene Maschinen."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Akkuschrauber wird genannt, gleichförmige Arbeit in hoher Zahl nicht."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Nichts über Werkzeug oder Teile über Personen im Protokoll."
+  }
+ ]
+}

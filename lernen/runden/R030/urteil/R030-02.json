@@ -1,0 +1,79 @@
+{
+ "id": "R030-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Fehlendes Geländer an der Dachkante, Mangel-Eintrag mit Absturzsicherung."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Steigleiter und Dachluke, Maßnahmen zu Leiter und Absturzsicherung."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Unerwarteter Anlauf im Sonderbetrieb",
+   "grund": "Lüfter läuft an, Abschalten und gegen Wiedereinschalten sichern."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Taubenkot ist ein Biostoff; der Gefahrstoff-Eintrag unter Rückfragen meint das nicht."
+  },
+  {
+   "nr": 5,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Entfetter-Spray: das System fragt nur nach dem Gefahrstoff nach Einstufung."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Rücken oder Arme beim Filterziehen kommen nicht vor."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "grund": "Helfer ohne Telefon, Maßnahme Notruf sicherstellen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "'es ist kalt, die Hände werden klamm'."
+  },
+  {
+   "gefaehrdung": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "urteil": "unbegruendet",
+   "grund": "Nur ein Plan bis Schichtende, keine Hektik genannt."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Nichts über Teile über Personen genannt."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "'Der Wind ist kräftig, es ist kalt'."
+  },
+  {
+   "gefaehrdung": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "urteil": "berechtigt",
+   "grund": "'einen Druckreiniger aus dem Lager'."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "'Gurte und Sicherungen liegen im Auto'."
+  }
+ ]
+}

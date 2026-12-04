@@ -1,0 +1,53 @@
+{
+ "id": "R030-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Rennwagen auf Rollen mit alten Zurrgurten, Zurrmittel prüfen und aussondern."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Der laufende Ventilator wird von nichts gemeint."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Motorlärm, Gehörschutz."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Abgas durch schlecht sitzende Absaugung, Absaugung instand setzen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Offener Kanister mit Rennkraftstoff, Behälter geschlossen halten."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Messkabel quer über dem Boden, Stolperstellen beseitigen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Elektrischer Schlag, Störlichtbogen",
+   "urteil": "unbegruendet",
+   "grund": "Es wird kein beschädigtes Kabel genannt, nur dass es quer liegt."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "'die Gurte sind alt und an einer Stelle ausgefranst'."
+  }
+ ]
+}

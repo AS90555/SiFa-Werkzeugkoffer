@@ -1,0 +1,58 @@
+{
+ "id": "R030-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Arbeit auf der Leiter, Maßnahmen zu Leiter und Absturzsicherung."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Anstoßen an niedriger Decke wird nicht gemeint; 'verstellte Flächen' ist eine andere Ursache."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Nasser Boden, Verunreinigungen beseitigen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Ungesicherter Kanister mit Desinfektionsmittel, Behälter schließen und kennzeichnen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Rohrlängen halten und tragen, Hebehilfe und Tätigkeitswechsel."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Zeitdruck wegen Übergabe, Maßnahmen zur Gestaltung der Abläufe."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Gleichförmige Arbeit in hoher Zahl wird nicht genannt."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Rohre auf Palette im Flur, ohne Hinweis auf Gefahr durch Absturz oder Rollen."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Akkupressmaschine ist kraftbetrieben."
+  }
+ ]
+}

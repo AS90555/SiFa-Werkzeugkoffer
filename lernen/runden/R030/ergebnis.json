@@ -1,0 +1,150 @@
+{
+ "runde": "R030",
+ "blind": true,
+ "regeln": 162,
+ "quote": 74,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 43,
+  "schritte": 31,
+  "maengel": 29
+ },
+ "faelle": [
+  {
+   "id": "R030-01",
+   "arbeitsplatz": "Montage von Edelstahlmöbeln im Kundenbetrieb, Großküche vor Ort",
+   "branche": "Metall, Großküchentechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R030-02",
+   "arbeitsplatz": "Wartung der Lüftung auf dem Hallendach",
+   "branche": "Metall, Betriebsdienste",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R030-03",
+   "arbeitsplatz": "Wartung von Kranbremsen in der Werkstatt",
+   "branche": "Metall, Industriebremsen",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R030-04",
+   "arbeitsplatz": "Leistungsmessung auf dem Rollenprüfstand",
+   "branche": "Kfz, Motorsportwerkstatt",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R030-05",
+   "arbeitsplatz": "Drehgestell auf der Grube, Bremsklötze tauschen und reinigen",
+   "branche": "Metall, Schienenfahrzeugwartung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R030-06",
+   "arbeitsplatz": "Nagelanlage und Stapeln von Paletten",
+   "branche": "Palettenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R030-07",
+   "arbeitsplatz": "Pressen und Spülen von Leitungen im Neubau, Keller",
+   "branche": "Rohrleitungsbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R030-08",
+   "arbeitsplatz": "Auswuchten von Laufrädern mit Gewichten an der Auswuchtmaschine",
+   "branche": "Metall, Ventilatorenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 14,
+   "verfehlt": 7
+  },
+  "2": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 6,
+   "verfehlt": 2
+  },
+  "4": {
+   "getroffen": 0,
+   "verfehlt": 1
+  },
+  "5": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 5,
+   "verfehlt": 1
+  },
+  "9": {
+   "getroffen": 4,
+   "verfehlt": 2
+  },
+  "10": {
+   "getroffen": 2,
+   "verfehlt": 1
+  },
+  "11": {
+   "getroffen": 2,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 74,
+  "getroffen": 40,
+  "rueckfrage": 1,
+  "verfehlt": 13,
+  "unbegruendet": 0,
+  "zBerechtigt": 16,
+  "zTypisch": 11,
+  "zUnbegruendet": 9
+ }
+}
