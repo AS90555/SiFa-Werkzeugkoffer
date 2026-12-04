@@ -1,0 +1,19 @@
+{"id":"R031-04","name":"R031-04","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kühlstoff der Schleifmaschine","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Schleifmaschine für Hartmetallwerkzeuge","bereich":"Werkzeugschleiferei","personen":1,"umgebung":["werkstatt","laerm_umgebung","boden","dunkel"],"angaben":{},
+  "schritte":[
+   {"vorgang":"schleifen","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck","kuehlschmierstoff"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Schleifscheibe ist eine Diamantscheibe, Hartmetallwerkzeuge","fehlt":"Material Hartmetall- oder Schneidwerkzeug fehlt; Metallwerkstück als Näherung"},
+  {"text":"Das Licht kommt von einer Leuchtstoffröhre, die flackert","fehlt":"Flackerndes Licht: nur Umgebung schwache Beleuchtung als Näherung"},
+  {"text":"man riecht den Kühlstoff","fehlt":"Kein Nebel oder Dampf in der Luft ausdrücklich beschrieben, kein Material gewählt"}],
+ "maengel":[
+  {"text":"Die Scheibe hat einen Schutzkasten aus Blech, der ist aber nicht geschlossen","art":"schutzeinrichtung","gegenstand":"Schutzkasten der Schleifscheibe"},
+  {"text":"eine Auflage gibt es nur halb","art":"hilfsmittel","gegenstand":"Werkzeugauflage an der Schleifscheibe"},
+  {"text":"Das Kühlwasser läuft über, es spritzt auf den Boden, und der Schlamm trocknet dort ein","art":"weg_boden","gegenstand":"Boden an der Schleifmaschine"},
+  {"text":"Die Absaugung hängt über der Maschine, sie zieht aber nur schwach","art":"lueftung","gegenstand":"Absaugung der Schleifmaschine"},
+  {"text":"Leuchtstoffröhre, die flackert","art":"beleuchtung","gegenstand":"Leuchtstoffröhre im fensterlosen Raum"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Das Werkzeug wird von Hand an die Scheibe gehalten, jedes Werkzeug etwa zehn Minuten geschliffen","sicher":true},
+  {"schritt":2,"stelle":"Gerüstet und gereinigt wird die Maschine von der Person selbst, die Scheibe wird gewechselt","sicher":true}]}

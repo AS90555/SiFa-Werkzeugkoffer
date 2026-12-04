@@ -1,0 +1,21 @@
+{"id":"R031-15","name":"R031-15","betrieb":{},"angaben":{},"stoffe":[],
+ "stationen":[{"nr":1,"name":"Biegeautomat für Formfedern","bereich":"Federfertigung","personen":1,"umgebung":["laerm_umgebung","boden","dunkel"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"umformen","ausfuehrung":"vollautomat","material":["rohr_rundmaterial"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["metallwerkstueck","packgut"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["metallspaene"]}]}],
+ "wuensche":[
+  {"text":"Der Draht kommt von einer Rolle, drei bis vier Millimeter dick","fehlt":"Material Draht von der Rolle; als Rolle genähert"},
+  {"text":"Federn in Kisten packen, Kisten von Hand auf eine Palette setzen","fehlt":"Material Feder; Gewicht der Kisten nicht genannt"},
+  {"text":"Die Maschine läuft jede Minute ein- bis zweimal, es ist ein gleichmäßiger Takt","fehlt":"Maschinentakt, nicht sicher dieselbe Handbewegung"}],
+ "maengel":[
+  {"text":"Beim Einrichten fasst der Bediener direkt in den Bereich der Werkzeuge, weil die Umrüstung mit offener Verkleidung gemacht wird","art":"schutzeinrichtung","gegenstand":"Verkleidung des Biegeautomaten"},
+  {"text":"Unten am Boden liegen Drahtenden und Späne, und der Boden ist teils ölig vom Schmierstoff der Maschine","art":"weg_boden","gegenstand":"Boden am Biegeautomaten"},
+  {"text":"Handschuhe trägt dabei niemand","art":"psa","gegenstand":"Handschuhe beim Auffangen der Federn"},
+  {"text":"Die Beleuchtung über dem Platz ist nur schwach","art":"beleuchtung","gegenstand":"Beleuchtung über dem Platz"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"wird automatisch abgezogen und in mehreren Schritten gebogen","sicher":true},
+  {"schritt":2,"stelle":"Beim Einrichten fasst der Bediener direkt in den Bereich der Werkzeuge","sicher":true},
+  {"schritt":3,"stelle":"die fertigen Federn in Kisten packt; die Kisten werden von Hand auf eine Palette gesetzt","sicher":true},
+  {"schritt":4,"stelle":"geputzt am Schichtende vom Bediener mit einem Besen","sicher":true}]}

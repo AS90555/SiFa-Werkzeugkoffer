@@ -1,0 +1,21 @@
+{"id":"R031-05","name":"R031-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Werkzeugausgabe mit Nachschleifen","bereich":"Werkzeuglager Metallbetrieb","personen":2,"umgebung":["lager","eng","dunkel","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"lagern_regal","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"trennschleifen","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck","schleifstaub"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["schleifstaub"]}]}],
+ "wuensche":[
+  {"text":"Die Bohrer kommen als lose Schüttung in Kisten und werden von Hand sortiert und in Regale geräumt","fehlt":"Material Bohrer, Werkzeug als Lagergut, lose Schüttung"},
+  {"text":"Der Kollege schleift Bohrer im Schnitt zwanzig bis dreißig pro Tag","fehlt":"Angabe für Stückzahl je Tag beim Schleifen (nur Hebe- und Umsetzvorgänge vorhanden)"},
+  {"text":"die Bohrer werden zwischendurch in ein Becken mit Wasser getaucht","fehlt":"Vorgang Abkühlen im Wasserbecken"},
+  {"text":"Gerüstet und gereinigt wird von der Ausgabe selbst","fehlt":"Beschreibung, was beim Rüsten und Reinigen an der Schleifmaschine getan wird"}],
+ "maengel":[
+  {"text":"der Auflagetisch ist ausgeschlagen und der Spalt ist breit","art":"arbeitsmittel_defekt","gegenstand":"Auflagetisch der Tischschleifmaschine"},
+  {"text":"Der Schleifstaub sammelt sich auf dem Boden, eine Absaugung gibt es nicht","art":"lueftung","gegenstand":"Absaugung am Schleifplatz"},
+  {"text":"die Beleuchtung über dem Schleifplatz ist schwach","art":"beleuchtung","gegenstand":"Beleuchtung über dem Schleifplatz"},
+  {"text":"Dazwischen liegen lose Späne auf dem Boden","art":"weg_boden","gegenstand":"Boden im Lager"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"von Hand sortiert und in Regale geräumt","sicher":true},
+  {"schritt":2,"stelle":"Tischschleifmaschine mit zwei Scheiben ... schleift Bohrer","sicher":false},
+  {"schritt":3,"stelle":"der Staub wird einmal in der Woche mit dem Besen gekehrt","sicher":true}]}

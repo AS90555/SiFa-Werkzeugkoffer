@@ -1,0 +1,143 @@
+{
+ "id": "R031-09",
+ "name": "R031-09",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Propan (Flüssiggas für den Brenner)",
+   "material": "brenngas",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Richtplatz Pflugbau",
+   "bereich": "Halle für den Pflugbau",
+   "personen": 2,
+   "umgebung": [
+    "halle",
+    "kalt",
+    "sommerwaerme",
+    "laerm_umgebung",
+    "boden",
+    "dunkel"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "anschlagen",
+     "ausfuehrung": "hebezeug",
+     "material": [
+      "stahlgestell"
+     ]
+    },
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": [
+      "stahlgestell"
+     ]
+    },
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "stahlgestell"
+     ]
+    },
+    {
+     "vorgang": "loeten_brennschneiden",
+     "ausfuehrung": "schweissgeraet",
+     "material": [
+      "stahlgestell",
+      "brenngas",
+      "heisses_werkstueck"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallspaene"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "hydraulische Richtpresse mit Handpedal steht daneben",
+   "fehlt": "Nicht gesagt, ob sie benutzt wird; kein Schritt angelegt"
+  },
+  {
+   "text": "dreißig bis sechzig Kilogramm schwer",
+   "fehlt": "Keine einzelne Last angegeben (Spanne), Angabe last_kg nicht eingetragen"
+  },
+  {
+   "text": "Auf dem Boden liegen Späne, Schweißschlacke und Ölreste",
+   "fehlt": "Schweißschlacke als Material nicht vorhanden"
+  },
+  {
+   "text": "Ölreste auf dem Boden",
+   "fehlt": "Kein Gefahrstoff-Stammdatum für Öl; nur als Bodenzustand und Mangel erfasst"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "die Anschlagpunkte sind provisorisch mit Draht gesichert",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Anschlagpunkte an der Kette"
+  },
+  {
+   "text": "hält den Rahmen dabei mit den Händen",
+   "art": "arbeitsweise",
+   "gegenstand": "Rahmen beim Nachschlagen mit den Händen gehalten"
+  },
+  {
+   "text": "Auf dem Boden liegen Späne, Schweißschlacke und Ölreste",
+   "art": "weg_boden",
+   "gegenstand": "Boden am Richtplatz"
+  },
+  {
+   "text": "Eine Schutzbrille liegt auf dem Schaltkasten, sie wird nicht immer getragen",
+   "art": "psa",
+   "gegenstand": "Schutzbrille"
+  },
+  {
+   "text": "die Gasflasche steht ungesichert neben dem Platz",
+   "art": "stoff_lagerung",
+   "gegenstand": "Gasflasche des Propanbrenners"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "dafür hängt die Last an einer Kette",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Der Helfer hebt das Teil mit dem Hallenkran auf den Platz",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Der Richter schlägt mit einem Fäustel aus Kunststoff und mit einem Vorschlaghammer nach",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "der Richter erwärmt verzogene Stellen mit einem Propanbrenner",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Der Helfer bläst den Platz mit Druckluft aus",
+   "sicher": true
+  }
+ ]
+}

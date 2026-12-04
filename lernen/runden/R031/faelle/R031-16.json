@@ -1,0 +1,23 @@
+{"id":"R031-16","name":"R031-16","betrieb":{},"angaben":{},"stoffe":[],
+ "stationen":[{"nr":1,"name":"Plattenaufteilanlage","bereich":"Möbelfertigung","personen":2,"umgebung":["laerm_umgebung","eng"],"angaben":{},
+  "schritte":[
+   {"vorgang":"saegen","ausfuehrung":"halbautomat","material":["plattenware","holzstaub"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["plattenware"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage","schneidwerkzeug"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"wiegen je nach Dicke über fünfzig Kilo","fehlt":"genaues Gewicht je Griff nicht genannt, daher keine Lastangabe"},
+  {"text":"Die Anlage muss dafür kurz laufen, um den Anschlag zu justieren","fehlt":"Vorgang Justieren bei laufender Anlage; als Sonderbetrieb genähert"},
+  {"text":"Die Anlage wird im Wechsel mit einer Nachbarmaschine gefahren","fehlt":"Nachbarmaschine nicht beschrieben"}],
+ "maengel":[
+  {"text":"dafür öffnet der Einrichter die Schutzhaube, weil die Schraube sonst nicht zugänglich ist; Die Anlage muss dafür kurz laufen","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Plattenaufteilanlage"},
+  {"text":"Die Absaugung ist eingeschaltet, staubt aber trotzdem sichtbar","art":"lueftung","gegenstand":"Absaugung der Plattenaufteilanlage"},
+  {"text":"Beim Abnehmen der Zuschnitte stehen die Hände nahe am Sägeblatt, weil der Platz eng ist","art":"arbeitsweise","gegenstand":"Hände nahe am Sägeblatt"},
+  {"text":"man braucht Gehörschutz, der liegt meist am Schaltkasten","art":"psa","gegenstand":"Gehörschutz"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Anlage schneidet große Spanplatten mit einem Sägeblatt auf Maß","sicher":true},
+  {"schritt":2,"stelle":"die andere legt die Platten auf und nimmt die Zuschnitte ab","sicher":true},
+  {"schritt":3,"stelle":"Zum Rüsten wird das Sägeblatt gewechselt","sicher":true},
+  {"schritt":4,"stelle":"Die Anlage muss dafür kurz laufen, um den Anschlag zu justieren","sicher":false},
+  {"schritt":5,"stelle":"Späne ... werden mit Druckluft weggeblasen","sicher":true}]}

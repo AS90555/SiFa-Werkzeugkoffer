@@ -1,0 +1,24 @@
+{"id":"R031-12","name":"R031-12","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Lasur auf Lösemittelbasis","material":"lack","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Zuschnitt und Montage Spielgeräte","bereich":"Hof hinter der Werkstatt, im Freien","personen":2,"umgebung":["aussen","witterung","hitze","laerm_umgebung","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"saegen","ausfuehrung":"handmaschine","material":["kantel","holzstaub"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["kantel"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["kantel"]},
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":["kantel"]},
+   {"vorgang":"lackieren","ausfuehrung":"von_hand","material":["kantel","lack","daempfe_loesemittel"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"sie wiegen dreißig bis vierzig Kilogramm","fehlt":"Spanne statt einzelner Last; last_kg nicht eingetragen"},
+  {"text":"Edelstahlschrauben, vier bis fünf pro Verbindung","fehlt":"Kein Material für Schrauben"},
+  {"text":"Im Sommer ist es sehr heiß, Mittag gibt es keinen Schatten","fehlt":"Sonne und Hitze im Freien: als Witterung und Hitze gewählt"}],
+ "maengel":[
+  {"text":"Die Handkreissäge hat keine Schutzhaube, die liegt im Auto","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Handkreissäge"},
+  {"text":"bei der Palette stehen Stolperkanten hervor","art":"weg_boden","gegenstand":"Hof mit Kies und Pflaster"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Zugeschnitten wird auf einem Holzbock mit einer Handkreissäge","sicher":true},
+  {"schritt":2,"stelle":"Die Balken werden zu zweit angehoben","sicher":true},
+  {"schritt":3,"stelle":"Montiert wird mit dem Akkuschrauber","sicher":true},
+  {"schritt":4,"stelle":"und mit einem Gummihammer","sicher":true},
+  {"schritt":5,"stelle":"Das Holz wird vor Ort mit einer Lasur gestrichen, mit einer Rolle","sicher":true},
+  {"schritt":6,"stelle":"das Sägemehl mit einem Besen weggefegt","sicher":true}]}

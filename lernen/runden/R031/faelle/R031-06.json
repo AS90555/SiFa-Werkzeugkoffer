@@ -1,0 +1,18 @@
+{"id":"R031-06","name":"R031-06","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Exzenterpresse Entgraten","bereich":"Gummiteilefertigung","personen":1,"umgebung":["laerm_umgebung"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"umformen","ausfuehrung":"presse","material":[]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["palette_gestapelt"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"presse","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Das Material ist Gummi-Mischung, die Teile wiegen ein paar Gramm","fehlt":"Material Gummiteil, Spritzling"},
+  {"text":"die Gitterboxen werden von Hand zur Presse gestellt und sind ziemlich schwer","fehlt":"Gewicht der Gitterbox nicht genannt, daher keine Angabe zur Last"},
+  {"text":"Gerüstet und umgerüstet wird von der Schichtführung","fehlt":"Beschreibung, was beim Rüsten getan wird; andere Person"}],
+ "maengel":[
+  {"text":"Die Schutzvorrichtung ist eine Lichtschranke, sie spricht nach Auskunft der Kollegin aber manchmal nicht an","art":"schutzeinrichtung","gegenstand":"Lichtschranke der Exzenterpresse"},
+  {"text":"das Werkzeug ist an der Vorderseite offen","art":"schutzeinrichtung","gegenstand":"Stanzwerkzeug der Presse"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"legt sie von Hand in das Stanzwerkzeug ... betätigt sie den Start mit dem Fuß","sicher":true},
+  {"schritt":2,"stelle":"Die Gitterboxen werden von Hand zur Presse gestellt","sicher":true},
+  {"schritt":3,"stelle":"gereinigt wird am Ende der Schicht mit dem Pinsel","sicher":false}]}

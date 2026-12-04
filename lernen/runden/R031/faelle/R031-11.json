@@ -1,0 +1,22 @@
+{"id":"R031-11","name":"R031-11","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Holzschutzmittel (Kesseldruckimprägnierung)","material":"impraegnierung","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Lagerplatz Kanthölzer","bereich":"Lagerplatz hinter der Halle","personen":2,"umgebung":["aussen","witterung","boden","fahrverkehr"],"angaben":{},
+  "schritte":[
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":["kantelpaket"]},
+   {"vorgang":"band_loesen","ausfuehrung":"schneidzange","material":["packmittel","kantelpaket"]},
+   {"vorgang":"lagern_gestapelt","ausfuehrung":"von_hand","material":["kantel","impraegnierung"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["restholz"]}]}],
+ "wuensche":[
+  {"text":"Ein Mann steht oben auf dem Stapel und zieht die Hölzer heran","fehlt":"Arbeit auf dem Stapel in drei Meter Höhe ohne passende Umgebung oder Vorgang; nur als Mangel erfasst"},
+  {"text":"Es gibt keine Absperrung zur Straße, Autos fahren vorbei","fehlt":"Öffentlicher Verkehr am Platzrand; als Fahrverkehr gewählt, passt nicht genau"},
+  {"text":"Der Platz ist im Regen rutschig, die Hölzer sind nass und grün","fehlt":"Nasse, glatte Hölzer nicht als eigenes Merkmal"}],
+ "maengel":[
+  {"text":"Ein Stapel wird teilweise ohne Abstützung gebaut, die Seitenstützen fehlen","art":"last_ungesichert","gegenstand":"Kantholzstapel ohne Seitenstützen"},
+  {"text":"Es gibt keine Absperrung zur Straße","gegenstand":"Absperrung zur Straße"},
+  {"text":"Der Platz ist im Regen rutschig","art":"weg_boden","gegenstand":"Lagerplatz mit Schotter"},
+  {"text":"Ein Mann steht oben auf dem Stapel","art":"arbeitsweise","gegenstand":"Arbeit auf dem Stapel in drei Meter Höhe"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"mit dem Gabelstapler vom Lkw auf den Platz gesetzt","sicher":true},
+  {"schritt":2,"stelle":"das Band wird mit einer Zange durchgeschnitten, dabei springt es manchmal hoch","sicher":true},
+  {"schritt":3,"stelle":"Gestapelt wird von Hand in Lagen, Hölzer auf Unterlagerhölzer, bis etwa drei Meter hoch","sicher":true},
+  {"schritt":4,"stelle":"fegt der Staplerfahrer den Platz, die Rinde bleibt liegen","sicher":true}]}

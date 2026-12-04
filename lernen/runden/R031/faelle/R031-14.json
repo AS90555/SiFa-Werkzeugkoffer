@@ -1,0 +1,21 @@
+{"id":"R031-14","name":"R031-14","betrieb":{},"angaben":{},"stoffe":[],
+ "stationen":[{"nr":1,"name":"Kehlmaschine, Profilfräse für Massivholz","bereich":"Massivholzbearbeitung","personen":2,"umgebung":["laerm_umgebung"],"angaben":{"hartholz":true,"last_kg":20},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["schnittholz"]},
+   {"vorgang":"fraesen","ausfuehrung":"durchlaufmaschine","material":["schnittholz","holzstaub"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage","schneidwerkzeug"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage","holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Rollenbahn, die sie in die Maschine zieht, Spalt in der Rollenbahn","fehlt":"Rollenbahn als Teil der Durchlaufmaschine; Vorgang Auflegen am laufenden Band nicht mit Fräsen verbunden"},
+  {"text":"zwanzig Kilo und mehr das Stück","fehlt":"genaue Last nicht bekannt, 20 kg als Untergrenze eingetragen"},
+  {"text":"das Heben der Pakete ist den ganzen Tag Arbeit","fehlt":"Zahl der Griffe je Stunde nicht genannt"}],
+ "maengel":[
+  {"text":"Eine Schutzhaube ist montiert, doch die Einlaufseite ist offen, weil das Brett sonst nicht hineinpasst","art":"schutzeinrichtung","gegenstand":"Einlaufseite der Kehlmaschine"},
+  {"text":"Die Rollenbahn hat an einer Stelle einen Spalt, wo ein Brett gern hängen bleibt, dann greift man nach","art":"arbeitsweise","gegenstand":"Nachgreifen an der Rollenbahn"},
+  {"text":"die Anlage ist aber nur halb wirksam, man sieht den Staub in der Luft stehen","art":"lueftung","gegenstand":"Absaugung der Späne"},
+  {"text":"der Gehörschutz hängt aber meist am Haken","art":"psa","gegenstand":"Gehörschutz"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"ein zweiter Mann holt im Wechsel Pakete vom Stapel; Der Bediener legt sie von Hand auf die Rollenbahn","sicher":true},
+  {"schritt":2,"stelle":"Die Kehlmaschine hat oben und unten je eine Messerwelle mit Profilmessern","sicher":false},
+  {"schritt":3,"stelle":"Der Bediener wechselt die Messer selbst, meist einmal pro Woche","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird mit Druckluft, wobei die Späne hoch aufwirbeln","sicher":true}]}

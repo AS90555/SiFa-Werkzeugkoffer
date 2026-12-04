@@ -1,0 +1,24 @@
+{"id":"R031-03","name":"R031-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Kistenbau","bereich":"Versand","personen":3,"umgebung":["werkstatt","fahrverkehr","kalt","zeitdruck"],"angaben":{},
+  "schritte":[
+   {"vorgang":"saegen","ausfuehrung":"stationaer_handvorschub","material":["schnittholz","plattenware","holzstaub"]},
+   {"vorgang":"eintreiben","ausfuehrung":"druckluft_klammergeraet","material":["schnittholz","plattenware"]},
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler"},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Genagelt wird mit einem Druckluftnagler","fehlt":"Ausführung Druckluft-Nagler fehlt; nur Klammergerät als Näherung gewählt"},
+  {"text":"Die fertigen Kisten sind zwei Meter lang und bis zu hundert Kilo schwer","fehlt":"Material Transportkiste fehlt"},
+  {"text":"Verladen wird mit einem Gabelstapler, der rückwärts aus der Halle fährt","fehlt":"Material Kiste fehlt; Antrieb des Staplers unbekannt"},
+  {"text":"Die Bretter werden von Hand geführt und manchmal mit der Hand nachgedrückt","fehlt":"keine Angabe zu Gewicht oder Stückzahl"}],
+ "maengel":[
+  {"text":"Die Säge steht ohne Verkleidung am Ende des Tisches, das Sägeblatt ist ungeschützt","art":"schutzeinrichtung","gegenstand":"Verkleidung des Sägeblatts der Kreissäge"},
+  {"text":"der Anschlag ist abgenutzt","art":"arbeitsmittel_defekt","gegenstand":"Anschlag der Kreissäge"},
+  {"text":"manchmal mit der Hand nachgedrückt","art":"arbeitsweise","gegenstand":"Nachdrücken der Bretter mit der Hand am Sägeblatt"},
+  {"text":"einem Schlauch, der über den Boden läuft","art":"weg_boden","gegenstand":"Druckluftschlauch auf dem Boden"},
+  {"text":"der rückwärts aus der Halle fährt, dabei stehen Kollegen im Gang","art":"arbeitsweise","gegenstand":"Staplerfahrt rückwärts bei Personen im Gang"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Holzbrettern und Platten, die mit der Kreissäge auf Maß geschnitten werden; Holzstaub in der Luft","sicher":true},
+  {"schritt":2,"stelle":"Genagelt wird mit einem Druckluftnagler","sicher":false},
+  {"schritt":3,"stelle":"Verladen wird mit einem Gabelstapler","sicher":false},
+  {"schritt":4,"stelle":"Gereinigt wird der Bereich selbst, mit dem Besen, einmal in der Woche","sicher":true}]}

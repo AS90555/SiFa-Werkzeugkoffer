@@ -1,0 +1,24 @@
+{"id":"R031-10","name":"R031-10","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kühlschmierstoff","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Säulenbohrmaschine","bereich":"Werkstatt für den Gerätebau","personen":1,"umgebung":["werkstatt","dunkel","laerm_umgebung","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"zerspanen_metall","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck","kuehlschmierstoff","metallspaene"]},
+   {"vorgang":"zerspanen_metall","ausfuehrung":"von_hand","material":["metallwerkstueck","kuehlschmierstoff","metallspaene"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["metallspaene"]}]}],
+ "wuensche":[
+  {"text":"Auf dem Boden liegen Schmierreste, die erst am Schichtende aufgewischt werden","fehlt":"Kein eigener Schritt angelegt; als Umgebung und Mangel erfasst"},
+  {"text":"Gerüstet und eingestellt wird die Maschine von der Werkstattleitung","fehlt":"Nicht Tätigkeit dieser Person, kein Schritt"}],
+ "maengel":[
+  {"text":"Schraubstock festgehalten, der lose auf dem Tisch steht","art":"last_ungesichert","gegenstand":"Schraubstock auf dem Bohrtisch"},
+  {"text":"die Pumpe ist aber defekt","art":"arbeitsmittel_defekt","gegenstand":"Kühlschmierstoffpumpe"},
+  {"text":"lange Späne, die man mit der Hand vom Bohrer zieht","art":"arbeitsweise","gegenstand":"Späne von Hand vom Bohrer gezogen"},
+  {"text":"der Haufen unter dem Tisch wird hoch","art":"weg_boden","gegenstand":"Spänehaufen unter dem Tisch"},
+  {"text":"Die Lampe über der Maschine ist kaputt, es ist dunkel","art":"beleuchtung","gegenstand":"Lampe über der Maschine"},
+  {"text":"Die Person hat keine Schutzbrille auf, die hängt ungenutzt am Haken","art":"psa","gegenstand":"Schutzbrille"},
+  {"text":"Auf dem Boden liegen Schmierreste","art":"weg_boden","gegenstand":"Boden an der Maschine"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Das Teil wird von Hand auf den Tisch gelegt und mit einem Schraubstock festgehalten","sicher":true},
+  {"schritt":2,"stelle":"Gebohrt wird mit Spiralbohrern ... Der Vorschub geschieht mit dem Hebel, mit der Hand","sicher":true},
+  {"schritt":3,"stelle":"für die Gewinde mit einem Handgewindebohrer","sicher":true},
+  {"schritt":4,"stelle":"lange Späne, die man mit der Hand vom Bohrer zieht","sicher":false}]}

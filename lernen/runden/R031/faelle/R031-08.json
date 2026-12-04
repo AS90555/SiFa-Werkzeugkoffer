@@ -1,0 +1,21 @@
+{"id":"R031-08","name":"R031-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Giebelverschalung","bereich":"Halle Zimmerei","personen":2,"umgebung":["kalt","boden"],"angaben":{"last_kg":15},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["schnittholz"]},
+   {"vorgang":"eintreiben","ausfuehrung":"druckluft_klammergeraet","material":["schnittholz"]},
+   {"vorgang":"saegen","ausfuehrung":"handmaschine","material":["schnittholz","holzstaub"]}]}],
+ "wuensche":[
+  {"text":"als Arbeitsbühne dienen zwei Holzböcke mit einer Bohle darauf, die Bohle liegt etwa zwei Meter über dem Boden","fehlt":"Ausführung Bock mit Bohle als Arbeitsplatz in der Höhe; Schritt Arbeiten in der Höhe deshalb weggelassen"},
+  {"text":"Gerüstet und aufgeräumt wird von den beiden Zimmerern gemeinsam","fehlt":"Beschreibung, was beim Rüsten getan wird"},
+  {"text":"der Kompressor steht unten an der Wand und läuft immer wieder an","fehlt":"Lärm nicht ausdrücklich genannt, daher keine Umgebung"}],
+ "maengel":[
+  {"text":"Ein Geländer an der Bohle fehlt","art":"absturzsicherung","gegenstand":"Geländer an der Bohle in zwei Meter Höhe"},
+  {"text":"man bindet sich nicht an","art":"absturzsicherung","gegenstand":"Anseilen bei Arbeit auf der Bohle"},
+  {"text":"Die Sägespäne und der Holzstaub bleiben in der Halle liegen, eine Absaugung gibt es nicht","art":"lueftung","gegenstand":"Absaugung an der Handkreissäge"},
+  {"text":"Die Säge hängt an einer Verlängerung, die quer über den Boden läuft","art":"elektrik","gegenstand":"Verlängerungsleitung der Säge"},
+  {"text":"der Akkuschrauber liegt oft irgendwo zwischen den Brettern","art":"weg_boden","gegenstand":"Boden mit Werkzeug und Brettern"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"werden von Hand hochgereicht und oben auf die Bohle gelegt","sicher":true},
+  {"schritt":2,"stelle":"Angeschlagen wird mit einer Druckluft-Nagelpistole","sicher":true},
+  {"schritt":3,"stelle":"Zugeschnitten wird mit einer Handkreissäge","sicher":true}]}

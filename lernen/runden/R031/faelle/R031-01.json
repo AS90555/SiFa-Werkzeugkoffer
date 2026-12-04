@@ -1,0 +1,84 @@
+{
+ "id": "R031-01",
+ "name": "R031-01",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Tafelschere",
+   "bereich": "Schrottaufbereitung",
+   "personen": 2,
+   "umgebung": [
+    "halle",
+    "laerm_umgebung",
+    "boden"
+   ],
+   "angaben": {
+    "last_kg": 30,
+    "griffe_h": 60,
+    "gleichfoermig": true
+   },
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "blech"
+     ]
+    },
+    {
+     "vorgang": "maschine_bedienen",
+     "ausfuehrung": "automat_lichtschranke",
+     "material": [
+      "blech",
+      "oel_schmierstoff"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "davor steht ein Gabelstapler mit einer Palette voller Altblech",
+   "fehlt": "Stapler steht nur bereit, Fahrt nicht beschrieben; kein Schritt angelegt"
+  },
+  {
+   "text": "einer beschickt, der andere nimmt das geschnittene Material ab, aber gerade ist nur einer da",
+   "fehlt": "Abnehmen des geschnittenen Materials ist nicht als Schritt beschrieben; Besetzung wechselt"
+  },
+  {
+   "text": "die Bedienerin putzt nur den Bereich vor dem Pult",
+   "fehlt": "Reinigen nur beiläufig genannt, kein Schritt angelegt"
+  },
+  {
+   "text": "Hydrauliköl",
+   "fehlt": "Hydrauliköl ist kein Gefahrstoff-Stammdatum mit Datenblatt; nur als Material am Schritt geführt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "die Schutzabdeckung am Einzug ist an einer Seite offen, weil das Blech sonst klemmt",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzabdeckung am Einzug der Tafelschere"
+  },
+  {
+   "text": "Auf dem Boden liegen Späne und Ölflecken",
+   "art": "weg_boden",
+   "gegenstand": "Boden vor der Anlage"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "nimmt die Bleche einzeln von der Palette, legt sie von Hand unter das Schneidmesser",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "tritt an das Bedienpult, um auszulösen; Anlage hat eine Lichtschranke",
+   "sicher": false
+  }
+ ]
+}

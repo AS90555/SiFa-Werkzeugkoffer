@@ -1,0 +1,21 @@
+{"id":"R031-07","name":"R031-07","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kühlschmierstoff","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Verzahnmaschine","bereich":"Zahnradfertigung","personen":1,"umgebung":["boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["metallwerkstueck"]},
+   {"vorgang":"zerspanen_metall","ausfuehrung":"vollautomat","material":["metallwerkstueck","kuehlschmierstoff","nebel_aerosol","metallspaene"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["metallwerkstueck","metallspaene"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","metallspaene"]}]}],
+ "wuensche":[
+  {"text":"Umgerüstet wird von der Fachkraft","fehlt":"Beschreibung, was beim Umrüsten an der Maschine getan wird"},
+  {"text":"Ob der Kühlschmierstoff wassergemischt ist, steht nicht im Protokoll","fehlt":"Angabe kss_wassergemischt bleibt offen"}],
+ "maengel":[
+  {"text":"die Tür steht manchmal offen, weil das Wechseln der Rohlinge sonst zu lange dauert","art":"schutzeinrichtung","gegenstand":"Tür der Maschinenverkleidung"},
+  {"text":"der Ölnebel steigt aus der Maschinenverkleidung und zieht durch den ganzen Raum","art":"lueftung","gegenstand":"Absaugung des Ölnebels"},
+  {"text":"Der Boden um die Maschine ist glatt und ölig, auf dem Boden liegt ein Lappen","art":"weg_boden","gegenstand":"Boden um die Verzahnmaschine"},
+  {"text":"davor führt eine Kabelführung, die oft voller Späne liegt","art":"elektrik","gegenstand":"Kabelführung vor den Schaltschränken"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Stahlrohlinge, die mit einem Kran von einer Palette eingesetzt werden","sicher":true},
+  {"schritt":2,"stelle":"Während des Schnitts läuft Kühlschmierstoff über die Werkstücke","sicher":false},
+  {"schritt":3,"stelle":"Zum Messen muss der Bediener die Maschine öffnen","sicher":true},
+  {"schritt":4,"stelle":"die Rinne reinigt der Helfer am Ende der Schicht","sicher":false}]}

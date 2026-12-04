@@ -1,0 +1,145 @@
+{
+ "id": "R031-02",
+ "name": "R031-02",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Traktor auf der Hebebühne",
+   "bereich": "Landmaschinenwerkstatt",
+   "personen": 2,
+   "umgebung": [
+    "werkstatt",
+    "kalt",
+    "boden"
+   ],
+   "angaben": {
+    "last_kg": 15
+   },
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "hochdruckgeraet",
+     "material": [
+      "anlage",
+      "oel_schmierstoff"
+     ]
+    },
+    {
+     "vorgang": "schweissen",
+     "ausfuehrung": "schweissgeraet",
+     "material": [
+      "stahlgestell",
+      "oelige_lappen"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallwerkstueck"
+     ]
+    },
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": [
+      "schweres_geraet"
+     ]
+    },
+    {
+     "vorgang": "maschine_bedienen",
+     "ausfuehrung": "hebebuehne"
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "der Motor wird gestartet und die Zapfwelle läuft kurz im Leerlauf, man steht direkt hinter dem Heck",
+   "fehlt": "Ausführung für Probelauf eines Traktors mit Zapfwelle fehlt; Schritt weggelassen"
+  },
+  {
+   "text": "Die Bohrmaschine hängt an einer Verlängerung",
+   "fehlt": "Bohren nur nebenbei genannt, Werkstück unbekannt; kein Schritt angelegt"
+  },
+  {
+   "text": "Die Hebebühne bedient der Mechaniker selbst",
+   "fehlt": "Material Traktor oder Fahrzeug fehlt"
+  },
+  {
+   "text": "Zum Schweißen am Rahmen",
+   "fehlt": "Material Traktorrahmen: nur Stahlgestell als Näherung gewählt"
+  },
+  {
+   "text": "Hydrauliköl",
+   "fehlt": "Hydrauliköl ist kein Gefahrstoff-Stammdatum mit Datenblatt; nur als Material am Schritt geführt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Gelenkwelle liegt auf dem Hallenboden, weil der Schutztrichter abgebaut ist",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutztrichter der Zapfwelle"
+  },
+  {
+   "text": "Die Hydraulikleitungen werden mit dem Schraubenschlüssel gelöst, während der Motor noch an ist, und dabei tritt Öl unter Druck aus",
+   "art": "arbeitsweise",
+   "gegenstand": "Hydraulikleitungen unter Druck"
+  },
+  {
+   "text": "dafür steht man direkt hinter dem Heck",
+   "art": "arbeitsweise",
+   "gegenstand": "Standort hinter der laufenden Zapfwelle"
+  },
+  {
+   "text": "der Lappen, der dann auf dem Boden liegen bleibt",
+   "art": "stoff_lagerung",
+   "gegenstand": "öliger Lappen auf dem Boden"
+  },
+  {
+   "text": "der Lappen mit dem Öl liegt knapp zwei Meter davon entfernt",
+   "art": "stoff_lagerung",
+   "gegenstand": "öliger Lappen nahe der Schweißstelle"
+  },
+  {
+   "text": "Die Bohrmaschine hängt an einer Verlängerung, die quer über den Boden läuft",
+   "art": "elektrik",
+   "gegenstand": "Verlängerungsleitung quer über dem Boden"
+  },
+  {
+   "text": "Handschuhe tragen die Mechaniker nicht immer",
+   "art": "psa",
+   "gegenstand": "Handschuhe"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Hydraulikleitungen werden mit dem Schraubenschlüssel gelöst, während der Motor noch an ist",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Zum Schweißen am Rahmen wird das Schweißgerät angeschlossen",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Man hebt Teile bis fünfzehn Kilogramm von Hand",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "schwere Achsen gehen an den Kran",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Die Hebebühne bedient der Mechaniker selbst",
+   "sicher": true
+  }
+ ]
+}

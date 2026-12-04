@@ -1,0 +1,26 @@
+{"id":"R031-13","name":"R031-13","betrieb":{},"angaben":{},"stoffe":[],
+ "stationen":[{"nr":1,"name":"Rundschleifmaschine für große Walzen","bereich":"Walzenschleiferei","personen":2,"umgebung":["laerm_umgebung","boden","sommerwaerme"],"angaben":{},
+  "schritte":[
+   {"vorgang":"anschlagen","ausfuehrung":"hebezeug","material":["rohr_rundmaterial","metallwerkstueck"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"vollautomat","material":["metallwerkstueck"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"hebezeug","material":["anlage"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"bewegen","ausfuehrung":"von_hand","material":["rohr_rundmaterial","metallwerkstueck"]}]}],
+ "wuensche":[
+  {"text":"Walzen aus Stahl, vier Meter lang, bis drei Tonnen","fehlt":"Material für eine schwere Walze; als Rolle und Metallwerkstück genähert"},
+  {"text":"Scheibe wird von Wasser gekühlt, Kühlwasser spritzt, Schleifschlamm","fehlt":"Material Kühlwasser oder Schleifschlamm; Kühlschmierstoff nicht genannt"},
+  {"text":"startet die große Rundschleifmaschine","fehlt":"Ausführung unklar, ob vollautomatisch oder von Hand geführt"},
+  {"text":"Schleifscheibe wechseln mit Hubwagen und Kran","fehlt":"Material Schleifscheibe; Hubwagen und Kran in einer Ausführung nicht gemeinsam darstellbar"},
+  {"text":"Schleifschlamm wird mit einem Schlauch abgespritzt","fehlt":"Ausführung Wasserschlauch"},
+  {"text":"Die Walzen werden von Hand auf einen Wagen gerollt","fehlt":"Vorgang Rollen schwerer Lasten von Hand"},
+  {"text":"Lüfter gibt es nur an einer Stelle","fehlt":"Zustand der Lüftung nur als Sommerwärme erfasst"}],
+ "maengel":[
+  {"text":"Die Schutztür steht offen, weil man sonst die Anzeige nicht lesen kann","art":"schutzeinrichtung","gegenstand":"Schutztür der Rundschleifmaschine"},
+  {"text":"Das Kühlwasser spritzt weit, am Boden stehen Pfützen","art":"weg_boden","gegenstand":"Boden am Platz"},
+  {"text":"Die Kettenglieder am Kran liegen teils auf dem Boden, eine Prüfung ist nirgends dokumentiert","art":"organisation","gegenstand":"Kette am Hallenkran"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Helfer hängt die Walze mit einer Kette am Hallenkran an","sicher":true},
+  {"schritt":2,"stelle":"Der Schleifer spannt sie fest und startet die große Rundschleifmaschine","sicher":false},
+  {"schritt":3,"stelle":"Gewechselt wird die Schleifscheibe vom Schleifer selbst, mit Hubwagen und Kran","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird am Schichtende, der Schleifschlamm wird mit einem Schlauch abgespritzt","sicher":true},
+  {"schritt":5,"stelle":"Die Walzen werden von Hand auf einen Wagen gerollt","sicher":false}]}
