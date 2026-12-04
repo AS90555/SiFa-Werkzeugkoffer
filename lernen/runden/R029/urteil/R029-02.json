@@ -1,0 +1,83 @@
+{
+ "id": "R029-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Hand am laufenden Sägeblatt bei offener Haube; Schutzeinrichtung benutzen und Zuführhilfen passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Schweres langes Rohr von Hand auf den Tisch gelegt, Eintrag nennt Langgut und Füße aus dem Fallbereich."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Kühlschmierstoff auf dem Boden ist als Ursache genannt, Maßnahmen Boden sauber halten und Auffangwannen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Anstoßen von Stapler oder Fußgänger an hineinragenden Rohren und herabfallende Rohre: Kein Eintrag meint diese Gefahr aus diesem Anlass."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm beim Schneiden, Gehörschutz und Lärmminderung passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Schwaches Licht über dem Tisch, Beleuchtung instand setzen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "typisch",
+   "grund": "Sechs Meter lange Stahlrohre werden von Hand abgeladen und aufgelegt."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Abgelängte Stahlrohre haben typischerweise Grate und scharfe Kanten."
+  },
+  {
+   "gefaehrdung": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "urteil": "berechtigt",
+   "grund": "„Die Säge läuft mit Kühlschmierstoff, der auf den Boden spritzt.“"
+  },
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "berechtigt",
+   "grund": "„Da laufen andere Mitarbeiter und ein Gabelstapler vorbei.“"
+  },
+  {
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "urteil": "unbegruendet",
+   "grund": "Eine Kreissäge hat keine drehende Spindel, die Handschuhe oder Kleidung einzieht."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt Späne am Boden, aber keinen Staub."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Säge: Unterweisung und Betriebsanweisung gehören typischerweise dazu."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "„die Haube ist vorn offen, weil sich das Rohr sonst nicht einlegen lässt“"
+  }
+ ]
+}

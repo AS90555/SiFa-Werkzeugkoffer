@@ -1,0 +1,78 @@
+{
+ "id": "R029-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Sehr laute Halle, Gehörschutz tragen und Lärm mindern passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Lungenerkrankung durch mineralischen Staub mit Quarzanteil",
+   "grund": "Quarzsand wird aufgewirbelt, Absaugen an der Entstehungsstelle passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heiße Gussstücke, hitzebeständige Handschuhe und Ablageplatz passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Splitter in die Augen: Kein Eintrag meint Augenverletzung durch wegfliegende Teile; die Schutzbrille steht nur als Nebenmaßnahme beim Staub."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Gussstücke von fünf bis zwanzig Kilo von Hand heben, Hebehilfe passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Hand-Arm-Vibrationen schädigen auf Dauer Durchblutung und Nerven der Hände",
+   "grund": "Zittern des Druckluftmeißels bis in die Arme, vibrationsarme Geräte und Arbeitszeit begrenzen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "Ausleeren „mit einem Kran“."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "„Der Meißel hängt an einem Schlauch, der über den Boden läuft“, Sand fällt zu Boden."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Reinigung „mit Besen und Druckluft“ wirbelt Staub auf, Staub beim Putzen."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "„Die Beleuchtung ist gelb und in den Ecken dunkel.“"
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Druckluftmeißel: Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "„getragen werden sie nur, wenn es unangenehm wird“"
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "unbegruendet",
+   "grund": "Die Absaugung betrifft Staub, nicht Gase oder Dämpfe; aus falscher Zuordnung entstanden."
+  }
+ ]
+}

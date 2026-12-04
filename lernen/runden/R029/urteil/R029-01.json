@@ -1,0 +1,72 @@
+{
+ "id": "R029-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Säurespritzer auf Haut und Augen beim Eintauchen; säurefeste Handschuhe und Spritzschutz passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Säuredämpfe stecken im selben Eintrag wie Nr. 1, der nur einer Wahrheit zugeordnet wird; übrig bleibt nur die Rückfrage zum Gefahrstoff."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Verbrühung durch 60 Grad heißes Bad: Kein Eintrag meint Hitze oder Verbrühung."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Nasser, rutschiger Boden um die Wanne ist als Mangel erfasst, Maßnahme Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Weites Überlehnen über die Wanne ist als Mangel erfasst, gleiche Gefahr und gleicher Anlass."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "unbegruendet",
+   "grund": "Badwechsel am Wochenende nennt keine Maschine, die anlaufen könnte."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine Last, die von Hand getragen oder gehalten wird; das Gestell hängt am Kran."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Stahlbleche und Halter an Hängegestellen haben typischerweise scharfe Kanten."
+  },
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "„Das Gestell wird mit dem Hallenkran angehoben und über die Badwanne gefahren.“"
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "berechtigt",
+   "grund": "„Von Hand wird es dann an den Wannenrand eingehängt“, Hände zwischen Gestell und Wannenrand."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "„Die Abdeckung ist abgenommen und steht seitlich neben der Wanne.“"
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "„Die Schutzhandschuhe liegen auf der Ablage, getragen werden sie gerade nicht.“"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "R029-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Staub beim Schleifen, Absaugung und nur mit eingeschalteter Absaugung arbeiten passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Staubschicht auf Boden und Regalen, Reinigungsplan und Zündquellen vermeiden passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schwere Stufen von Hand, Hebehilfe passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Hand am laufenden Schleifer an Wand oder Kante: Kein Eintrag meint Kontakt mit laufendem Werkzeug."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Flackernde einzelne Lampe, Beleuchtung instand setzen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Krebs der Nase durch Hartholzstaub",
+   "urteil": "berechtigt",
+   "grund": "Eichenholz wird geschliffen, Staub entsteht."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keinen Lärm; Exzenterschleifer sind keine typische Lärmquelle."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "„Der Staub liegt auf dem Boden, auf den Böcken und auf den Regalen.“"
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Etwa einen Meter lange, schwere Stufen werden von Hand auf die Böcke gelegt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebener Exzenterschleifer: Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "unbegruendet",
+   "grund": "Die Absaugung betrifft Staub, nicht Gase oder Dämpfe; aus falscher Zuordnung entstanden."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "„den Filter wechselt niemand regelmäßig“"
+  }
+ ]
+}

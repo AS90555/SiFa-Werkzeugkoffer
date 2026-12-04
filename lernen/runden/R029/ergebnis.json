@@ -1,0 +1,142 @@
+{
+ "runde": "R029",
+ "blind": true,
+ "regeln": 159,
+ "quote": 83,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 24,
+  "schritte": 32,
+  "maengel": 35
+ },
+ "faelle": [
+  {
+   "id": "R029-01",
+   "arbeitsplatz": "Einhängeplatz am beheizten Phosphatierbad",
+   "branche": "Metall, Phosphatierbetrieb",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R029-02",
+   "arbeitsplatz": "Kaltsäge für Rohre am Werkstattdurchgang",
+   "branche": "Metall, Gerüstbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R029-03",
+   "arbeitsplatz": "Montageplatz für Portalschilder auf dem Hubsteiger über dem Gehweg",
+   "branche": "Metall, Schilderbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R029-04",
+   "arbeitsplatz": "Schleifplatz für Treppenstufen im Treppenbau",
+   "branche": "Tischlerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R029-05",
+   "arbeitsplatz": "Leimpresse und Plattenzuschnitt im Takt",
+   "branche": "Türen in Serie",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R029-06",
+   "arbeitsplatz": "Gattersäge, Blattwechsel und Schärfen",
+   "branche": "Sägewerk",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R029-07",
+   "arbeitsplatz": "Passivieren von Tanks und Lager der Chemikalien",
+   "branche": "Metall, Lebensmittelmaschinenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R029-08",
+   "arbeitsplatz": "Ausleeren und Gussputzen mit Druckluftmeißel",
+   "branche": "Gießerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 16,
+   "verfehlt": 3
+  },
+  "2": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 8,
+   "verfehlt": 3
+  },
+  "5": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "6": {
+   "getroffen": 1,
+   "verfehlt": 1
+  },
+  "7": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 3,
+   "verfehlt": 1
+  }
+ },
+ "schiedsrichter": {
+  "quote": 83,
+  "getroffen": 39,
+  "rueckfrage": 1,
+  "verfehlt": 7,
+  "unbegruendet": 0,
+  "zBerechtigt": 25,
+  "zTypisch": 18,
+  "zUnbegruendet": 9
+ }
+}

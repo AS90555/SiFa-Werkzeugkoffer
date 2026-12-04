@@ -1,0 +1,68 @@
+{
+ "id": "R029-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Fehlendes Geländer auf der Bühne ist als Mangel erfasst, Absturzsicherung passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Schild hängt am Kran und schwingt; Eintrag zur schwebenden Last mit Maßnahmen zu Anschlagmitteln und Aufenthalt darunter passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Werkzeug und Bauteile über Personen, Bereich absperren, Werkzeug sichern: passt zu Passanten auf dem teilabgesperrten Gehweg."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Kabel quer über den Gehweg, beschädigte Betriebsmittel entziehen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Heben und Halten schwerer Schilder von Hand: Der einzige passende Eintrag zu Heben ist nicht in der Systemliste."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Glatter Boden vom Morgenregen ist als Mangel erfasst."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Akkuschrauber und Bohrmaschine werden genannt, aber keine lang andauernde gleichförmige Arbeit."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "„Der Wind ist heute stark“, „glatt vom Morgenregen“."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Hubsteiger und Bohrmaschine: Unterweisung und Beauftragung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "urteil": "typisch",
+   "grund": "Ein Hubsteiger mit Personen im Korb braucht typischerweise Prüfung von Standsicherheit und Untergrund."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "„der Gehweg ist nur teilweise mit einem Bauzaun abgesperrt“"
+  }
+ ]
+}
