@@ -1,0 +1,82 @@
+{
+ "id": "R031-14",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Einzug von Hand oder Arm",
+   "grund": "Nachgreifen an der Rollenbahn, Maßnahme nicht nachgreifen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangeleintrag zur offenen Einlaufseite, dieselbe Gefahr."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Heben der Pakete den ganzen Tag, Hebehilfe passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Maschinenlärm, Gehörschutz passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Staub in der Luft, Absaugung und Wirksamkeit prüfen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Krebs der Nase durch Hartholzstaub",
+   "urteil": "berechtigt",
+   "grund": "Eiche und Buche mit Staub in der Luft."
+  },
+  {
+   "gefaehrdung": "Handverletzung durch Splitter und Kanten",
+   "urteil": "typisch",
+   "grund": "Massivholzbretter von Hand aufgelegt."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "typisch",
+   "grund": "Holzstaub in einer Holzverarbeitung."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "berechtigt",
+   "grund": "Der Bediener wechselt die Messer selbst."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Gereinigt wird mit Druckluft, die Späne wirbeln auf."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Maschine, Unterweisung gehört dazu."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Spalt in der Rollenbahn, man greift nach."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Die Absaugung ist nur halb wirksam."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Der Gehörschutz hängt meist am Haken."
+  }
+ ]
+}

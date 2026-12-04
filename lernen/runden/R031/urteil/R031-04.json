@@ -1,0 +1,68 @@
+{
+ "id": "R031-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Einzug von Hand meint ein Band, die Ursache der Wahrheit ist das Wegreißen des Werkzeugs an der Scheibe; die Auflage-Maßnahme passt nur halb, im Zweifel verfehlt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangel vor Ort aus demselben Anlass: Schutzkasten nicht geschlossen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "grund": "Kühlstoff riecht man, Absaugung und Hautschutz passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Kühlwasser und Schlamm auf dem Boden, Auffangwannen und Boden sauber halten passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Maschine wird laut, Gehörschutz und Lärmminderung passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Leuchtstoffröhre flackert, Beleuchtung instand setzen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "urteil": "typisch",
+   "grund": "Werkzeug wird von Hand an die rotierende Scheibe gehalten, Auflage nur halb."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "typisch",
+   "grund": "Schleifen von Hartmetall erzeugt Schleifstaub."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Typisch für eine kraftbetriebene Maschine: Unterweisung, Betriebsanweisung, bestimmungsgemäße Bedienung."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Absaugung zieht nur schwach, Kühlstoff riecht man."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Die Werkzeuge sind klein und leicht, nichts spricht für Heben; der Eintrag stammt nur aus der halben Auflage."
+  }
+ ]
+}

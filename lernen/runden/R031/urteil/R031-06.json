@@ -1,0 +1,46 @@
+{
+ "id": "R031-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Hand im Stanzwerkzeug, Lichtschranke wirksam halten passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Presse läuft laut."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schwere Gitterboxen von Hand gestellt, Hebehilfe passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "grund": "Immer gleicher Takt, vierzig Hübe pro Minute, den ganzen Tag."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Lichtschranke spricht manchmal nicht an, Werkzeug vorn offen."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Rüsten und Reinigen an der Presse."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Typisch für eine kraftbetriebene Maschine: Unterweisung, Betriebsanweisung, bestimmungsgemäße Bedienung."
+  }
+ ]
+}

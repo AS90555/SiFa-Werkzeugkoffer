@@ -1,0 +1,76 @@
+{
+ "id": "R031-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "grund": "Mangel vor Ort aus demselben Anlass: Auflagetisch ausgeschlagen, Spalt breit."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Schleifstaub ohne Absaugung, Absaugung und Aufsaugen passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Beleuchtung über dem Schleifplatz schwach, Beleuchtung instand setzen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Lose Späne am Boden."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Tischschleifmaschine ist typisch laut."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "berechtigt",
+   "grund": "Bohrer werden von Hand an die Scheibe angesetzt."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "typisch",
+   "grund": "Schleifen erzeugt Funken."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Bohrer in Kisten und Regalen, Lager mit dicht stehenden Regalen."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "typisch",
+   "grund": "Schleifstaub sammelt sich auf dem Boden, nur wöchentlich gekehrt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Typisch für eine kraftbetriebene Maschine: Unterweisung, Betriebsanweisung, bestimmungsgemäße Bedienung."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Beim Schleifen entstehen Funken und heiße Bohrer, die im Wasser gekühlt werden."
+  },
+  {
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "urteil": "unbegruendet",
+   "grund": "Meint drehende Spindel, Bohrer oder Welle; hier wird nur geschliffen."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Mangel vor Ort: keine Absaugung für den Schleifstaub."
+  }
+ ]
+}

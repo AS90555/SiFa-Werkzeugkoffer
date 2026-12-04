@@ -1,0 +1,69 @@
+{
+ "id": "R031-11",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Mangeleintrag zum Stapel ohne Abstützung, Last sichern passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Getroffen werden von Klammer oder Teil",
+   "grund": "Stahlband springt beim Durchschneiden hoch, Maßnahmen passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "rueckfrage",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Holzschutzmittel nur als Rückfrage nach der Einstufung."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kein Eintrag zum Heben und Stapeln von Hand."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangeleintrag zum Mann oben auf dem Stapel, dieselbe Gefahr aus demselben Anlass."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Rutschiger Platz im Regen, Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Autos fahren vorbei, Fahr- und Gehwege trennen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "urteil": "typisch",
+   "grund": "Gabelstapler auf unbefestigtem Schotter."
+  },
+  {
+   "gefaehrdung": "Handverletzung durch Splitter und Kanten",
+   "urteil": "typisch",
+   "grund": "Kanthölzer werden von Hand gehandhabt, Splitter sind typisch."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "unbegruendet",
+   "grund": "Es gibt keine offene Klinge, das Band wird mit einer Zange getrennt."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Arbeit im Freien bei Regen."
+  }
+ ]
+}
