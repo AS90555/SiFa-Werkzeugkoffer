@@ -7627,5 +7627,38 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R165",
+  "name": "Arbeiten auf Holzböcken mit Bohle",
+  "wenn": "a.arbeitsbock",
+  "entsteht": "Behelfsstandplatz auf Böcken mit Bohle ohne Seitenschutz: man kann abstürzen, Bock oder Bohle kann wackeln oder kippen",
+  "gefaehrdung": "g-absturz",
+  "massnahmen": [
+   {
+    "id": "R165-M1",
+    "art": "T",
+    "text": "Standsicheres Gerüst oder Arbeitsbühne mit Seitenschutz statt Böcken mit Bohle einsetzen"
+   },
+   {
+    "id": "R165-M2",
+    "art": "O",
+    "text": "Standplatz vor Arbeitsbeginn auf Standsicherheit prüfen, nur für kurze Arbeiten dulden"
+   },
+   {
+    "id": "R165-M3",
+    "art": "O",
+    "text": "Unterweisung der Beschäftigten zu sicheren Standplätzen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "trbs-2121-2",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "vermutungswirkung",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

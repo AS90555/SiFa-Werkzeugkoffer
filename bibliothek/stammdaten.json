@@ -915,6 +915,31 @@
     "m.schwer",
     "m.scharfkantig"
    ]
+  },
+  {
+   "id": "walze_schwer",
+   "name": "Schwere Walze aus Stahl",
+   "merkmale": [
+    "m.metall",
+    "m.rollend",
+    "m.schwer"
+   ]
+  },
+  {
+   "id": "transportkiste",
+   "name": "Transportkiste, Versandkiste aus Holz",
+   "merkmale": [
+    "m.holz",
+    "m.sperrig",
+    "m.splitternd"
+   ]
+  },
+  {
+   "id": "federdraht",
+   "name": "Draht, Federdraht von der Rolle",
+   "merkmale": [
+    "m.metall"
+   ]
   }
  ],
  "vorgang": [
@@ -1788,6 +1813,13 @@
    "name": "Maschine mit Nachlauf nach dem Abschalten",
    "merkmale": [
     "a.nachlauf"
+   ]
+  },
+  {
+   "id": "bock_bohle",
+   "name": "Holzböcke mit Bohle als Arbeitsbühne",
+   "merkmale": [
+    "a.arbeitsbock"
    ]
   }
  ],

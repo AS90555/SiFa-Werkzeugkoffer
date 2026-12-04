@@ -114,16 +114,6 @@
   ]
  },
  {
-  "thema": "Absturz von wackeligem Bock",
-  "seit": "R021",
-  "anlass": [
-   {
-    "kennung": "R021-07",
-    "stelle": "Man arbeitet auf einer Leiter und auf einem Bock"
-   }
-  ]
- },
- {
   "thema": "Laserstrahlung im Schutzgehäuse",
   "seit": "R022",
   "anlass": [
@@ -354,6 +344,40 @@
    {
     "kennung": "R030-04",
     "stelle": "Vor dem Kühler steht ein großer Ventilator"
+   }
+  ]
+ },
+ {
+  "thema": "Brand durch heiße ölgetränkte Späne im Sammelbehälter",
+  "seit": "R031",
+  "anlass": [
+   {
+    "kennung": "R031-07",
+    "stelle": "sie sind heiß und lang und sammeln sich in einem Behälter neben der Maschine"
+   }
+  ]
+ },
+ {
+  "thema": "Hautkontakt mit kesseldruckimprägniertem Holz",
+  "seit": "R031",
+  "anlass": [
+   {
+    "kennung": "R031-11",
+    "stelle": "an den Händen bleibt es kleben"
+   }
+  ]
+ },
+ {
+  "thema": "Schleifen mit Handvorschub: Werkzeug wird ohne dichte Auflage weggerissen",
+  "seit": "R031",
+  "anlass": [
+   {
+    "kennung": "R031-04",
+    "stelle": "Das Werkzeug wird von Hand an die Scheibe gehalten"
+   },
+   {
+    "kennung": "R031-05",
+    "stelle": "meist von Hand am Auflageblech angesetzt"
    }
   ]
  }

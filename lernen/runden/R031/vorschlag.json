@@ -1,0 +1,220 @@
+{
+ "runde": "R031",
+ "merkmale": [
+  {
+   "id": "a.arbeitsbock",
+   "name": "Holzböcke mit Bohle oder Bock als Standplatz über dem Boden"
+  }
+ ],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {
+   "typ": "ausfuehrung",
+   "id": "bock_bohle",
+   "name": "Holzböcke mit Bohle als Arbeitsbühne",
+   "merkmale": [
+    "a.arbeitsbock"
+   ],
+   "anlass": [
+    {
+     "kennung": "R031-08",
+     "stelle": "als Arbeitsbühne dienen zwei Holzböcke mit einer Bohle darauf"
+    }
+   ]
+  },
+  {
+   "typ": "material",
+   "id": "walze_schwer",
+   "name": "Schwere Walze aus Stahl",
+   "merkmale": [
+    "m.metall",
+    "m.rollend",
+    "m.schwer"
+   ],
+   "anlass": [
+    {
+     "kennung": "R031-13",
+     "stelle": "Die Walzen sind aus Stahl, rund vier Meter lang und bis zu drei Tonnen schwer"
+    }
+   ]
+  },
+  {
+   "typ": "material",
+   "id": "transportkiste",
+   "name": "Transportkiste, Versandkiste aus Holz",
+   "merkmale": [
+    "m.holz",
+    "m.sperrig",
+    "m.splitternd"
+   ],
+   "anlass": [
+    {
+     "kennung": "R031-03",
+     "stelle": "Die fertigen Kisten sind zwei Meter lang und bis zu hundert Kilo schwer"
+    }
+   ]
+  },
+  {
+   "typ": "material",
+   "id": "federdraht",
+   "name": "Draht, Federdraht von der Rolle",
+   "merkmale": [
+    "m.metall"
+   ],
+   "anlass": [
+    {
+     "kennung": "R031-15",
+     "stelle": "Der Draht kommt von einer Rolle"
+    }
+   ]
+  }
+ ],
+ "woerter": [
+  {
+   "worte": [
+    "tafelschere",
+    "scherenanlage",
+    "schrottschere"
+   ],
+   "vorgang": "schneiden",
+   "ausfuehrung": "presse"
+  },
+  {
+   "worte": [
+    "gestapelt wird",
+    "stapelt"
+   ],
+   "vorgang": "handhaben",
+   "ausfuehrung": "von_hand"
+  },
+  {
+   "worte": [
+    "wagen gerollt",
+    "gerollt wird"
+   ],
+   "vorgang": "ziehen_schieben",
+   "ausfuehrung": "von_hand"
+  },
+  {
+   "worte": [
+    "holzböcke",
+    "holzbock",
+    "arbeitsbock"
+   ],
+   "vorgang": "hoehenarbeit",
+   "ausfuehrung": "bock_bohle"
+  },
+  {
+   "worte": [
+    "hartmetallwerkzeug"
+   ],
+   "material": [
+    "schneidwerkzeug"
+   ]
+  },
+  {
+   "worte": [
+    "stahldraht",
+    "federdraht",
+    "drahtrolle"
+   ],
+   "material": [
+    "federdraht"
+   ]
+  },
+  {
+   "worte": [
+    "fertigen kisten",
+    "transportkiste",
+    "versandkiste"
+   ],
+   "material": [
+    "transportkiste"
+   ]
+  },
+  {
+   "worte": [
+    "große walzen",
+    "walzen sind",
+    "walzen werden"
+   ],
+   "material": [
+    "walze_schwer"
+   ]
+  }
+ ],
+ "regeln": [
+  {
+   "name": "Arbeiten auf Holzböcken mit Bohle",
+   "wenn": "a.arbeitsbock",
+   "entsteht": "Behelfsstandplatz auf Böcken mit Bohle ohne Seitenschutz: man kann abstürzen, Bock oder Bohle kann wackeln oder kippen",
+   "gefaehrdung": "g-absturz",
+   "massnahmen": [
+    {
+     "art": "T",
+     "text": "Standsicheres Gerüst oder Arbeitsbühne mit Seitenschutz statt Böcken mit Bohle einsetzen"
+    },
+    {
+     "art": "O",
+     "text": "Standplatz vor Arbeitsbeginn auf Standsicherheit prüfen, nur für kurze Arbeiten dulden"
+    },
+    {
+     "art": "O",
+     "text": "Unterweisung der Beschäftigten zu sicheren Standplätzen"
+    }
+   ],
+   "quellen": [
+    "trbs-2121-2"
+   ],
+   "anlass": [
+    {
+     "kennung": "R031-08",
+     "stelle": "als Arbeitsbühne dienen zwei Holzböcke mit einer Bohle darauf"
+    },
+    {
+     "kennung": "R021-07",
+     "stelle": "Man arbeitet auf einer Leiter und auf einem Bock"
+    }
+   ]
+  }
+ ],
+ "nicht_aufgenommen": [
+  {
+   "thema": "Brand durch heiße ölgetränkte Späne im Sammelbehälter",
+   "grund": "Einzelfall",
+   "anlass": [
+    {
+     "kennung": "R031-07",
+     "stelle": "sie sind heiß und lang und sammeln sich in einem Behälter neben der Maschine"
+    }
+   ]
+  },
+  {
+   "thema": "Hautkontakt mit kesseldruckimprägniertem Holz",
+   "grund": "Einzelfall",
+   "anlass": [
+    {
+     "kennung": "R031-11",
+     "stelle": "an den Händen bleibt es kleben"
+    }
+   ]
+  },
+  {
+   "thema": "Schleifen mit Handvorschub: Werkzeug wird ohne dichte Auflage weggerissen",
+   "grund": "Prüfung schlägt fehl, ändert eingefrorene Ergebnisse älterer Fälle; Regel erst nach bewusstem Neu-Einfrieren",
+   "anlass": [
+    {
+     "kennung": "R031-04",
+     "stelle": "Das Werkzeug wird von Hand an die Scheibe gehalten"
+    },
+    {
+     "kennung": "R031-05",
+     "stelle": "meist von Hand am Auflageblech angesetzt"
+    }
+   ]
+  }
+ ],
+ "erledigt": [
+  "Absturz von wackeligem Bock"
+ ]
+}

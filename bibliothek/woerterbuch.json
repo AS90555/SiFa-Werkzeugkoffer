@@ -2489,5 +2489,77 @@
   "material": [
    "laufrad_blech"
   ]
+ },
+ {
+  "worte": [
+   "tafelschere",
+   "scherenanlage",
+   "schrottschere"
+  ],
+  "vorgang": "schneiden",
+  "ausfuehrung": "presse"
+ },
+ {
+  "worte": [
+   "gestapelt wird",
+   "stapelt"
+  ],
+  "vorgang": "handhaben",
+  "ausfuehrung": "von_hand"
+ },
+ {
+  "worte": [
+   "wagen gerollt",
+   "gerollt wird"
+  ],
+  "vorgang": "ziehen_schieben",
+  "ausfuehrung": "von_hand"
+ },
+ {
+  "worte": [
+   "holzböcke",
+   "holzbock",
+   "arbeitsbock"
+  ],
+  "vorgang": "hoehenarbeit",
+  "ausfuehrung": "bock_bohle"
+ },
+ {
+  "worte": [
+   "hartmetallwerkzeug"
+  ],
+  "material": [
+   "schneidwerkzeug"
+  ]
+ },
+ {
+  "worte": [
+   "stahldraht",
+   "federdraht",
+   "drahtrolle"
+  ],
+  "material": [
+   "federdraht"
+  ]
+ },
+ {
+  "worte": [
+   "fertigen kisten",
+   "transportkiste",
+   "versandkiste"
+  ],
+  "material": [
+   "transportkiste"
+  ]
+ },
+ {
+  "worte": [
+   "große walzen",
+   "walzen sind",
+   "walzen werden"
+  ],
+  "material": [
+   "walze_schwer"
+  ]
  }
 ]
