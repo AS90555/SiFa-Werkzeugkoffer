@@ -1,15 +1,5 @@
 [
  {
-  "thema": "Blei an Auswuchtgewichten: Hautkontakt und Staub",
-  "seit": "R009",
-  "anlass": [
-   {
-    "kennung": "R009-10",
-    "stelle": "Gewichte, die aus Blei oder Zink sind"
-   }
-  ]
- },
- {
   "thema": "Nachschlagen mit dem Hammer in Zwangshaltung beim Richten von Stahl",
   "seit": "R011",
   "anlass": [
@@ -40,16 +30,6 @@
   ]
  },
  {
-  "thema": "Wegspringende Ventilfeder beim Spannen von Hand",
-  "seit": "R014",
-  "anlass": [
-   {
-    "kennung": "R014-08",
-    "stelle": "die Feder wird von Hand gespannt"
-   }
-  ]
- },
- {
   "thema": "Unbeteiligte am Durchgang im Gefahrenbereich einer Säge",
   "seit": "R015",
   "anlass": [
@@ -60,16 +40,6 @@
    {
     "kennung": "R018-08",
     "stelle": "Der Platz ist nicht abgesperrt, Passanten gehen am Zaun entlang"
-   }
-  ]
- },
- {
-  "thema": "Bremsbelagstaub aus dem Ausblasen",
-  "seit": "R015",
-  "anlass": [
-   {
-    "kennung": "R015-01",
-    "stelle": "dabei steht der Staub in der Halle"
    }
   ]
  },
@@ -364,6 +334,26 @@
    {
     "kennung": "R029-02",
     "stelle": "die in den Durchgang ragt"
+   }
+  ]
+ },
+ {
+  "thema": "Anstoßen des Kopfes an niedriger Decke im Keller",
+  "seit": "R030",
+  "anlass": [
+   {
+    "kennung": "R030-07",
+    "stelle": "die Decke ist niedrig"
+   }
+  ]
+ },
+ {
+  "thema": "Erfassen durch laufenden Kühlerventilator am Prüfstand",
+  "seit": "R030",
+  "anlass": [
+   {
+    "kennung": "R030-04",
+    "stelle": "Vor dem Kühler steht ein großer Ventilator"
    }
   ]
  }

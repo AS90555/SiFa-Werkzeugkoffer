@@ -1,0 +1,57 @@
+{"runde": "R030",
+ "merkmale": [
+  {"id": "m.blei", "name": "Blei oder bleihaltiger Werkstoff: Hautkontakt, Abrieb und Staub beim Anfassen und Abkratzen"},
+  {"id": "m.bremsstaub", "name": "Bremsbelagstaub, der beim Schleifen oder Ausblasen in der Luft liegt"},
+  {"id": "m.federspannung", "name": "Feder oder Federspeicher unter Spannung, kann beim Lösen oder Spannen unkontrolliert freiwerden"}
+ ],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "bleigewicht", "name": "Bleigewicht, Auswuchtgewicht aus Blei", "merkmale": ["m.blei"],
+   "anlass": [{"kennung": "R030-08", "stelle": "Blei liegt offen herum und wird beim Arbeiten angefasst und abgekratzt"}]},
+  {"typ": "material", "id": "bremsbelagstaub", "name": "Bremsbelagstaub", "merkmale": ["m.bremsstaub"],
+   "anlass": [{"kennung": "R030-03", "stelle": "beim Abschleifen der Reste entsteht schwarzer Staub"}]},
+  {"typ": "material", "id": "federspeicher", "name": "Federspeicher oder Feder unter Spannung", "merkmale": ["m.federspannung"],
+   "anlass": [{"kennung": "R030-03", "stelle": "die Federn stehen unter Spannung"}]},
+  {"typ": "material", "id": "taubenkot", "name": "Taubenkot, verschmutzter Filterstaub mit Krankheitserregern", "merkmale": ["m.biostoff"],
+   "anlass": [{"kennung": "R030-02", "stelle": "mit Taubenkot verklebt"}]},
+  {"typ": "material", "id": "laufrad_blech", "name": "Laufrad aus Blech, schwer und scharfkantig", "merkmale": ["m.metall", "m.schwer", "m.scharfkantig"],
+   "anlass": [{"kennung": "R030-08", "stelle": "scharfkantig an den Blechen"}]}
+ ],
+ "woerter": [
+  {"worte": ["taubenkot"], "material": ["taubenkot"]},
+  {"worte": ["federspeicher"], "material": ["federspeicher"]},
+  {"worte": ["bremsbelagstaub", "bremsstaub"], "material": ["bremsbelagstaub"]},
+  {"worte": ["bleigewicht", "auswuchtgewicht", "bleigewichte"], "material": ["bleigewicht"]},
+  {"worte": ["laufrad", "laufräder"], "material": ["laufrad_blech"]}
+ ],
+ "regeln": [
+  {"name": "Blei an Auswuchtgewichten", "wenn": "m.blei", "entsteht": "Blei wird offen gelagert, von Hand angefasst und abgekratzt: Aufnahme über Haut, Mund und Staub",
+   "gefaehrdung": "g-gefahrstoff",
+   "massnahmen": [
+    {"art": "T", "text": "Bleigewichte in geschlossenen, beschrifteten Behältern aufbewahren, nicht offen liegen lassen"},
+    {"art": "O", "text": "Gefährdungsbeurteilung für den Umgang mit Blei erstellen und Beschäftigte unterweisen; vor Pausen und Arbeitsende Hände waschen, nicht am Arbeitsplatz essen"},
+    {"art": "P", "text": "Handschuhe tragen, Abrieb und Staub nicht einatmen"}],
+   "quellen": ["gefstoffv"],
+   "anlass": [{"kennung": "R009-10", "stelle": "Gewichte, die aus Blei oder Zink"}, {"kennung": "R030-08", "stelle": "Blei liegt offen herum und wird beim Arbeiten angefasst und abgekratzt"}]},
+  {"name": "Bremsbelagstaub", "wenn": "m.bremsstaub", "entsteht": "Beim Abschleifen oder Ausblasen von Bremsbelägen steht Staub in der Luft und wird eingeatmet",
+   "gefaehrdung": "g-staub",
+   "massnahmen": [
+    {"art": "T", "text": "Staub an der Entstehungsstelle absaugen, nicht trocken ausblasen"},
+    {"art": "O", "text": "Staub feucht oder mit geeignetem Sauger aufnehmen, nicht kehren; Arbeitsbereich abgrenzen"},
+    {"art": "P", "text": "Atemschutz nach Gefährdungsbeurteilung tragen"}],
+   "quellen": ["gefstoffv"],
+   "anlass": [{"kennung": "R015-01", "stelle": "dabei steht der Staub in der Halle"}, {"kennung": "R030-03", "stelle": "beim Abschleifen der Reste entsteht schwarzer Staub"}]},
+  {"name": "Feder unter Spannung", "wenn": "m.federspannung", "entsteht": "Eine gespannte Feder wird von Hand oder mit Hebel gelöst oder gespannt und kann wegspringen oder Teile wegschleudern",
+   "gefaehrdung": "g-geschoss",
+   "massnahmen": [
+    {"art": "T", "text": "Vorgesehene Spannvorrichtung benutzen und funktionsfähig halten, nicht mit Hebel nachhelfen"},
+    {"art": "O", "text": "Arbeitsanweisung des Herstellers beachten, Beschäftigte unterweisen, Unbeteiligte fernhalten"},
+    {"art": "P", "text": "Gesichtsschutz und Handschuhe tragen"}],
+   "quellen": ["betrsichv"],
+   "anlass": [{"kennung": "R014-08", "stelle": "die Feder wird von Hand gespannt"}, {"kennung": "R030-03", "stelle": "die Federn stehen unter Spannung"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Anstoßen des Kopfes an niedriger Decke im Keller", "grund": "Einzelfall", "anlass": [{"kennung": "R030-07", "stelle": "die Decke ist niedrig"}]},
+  {"thema": "Erfassen durch laufenden Kühlerventilator am Prüfstand", "grund": "Einzelfall", "anlass": [{"kennung": "R030-04", "stelle": "Vor dem Kühler steht ein großer Ventilator"}]}
+ ],
+ "erledigt": ["Blei an Auswuchtgewichten: Hautkontakt und Staub", "Bremsbelagstaub aus dem Ausblasen", "Wegspringende Ventilfeder beim Spannen von Hand"]}

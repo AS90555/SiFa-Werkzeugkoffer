@@ -1,0 +1,33 @@
+{
+ "runde": "R030",
+ "uebernommen": {
+  "merkmale": [
+   "m.blei",
+   "m.bremsstaub",
+   "m.federspannung"
+  ],
+  "gefaehrdungen": [],
+  "stammdaten": [
+   "material/bleigewicht",
+   "material/bremsbelagstaub",
+   "material/federspeicher",
+   "material/taubenkot",
+   "material/laufrad_blech"
+  ],
+  "woerter": [
+   "taubenkot",
+   "federspeicher",
+   "bremsbelagstaub, bremsstaub",
+   "bleigewicht, auswuchtgewicht, bleigewichte",
+   "laufrad, laufräder"
+  ],
+  "regeln": [
+   "R162 Blei an Auswuchtgewichten",
+   "R163 Bremsbelagstaub",
+   "R164 Feder unter Spannung"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 35
+}

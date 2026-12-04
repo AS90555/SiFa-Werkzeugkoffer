@@ -7528,5 +7528,104 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R162",
+  "name": "Blei an Auswuchtgewichten",
+  "wenn": "m.blei",
+  "entsteht": "Blei wird offen gelagert, von Hand angefasst und abgekratzt: Aufnahme über Haut, Mund und Staub",
+  "gefaehrdung": "g-gefahrstoff",
+  "massnahmen": [
+   {
+    "id": "R162-M1",
+    "art": "T",
+    "text": "Bleigewichte in geschlossenen, beschrifteten Behältern aufbewahren, nicht offen liegen lassen"
+   },
+   {
+    "id": "R162-M2",
+    "art": "O",
+    "text": "Gefährdungsbeurteilung für den Umgang mit Blei erstellen und Beschäftigte unterweisen; vor Pausen und Arbeitsende Hände waschen, nicht am Arbeitsplatz essen"
+   },
+   {
+    "id": "R162-M3",
+    "art": "P",
+    "text": "Handschuhe tragen, Abrieb und Staub nicht einatmen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R163",
+  "name": "Bremsbelagstaub",
+  "wenn": "m.bremsstaub",
+  "entsteht": "Beim Abschleifen oder Ausblasen von Bremsbelägen steht Staub in der Luft und wird eingeatmet",
+  "gefaehrdung": "g-staub",
+  "massnahmen": [
+   {
+    "id": "R163-M1",
+    "art": "T",
+    "text": "Staub an der Entstehungsstelle absaugen, nicht trocken ausblasen"
+   },
+   {
+    "id": "R163-M2",
+    "art": "O",
+    "text": "Staub feucht oder mit geeignetem Sauger aufnehmen, nicht kehren; Arbeitsbereich abgrenzen"
+   },
+   {
+    "id": "R163-M3",
+    "art": "P",
+    "text": "Atemschutz nach Gefährdungsbeurteilung tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R164",
+  "name": "Feder unter Spannung",
+  "wenn": "m.federspannung",
+  "entsteht": "Eine gespannte Feder wird von Hand oder mit Hebel gelöst oder gespannt und kann wegspringen oder Teile wegschleudern",
+  "gefaehrdung": "g-geschoss",
+  "massnahmen": [
+   {
+    "id": "R164-M1",
+    "art": "T",
+    "text": "Vorgesehene Spannvorrichtung benutzen und funktionsfähig halten, nicht mit Hebel nachhelfen"
+   },
+   {
+    "id": "R164-M2",
+    "art": "O",
+    "text": "Arbeitsanweisung des Herstellers beachten, Beschäftigte unterweisen, Unbeteiligte fernhalten"
+   },
+   {
+    "id": "R164-M3",
+    "art": "P",
+    "text": "Gesichtsschutz und Handschuhe tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

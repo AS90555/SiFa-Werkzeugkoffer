@@ -878,6 +878,43 @@
    "merkmale": [
     "m.staub"
    ]
+  },
+  {
+   "id": "bleigewicht",
+   "name": "Bleigewicht, Auswuchtgewicht aus Blei",
+   "merkmale": [
+    "m.blei"
+   ]
+  },
+  {
+   "id": "bremsbelagstaub",
+   "name": "Bremsbelagstaub",
+   "merkmale": [
+    "m.bremsstaub"
+   ]
+  },
+  {
+   "id": "federspeicher",
+   "name": "Federspeicher oder Feder unter Spannung",
+   "merkmale": [
+    "m.federspannung"
+   ]
+  },
+  {
+   "id": "taubenkot",
+   "name": "Taubenkot, verschmutzter Filterstaub mit Krankheitserregern",
+   "merkmale": [
+    "m.biostoff"
+   ]
+  },
+  {
+   "id": "laufrad_blech",
+   "name": "Laufrad aus Blech, schwer und scharfkantig",
+   "merkmale": [
+    "m.metall",
+    "m.schwer",
+    "m.scharfkantig"
+   ]
   }
  ],
  "vorgang": [
