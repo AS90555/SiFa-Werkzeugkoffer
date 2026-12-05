@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 04.12.2026. 66 von 166 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 05.12.2026. 71 von 171 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -467,3 +467,38 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Gefährdung:** Absturz aus der Höhe
 - **Maßnahmen:** Standsicheres Gerüst oder Arbeitsbühne mit Seitenschutz statt Böcken mit Bohle einsetzen · Standplatz vor Arbeitsbeginn auf Standsicherheit prüfen, nur für kurze Arbeiten dulden · Unterweisung der Beschäftigten zu sicheren Standplätzen
 - **Genannte Quellen:** TRBS 2121 Teil 2 Gefährdung bei der Verwendung von Leitern
+
+## R166 Materialfluss mit Wagen und sperrigen Teilen in der Halle
+
+- **Gilt, wenn:** Halle mit Arbeitsplätzen und Fußgängern UND (Wagen mit stehendem Langgut, hoher Schwerpunkt oder Sperriges Teil oder Gebündeltes, schweres Paket)
+- **Gefährdung:** Stolpern, Rutschen, Stürzen
+- **Maßnahmen:** Verkehrswege freihalten, Abstellflächen für Wagen und Gestelle festlegen und kennzeichnen · Behälter für Reste und Abschnitte am Arbeitsplatz bereitstellen · Ordnung am Arbeitsplatz bei Begehungen prüfen
+- **Genannte Quellen:** Arbeitsstättenverordnung, ASR A1.8 Verkehrswege
+
+## R167 Aufsprühen aus der Sprühdose von Hand
+
+- **Gilt, wenn:** Sprühdose, Aerosol UND Stoff wird aufgetragen
+- **Gefährdung:** Verätzung, Reizung oder Verkleben von Haut und Augen
+- **Maßnahmen:** Schutzbrille, bei starkem Sprühnebel Korbbrille · Schutzhandschuhe nach Abschnitt 8 des Sicherheitsdatenblatts · Nur in Richtung Werkstück sprühen, nie gegen Personen; nur Tagesbedarf am Platz
+- **Genannte Quellen:** Gefahrstoffverordnung, TRGS 401 Gefährdung durch Hautkontakt, Sicherheitsdatenblatt des Stoffs
+
+## R168 Heißes Handgerät auf brennbarer Unterlage
+
+- **Gilt, wenn:** Heißes Handgerät, das zwischendurch abgelegt wird, zum Beispiel Heißklebepistole
+- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
+- **Maßnahmen:** Halter oder nicht brennbare Ablage für das heiße Gerät bereitstellen · Gerät nur im Halter ablegen und nach der Arbeit ausstecken
+- **Genannte Quellen:** Betriebssicherheitsverordnung
+
+## R169 Elektrisches Betriebsmittel bei Nässe
+
+- **Gilt, wenn:** (Nasser Boden oder stehendes Wasser am Arbeitsplatz) UND (Elektrisches Betriebsmittel oder Leitung im Arbeitsbereich: Kabel am Boden, Strahler, Verlängerung)
+- **Gefährdung:** Elektrischer Schlag, Störlichtbogen
+- **Maßnahmen:** Leitungen und Geräte vom nassen Boden fernhalten, Schutzeinrichtung gegen Fehlerstrom verwenden · Leitungen und Stecker vor Gebrauch auf Schäden prüfen
+- **Genannte Quellen:** Betriebssicherheitsverordnung
+
+## R170 Eintönige Arbeit
+
+- **Gilt, wenn:** Eintönige, gleichförmige Arbeit über die ganze Schicht
+- **Gefährdung:** Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge
+- **Maßnahmen:** Tätigkeiten im Wechsel einsetzen, soweit der Arbeitsablauf es zulässt · Psychische Belastung in der Gefährdungsbeurteilung erfassen
+- **Genannte Quellen:** Arbeitsschutzgesetz
