@@ -1,0 +1,20 @@
+{"id":"R034-10","name":"R034-10","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Bürstenautomat","bereich":"Fertigung","personen":2,
+  "umgebung":["laerm_umgebung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"maschine_bedienen","ausfuehrung":"halbautomat","material":["federdraht"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"halbautomat","material":["anlage","federdraht"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Drahtbüschel werden in den Bürstenkörper gesetzt, fertige Bürsten werden gestapelt","fehlt":"Material Bürste, Bürstenkörper; Vorgang Büschel setzen"},
+  {"text":"an den Enden der Büschel stehen scharfe Spitzen heraus","fehlt":"Merkmal scharfe Spitzen am Material"},
+  {"text":"Gerüstet wird der Automat vom Vorarbeiter, gereinigt von dem, der bedient","fehlt":"Keine Beschreibung, was dabei getan wird, daher kein Schritt"},
+  {"text":"Das Werkzeug dreht sich schnell, man sieht es nur verschwommen","fehlt":"Vorgang Wickeln, Ausführung Wickelautomat"}],
+ "maengel":[
+  {"text":"Die Schutzhaube ist aufgeklappt, weil sich der Draht sonst im Wickelkopf verheddert","art":"schutzeinrichtung","gegenstand":"Schutzhaube des Wickelwerkzeugs"},
+  {"text":"wenn der Draht hängt, greift man mit der Hand hinein","art":"arbeitsweise","gegenstand":"Eingreifen in die Führung am drehenden Wickelwerkzeug"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"einer bedient ... Zum Einlegen wird der Bürstenkörper von Hand in eine Aufnahme gesteckt","sicher":true},
+  {"schritt":2,"stelle":"wenn der Draht hängt, greift man mit der Hand hinein","sicher":false},
+  {"schritt":3,"stelle":"der andere holt Material und stapelt die fertigen Bürsten","sicher":false}]}

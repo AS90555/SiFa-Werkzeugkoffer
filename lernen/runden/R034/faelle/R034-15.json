@@ -1,0 +1,137 @@
+{
+ "id": "R034-15",
+ "name": "R034-15",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s2",
+   "name": "Waschbenzin",
+   "material": "loesemittel",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Wärmetauscher zusammenbauen",
+   "bereich": "Halle",
+   "personen": 3,
+   "umgebung": [
+    "halle",
+    "laerm_umgebung",
+    "zwangshaltung"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": [
+      "stahlbehaelter"
+     ]
+    },
+    {
+     "vorgang": "positionieren_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rohr_rundmaterial"
+     ]
+    },
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "dichtung"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "loesemittel",
+      "oelige_lappen"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Apparate sind etwa einen Meter hoch und bis zu eineinhalb Tonnen schwer, Edelstahlrohre in einem Stahlmantel",
+   "fehlt": "Kein Material für Wärmetauscher (Stahlbehälter als nächstes gewählt)"
+  },
+  {
+   "text": "Ein Monteur schiebt die Rohrbündel ein",
+   "fehlt": "Rohrbündel aus Edelstahlrohr, Material rohr_rundmaterial nur angenähert"
+  },
+  {
+   "text": "Bei den Flanschen wird Dichtpaste aufgetragen, mit der Hand.",
+   "fehlt": "Kein Vorgang und kein Stoffmaterial für Dichtpaste; Stoff nicht eingetragen, Schritt weggelassen"
+  },
+  {
+   "text": "Die Böcke sind provisorisch, mit Kanthölzern unterlegt.",
+   "fehlt": "Holzböcke als Auflage ohne passende Ausführung"
+  },
+  {
+   "text": "am Ende gereinigt mit der Kehrmaschine",
+   "fehlt": "Kehren mit Kehrmaschine: Ausführung fehlt, Schritt weggelassen"
+  },
+  {
+   "text": "Gerüstet wird der Bock vom Schichtführer",
+   "fehlt": "Rüsten nicht beschrieben, kein Schritt"
+  },
+  {
+   "text": "Den Kran bedient ein Kollege vom Band, nicht immer mit Sichtkontakt",
+   "fehlt": "Kranführer gehört nicht zur Station, Personen nur die drei Monteure gezählt"
+  },
+  {
+   "text": "Die Apparate sind bis zu eineinhalb Tonnen schwer",
+   "fehlt": "Last am Kran, keine Angabe je Griff von Hand"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Gesäubert wird mit Lappen und Waschbenzin aus einem Kanister, der ohne Deckel neben dem Bock steht.",
+   "art": "stoff_lagerung",
+   "gegenstand": "Kanister mit Waschbenzin"
+  },
+  {
+   "text": "Die Böcke sind provisorisch, mit Kanthölzern unterlegt.",
+   "art": "last_ungesichert",
+   "gegenstand": "Böcke unter dem Apparat"
+  },
+  {
+   "text": "Den Kran bedient ein Kollege vom Band, nicht immer mit Sichtkontakt.",
+   "art": "arbeitsweise",
+   "gegenstand": "Kranführung ohne Sichtkontakt"
+  },
+  {
+   "text": "Der nächste Feuerlöscher hängt weit weg an der Tür.",
+   "gegenstand": "Feuerlöscher"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Rohrbündel werden mit einem Hallenkran eingehängt",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Ein Monteur schiebt die Rohrbündel ein",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "zwei andere verschrauben die Flansche mit dem Drehmomentschlüssel, Dichtungen kommen aus einer Kiste",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Gesäubert wird mit Lappen und Waschbenzin",
+   "sicher": true
+  }
+ ]
+}

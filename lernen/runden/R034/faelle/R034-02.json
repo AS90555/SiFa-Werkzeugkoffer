@@ -1,0 +1,125 @@
+{
+ "id": "R034-02",
+ "name": "R034-02",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Schutzgaslager mit Schweißplatz",
+   "bereich": "Lager für Schutzgase",
+   "personen": 2,
+   "umgebung": [
+    "lager",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "druckgasflasche"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "druckgasflasche"
+     ]
+    },
+    {
+     "vorgang": "schweissen",
+     "ausfuehrung": "schweissgeraet",
+     "material": [
+      "prozessrauch"
+     ]
+    },
+    {
+     "vorgang": "schweissen",
+     "ausfuehrung": "vollautomat",
+     "material": [
+      "prozessrauch"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Flaschen stehen aufrecht in einem Verschlag außen an der Halle, nur teilweise mit einer Kette gesichert",
+   "fehlt": "Kein Vorgang für das Lagern stehender Gasflaschen"
+  },
+  {
+   "text": "die schweren Stahlflaschen werden meist von Hand gehoben",
+   "fehlt": "Kein Gewicht genannt, daher keine Angabe zur Last"
+  },
+  {
+   "text": "daneben steht ein Roboter, der Bauteile in einer Zelle schweißt",
+   "fehlt": "Roboterzelle als Nachbararbeit, Zuordnung als Schritt unsicher"
+  },
+  {
+   "text": "Eine Ersatzflasche steht neben dem Schrank mit den Ersatzteilen",
+   "fehlt": "Keine passende Mangelart sicher zuzuordnen"
+  },
+  {
+   "text": "Kontrolliert wird das Lager vom Vorarbeiter, und zwar einmal im Monat",
+   "fehlt": "Prüfintervall ohne Angabe in den Stammdaten"
+  },
+  {
+   "text": "Wasserstoff in roten Flaschen sowie Argon und Mischgas in grauen Flaschen",
+   "fehlt": "Gase sind kein Gefahrstoff-Stammdatum, nur als Material am Schritt; Wasserstoff als Brenngas nicht genannt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "nur teilweise mit einer Kette gesichert, zwei davon liegen am Boden",
+   "art": "last_ungesichert",
+   "gegenstand": "Gasflaschen"
+  },
+  {
+   "text": "Die Schlauchanschlüsse haben Schutzkappen, die Hälfte davon fehlt aber",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzkappen der Schlauchanschlüsse"
+  },
+  {
+   "text": "Die Absaugung hängt über dem Tisch, sie ist im Moment abgeschaltet, weil sie laut ist",
+   "art": "lueftung",
+   "gegenstand": "Absaugung am Schweißtisch"
+  },
+  {
+   "text": "Der Lichtbogen wird ohne Schweißschutzwand betrieben, man sieht von der Gasse aus hinein",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schweißschutzwand"
+  },
+  {
+   "text": "Die Kabel der Schweißstromquelle liegen quer über den Boden",
+   "art": "elektrik",
+   "gegenstand": "Kabel der Schweißstromquelle"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Transportiert werden sie von zwei Leuten mit der Sackkarre",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "die schweren Stahlflaschen werden meist von Hand gehoben",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Am Tisch nebenan schweißt ein Mitarbeiter von Hand",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "daneben steht ein Roboter, der Bauteile in einer Zelle schweißt",
+   "sicher": false
+  }
+ ]
+}

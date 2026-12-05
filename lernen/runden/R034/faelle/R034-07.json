@@ -1,0 +1,24 @@
+{"id":"R034-07","name":"R034-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Dachüberstand verschalen vom Hubsteiger","bereich":"Baustelle Einfamilienhaus","personen":3,"umgebung":["aussen","witterung","kalt","betriebsfremde"],"angaben":{},
+  "schritte":[
+   {"vorgang":"hoehenarbeit","ausfuehrung":"hubarbeitsbuehne","material":["schnittholz"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["schnittholz"]},
+   {"vorgang":"eintreiben","ausfuehrung":"druckluft_klammergeraet","material":["schnittholz"]},
+   {"vorgang":"saegen","ausfuehrung":"handmaschine","material":["schnittholz","holzstaub"]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Nagler hängt am Schlauch, der Kompressor steht unten am Hubsteiger","fehlt":"Druckluftnagler ist als Klammergerät erfasst; Nagler und Kompressor nicht eigens vorhanden"},
+  {"text":"Das Team besteht aus zwei Zimmerern und einem Lehrling","fehlt":"Alter des Lehrlings nicht genannt, Jugendliche daher offen"}],
+ "maengel":[
+  {"text":"Auf der Seite zur Straße ist kein Absperrgitter, nur ein Band mit Flatterband","art":"arbeitsweise","gegenstand":"Absperrung zum Gehweg"},
+  {"text":"Der Korb hat ein Geländer, aber es fehlt an einer Seite","art":"absturzsicherung","gegenstand":"Geländer des Korbs"},
+  {"text":"Die Leiter zum Korb ist nicht angebracht, man klettert am Geländer hoch","art":"absturzsicherung","gegenstand":"Leiter zum Korb"},
+  {"text":"der Sägestaub wird nicht abgesaugt","art":"lueftung","gegenstand":"Handkreissäge"},
+  {"text":"wenn es regnet, geht die Arbeit trotzdem weiter","art":"arbeitsweise","gegenstand":"Arbeit bei Regen"},
+  {"text":"Am Hubsteiger hängt ein Zettel, dass die letzte Prüfung schon etwas zurückliegt","art":"organisation","gegenstand":"Prüfung des Hubsteigers"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Zwei Zimmerer arbeiten vom Hubsteiger aus","sicher":true},
+  {"schritt":2,"stelle":"Bretter, etwa zwei Meter lang, die werden von Hand hochgereicht","sicher":true},
+  {"schritt":3,"stelle":"mit einem Druckluftnagler befestigt","sicher":false},
+  {"schritt":4,"stelle":"Das Holz wird mit einer Handkreissäge auf der Baustelle abgelängt","sicher":true}]}

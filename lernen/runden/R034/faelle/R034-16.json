@@ -1,0 +1,93 @@
+{
+ "id": "R034-16",
+ "name": "R034-16",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Winterdienst Betriebshof",
+   "bereich": "Betriebshof",
+   "personen": 2,
+   "umgebung": [
+    "aussen",
+    "witterung",
+    "kalt",
+    "boden",
+    "fahrverkehr",
+    "laerm_umgebung",
+    "gefaelle",
+    "treppe"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Zwei Kollegen fahren Streu- und Räumfahrzeuge, ein Radlader schiebt den Schnee zur Seite",
+   "fehlt": "Ausführung für Lkw und Radlader fehlt, Schritt weggelassen"
+  },
+  {
+   "text": "Gestreut wird Salz aus dem Silo, eine Schnecke fördert das Salz nach hinten",
+   "fehlt": "Material Streusalz fehlt; Streugerät als Ausführung fehlt"
+  },
+  {
+   "text": "Zum Nachstreuen gehen die Kollegen zu Fuß mit einer Handschaufel",
+   "fehlt": "Kein Vorgang Streuen oder Schaufeln, Handhaben von Hand gewählt, kein Material"
+  },
+  {
+   "text": "Gereinigt wird mit dem Wasserschlauch",
+   "fehlt": "Reinigen des Fahrzeugs: Gegenstand unklar, kein Schritt"
+  },
+  {
+   "text": "Gerüstet wird am Pausenraum",
+   "fehlt": "Rüsten nicht beschrieben, kein Schritt"
+  },
+  {
+   "text": "Heute herrscht Frost mit Glätte.",
+   "fehlt": "Glätte als Umgebung fehlt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Der Streuwagen hat einen kaputten Sitz, der federt nicht mehr.",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Sitz des Streuwagens"
+  },
+  {
+   "text": "Die Kollegen tragen Warnweste und Handschuhe, aber nicht immer Schuhe mit Profil.",
+   "art": "psa",
+   "gegenstand": "Schuhe mit Profil"
+  },
+  {
+   "text": "der Radlader fährt rückwärts und schaut nicht immer nach hinten",
+   "art": "arbeitsweise",
+   "gegenstand": "Rückwärtsfahrt des Radladers"
+  },
+  {
+   "text": "Dabei laufen Fußgänger zwischen den Fahrzeugen",
+   "art": "arbeitsweise",
+   "gegenstand": "Fußgänger zwischen Fahrzeugen"
+  },
+  {
+   "text": "Der Hof ist uneben, Pfützen sind gefroren, am Rand liegen Schneehaufen.",
+   "art": "weg_boden",
+   "gegenstand": "Hof"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Zum Nachstreuen gehen die Kollegen zu Fuß mit einer Handschaufel",
+   "sicher": false
+  }
+ ]
+}

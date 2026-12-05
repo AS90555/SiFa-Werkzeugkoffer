@@ -1,0 +1,21 @@
+{"id":"R034-12","name":"R034-12","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Handstanze Nacharbeit","bereich":"Nacharbeit Spritzteile","personen":1,
+  "umgebung":["dunkel","zwangshaltung"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"umformen","ausfuehrung":"presse","material":[]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Spritzteile aus Kunststoff, meist kleine Figuren und Räder, mit scharfen Graten","fehlt":"Material Kunststoff-Spritzteil, scharfkantig"},
+  {"text":"Beim Ausstanzen fliegen manchmal Kunststoffstücke weg","fehlt":"Merkmal wegfliegende Teile"},
+  {"text":"Der Mitarbeiter ist seit Wochen allein an diesem Platz","fehlt":"Unklar, ob außer Ruf- und Sichtweite; Umgebung Alleinarbeit daher nicht gesetzt"},
+  {"text":"Der Hebel ist schwer, man drückt mit dem ganzen Arm","fehlt":"Kraftaufwand, keine Angabe in kg"}],
+ "maengel":[
+  {"text":"Die Stanze hat keine Abdeckung, der Stempel ist sichtbar und liegt nah an der Hand","art":"schutzeinrichtung","gegenstand":"Abdeckung der Handstanze"},
+  {"text":"Die Beleuchtung ist schwach, man sieht die Kanten schlecht","art":"beleuchtung","gegenstand":"Beleuchtung am Stanzplatz"},
+  {"text":"der Rücken bleibt dabei gebeugt, weil der Tisch niedrig ist","art":"einrichtung","gegenstand":"zu niedriger Tisch"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"setzt es in die Stanze, drückt den Hebel ... gut tausend Mal am Tag","sicher":true},
+  {"schritt":2,"stelle":"gereinigt wird die Stanze vom Mitarbeiter selbst","sicher":false},
+  {"schritt":3,"stelle":"mit Druckluft aus dem Schlauch, der daneben hängt","sicher":false}]}

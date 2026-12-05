@@ -1,0 +1,147 @@
+{
+ "id": "R034-14",
+ "name": "R034-14",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Aufbaumontage an der Hebebühne",
+   "bereich": "Montagehalle",
+   "personen": 3,
+   "umgebung": [
+    "halle",
+    "kalt",
+    "boden",
+    "zwangshaltung"
+   ],
+   "angaben": {
+    "last_kg": 20
+   },
+   "schritte": [
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": []
+    },
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "hebebuehne",
+     "material": []
+    },
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "beschlag"
+     ]
+    },
+    {
+     "vorgang": "zerspanen_metall",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "metallspaene"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "beschlag"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallspaene"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Der aufbau ist ein Alu-Koffer, etwa vier Meter lang und zwei Meter hoch, mit Holzboden",
+   "fehlt": "Kein Material für Fahrzeugaufbau (Koffer) aus Aluminium"
+  },
+  {
+   "text": "Die Aufbauten werden mit dem Kran hereingeholt, die Last pendelt beim Heben",
+   "fehlt": "Material des Krans (Aufbau) fehlt, Schritt ohne Material"
+  },
+  {
+   "text": "Zum Verschrauben nehmen sie Druckschrauber, Bohrmaschine und Schlüssel von Hand",
+   "fehlt": "Ausführung Druckschrauber und Schlüssel von Hand nicht getrennt, handmaschine gewählt"
+  },
+  {
+   "text": "Die Bohrungen werden vorher mit Körner angezeichnet",
+   "fehlt": "Anzeichnen mit Körner (Handwerkzeug) ohne Vorgang"
+  },
+  {
+   "text": "die Monteure gehen darunter, um die Verschraubungen anzusetzen",
+   "fehlt": "Arbeiten unter dem Fahrzeug auf der Hebebühne: kein Material, Umgebung Arbeiten unter angehobener Last fehlt"
+  },
+  {
+   "text": "man liegt dabei auf einem Rollbrett",
+   "fehlt": "Arbeiten liegend nicht als eigene Umgebung (Zwangshaltung gewählt)"
+  },
+  {
+   "text": "gerüstet wird die Hebebühne vom Meister, gereinigt wird am Ende mit Besen",
+   "fehlt": "Rüsten nicht beschrieben, kein Schritt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Ein Kabel vom Druckschrauber ist an einer Stelle abgescheuert und hängt über den Boden.",
+   "art": "elektrik",
+   "gegenstand": "Kabel des Druckschraubers"
+  },
+  {
+   "text": "die Last pendelt beim Heben, der Kranführer sieht die Monteure unter dem Aufbau nicht immer",
+   "art": "arbeitsweise",
+   "gegenstand": "Kranarbeit über Monteuren"
+  },
+  {
+   "text": "Spanabfälle von Alu und Stahl liegen am Boden.",
+   "art": "weg_boden",
+   "gegenstand": "Boden"
+  },
+  {
+   "text": "Die Halle ist kalt, das Tor steht offen, es zieht.",
+   "gegenstand": "offenes Tor"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Aufbauten werden mit dem Kran hereingeholt",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "das Fahrzeug steht darauf, und die Monteure gehen darunter",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Zum Verschrauben nehmen sie Druckschrauber, Bohrmaschine und Schlüssel von Hand",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Bohrmaschine ... Spanabfälle von Alu und Stahl",
+   "sicher": false
+  },
+  {
+   "schritt": 5,
+   "stelle": "Die Eckbeschläge tragen die Monteure von Hand, etwa zwanzig Kilo pro Stück",
+   "sicher": true
+  },
+  {
+   "schritt": 6,
+   "stelle": "gereinigt wird am Ende mit Besen",
+   "sicher": true
+  }
+ ]
+}

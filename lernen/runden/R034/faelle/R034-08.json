@@ -1,0 +1,25 @@
+{"id":"R034-08","name":"R034-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Verarbeitungsstrecke und Lager","bereich":"Kabelwerk","personen":2,"umgebung":["lager","fahrverkehr","nasser_boden","dunkel"],"angaben":{},
+  "schritte":[
+   {"vorgang":"ziehen_schieben","ausfuehrung":"handhubwagen","material":["rohr_rundmaterial"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["rohr_rundmaterial"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Kupferdrahtspulen, neunzig bis hundertzwanzig Kilo, mit einem Kern aus Pappe","fehlt":"Material Drahtspule; Last ist eine Spanne, daher keine Angabe last_kg"},
+  {"text":"mit einem Handwagen ... eine Plattform mit vier Rollen und einer Deichsel","fehlt":"Ausführung Handwagen mit Deichsel; als Handhubwagen ohne Antrieb angenähert"},
+  {"text":"das Kühlwasser wird aus einem Tank nachgefüllt","fehlt":"Material Kühlwasser und Vorgang Nachfüllen; Schritt weggelassen"},
+  {"text":"Zum Aufsetzen der Spule hebt man sie mit der Hand an","fehlt":"Anzahl der Spulen je Tag oder Stunde nicht genannt"}],
+ "maengel":[
+  {"text":"Die Wagen sind alt, ein Rad quietscht, und die Bodenplatten haben Lücken","art":"arbeitsmittel_defekt","gegenstand":"Handwagen"},
+  {"text":"das geht meist zu zweit, manchmal aber auch allein","art":"arbeitsweise","gegenstand":"Spule allein anheben"},
+  {"text":"Der Boden ist Betonboden, teilweise nass vom Kühlwasser","art":"weg_boden","gegenstand":"Boden im Gang"},
+  {"text":"die Fahrbahn ist nicht markiert","art":"organisation","gegenstand":"Fahrbahn"},
+  {"text":"oft fährt der Mitarbeiter den Wagen aber quer über den Gang","art":"arbeitsweise","gegenstand":"Wagen statt Stapler bei schweren Spulen"},
+  {"text":"Die Beleuchtung im Gang ist schwach, ein Teil der Lampen ist aus","art":"beleuchtung","gegenstand":"Gangbeleuchtung"},
+  {"text":"der Tank steht offen neben dem Gang","art":"stoff_lagerung","gegenstand":"Kühlwassertank"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Sie werden mit einem Handwagen von der Lagerfläche zur Maschine gefahren","sicher":false},
+  {"schritt":2,"stelle":"Zum Aufsetzen der Spule hebt man sie mit der Hand an und schiebt sie auf den Dorn","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird mit dem Besen","sicher":true}]}

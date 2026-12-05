@@ -1,0 +1,112 @@
+{
+ "id": "R034-01",
+ "name": "R034-01",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Pressenlinie Nachtschicht",
+   "bereich": "Pressenlinie",
+   "personen": 1,
+   "umgebung": [
+    "alleinarbeit",
+    "boden",
+    "laerm_umgebung",
+    "dunkel"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "blech"
+     ]
+    },
+    {
+     "vorgang": "umformen",
+     "ausfuehrung": "presse",
+     "material": [
+      "blech",
+      "oel_schmierstoff"
+     ]
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "presse",
+     "material": [
+      "anlage"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Bleche sind etwa fünfzig Zentimeter breit und ziemlich schwer, man hebt sie aus einer Kiste",
+   "fehlt": "Kein Gewicht genannt, daher keine Angabe zur Last und zu den Griffen"
+  },
+  {
+   "text": "Die Teile fallen in einen Behälter am Ende der Linie",
+   "fehlt": "Kein Schritt für das Abnehmen der Stanzteile aus dem Behälter beschrieben"
+  },
+  {
+   "text": "Der Notaus sitzt an der Seite und ist vom Platz an der Presse schwer zu erreichen",
+   "fehlt": "Keine passende Mangelart für schwer erreichbaren Notaus"
+  },
+  {
+   "text": "Öl läuft ständig von den Stanzteilen ab",
+   "fehlt": "Öl ist kein Gefahrstoff-Stammdatum, nur als Material am Schritt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Lichtschranke vorne ist mit einem Klebeband teilweise überklebt",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Lichtschranke der Presse"
+  },
+  {
+   "text": "Der Boden ist an dieser Stelle rutschig, auf der Matte liegt Späne",
+   "art": "weg_boden",
+   "gegenstand": "Boden am Behälter"
+  },
+  {
+   "text": "Gehörschutz liegt im Spind und wird nicht immer getragen",
+   "art": "psa",
+   "gegenstand": "Gehörschutz"
+  },
+  {
+   "text": "Die Beleuchtung ist eher schwach, vor allem im hinteren Bereich",
+   "art": "beleuchtung",
+   "gegenstand": "Beleuchtung im hinteren Bereich"
+  },
+  {
+   "text": "der Bediener ist in der Nacht allein, es gibt keine Ablösung und niemand, der nach ihm schaut",
+   "art": "notfall",
+   "gegenstand": "Überwachung bei Alleinarbeit"
+  },
+  {
+   "text": "Der Notaus sitzt an der Seite und ist vom Platz an der Presse schwer zu erreichen",
+   "gegenstand": "Notaus"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Bleche werden von Hand eingelegt ... man hebt sie aus einer Kiste",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Exzenterpresse ... Einzelhub, der Start erfolgt über zwei Taster ... läuft ständig Öl von den Stanzteilen ab",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Bei einer Störung muss der Bediener selbst in den Bereich greifen, um ein hängendes Teil herauszuholen",
+   "sicher": true
+  }
+ ]
+}

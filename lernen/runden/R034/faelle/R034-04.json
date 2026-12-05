@@ -1,0 +1,21 @@
+{"id":"R034-04","name":"R034-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Extruder Rohrherstellung, Reinigung","bereich":"Extruder","personen":1,
+  "umgebung":["laerm_umgebung","boden"],"angaben":{"last_kg":15},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","heisses_maschinenteil"]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["heisses_maschinenteil"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","prozessrauch"]}]}],
+ "wuensche":[
+  {"text":"Die Schmelzreste werden mit einer Messingbürste und einem Reinigungsgranulat gelöst","fehlt":"Material Reinigungsgranulat fehlt in den Stammdaten"},
+  {"text":"Der Lärm der Schnecke ist im Hintergrund da, man spricht sich dabei nicht unbedingt","fehlt":"Lärm als Umgebung gewählt, Zuordnung unsicher, kein Pegel"}],
+ "maengel":[
+  {"text":"das Hebezeug ist aber an der Kette defekt, man hält es mit einer Hand","art":"arbeitsmittel_defekt","gegenstand":"Hebezeug"},
+  {"text":"Eine Absaugung ist nur am Trichter vorhanden, nicht an der Düse","art":"lueftung","gegenstand":"Absaugung an der Düse"},
+  {"text":"Die Heizbänder sind teils freiliegend, die Kabel hängen am Gerüst","art":"elektrik","gegenstand":"Heizbänder und Kabel"},
+  {"text":"Der Boden ist mit Granulat übersät, man tritt beim Gehen oft darauf","art":"weg_boden","gegenstand":"Boden mit Granulat"},
+  {"text":"Eine Schutzbrille liegt am Schrank, sie wird aber nicht immer getragen","art":"psa","gegenstand":"Schutzbrille"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Zum Reinigen wird die Maschine auf Betriebstemperatur gehalten ... Der Mitarbeiter löst die Düse mit einem Montageschlüssel","sicher":true},
+  {"schritt":2,"stelle":"Sie wiegt rund fünfzehn Kilo und wird mit einem Hebezeug auf den Wagen gehoben","sicher":true},
+  {"schritt":3,"stelle":"Die Schmelzreste werden mit einer Messingbürste ... gelöst, dabei steigt Dampf auf","sicher":true}]}

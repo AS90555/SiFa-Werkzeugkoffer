@@ -1,0 +1,95 @@
+{
+ "id": "R034-11",
+ "name": "R034-11",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Kompressorraum, Wartung",
+   "bereich": "Druckluftanlage, Ende der Halle",
+   "personen": 1,
+   "umgebung": [
+    "laerm_umgebung",
+    "hitze",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "heisses_maschinenteil"
+     ]
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "oel_schmierstoff"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Neben dem Kompressor steht ein alter Druckbehälter mit Rost am Boden",
+   "fehlt": "Kein Schritt dazu beschrieben; Druckbehälter als Prüfgegenstand fehlt"
+  },
+  {
+   "text": "Das Wasser läuft in einen Eimer",
+   "fehlt": "Material Kondensat"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Beim Ölwechsel steht der Ölbehälter offen, und Ölreste liegen auf dem Boden",
+   "art": "stoff_lagerung",
+   "gegenstand": "offener Ölbehälter"
+  },
+  {
+   "text": "Ölreste liegen auf dem Boden",
+   "art": "weg_boden",
+   "gegenstand": "Boden mit Ölresten"
+  },
+  {
+   "text": "Der Gehörschutz liegt draußen auf einer Kiste",
+   "art": "psa",
+   "gegenstand": "Gehörschutz im lauten Raum nicht getragen"
+  },
+  {
+   "text": "alter Druckbehälter mit Rost am Boden",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Druckbehälter mit Rost"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "der Techniker ... Ölstand und Schrauben prüft und Teile nachzieht ... Rohrleitungen sind heiß",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Das Kondensat wird an einem Ablass von Hand geöffnet",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Beim Ölwechsel steht der Ölbehälter offen",
+   "sicher": true
+  }
+ ]
+}

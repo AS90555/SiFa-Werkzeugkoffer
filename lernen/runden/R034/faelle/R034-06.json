@@ -1,0 +1,27 @@
+{"id":"R034-06","name":"R034-06","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Tuschierplatz an der Tuschierpresse","bereich":"Werkzeugbau","personen":2,"umgebung":["boden","dunkel","laerm_umgebung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["schweres_geraet"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"presse","material":[]},
+   {"vorgang":"pruefen","ausfuehrung":"presse","material":[]},
+   {"vorgang":"schleifen","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"presse","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Kollege trägt die Tusche, eine rote Farbe, mit der Hand auf die Auflage auf","fehlt":"Vorgang und Material für Farbe von Hand auftragen; Schritt weggelassen"},
+  {"text":"dann wird ein Probehub gemacht","fehlt":"Probehub der Presse ist als Bedienen der Presse erfasst, kein genauer Vorgang"},
+  {"text":"Das Oberteil ist etwa einen Meter breit und schwer","fehlt":"Material Pressenwerkzeug; Gewicht nicht genannt, daher keine Angabe"},
+  {"text":"Gereinigt wird der Platz von der Schicht am Ende des Tages","fehlt":"Keine Beschreibung, was gereinigt wird; kein Schritt"}],
+ "maengel":[
+  {"text":"Danach muss man zwischen Stößel und Werkzeug mit dem Arm greifen, um die Abdrücke zu prüfen","art":"arbeitsweise","gegenstand":"Eingreifen zwischen Stößel und Werkzeug"},
+  {"text":"ein Schleifbock ohne Absaugung","art":"lueftung","gegenstand":"Schleifbock"},
+  {"text":"Der Boden ist mit Öl und Farbresten verschmiert","art":"weg_boden","gegenstand":"Boden am Tuschierplatz"},
+  {"text":"Die Beleuchtung ist eine Leuchtröhre über dem Platz, die flackert","art":"beleuchtung","gegenstand":"Leuchtröhre"},
+  {"text":"ein Gehörschutz hängt am Haken, wird aber selten getragen","art":"psa","gegenstand":"Gehörschutz"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"beide Hälften werden mit dem Hallenkran eingehängt","sicher":false},
+  {"schritt":2,"stelle":"gestartet wird über die Zweihandsteuerung mit zwei Tasten vorne am Pult","sicher":true},
+  {"schritt":3,"stelle":"zwischen Stößel und Werkzeug mit dem Arm greifen, um die Abdrücke zu prüfen","sicher":true},
+  {"schritt":4,"stelle":"Das Schleifen selbst macht man am Platz daneben, dort steht ein Schleifbock","sicher":false},
+  {"schritt":5,"stelle":"Zum Umrüsten kommt ein Schlosser, der die Presse einstellt und den Probelauf freigibt","sicher":false}]}

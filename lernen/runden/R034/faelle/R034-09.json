@@ -1,0 +1,144 @@
+{
+ "id": "R034-09",
+ "name": "R034-09",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Dichtmasse, lösemittelhaltig",
+   "sdb": null,
+   "h": [],
+   "material": "loesemittel"
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Zuschnitt und Montage Edelstahlschornsteine",
+   "bereich": "Hof hinter der Halle",
+   "personen": 2,
+   "umgebung": [
+    "aussen",
+    "boden",
+    "nasser_boden",
+    "funkenflug"
+   ],
+   "angaben": {
+    "last_kg": 30
+   },
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "stahlprofil"
+     ]
+    },
+    {
+     "vorgang": "trennschleifen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "stahlprofil"
+     ]
+    },
+    {
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen",
+     "material": [
+      "stahlprofil"
+     ]
+    },
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter",
+     "material": [
+      "stahlprofil"
+     ]
+    },
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "stahlprofil"
+     ]
+    },
+    {
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "daempfe_loesemittel"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Dichtmasse wird zum Verbinden aufgetragen, riecht stark nach Lösemittel",
+   "fehlt": "Material für Dichtmasse, Vorgang Dichtmasse auftragen; Stoff nur näherungsweise als Lösemittel eingetragen, Art der Dichtmasse unbekannt"
+  },
+  {
+   "text": "Rohrschüsse aus Edelstahl",
+   "fehlt": "Material Edelstahlrohr (Stahlprofil, Rohr nur näherungsweise)"
+  },
+  {
+   "text": "Gerüstet und gereinigt wird am Ende des Tages vom Kollegen am Zuschnitt",
+   "fehlt": "Keine Beschreibung, was dabei an der Maschine getan wird, daher kein Schritt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Leiter steht auf dem unebenen Pflaster, ein Gurt ist nicht zu sehen",
+   "art": "absturzsicherung",
+   "gegenstand": "Leiter ohne Sicherung"
+  },
+  {
+   "text": "eine offene Dose steht daneben",
+   "art": "stoff_lagerung",
+   "gegenstand": "offene Dose Dichtmasse"
+  },
+  {
+   "text": "Strom kommt aus einer Verlängerung, die quer über den Hof liegt, durch eine Pfütze am Schuppen",
+   "art": "elektrik",
+   "gegenstand": "Verlängerung im Weg und im Nassen"
+  },
+  {
+   "text": "Die Funkenbahn geht über den Hofboden, dort liegen Holzreste und Verpackungsmaterial herum",
+   "art": "weg_boden",
+   "gegenstand": "Hofboden mit Holzresten und Verpackung"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "drei Meter lang und etwa dreißig Kilo pro Stück. Der Kollege legt sie auf die Trennschleifmaschine",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "eine Handmaschine mit Scheibe, und trennt sie von Hand auf Maß",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "werden die Schüsse mit einem Hubwagen zur Leiter gebracht",
+   "sicher": false
+  },
+  {
+   "schritt": 4,
+   "stelle": "einer, der die Rohre oben montiert ... Die Leiter steht auf dem unebenen Pflaster",
+   "sicher": false
+  },
+  {
+   "schritt": 5,
+   "stelle": "von Hand ineinandergesteckt und mit Spannbändern gesichert",
+   "sicher": true
+  },
+  {
+   "schritt": 6,
+   "stelle": "Zum Verbinden wird Dichtmasse aufgetragen",
+   "sicher": false
+  }
+ ]
+}

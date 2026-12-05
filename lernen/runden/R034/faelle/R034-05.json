@@ -1,0 +1,24 @@
+{"id":"R034-05","name":"R034-05","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kühlschmiermittel","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"CNC-Fräsmaschine Portalbauart","bereich":"Fräsen","personen":3,"umgebung":["stickig","hitze"],"angaben":{"last_kg":12},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["aluprofil"]},
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["aluprofil"]},
+   {"vorgang":"zerspanen_metall","ausfuehrung":"vollautomat","material":["aluprofil","metallspaene","kuehlschmierstoff"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["metallspaene","kuehlschmierstoff"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"vollautomat","material":["anlage","schneidwerkzeug"]}
+  ]}],
+ "wuensche":[
+  {"text":"Rüsten und Reinigen macht die Schicht selbst","fehlt":"Kein eigener Schritt außer Fräserwechsel; Reinigen der Anlage nicht beschrieben"},
+  {"text":"Kühlschmiermittel fließt mit, läuft in den Späneschlamm, stinkt schon am Morgen","fehlt":"Angabe, ob wassergemischt; Geruch ist kein eigener Stoff"}],
+ "maengel":[
+  {"text":"Der Schlauch ist teilweise abgerissen und mit Klebeband geflickt","art":"lueftung","gegenstand":"Absaugschlauch"},
+  {"text":"Laut Aushang soll der Filter alle zwei Wochen gewechselt werden, der letzte Wechsel liegt offenbar länger zurück","art":"lueftung","gegenstand":"Filter der Absaugung"},
+  {"text":"Beim Umrüsten der Fräser muss man an die Spindel, der Schalter der Maschine bleibt dabei eingeschaltet","art":"arbeitsweise","gegenstand":"Spindel beim Umrüsten"},
+  {"text":"Eine der Schutztüren hängt schief und lässt sich nicht ganz schließen","art":"schutzeinrichtung","gegenstand":"Schutztür der Fräsmaschine"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Sie werden mit dem Kran auf die Auflage gelegt","sicher":true},
+  {"schritt":2,"stelle":"von Hand eingespannt","sicher":true},
+  {"schritt":3,"stelle":"startet die Bedienerin am Bedienpult den Fräsvorgang, und die Maschine läuft das Programm allein ab","sicher":false},
+  {"schritt":4,"stelle":"Die Späne fallen in eine Wanne unter der Maschine, die wird von Hand geleert","sicher":false},
+  {"schritt":5,"stelle":"Beim Umrüsten der Fräser muss man an die Spindel","sicher":true}]}

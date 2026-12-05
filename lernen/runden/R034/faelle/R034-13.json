@@ -1,0 +1,176 @@
+{
+ "id": "R034-13",
+ "name": "R034-13",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Spachtelmasse",
+   "material": "spachtel",
+   "sdb": null,
+   "h": []
+  },
+  {
+   "id": "s2",
+   "name": "Härter",
+   "material": "spachtel",
+   "sdb": null,
+   "h": []
+  },
+  {
+   "id": "s3",
+   "name": "Verdünnung",
+   "material": "loesemittel",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Schleifplätze Vorbereitung",
+   "bereich": "Lackiererei, Vorbereitung",
+   "personen": 2,
+   "umgebung": [
+    "halle",
+    "vibration",
+    "zwangshaltung",
+    "boden",
+    "dunkel",
+    "blendung"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "blechteil",
+      "schleifstaub"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "loesemittel",
+      "oelige_lappen"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "schleifstaub"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "schleifstaub"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "name": "Spachtel anmischen",
+   "bereich": "Lackiererei, Vorbereitung",
+   "personen": 1,
+   "umgebung": [
+    "halle",
+    "boden",
+    "dunkel",
+    "blendung"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "spachtel",
+      "daempfe_loesemittel"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Teile liegen auf Böcken und sind etwa einen mal zwei Meter groß, aus Aluminium und Stahl",
+   "fehlt": "Kein Material für Karosserieteile aus Aluminium und Stahl in der Größe (Blechteil als nächstes gewählt)"
+  },
+  {
+   "text": "Den Geruch merkt man im ganzen Raum, das Fenster ist zu",
+   "fehlt": "Unklar, ob Umgebung stickige Luft gemeint ist; nicht eingetragen"
+  },
+  {
+   "text": "Gereinigt wird am Ende der Schicht mit Druckluft und Besen",
+   "fehlt": "Ausführung des Abblasens (Druckluftpistole) fehlt, von Hand gewählt"
+  },
+  {
+   "text": "gerüstet werden die Schleifer vom Vorarbeiter",
+   "fehlt": "Rüsten nicht beschrieben, kein Schritt"
+  },
+  {
+   "text": "die Kollegen wechseln sich nach etwa einer Stunde ab",
+   "fehlt": "Keine Angabe für Wechsel der Tätigkeit nach einer Stunde"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Lüftung läuft, sieht aber verstopft aus.",
+   "art": "lueftung",
+   "gegenstand": "Lüftung"
+  },
+  {
+   "text": "Der Boden ist mit Schleifstaub und Spachtelresten bedeckt.",
+   "art": "weg_boden",
+   "gegenstand": "Boden"
+  },
+  {
+   "text": "Zum Nachwischen liegen Lappen, mit Verdünnung getränkt, auf dem Boden.",
+   "art": "stoff_lagerung",
+   "gegenstand": "Lappen mit Verdünnung"
+  },
+  {
+   "text": "Die Beleuchtung ist grell über den Tischen, weiter hinten dunkel.",
+   "art": "beleuchtung",
+   "gegenstand": "Beleuchtung"
+  },
+  {
+   "text": "Das Staubabsauggerät steht daneben, der Schlauch hängt aber halb am Boden.",
+   "gegenstand": "Schlauch des Staubabsauggeräts"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Geschliffen wird von Hand mit Exzenterschleifern. Das sind Druckluftgeräte",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Zum Nachwischen liegen Lappen, mit Verdünnung getränkt",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Gereinigt wird am Ende der Schicht mit Druckluft",
+   "sicher": false
+  },
+  {
+   "schritt": 4,
+   "stelle": "Gereinigt wird am Ende der Schicht mit Druckluft und Besen",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Vorne wird Spachtelmasse aus Dosen angemischt, mit Härter, auf einem Mischbrett",
+   "sicher": true
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{"id":"R034-03","name":"R034-03","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Beizreste im Behälter","material":"beize_saeure","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Innenkontrolle Pufferspeicher","bereich":"Pufferspeicher","personen":2,
+  "umgebung":["silo","enger_durchstieg","zeitdruck"],"angaben":{"einstieg":true},
+  "schritte":[
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["stahlbehaelter","beize_saeure","elektro_betriebsmittel"]}]}],
+ "wuensche":[
+  {"text":"Der Mitarbeiter klettert über die Schweißnaht am Rand hinein, eine Leiter gibt es nicht","fehlt":"Kein Vorgang für Einsteigen ohne Leiter"},
+  {"text":"Eine zweite Person steht oben am Mannloch und hält die Lampe","fehlt":"Sichern und Leuchten von außen ist kein eigener Vorgang"},
+  {"text":"Unten liegen Reste einer Beize aus dem Vortag, es riecht stechend","fehlt":"Material Dämpfe von Beize fehlt, Beize als Material gewählt"}],
+ "maengel":[
+  {"text":"Eine Leiter gibt es nicht, der Mitarbeiter klettert über die Schweißnaht am Rand hinein","art":"absturzsicherung","gegenstand":"Einstieg ohne Leiter"},
+  {"text":"die Steckdose ist keine Schutzkontaktdose mit FI","art":"elektrik","gegenstand":"Steckdose für Handlampe"},
+  {"text":"Die Lüftung ist nicht angeschlossen, es wird nur die Tür offen gelassen","art":"lueftung","gegenstand":"Lüftung im Behälter"},
+  {"text":"Unten liegen Reste einer Beize aus dem Vortag, es riecht stechend","gegenstand":"Beizreste im Behälter"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Innenkontrolle findet im Behälter statt. Ein Mitarbeiter steigt durch das Mannloch oben hinein","sicher":true}]}
