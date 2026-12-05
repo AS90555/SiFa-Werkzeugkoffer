@@ -1,0 +1,957 @@
+{
+ "stand": "2026-12-04",
+ "status": "entwurf",
+ "hinweis": "Zuordnung zwischen der GBU-Excel des Fensterwerks (Kennungen G-, T-, Maschinenkategorie, Gefahrstoff) und der Bibliothek. Entwurf von Claude, Freigabe durch Andre offen. Jede Zeile mit 'unsicher' ist eine Annahme und im Abgleich zu prüfen.",
+ "gefaehrdung_excel": {
+  "G-001": {
+   "faktor": 1,
+   "name": "Ungeschützte bewegte Teile"
+  },
+  "G-002": {
+   "faktor": 1,
+   "name": "Scharfe Teile/Werkzeuge"
+  },
+  "G-003": {
+   "faktor": 1,
+   "name": "Bewegte/abstürzende Teile"
+  },
+  "G-004": {
+   "faktor": 3,
+   "name": "Staub"
+  },
+  "G-005": {
+   "faktor": 3,
+   "name": "Flüssigkeiten/Dämpfe/Aerosole"
+  },
+  "G-006": {
+   "faktor": 5,
+   "name": "Brennbare Stoffe/Atmosphäre"
+  },
+  "G-007": {
+   "faktor": 7,
+   "name": "Lärm"
+  },
+  "G-008": {
+   "faktor": 7,
+   "name": "Vibration"
+  },
+  "G-009": {
+   "faktor": 9,
+   "name": "Manuelle Lastenhandhabung"
+  },
+  "G-010": {
+   "faktor": 9,
+   "name": "Zwangshaltung/Repetition"
+  },
+  "G-011": {
+   "faktor": 1,
+   "name": "Stolpern/Rutschen/Stürzen",
+   "hinweis": "Sturz auf der Ebene zählt nach DGUV Grundsatz 311-003 zu den mechanischen Gefährdungen."
+  },
+  "G-012": {
+   "faktor": 1,
+   "name": "Flurförderzeuge/Transportmittel"
+  },
+  "G-013": {
+   "faktor": 2,
+   "name": "Elektrischer Schlag/Lichtbogen"
+  },
+  "G-014": {
+   "faktor": 6,
+   "name": "Heiße Oberflächen/Heißarbeiten"
+  },
+  "G-015": {
+   "faktor": 1,
+   "name": "Störung, Einrichten, Reinigung",
+   "unsicher": "Im Katalog unter Arbeitsorganisation geführt; die Gefährdung selbst ist meist mechanisch (Sonderbetrieb). Andre entscheidet."
+  },
+  "G-016": {
+   "faktor": 10,
+   "name": "Arbeitsintensität/Unterbrechungen"
+  },
+  "G-017": {
+   "faktor": 8,
+   "name": "Beleuchtung/Klima"
+  },
+  "G-018": {
+   "faktor": 4,
+   "name": "Mikroorganismen"
+  },
+  "G-019": {
+   "faktor": 3,
+   "name": "Hautkontakt"
+  },
+  "G-020": {
+   "faktor": 1,
+   "name": "Glasbruch"
+  },
+  "G-021": {
+   "faktor": 2,
+   "name": "Kurzschluss und Störlichtbogen"
+  },
+  "G-022": {
+   "faktor": 5,
+   "name": "Elektrische Zündquelle und brennbare Ablagerungen"
+  },
+  "G-023": {
+   "faktor": 3,
+   "name": "Reinigungs- und Lösemittel"
+  },
+  "G-024": {
+   "faktor": 2,
+   "name": "Leitfähige Verschmutzungen"
+  },
+  "G-025": {
+   "faktor": 1,
+   "name": "Absturz"
+  }
+ },
+ "gefaehrdung_bibliothek_zu_excel": {
+  "g-anfahren": "G-012",
+  "g-last-faellt": "G-003",
+  "g-fahrzeug-kippt": "G-012",
+  "g-stapel-kippt": "G-003",
+  "g-schwebende-last": "G-003",
+  "g-werkzeug": "G-001",
+  "g-anlauf": "G-015",
+  "g-quetschen": "G-001",
+  "g-einzug": "G-001",
+  "g-schnitt": "G-002",
+  "g-splitter": "G-002",
+  "g-geschoss": "G-003",
+  "g-holzstaub": "G-004",
+  "g-hartholzstaub": "G-004",
+  "g-gefahrstoff": "G-005",
+  "g-fruchtschaedigend": "G-005",
+  "g-haut-augen": "G-019",
+  "g-brand-ex-staub": "G-006",
+  "g-brand-ex-stoff": "G-006",
+  "g-verbrennung": "G-014",
+  "g-laerm": "G-007",
+  "g-heben-tragen": "G-009",
+  "g-repetitiv": "G-010",
+  "g-enger-raum": null,
+  "g-abstimmung": null,
+  "g-sturz": "G-011",
+  "g-druckgas": "G-003",
+  "g-elektrisch": "G-013",
+  "g-schweissrauch": "G-005",
+  "g-kss": "G-005",
+  "g-bio": "G-018",
+  "g-strahlung": null,
+  "g-klima": "G-017",
+  "g-staub": "G-004",
+  "g-psychisch": "G-016",
+  "g-absturz": "G-025",
+  "g-infektion": "G-018",
+  "g-beleuchtung": "G-017",
+  "g-blendung": "G-017",
+  "g-raumluft": "G-017",
+  "g-witterung": "G-017",
+  "g-stoerlaerm": "G-007",
+  "g-bildschirm": "G-010",
+  "g-feuchtarbeit": "G-019",
+  "g-freigesetzt": "G-005",
+  "g-schmelze": "G-014",
+  "g-flucht": "G-006",
+  "g-alleinarbeit": null,
+  "g-zwangshaltung": "G-010",
+  "g-fehlbedienung": "G-001",
+  "g-schutz-unwirksam": "G-001",
+  "g-stoff-unkontrolliert": "G-005",
+  "g-psa-fehlt": null,
+  "g-arbeitsmittel-defekt": "G-001",
+  "g-organisation": null,
+  "g-arbeitsweise": null,
+  "g-sauerstoffmangel": "G-005",
+  "g-quarzstaub": "G-004",
+  "g-ziehen-schieben": "G-009",
+  "g-druck": "G-003",
+  "g-nebel-dritte": "G-005",
+  "g-pyrotechnik": "G-006",
+  "g-hand-arm-vibration": "G-008",
+  "g-anstossen-eng": "G-003",
+  "g-ionisierend": null,
+  "g-strassenverkehr": "G-012",
+  "g-ertrinken": null,
+  "g-augen-splitter": "G-003"
+ },
+ "luecken_im_excel_katalog": "Für Gefährdungen mit null gibt es im Excel-Katalog keine passende G-Nummer: enge Räume, Abstimmung mit Fremdfirmen, optische und ionisierende Strahlung, Alleinarbeit, fehlende PSA, Organisation, Arbeitsweise, Ertrinken. Vorschlag: neue G-Nummern ab G-026, wenn sie im Werk vorkommen.",
+ "maschinenkategorie": {
+  "Anlage": "vollautomat",
+  "Säge": {
+   "ausfuehrung": "stationaer_handvorschub",
+   "unsicher": "Bauart der Säge nicht angegeben"
+  },
+  "Bearbeitungszentrum": "vollautomat",
+  "manueller Montagearbeitsplatz": null,
+  "Flurförderzeug": "gabelstapler",
+  "Fräsmaschine": {
+   "ausfuehrung": "stationaer_handvorschub",
+   "unsicher": "Handvorschub oder Automat nicht angegeben"
+  },
+  "Bohrmaschine": {
+   "ausfuehrung": "stationaer_handvorschub",
+   "unsicher": "Bauart nicht angegeben"
+  },
+  "Presse": "presse",
+  "Stanze": "presse",
+  "Stanze (pneumatisch)": "presse",
+  "Hebezeug": "hebezeug",
+  "Fahrzeug": null,
+  "automatisierte Kappsäge/Zuschnittanlage": "vollautomat",
+  "Niederspannungs-Schaltanlage / Schaltschrank": null,
+  "automatische Montageanlage": "vollautomat",
+  "Lagereinrichtung": null,
+  "Leiter": "leiter",
+  "Schweißmaschine": "schweissgeraet",
+  "Transportmittel": "handhubwagen",
+  "Hebebühne": "hubarbeitsbuehne",
+  "Schleifmaschine": "stationaer_handvorschub",
+  "Verpackungsmaschine": "halbautomat",
+  "Hebe- und Kippvorrichtung": "hubsenkstation",
+  "Fördertechnik": "stetigfoerderer",
+  "Nagelgerät": "druckluft_klammergeraet",
+  "Kapp- und Gehrungssäge (handbedient)": "stationaer_handvorschub",
+  "Tisch- und Zugsäge (handbedient)": "stationaer_handvorschub"
+ },
+ "maschinen_mit_eigenem_schritt": {
+  "gabelstapler": {
+   "vorgang": "bewegen",
+   "material": [
+    "wagen_gefuellt"
+   ]
+  },
+  "hebezeug": {
+   "vorgang": "heben",
+   "material": [
+    "rahmen"
+   ]
+  },
+  "leiter": {
+   "vorgang": "hoehenarbeit",
+   "material": []
+  },
+  "hubarbeitsbuehne": {
+   "vorgang": "hoehenarbeit",
+   "material": []
+  },
+  "handhubwagen": {
+   "vorgang": "ziehen_schieben",
+   "material": [
+    "wagen_gefuellt"
+   ]
+  },
+  "stetigfoerderer": {
+   "vorgang": "foerdern",
+   "material": [
+    "rahmen"
+   ]
+  },
+  "hubsenkstation": {
+   "vorgang": "senken",
+   "material": [
+    "rahmen"
+   ]
+  }
+ },
+ "taetigkeit": {
+  "T-001": {
+   "schritte": [
+    {
+     "vorgang": "saegen",
+     "ausfuehrung": "maschine",
+     "material": [
+      "kantel"
+     ]
+    }
+   ]
+  },
+  "T-002": {
+   "schritte": [
+    {
+     "vorgang": "fraesen",
+     "ausfuehrung": "vollautomat",
+     "material": [
+      "kantel_profiliert"
+     ]
+    }
+   ]
+  },
+  "T-003": {
+   "schritte": [
+    {
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "rahmen"
+     ]
+    },
+    {
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "spachtel"
+     ]
+    }
+   ]
+  },
+  "T-004": {
+   "schritte": [
+    {
+     "vorgang": "impraegnieren",
+     "ausfuehrung": "vollautomat",
+     "material": [
+      "impraegnierung"
+     ]
+    }
+   ]
+  },
+  "T-005": {
+   "schritte": [
+    {
+     "vorgang": "lackieren",
+     "ausfuehrung": "vollautomat",
+     "material": [
+      "lack"
+     ]
+    }
+   ]
+  },
+  "T-006": {
+   "schritte": [
+    {
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "lack"
+     ]
+    }
+   ]
+  },
+  "T-007": {
+   "schritte": [
+    {
+     "vorgang": "pressen_verschrauben",
+     "ausfuehrung": "halbautomat",
+     "material": [
+      "rahmen"
+     ]
+    }
+   ]
+  },
+  "T-008": {
+   "schritte": [
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "beschlag"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rahmen"
+     ]
+    }
+   ]
+  },
+  "T-009": {
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rahmen"
+     ]
+    },
+    {
+     "vorgang": "einsetzen",
+     "ausfuehrung": "dichtungsschere",
+     "material": [
+      "dichtung"
+     ]
+    }
+   ]
+  },
+  "T-010": {
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "isolierglas"
+     ]
+    },
+    {
+     "vorgang": "einsetzen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "isolierglas"
+     ]
+    }
+   ]
+  },
+  "T-011": {
+   "schritte": [
+    {
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "silikon_dichtstoff"
+     ]
+    }
+   ]
+  },
+  "T-012": {
+   "schritte": [
+    {
+     "vorgang": "lagern_gestapelt",
+     "ausfuehrung": "gabelstapler",
+     "material": [
+      "kantelpaket"
+     ]
+    }
+   ],
+   "unsicher": "Lagergut und Fahrzeug je Arbeitsplatz verschieden"
+  },
+  "T-013": {
+   "schritte": [
+    {
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler",
+     "material": [
+      "wagen_gefuellt"
+     ]
+    }
+   ]
+  },
+  "T-014": {
+   "schritte": [
+    {
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler",
+     "material": [
+      "fensterelement"
+     ]
+    },
+    {
+     "vorgang": "ladung_sichern",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "fensterelement"
+     ]
+    }
+   ]
+  },
+  "T-015": {
+   "schritte": [
+    {
+     "vorgang": "werkzeug_wechseln",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "schneidwerkzeug"
+     ]
+    }
+   ]
+  },
+  "T-016": {
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    }
+   ]
+  },
+  "T-017": {
+   "schritte": [
+    {
+     "vorgang": "schweissen",
+     "ausfuehrung": "schweissgeraet",
+     "material": [
+      "metallwerkstueck",
+      "druckgasflasche"
+     ]
+    }
+   ]
+  },
+  "T-018": {
+   "schritte": [
+    {
+     "vorgang": "saegen_metall",
+     "ausfuehrung": "maschine",
+     "material": [
+      "aluprofil"
+     ]
+    }
+   ]
+  },
+  "T-019": {
+   "schritte": [
+    {
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rahmen"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rahmen"
+     ]
+    }
+   ]
+  },
+  "T-020": {
+   "schritte": [
+    {
+     "vorgang": "bildschirmarbeit",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  },
+  "T-021": {
+   "schritte": [
+    {
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler",
+     "material": [
+      "palette_gestapelt"
+     ]
+    }
+   ]
+  },
+  "T-022": {
+   "schritte": [
+    {
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "lack"
+     ]
+    }
+   ]
+  },
+  "T-023": {
+   "schritte": [
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "glasreiniger"
+     ]
+    }
+   ]
+  },
+  "T-024": {
+   "schritte": [
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rahmen"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rahmen"
+     ]
+    }
+   ]
+  },
+  "T-025": {
+   "schritte": [
+    {
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rahmen"
+     ]
+    },
+    {
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "spachtel"
+     ]
+    }
+   ]
+  },
+  "T-026": {
+   "schritte": [
+    {
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer",
+     "material": [
+      "rahmen"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rahmen"
+     ]
+    }
+   ]
+  },
+  "T-027": {
+   "schritte": [
+    {
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rahmen"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "rahmen"
+     ]
+    }
+   ]
+  },
+  "T-028": {
+   "schritte": [
+    {
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine",
+     "material": []
+    }
+   ],
+   "luecke": "GFK und Kunststoff fehlen als Material in der Bibliothek"
+  },
+  "T-029": {
+   "schritte": [
+    {
+     "vorgang": "maschine_bedienen",
+     "ausfuehrung": "halbautomat",
+     "material": [
+      "dichtung",
+      "heisses_maschinenteil"
+     ]
+    }
+   ],
+   "luecke": "Vulkanisieren und Dichtungsschweißen fehlen als Vorgang"
+  },
+  "T-030": {
+   "schritte": [],
+   "luecke": "Ausbildungstätigkeit ist kein Vorgang; Jugendliche und Unterweisung laufen über die Betriebsangaben"
+  },
+  "T-031": {
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "trennschleifen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "metallwerkstueck"
+     ]
+    }
+   ],
+   "unsicher": "Werkstattarbeiten sehr verschieden"
+  },
+  "T-032": {
+   "schritte": [
+    {
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "lackreste"
+     ]
+    }
+   ],
+   "unsicher": "Behandlungschemikalien nicht bekannt"
+  },
+  "T-033": {
+   "schritte": [
+    {
+     "vorgang": "eintreiben",
+     "ausfuehrung": "druckluft_klammergeraet",
+     "material": [
+      "glasleiste"
+     ]
+    }
+   ]
+  },
+  "T-034": {
+   "schritte": [
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "fensterelement"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "fensterelement"
+     ]
+    }
+   ]
+  },
+  "T-035": {
+   "schritte": [
+    {
+     "vorgang": "lagern_regal",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "packgut"
+     ]
+    }
+   ]
+  },
+  "T-036": {
+   "schritte": [
+    {
+     "vorgang": "einbrennen",
+     "ausfuehrung": "vollautomat",
+     "material": [
+      "element_lackiert"
+     ]
+    }
+   ]
+  },
+  "T-037": {
+   "schritte": [
+    {
+     "vorgang": "zerkleinern",
+     "ausfuehrung": "zerkleinerer",
+     "material": [
+      "restholz"
+     ]
+    },
+    {
+     "vorgang": "staub_foerdern",
+     "ausfuehrung": "absauganlage",
+     "material": [
+      "holzstaub"
+     ]
+    }
+   ]
+  },
+  "T-038": {
+   "schritte": [
+    {
+     "vorgang": "umformen",
+     "ausfuehrung": "presse",
+     "material": [
+      "blech"
+     ]
+    }
+   ]
+  },
+  "T-039": {
+   "schritte": [
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "elektrische_anlage"
+     ]
+    }
+   ]
+  },
+  "T-040": {
+   "schritte": [
+    {
+     "vorgang": "elektroarbeiten",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "elektrische_anlage"
+     ]
+    }
+   ]
+  },
+  "T-041": {
+   "schritte": [
+    {
+     "vorgang": "elektroarbeiten",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "elektrische_anlage"
+     ]
+    }
+   ]
+  },
+  "T-042": {
+   "schritte": [
+    {
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "element_lackiert"
+     ]
+    },
+    {
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "spachtel"
+     ]
+    },
+    {
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "lack"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "element_lackiert"
+     ]
+    }
+   ]
+  }
+ },
+ "gefahrstoff_muster": [
+  {
+   "muster": "cyanacrylat|sekundenkleb",
+   "material": "sekundenkleber",
+   "vorgang": "kleben"
+  },
+  {
+   "muster": "silikonspray|spray|sf 7063",
+   "material": "spruehdose",
+   "vorgang": "spruehen"
+  },
+  {
+   "muster": "anlöser|spiritus|cleaner|reiniger",
+   "material": "loesemittel",
+   "vorgang": "reinigen_hand"
+  },
+  {
+   "muster": "spachtel",
+   "material": "spachtel",
+   "vorgang": "spachteln"
+  },
+  {
+   "muster": "silikon|dichtstoff",
+   "material": "silikon_dichtstoff",
+   "vorgang": "kleben"
+  },
+  {
+   "muster": "sikasil|2k|komponente",
+   "material": "kleber_2k",
+   "vorgang": "kleben"
+  },
+  {
+   "muster": "cosmo sl|kleber|klebstoff",
+   "material": "kleber_1k",
+   "vorgang": "kleben"
+  },
+  {
+   "muster": "lack|farbe|remmers",
+   "material": "lack",
+   "vorgang": "lackieren"
+  },
+  {
+   "muster": "holzstaub",
+   "material": "holzstaub",
+   "entsteht": true
+  },
+  {
+   "muster": "schleifstaub|gfk-stäube|aluminiumstaub",
+   "material": "schleifstaub",
+   "entsteht": true
+  },
+  {
+   "muster": "vulkanisierung",
+   "material": "prozessrauch",
+   "entsteht": true
+  },
+  {
+   "muster": "verbrennungsrückstände",
+   "material": "asche_glut",
+   "entsteht": true
+  },
+  {
+   "muster": "kohlendioxid|co2",
+   "material": "inertgas",
+   "entsteht": true
+  }
+ ],
+ "werkzeug_muster": [
+  {
+   "muster": "blaspistole",
+   "vorgang": "abblasen",
+   "ausfuehrung": "von_hand",
+   "material": []
+  },
+  {
+   "muster": "messer|schere|schneid|stemmeisen|handsäge|glasschaber|klinge",
+   "vorgang": "schneiden",
+   "ausfuehrung": "messer",
+   "material": [],
+   "ausnahme": "fräsmesser"
+  },
+  {
+   "muster": "bandschleifer|winkelschleifer",
+   "vorgang": "schleifen",
+   "ausfuehrung": "handmaschine",
+   "material": [
+    "rahmen"
+   ]
+  },
+  {
+   "muster": "heißklebe",
+   "vorgang": "kleben",
+   "ausfuehrung": "handmaschine",
+   "material": [
+    "schmelzkleber"
+   ]
+  },
+  {
+   "muster": "druckluftnagler",
+   "vorgang": "eintreiben",
+   "ausfuehrung": "druckluft_klammergeraet",
+   "material": [
+    "glasleiste"
+   ]
+  },
+  {
+   "muster": "akku-schrauber|druckluftschrauber",
+   "vorgang": "verschrauben",
+   "ausfuehrung": "handmaschine",
+   "material": [
+    "beschlag"
+   ]
+  },
+  {
+   "muster": "sägeblatt|fräsmesser",
+   "vorgang": "werkzeug_wechseln",
+   "ausfuehrung": "von_hand",
+   "material": [
+    "schneidwerkzeug"
+   ],
+   "unsicher": "Ob Bediener selbst wechseln, ist zu prüfen"
+  }
+ ],
+ "regeln_der_uebersetzung": [
+  "An jedem Arbeitsplatz mit Maschine wird Störungsbeseitigung als Schritt angenommen (Sonderbetrieb), weil sie dort immer vorkommen kann. Ergebnis: zu prüfen.",
+  "Wird an einem Schritt mit Lösemittel oder Reiniger eine Gefährdung gefunden, gilt zusätzlich G-023 Reinigungs- und Lösemittel."
+ ]
+}

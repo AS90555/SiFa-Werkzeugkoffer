@@ -1,0 +1,7198 @@
+{
+ "quelle": "GBU-Excel Fensterwerk (anonymisiert)",
+ "erzeugt": "2026-12-05",
+ "hinweis": "Ohne Namen, Führungskräfte, Verantwortliche und Termine.",
+ "werksweit": [
+  {
+   "gm": "GM-01612",
+   "g": "G-019",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01613",
+   "g": "G-002",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01614",
+   "g": "G-012",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01615",
+   "g": "G-012",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01616",
+   "g": "G-020",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01617",
+   "g": "G-006",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01618",
+   "g": "G-015",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01619",
+   "g": "G-011",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01620",
+   "g": "G-004",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01621",
+   "g": "G-005",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01622",
+   "g": "G-005",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01623",
+   "g": "G-009",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01624",
+   "g": "G-003",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01625",
+   "g": "G-019",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01626",
+   "g": "G-002",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01627",
+   "g": "G-025",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01628",
+   "g": "G-020",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01629",
+   "g": "G-003",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01630",
+   "g": "G-009",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01631",
+   "g": "G-025",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01632",
+   "g": "G-017",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01633",
+   "g": "G-009",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01634",
+   "g": "G-003",
+   "relevant": "ja",
+   "feststellung": null
+  },
+  {
+   "gm": "GM-01635",
+   "g": "G-003",
+   "relevant": "ja",
+   "feststellung": null
+  }
+ ],
+ "arbeitsplaetze": [
+  {
+   "id": "A2.1.010",
+   "name": "Kantelzuschnitt Opticut",
+   "kostenstelle": "A2.1",
+   "teilbereich": "Zuschnitt, Holzlager",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 85,
+   "ablauf": "Holzfensterkanteln werden auf die Holzsäge Opticut aufgelegt und anschließend automatisiert zugeschnitten.",
+   "taetigkeiten": [
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Holzfensterkanteln auf die Holzsäge Opticut auflegen; die Kanteln werden anschließend automatisiert zugeschnitten und weitergefördert."
+    },
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Holzfensterkanteln auf die Holzsäge Opticut auflegen; die Kanteln werden anschließend automatisiert zugeschnitten und weitergefördert."
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0001",
+     "name": "Holzsäge Opticut",
+     "kategorie": "automatisierte Kappsäge/Zuschnittanlage",
+     "werkzeuge": [
+      {
+       "id": "WZ-0001",
+       "name": "Sägeblatt Opticut",
+       "art": "Kreissägeblatt"
+      }
+     ]
+    },
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0017",
+     "name": "Absauganlage",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0036",
+     "name": "Rauchabzugsanlage",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0006",
+     "name": "Holzstaub (entsteht bei der Bearbeitung)",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": [
+    {
+     "gm": "GM-00002",
+     "g": "G-002",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.1.020",
+   "name": "Kommissionierung",
+   "kostenstelle": "A2.1",
+   "teilbereich": "Zuschnitt, Holzlager",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": 85,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-012",
+     "name": "Kommissionieren und Lagern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Kommissionieren und Lagern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0006",
+     "name": "Regale und Lagereinrichtungen",
+     "kategorie": "Lagereinrichtung",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0007",
+     "name": "Gabelstapler",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0013",
+     "name": "Lacke und Farben in Gebinden",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.1.030",
+   "name": "Intralogistik Zuschnitt",
+   "kostenstelle": "A2.1",
+   "teilbereich": "Zuschnitt, Holzlager",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Innerbetrieblicher Transport"
+    },
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A1.1.040",
+   "name": "Holz einstapeln",
+   "kostenstelle": "A2.1",
+   "teilbereich": "Zuschnitt, Holzlager",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 89,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.010",
+   "name": "Säge NF Lager",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 90,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0033",
+     "name": "Handhubwagen",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0035",
+     "name": "Zugsäge Graule",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0001",
+     "name": "Holzsäge Opticut",
+     "kategorie": "automatisierte Kappsäge/Zuschnittanlage",
+     "werkzeuge": [
+      {
+       "id": "WZ-0001",
+       "name": "Sägeblatt Opticut",
+       "art": "Kreissägeblatt"
+      }
+     ]
+    },
+    {
+     "id": "AM-0055",
+     "name": "Paletten-Hub- und Senkstation",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0006",
+     "name": "Holzstaub (entsteht bei der Bearbeitung)",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0019",
+     "name": "LocTite SF 7063",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": [
+    {
+     "gm": "GM-00056",
+     "g": "G-009",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-00060",
+     "g": "G-017",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-00062",
+     "g": "G-009",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.2.020",
+   "name": "Aufgabe Conturex 2018",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 83,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-002",
+     "name": "CNC-Bearbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "CNC-Bearbeiten"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0045",
+     "name": "Bearbeitungszentrum CX 2018",
+     "kategorie": "Bearbeitungszentrum",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.030",
+   "name": "Abnahme Conturex 2018",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 86,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-002",
+     "name": "CNC-Bearbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "CNC-Bearbeiten"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.040",
+   "name": "Aufgabe Conturex 2020",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 86,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-002",
+     "name": "CNC-Bearbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "CNC-Bearbeiten"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0041",
+     "name": "Bearbeitungszentrum CX 2020",
+     "kategorie": "Bearbeitungszentrum",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.050",
+   "name": "Abnahme Conturex 2020",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 86,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-002",
+     "name": "CNC-Bearbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "CNC-Bearbeiten"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.060",
+   "name": "Messerwechselraum",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-015",
+     "name": "Werkzeug- und Messerwechsel",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Werkzeug- und Messerwechsel"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0041",
+     "name": "Bearbeitungszentrum CX 2020",
+     "kategorie": "Bearbeitungszentrum",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.070",
+   "name": "Kosmetik Einzelstab 1",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 82,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-025",
+     "name": "Verputzen und Oberflächenkosmetik",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verputzen und Oberflächenkosmetik"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0018",
+     "name": "Förch 2K-Füllspachtel",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": [
+    {
+     "gm": "GM-00115",
+     "g": "G-005",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.2.080",
+   "name": "Kosmetik Einzelstab 2",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 82,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-025",
+     "name": "Verputzen und Oberflächenkosmetik",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verputzen und Oberflächenkosmetik"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.090",
+   "name": "Kosmetik Einzelstab 3",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 82,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-025",
+     "name": "Verputzen und Oberflächenkosmetik",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verputzen und Oberflächenkosmetik"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.100",
+   "name": "Kosmetik Einzelstab 4",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 82,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-025",
+     "name": "Verputzen und Oberflächenkosmetik",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verputzen und Oberflächenkosmetik"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.110",
+   "name": "Kosmetik Einzelstab 5",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 82,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-025",
+     "name": "Verputzen und Oberflächenkosmetik",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verputzen und Oberflächenkosmetik"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.120",
+   "name": "Kosmetik Einzelstab 6",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 82,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-025",
+     "name": "Verputzen und Oberflächenkosmetik",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verputzen und Oberflächenkosmetik"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.130",
+   "name": "Schulungsarbeitsplatz",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 90,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-030",
+     "name": "Ausbildungs- und Schulungstätigkeit",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Ausbildungs- und Schulungstätigkeit"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.140",
+   "name": "Aufgabe Schleifstrecke",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 90,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-003",
+     "name": "Schleifen und Nachbearbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Schleifen und Nachbearbeiten"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.150",
+   "name": "Imprägnierung",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 87,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-004",
+     "name": "Imprägnieren",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Imprägnieren"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.160",
+   "name": "IR Trocknung",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 89,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-036",
+     "name": "Trocknen und Erwärmen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Trocknen und Erwärmen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.170",
+   "name": "Fladder",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 85,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-003",
+     "name": "Schleifen und Nachbearbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Schleifen und Nachbearbeiten"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.180",
+   "name": "Restholzzerkleinerer",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-037",
+     "name": "Restholz zerkleinern und entsorgen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Restholz zerkleinern und entsorgen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.2.190",
+   "name": "Abnahme Fladder",
+   "kostenstelle": "A2.2",
+   "teilbereich": "Hauptprofilierung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 80,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-003",
+     "name": "Schleifen und Nachbearbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Schleifen und Nachbearbeiten"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.010",
+   "name": "Dübelautomat GESP ww",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 82,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-007",
+     "name": "Pressen und Fügen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Pressen und Fügen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-00222",
+     "g": "G-007",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.3.020",
+   "name": "Flügelpresse GESP ww",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 87,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-007",
+     "name": "Pressen und Fügen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Pressen und Fügen"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.030",
+   "name": "Rahmenpresse GESP ww",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-007",
+     "name": "Pressen und Fügen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Pressen und Fügen"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0010",
+     "name": "Presse",
+     "kategorie": "Presse",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.040",
+   "name": "Montage Anbauteile GESP ww",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 81,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verbreiterungen und weitere Anbauteile an Rahmen beziehungsweise Flügeln mit Akku-Schrauber, Schraubzwingen, Holzleim und Gummihammer montieren."
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.050",
+   "name": "Verputzen Rahmen",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-025",
+     "name": "Verputzen und Oberflächenkosmetik",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verputzen und Oberflächenkosmetik"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0008",
+     "name": "Ständerbohrmaschine",
+     "kategorie": "Bohrmaschine",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.060",
+   "name": "Verputzen Flügel",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-025",
+     "name": "Verputzen und Oberflächenkosmetik",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verputzen und Oberflächenkosmetik"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.070",
+   "name": "BSA 1 Verschraubung Flügel GESP wa",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 83,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.080",
+   "name": "BSA 2 Verschraubung Flügel / Rahmen GESP wa",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 84,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.090",
+   "name": "BSA 3 Verschrauben Flügel / Rahmen GESP wa",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 84,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.100",
+   "name": "Montage Anbauteile NGWA Flügel",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 101,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.110",
+   "name": "Montage Anbauteile NGWA Flügel / Rahmen 1",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.120",
+   "name": "Montage Anbauteile NGWA Flügel / Rahmen 2",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.130",
+   "name": "Glasleistenzuschnitt, Schwalbenschwanz",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-033",
+     "name": "Sprossen- und Glasleistenmontage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sprossen- und Glasleistenmontage"
+    },
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.140",
+   "name": "Glasleistenrahmenmontage",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-033",
+     "name": "Sprossen- und Glasleistenmontage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sprossen- und Glasleistenmontage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0006",
+     "name": "Regale und Lagereinrichtungen",
+     "kategorie": "Lagereinrichtung",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0008",
+     "name": "Ständerbohrmaschine",
+     "kategorie": "Bohrmaschine",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0040",
+     "name": "Glasleistenpresse",
+     "kategorie": "Presse",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.150",
+   "name": "Sonderverschraubung",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.4.010",
+   "name": "Vorbereitung Leisten, Leistenrahmen, Kommissionierung",
+   "kostenstelle": "A2.4",
+   "teilbereich": "Übergabe, Abnahme Oberfläche",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-012",
+     "name": "Kommissionieren und Lagern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Kommissionieren und Lagern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.4.020",
+   "name": "Zubehörkommissionierung, Bereitstellung Aufträge, Aufhängen Zubehör",
+   "kostenstelle": "A2.4",
+   "teilbereich": "Übergabe, Abnahme Oberfläche",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-012",
+     "name": "Kommissionieren und Lagern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Kommissionieren und Lagern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.4.030",
+   "name": "Bereitstellung Aufträge Sonderbau und Holz",
+   "kostenstelle": "A2.4",
+   "teilbereich": "Übergabe, Abnahme Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-012",
+     "name": "Kommissionieren und Lagern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Kommissionieren und Lagern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.4.040",
+   "name": "Aufhängen Elemente",
+   "kostenstelle": "A2.4",
+   "teilbereich": "Übergabe, Abnahme Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-026",
+     "name": "Aufgabe und Abnahme an Anlagen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aufgabe und Abnahme an Anlagen"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0048",
+     "name": "Fördertechnik Lackierung (inkl. Heb- und Senkstation)",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.4.050",
+   "name": "Freigabe und Kontrolle",
+   "kostenstelle": "A2.4",
+   "teilbereich": "Übergabe, Abnahme Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-027",
+     "name": "Freigabe, Kontrolle und Sortierung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Freigabe, Kontrolle und Sortierung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-00392",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.4.060",
+   "name": "Abnahme Elemente",
+   "kostenstelle": "A2.4",
+   "teilbereich": "Übergabe, Abnahme Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-026",
+     "name": "Aufgabe und Abnahme an Anlagen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aufgabe und Abnahme an Anlagen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.4.070",
+   "name": "Handlackierung - Lackieren",
+   "kostenstelle": "A2.4",
+   "teilbereich": "Übergabe, Abnahme Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-006",
+     "name": "Manuelles Lackieren und Ausbessern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Manuelles Lackieren und Ausbessern"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.4.080",
+   "name": "Abkleben Sonderbauteile, zweifarbig, Reparaturplatz Handlackierung",
+   "kostenstelle": "A2.4",
+   "teilbereich": "Übergabe, Abnahme Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-006",
+     "name": "Manuelles Lackieren und Ausbessern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Manuelles Lackieren und Ausbessern"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.5.010",
+   "name": "Farbverwaltung inkl. Mischanlagen",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-022",
+     "name": "Farbverwaltung und Mischen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Farbverwaltung und Mischen"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0006",
+     "name": "Regale und Lagereinrichtungen",
+     "kategorie": "Lagereinrichtung",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0013",
+     "name": "Lacke und Farben in Gebinden",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.5.020",
+   "name": "Grundierung - Flutanlagen, Mischanlage",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-005",
+     "name": "Automatisiertes Lackieren",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Automatisiertes Lackieren"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0020",
+     "name": "CO2-Löschanlage Lackierung",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0021",
+     "name": "Kran",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0025",
+     "name": "Flutanlage Grundierung",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0048",
+     "name": "Fördertechnik Lackierung (inkl. Heb- und Senkstation)",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0009",
+     "name": "Kohlendioxid (CO2) Löschgas",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0010",
+     "name": "Remmers GW-306",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.5.030",
+   "name": "Zwischenbeschichtung Konturanlage ZBA, Rezyklat",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-005",
+     "name": "Automatisiertes Lackieren",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Automatisiertes Lackieren"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0019",
+     "name": "ZBA",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0020",
+     "name": "CO2-Löschanlage Lackierung",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0023",
+     "name": "Hubanlage Zwischenbeschichtung",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0025",
+     "name": "Flutanlage Grundierung",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0008",
+     "name": "Remmers ZW-504",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0009",
+     "name": "Kohlendioxid (CO2) Löschgas",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.5.040",
+   "name": "Zwischenschliff, Fugenschutz",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-003",
+     "name": "Schleifen und Nachbearbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Schleifen und Nachbearbeiten"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0007",
+     "name": "Schleifstaub (entsteht bei der Bearbeitung)",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.5.050",
+   "name": "Endlack - Konturanlage EBA, Rezyklat",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-005",
+     "name": "Automatisiertes Lackieren",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Automatisiertes Lackieren"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0054",
+     "name": "Endbeschichtungsanlage (EBA)",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0017",
+     "name": "Remmers Wasserlacke",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.5.060",
+   "name": "Endlack - Roboter 1",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-005",
+     "name": "Automatisiertes Lackieren",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Automatisiertes Lackieren"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0018",
+     "name": "Lackierkabine",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0020",
+     "name": "CO2-Löschanlage Lackierung",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0009",
+     "name": "Kohlendioxid (CO2) Löschgas",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": [
+    {
+     "gm": "GM-00485",
+     "g": "G-005",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.5.070",
+   "name": "Endlack - Roboter 2",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-005",
+     "name": "Automatisiertes Lackieren",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Automatisiertes Lackieren"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.5.080",
+   "name": "Abkleben Sonderbauteile, zweifarbig, Reparaturplatz Hauptlackierung",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-006",
+     "name": "Manuelles Lackieren und Ausbessern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Manuelles Lackieren und Ausbessern"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0006",
+     "name": "Regale und Lagereinrichtungen",
+     "kategorie": "Lagereinrichtung",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-00514",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.5.090",
+   "name": "Lager",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-035",
+     "name": "Lagerverwaltung und Magazin",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Lagerverwaltung und Magazin"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.5.100",
+   "name": "Koagulierung",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-032",
+     "name": "Koagulierung und Abwasserbehandlung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Koagulierung und Abwasserbehandlung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.6.010",
+   "name": "Glaspuffer",
+   "kostenstelle": "A2.6",
+   "teilbereich": "Flügelmontage / Verglasung GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-012",
+     "name": "Kommissionieren und Lagern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Kommissionieren und Lagern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.6.020",
+   "name": "Dichtungseinzug",
+   "kostenstelle": "A2.6",
+   "teilbereich": "Flügelmontage / Verglasung GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-009",
+     "name": "Dichtungen einziehen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Flügelelemente aus Fachwagen entnehmen und auf Arbeitstisch legen; Krampen entfernen; Dichtungsnut prüfen und erforderlichenfalls mit Zange, Handsäge oder Stemmeisen nacharbeiten; Gummidichtung mit Dichtungszange einziehen und in Ecken ausschneiden; bei Stulpflügeln Endkappen einsetzen und mit Sekundenkleber fixieren; Elemente zum FBA weiterschieben."
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0004",
+     "name": "Silikonspray 500 ml",
+     "verwendung": null,
+     "h": [
+      "H222",
+      "H229",
+      "H315",
+      "H336",
+      "H411"
+     ],
+     "sdb_datum": "2019-02-22",
+     "signalwort": "Gefahr"
+    },
+    {
+     "id": "GS-0001",
+     "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.6.030",
+   "name": "Flügelanschlag",
+   "kostenstelle": "A2.6",
+   "teilbereich": "Flügelmontage / Verglasung GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.6.040",
+   "name": "Beschlagssondermontage - Brandschutz - inaktiver Hochzeit Holz AP",
+   "kostenstelle": "A2.6",
+   "teilbereich": "Flügelmontage / Verglasung GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-034",
+     "name": "Hochzeit und Endzusammenbau",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Hochzeit und Endzusammenbau"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.6.050",
+   "name": "Primern",
+   "kostenstelle": "A2.6",
+   "teilbereich": "Flügelmontage / Verglasung GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-023",
+     "name": "Primern, Kleben und Reinigen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Primern, Kleben und Reinigen"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.6.060",
+   "name": "Flügelclips",
+   "kostenstelle": "A2.6",
+   "teilbereich": "Flügelmontage / Verglasung GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.6.070",
+   "name": "KBA",
+   "kostenstelle": "A2.6",
+   "teilbereich": "Flügelmontage / Verglasung GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.6.080",
+   "name": "Glasrandreinigung",
+   "kostenstelle": "A2.6",
+   "teilbereich": "Flügelmontage / Verglasung GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-023",
+     "name": "Primern, Kleben und Reinigen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Primern, Kleben und Reinigen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.6.090",
+   "name": "Klebeanlage",
+   "kostenstelle": "A2.6",
+   "teilbereich": "Flügelmontage / Verglasung GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-023",
+     "name": "Primern, Kleben und Reinigen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Primern, Kleben und Reinigen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.6.100",
+   "name": "Glasklötze, Kontrolle Verkleben, Montage Alu",
+   "kostenstelle": "A2.6",
+   "teilbereich": "Flügelmontage / Verglasung GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-023",
+     "name": "Primern, Kleben und Reinigen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Primern, Kleben und Reinigen"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.7.010",
+   "name": "Dichtungseinzug",
+   "kostenstelle": "A2.7",
+   "teilbereich": "Flügelmontage GESP ww",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-009",
+     "name": "Dichtungen einziehen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Flügelelemente aus dem Fachwagen entnehmen und manuell auf den Arbeitstisch auflegen; Oberfläche visuell kontrollieren und kleinere Beschädigungen oder Lackfehler nacharbeiten; Dichtungsnut auf Verunreinigungen, Farb- und Lackreste prüfen und erforderlichenfalls mit Handsäge, Stemmeisen oder weiteren Handwerkzeugen nacharbeiten; Dichtung mit der Dichtungseinziehzange einziehen, in den Eckbereichen anpassen und zuschneiden; bei Stulpflügeln Endstücke oder Stulpkappen einsetzen und mit Sekundenkleber befestigen; kleinere Korrektur- und Ausbesserungsarbeiten an sichtbaren Holzoberflächen durchführen; fertig bearbeitete Flügelelemente dem nachfolgenden Arbeitsbereich zuführen."
+    },
+    {
+     "id": "T-042",
+     "name": "Smart Repair lackierter Oberflächen",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Kleinere Lackfehler und Beschädigungen an sichtbaren lackierten Oberflächen der Flügel ausbessern (Smart Repair): anschleifen, Acrylspachtel, Farbauftrag mit Pinsel, gelegentlich trockenblasen."
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0003",
+     "name": "Arbeitstisch Dichtungseinzug",
+     "kategorie": "manueller Montagearbeitsplatz",
+     "werkzeuge": [
+      {
+       "id": "WZ-0002",
+       "name": "Dichtungseinziehzange mit Schneidfunktion (Dichtungsschere)",
+       "art": "Dichtungszange mit Plexiglasabdeckung am Schneidbereich"
+      },
+      {
+       "id": "WZ-0003",
+       "name": "Handwerkzeuge Nacharbeit Dichtungseinzug",
+       "art": "Handsäge, Stemmeisen, Sicherheitsmesser, Krampenzieher"
+      },
+      {
+       "id": "WZ-0004",
+       "name": "Druckluft-Blaspistole",
+       "art": "Druckluft-Blaspistole"
+      },
+      {
+       "id": "WZ-0005",
+       "name": "Hilfsmittel Smart Repair",
+       "art": "Handschleifmittel, Spachtel, Handdosierer mit Pinsel"
+      }
+     ]
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0001",
+     "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+     "verwendung": "Punktuelle Fixierung der eingesetzten Dichtung.",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0002",
+     "name": "Lack/Farbe für Ausbesserung",
+     "verwendung": "Ausbessern von Lackfehlern mit Pinsel aus Handdosierer.",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0003",
+     "name": "Korrektur-Anlöser",
+     "verwendung": "Anlösen/Korrigieren lackierter Oberflächen bei Nacharbeit.",
+     "h": [
+      "H225",
+      "H304",
+      "H319",
+      "H336",
+      "H411"
+     ],
+     "sdb_datum": "2021-07-27",
+     "signalwort": "Gefahr"
+    },
+    {
+     "id": "GS-0004",
+     "name": "Silikonspray 500 ml",
+     "verwendung": "Silikonspray als Hilfsstoff beim Dichtungseinzug.",
+     "h": [
+      "H222",
+      "H229",
+      "H315",
+      "H336",
+      "H411"
+     ],
+     "sdb_datum": "2019-02-22",
+     "signalwort": "Gefahr"
+    },
+    {
+     "id": "GS-0005",
+     "name": "Acrylspachtel",
+     "verwendung": "Spachteln kleiner Fehlstellen an lackierten Oberflächen.",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": [
+    {
+     "gm": "GM-00611",
+     "g": "G-001",
+     "relevant": "ja",
+     "feststellung": "Flügelelemente werden manuell aus dem Fachwagen entnommen, auf den Arbeitstisch gelegt, gedreht und positioniert, Quetsch- und Klemmgefahr an den Händen zwischen Flügel, Tisch, Fachwagen und Beschlagbereichen. Vorhandene Schutzmaßnahme: Sicherheitsschuhe (werksweit)."
+    },
+    {
+     "gm": "GM-00612",
+     "g": "G-002",
+     "relevant": "ja",
+     "feststellung": "Schnitt- und Stichgefahr durch Dichtungseinziehzange, Sicherheitsmesser, Stemmeisen und Handsäge bei Nacharbeit der Nut und Zuschnitt der Dichtung in den Ecken sowie durch scharfe Werkstückkanten und Beschlagbereiche. Vorhandene PSA: Schnittschutzstulpen beim Einsatz scharfer Werkzeuge, Sicherheitsschuhe. Dichtungsschere (WZ-0002) seit 2024 mit Plexiglasabdeckung am Schneidbereich (technische Schutzmaßnahme, Erfassung im Maschinenmanagement), Restgefahr durch Stemmeisen, Messer, Handsäge und Kanten. Kleinflächiges Schleifen und Spachteln an Bauteilkanten, geringe Schnitt- und Scheuergefahr."
+    },
+    {
+     "gm": "GM-00613",
+     "g": "G-003",
+     "relevant": "ja",
+     "feststellung": "Stoß- und Anstoßgefahr beim Entnehmen, Drehen und Weiterführen der Flügelelemente sowie beim Transport mit Fachwagen und Flügelgestellen, Abrutschen oder Umkippen von Elementen möglich. Vorhandene Schutzmaßnahme: Sicherheitsschuhe (werksweit)."
+    },
+    {
+     "gm": "GM-00614",
+     "g": "G-004",
+     "relevant": "ja",
+     "feststellung": "Nacharbeit mit Handsäge und Stemmeisen nur vereinzelt und kleinflächig, keine nennenswerte Holzstaubentwicklung beim Dichtungseinzug. Schleifstaub aus der Ausbesserung lackierter Oberflächen wird unter T-042 bewertet. Handgroßes Anschleifen lackierter Oberflächen und von Acrylspachtel, geringe Mengen Schleifstaub im Atembereich, kurzzeitig und gelegentlich. Atemschutz nicht vorgesehen."
+    },
+    {
+     "gm": "GM-00615",
+     "g": "G-005",
+     "relevant": "ja",
+     "feststellung": "Punktueller Einsatz von Sekundenkleber beim Befestigen von Endstücken/Stulpkappen, Korrektur-Anlöser bei Nacharbeit. Dämpfe im unmittelbaren Atembereich möglich. Vorhandene PSA: Schutzbrille und schwarze Einweghandschuhe beim Umgang mit Gefahrstoffen, Atemschutz nicht vorgesehen. Produkte und SDB offen (TASK-0013). Gute Hallenlüftung vorhanden. Farbauftrag mit Pinsel aus Handdosierer und Spachteln mit Acrylspachtel, Haut- und Atemwegskontakt in kleinen Mengen. Vorhandene PSA: Schutzbrille, schwarze Einweghandschuhe. Produkte und SDB offen (TASK-0013)."
+    },
+    {
+     "gm": "GM-00616",
+     "g": "G-006",
+     "relevant": "ja",
+     "feststellung": "Silikonspray (GS-0004, 500-ml-Aerosoldose, extrem entzündbar, Behälter unter Druck) und lösemittelhaltiger Korrektur-Anlöser (GS-0003) am Platz. Kleine Mengen, keine Zündquellen im Arbeitsbereich, gute Hallenlüftung vorhanden. Gemäß Betriebsanweisung von Hitze und Zündquellen fernhalten, nicht über 50 °C lagern, Löschmittel CO2 oder Pulver."
+    },
+    {
+     "gm": "GM-00617",
+     "g": "G-007",
+     "relevant": "ja",
+     "feststellung": "Lärm nur beim gelegentlichen Einsatz der Druckluft-Blaspistole (Ausblasen der Nut, Abblasen der Oberfläche), häufig keine Druckluftnutzung. Vorhandene PSA: Gehörschutz beim Einsatz von Druckluft. Gelegentliches kurzes Trockenblasen mit Druckluft-Blaspistole. Vorhandene PSA: Gehörschutz beim Einsatz von Druckluft."
+    },
+    {
+     "gm": "GM-00618",
+     "g": "G-008",
+     "relevant": "nein",
+     "feststellung": "Am Arbeitsplatz werden nur handgeführte Werkzeuge ohne Antrieb eingesetzt, keine relevante Hand-Arm-Vibration."
+    },
+    {
+     "gm": "GM-00619",
+     "g": "G-009",
+     "relevant": "ja",
+     "feststellung": "Heben, Drehen und Positionieren der Fensterflügel beim Auflegen auf den Arbeitstisch und beim Weitergeben in den Materialfluss, zusätzlich kraftaufwendiges Ziehen der Krampen. Lasten abhängig von Elementgröße."
+    },
+    {
+     "gm": "GM-00620",
+     "g": "G-010",
+     "relevant": "ja",
+     "feststellung": "Wiederholtes Einziehen und Anpassen der Dichtungen sowie Ziehen der Krampen mit wiederholten Greif-, Zieh- und Drückbewegungen, erhöhte Belastung von Händen und Handgelenken. Wiederholte Schleif-, Spachtel- und Pinselbewegungen belasten Hände und Handgelenke, kurzzeitig und gelegentlich."
+    },
+    {
+     "gm": "GM-00621",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": "Stolper- und Verkehrsgefahren durch Materialwagen, Flügelgestelle und innerbetrieblichen Materialfluss sowie durch Dichtungsreste am Boden. Vorhandene Schutzmaßnahme: Sicherheitsschuhe (werksweit)."
+    },
+    {
+     "gm": "GM-00622",
+     "g": "G-019",
+     "relevant": "ja",
+     "feststellung": "Haut- und Augenkontakt mit Sekundenkleber (Verkleben der Haut), Silikonspray, Lacken, Farben und weiteren Hilfsstoffen. Vorhandene PSA: schwarze Einweghandschuhe, Schutzbrille. Hautkontakt mit Farbe und Acrylspachtel beim Ausbessern. Vorhandene PSA: schwarze Einweghandschuhe."
+    },
+    {
+     "gm": "GM-00623",
+     "g": "G-023",
+     "relevant": "ja",
+     "feststellung": "Augenverletzung durch Spritzer von Sekundenkleber und Hilfsstoffen, Sprühnebel von Silikonspray sowie aufgewirbelte Partikel beim Einsatz von Druckluft. Vorhandene PSA: Schutzbrille, beim Silikonspray Korbbrille gemäß Betriebsanweisung. Augenspülflasche am Arbeitsplatz vorhanden. Spritzer beim Farbauftrag und aufgewirbelte Partikel beim Trockenblasen. Vorhandene PSA: Schutzbrille. Augenspülflasche am Arbeitsplatz vorhanden."
+    }
+   ]
+  },
+  {
+   "id": "A2.7.020",
+   "name": "Flügelanschlag",
+   "kostenstelle": "A2.7",
+   "teilbereich": "Flügelmontage GESP ww",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-008",
+     "name": "Beschlag- und Anbauteilmontage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Getriebe nach Anweisung der APP in die Beschlagnut einsetzen, bei Bedarf mit der Getriebestanze ablängen, manuell und mit Akku-Schrauber vorschrauben, Flügel in den FBA einfahren (automatisches Eindrehen der Beschlagschrauben)."
+    },
+    {
+     "id": "T-012",
+     "name": "Kommissionieren und Lagern",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Getriebe und Beschlagteile aus den bereitgestellten Regalen entnehmen."
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Fertige Flügel in Fachwagen sortieren und der Rahmenvorbereitung bzw. Hochzeit zuführen."
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0004",
+     "name": "Flügel-Beschlags-Automat (FBA)",
+     "kategorie": "automatische Montageanlage",
+     "werkzeuge": [
+      {
+       "id": "WZ-0006",
+       "name": "Akku-Schrauber",
+       "art": "Akku-Schrauber"
+      },
+      {
+       "id": "WZ-0003",
+       "name": "Handwerkzeuge Nacharbeit Dichtungseinzug",
+       "art": "Handsäge, Stemmeisen, Sicherheitsmesser, Krampenzieher"
+      },
+      {
+       "id": "WZ-0004",
+       "name": "Druckluft-Blaspistole",
+       "art": "Druckluft-Blaspistole"
+      }
+     ]
+    },
+    {
+     "id": "AM-0005",
+     "name": "Getriebestanze pneumatisch mit Fußpedal",
+     "kategorie": "Stanze (pneumatisch)",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0004",
+     "name": "Silikonspray 500 ml",
+     "verwendung": "Silikonspray als Hilfsstoff am Flügelanschlag.",
+     "h": [
+      "H222",
+      "H229",
+      "H315",
+      "H336",
+      "H411"
+     ],
+     "sdb_datum": "2019-02-22",
+     "signalwort": "Gefahr"
+    }
+   ],
+   "beurteilung": [
+    {
+     "gm": "GM-00624",
+     "g": "G-001",
+     "relevant": "ja",
+     "feststellung": "Flügel-Beschlags-Automat (FBA) mit automatischen Bewegungen beim Einfahren und Verschrauben, als Schutzeinrichtung nur Not-Halt vorhanden. Getriebestanze pneumatisch mit Fußpedal (Einhandbedienung), Fingerschutz am Stanzwerkzeug, Eingreifen in die Gefahrstelle nicht möglich. Quetschgefahr beim Einsortieren der Flügel in Fachwagen."
+    },
+    {
+     "gm": "GM-00625",
+     "g": "G-002",
+     "relevant": "ja",
+     "feststellung": "Schnitt- und Stichgefahr an aus Regalen hervorstehenden Beschlägen und Getrieben, an Beschlagteilen nach dem Stanzen und beim Einsatz von Sicherheitsmesser und Stemmeisen. Schnittschutzstulpen bei scharfen Werkzeugen. Hervorstehende Beschläge und Getriebe beim Entnehmen aus den bereitgestellten Regalen."
+    },
+    {
+     "gm": "GM-00626",
+     "g": "G-003",
+     "relevant": "ja",
+     "feststellung": "Verrutschende oder umfallende Flügel und Beschlagteile beim Handling und Kommissionieren, Anstoßen beim Verschieben auf den Arbeitstisch des FBA. Herabfallende Beschlagteile und Getriebe beim Entnehmen aus den Regalen. Umkippen oder Verrutschen der Flügel im Fachwagen beim Verschieben zur Rahmenvorbereitung und Hochzeit."
+    },
+    {
+     "gm": "GM-00627",
+     "g": "G-004",
+     "relevant": "nein",
+     "feststellung": "Keine staubende Tätigkeit beim Kommissionieren der Beschläge."
+    },
+    {
+     "gm": "GM-00628",
+     "g": "G-005",
+     "relevant": "ja",
+     "feststellung": "Silikonspray (GS-0004) am Arbeitsplatz, Einatmen von Dämpfen und Aerosol beim Sprühen. Gute Hallenlüftung."
+    },
+    {
+     "gm": "GM-00629",
+     "g": "G-006",
+     "relevant": "ja",
+     "feststellung": "Silikonspray (GS-0004, extrem entzündbares Aerosol, Behälter unter Druck) in kleiner Menge am Platz. Keine Zündquellen im Arbeitsbereich."
+    },
+    {
+     "gm": "GM-00630",
+     "g": "G-007",
+     "relevant": "ja",
+     "feststellung": "Druckluft-Blaspistole gelegentlich im Einsatz, Gehörschutz beim Einsatz von Druckluft. Lärm des FBA nicht gemessen. Beim Kommissionieren keine eigene Lärmquelle, Lärm bei T-008 bewertet. Keine eigene Lärmquelle beim Transport."
+    },
+    {
+     "gm": "GM-00631",
+     "g": "G-008",
+     "relevant": "nein",
+     "feststellung": "Akku-Schrauber nur kurzzeitig zum Vorschrauben, keine relevante Vibrationsexposition."
+    },
+    {
+     "gm": "GM-00632",
+     "g": "G-009",
+     "relevant": "ja",
+     "feststellung": "Heben, Drehen und Verschieben der Flügel vom Dichtungseinzug auf den FBA-Tisch und in die Fachwagen. Entnehmen und Tragen von Getrieben und Beschlagteilen, Lastgewichte gering, Flügel-Handling bei T-008 bewertet. Schieben der beladenen Fachwagen, Heben der Flügel bei T-008 bewertet."
+    },
+    {
+     "gm": "GM-00633",
+     "g": "G-010",
+     "relevant": "ja",
+     "feststellung": "Wiederholtes Einsetzen und Vorschrauben der Getriebe mit Akku-Schrauber, Greifen in Regale. Häufiges Greifen in die Regale, zusammen mit T-008 bewertet."
+    },
+    {
+     "gm": "GM-00634",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": "Fachwagen, Materialfluss und Regale im Arbeitsbereich, Übergabe an Rahmenvorbereitung und Hochzeit. Regale und Fachwagen im Arbeitsbereich. Stolpergefahr durch Fachwagen und Materialfluss im Arbeitsbereich."
+    },
+    {
+     "gm": "GM-00635",
+     "g": "G-012",
+     "relevant": "ja",
+     "feststellung": "Keine Flurförderzeuge beim Kommissionieren am Platz, Fachwagen bei T-013 bewertet. Fachwagen im innerbetrieblichen Transportverkehr, Übergabe an den anliegenden Bereich."
+    },
+    {
+     "gm": "GM-00636",
+     "g": "G-015",
+     "relevant": "ja",
+     "feststellung": "Störungen am FBA werden ausschließlich durch die Instandhaltung beseitigt, Bediener greifen nicht ein. Betriebsanweisung für den FBA fehlt."
+    },
+    {
+     "gm": "GM-00637",
+     "g": "G-016",
+     "relevant": "nein",
+     "feststellung": "Taktgebundene Arbeit am FBA, keine besonderen psychischen Belastungen festgestellt. Keine besonderen psychischen Belastungen festgestellt."
+    },
+    {
+     "gm": "GM-00638",
+     "g": "G-019",
+     "relevant": "ja",
+     "feststellung": "Hautkontakt mit Silikonspray (GS-0004) möglich. Einweghandschuhe beim Umgang mit Gefahrstoffen, aber Handschuhverbot an rotierenden Teilen des FBA (Belehrung Kap. 6)."
+    },
+    {
+     "gm": "GM-00639",
+     "g": "G-023",
+     "relevant": "ja",
+     "feststellung": "Augenkontakt mit Silikonspray und aufgewirbelte Partikel beim Einsatz von Druckluft möglich. Schutzbrille laut WPS-Karte, die Betriebsanweisung Silikonspray fordert eine Korbbrille."
+    }
+   ]
+  },
+  {
+   "id": "A2.8.010",
+   "name": "Aufgabe Rahmenclipser",
+   "kostenstelle": "A2.8",
+   "teilbereich": "Rahmenmontage GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-026",
+     "name": "Aufgabe und Abnahme an Anlagen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aufgabe und Abnahme an Anlagen"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0037",
+     "name": "Kipptisch",
+     "kategorie": "Hebe- und Kippvorrichtung",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.8.020",
+   "name": "Rahmenarbeitsplatz 0 - Montage Schwelle / Verbreiterung",
+   "kostenstelle": "A2.8",
+   "teilbereich": "Rahmenmontage GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.8.030",
+   "name": "Rahmenarbeitsplatz 1 - Montage Schwelle / Verbreiterung",
+   "kostenstelle": "A2.8",
+   "teilbereich": "Rahmenmontage GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0022",
+     "name": "Hebebühne",
+     "kategorie": "Hebebühne",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-00666",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.8.040",
+   "name": "Rahmenarbeitsplatz 2 - Montage Aluschale",
+   "kostenstelle": "A2.8",
+   "teilbereich": "Rahmenmontage GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.8.050",
+   "name": "Rahmenarbeitsplatz 3 - Montage Aluschale",
+   "kostenstelle": "A2.8",
+   "teilbereich": "Rahmenmontage GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.8.060",
+   "name": "Rahmenarbeitsplatz 4 - Rahmenanschlag",
+   "kostenstelle": "A2.8",
+   "teilbereich": "Rahmenmontage GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0022",
+     "name": "Hebebühne",
+     "kategorie": "Hebebühne",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-00686",
+     "g": "G-001",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-00688",
+     "g": "G-003",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-00693",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.8.070",
+   "name": "Rahmenarbeitsplatz 5 - Rahmenanschlag",
+   "kostenstelle": "A2.8",
+   "teilbereich": "Rahmenmontage GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.8.080",
+   "name": "Rahmenarbeitsplatz 6 - Festverglasung",
+   "kostenstelle": "A2.8",
+   "teilbereich": "Rahmenmontage GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-010",
+     "name": "Glas einsetzen und positionieren",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Glas einsetzen und positionieren"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0037",
+     "name": "Kipptisch",
+     "kategorie": "Hebe- und Kippvorrichtung",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.9.010",
+   "name": "Rahmenanschlag, Rahmendichtung, Regenschiene HO, Schwellenmontage",
+   "kostenstelle": "A2.9",
+   "teilbereich": "Rahmenmontage GESP ww",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0004",
+     "name": "Silikonspray 500 ml",
+     "verwendung": null,
+     "h": [
+      "H222",
+      "H229",
+      "H315",
+      "H336",
+      "H411"
+     ],
+     "sdb_datum": "2019-02-22",
+     "signalwort": "Gefahr"
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.9.020",
+   "name": "Hochzeit, Rahmenanschlag",
+   "kostenstelle": "A2.9",
+   "teilbereich": "Rahmenmontage GESP ww",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-034",
+     "name": "Hochzeit und Endzusammenbau",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Hochzeit und Endzusammenbau"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.10.010",
+   "name": "Verglasung",
+   "kostenstelle": "A2.10",
+   "teilbereich": "Verglasung GESP ww",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-010",
+     "name": "Glas einsetzen und positionieren",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Glas einsetzen und positionieren"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.10.020",
+   "name": "Glasleistenmontage",
+   "kostenstelle": "A2.10",
+   "teilbereich": "Verglasung GESP ww",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-033",
+     "name": "Sprossen- und Glasleistenmontage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sprossen- und Glasleistenmontage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0042",
+     "name": "Glasleistennagler",
+     "kategorie": "Nagelgerät",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0049",
+     "name": "Unterflursäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-00740",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.10.030",
+   "name": "Versiegeln, Sprossenmontage Strecke 1",
+   "kostenstelle": "A2.10",
+   "teilbereich": "Verglasung GESP ww",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": "Die von der Glasleistenmontage (A2.10.020) zugeführten Fensterelemente werden auf Wetter- und Raumseite abgedichtet. Fugen und wassergefährdete Übergänge, insbesondere an Glasfalzen, Regenschienen, Flügeln und Schwellen, werden mit Dichtstoffen gefüllt und geglättet. Glasflächen werden mit Sika Cleaner P gereinigt. Je nach Ausführung werden Aufsatzsprossen bzw. Sprossenkreuze auf den Glasscheiben positioniert, befestigt und versiegelt. Anpassungen erfolgen direkt am Arbeitsplatz, dazu werden Profile und Sprossenteile zugeschnitten und kleinere Oberflächenfehler ausgebessert. Arbeit überwiegend stehend. Große Elemente werden auf Rollenbahnen bewegt. Danach Übergabe an die Endkontrolle (A2.10.050 / A2.10.060).",
+   "taetigkeiten": [
+    {
+     "id": "T-011",
+     "name": "Versiegeln und Abdichten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Fugen und Übergänge an Glasfalzen, Regenschienen, Flügeln und Schwellen auf Wetter- und Raumseite mit pneumatischer Kartuschenpistole füllen und mit Fugenglätter und Glättmittel abziehen. Glasflächen mit Sika Cleaner P reinigen."
+    },
+    {
+     "id": "T-033",
+     "name": "Sprossen- und Glasleistenmontage",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Vorbereitete Aufsatzsprossen bzw. Sprossenkreuze auf den Glasscheiben positionieren, mit Cyanacrylat-Klebstoff fixieren, ausrichten und versiegeln."
+    },
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Profile und Sprossenteile direkt am Arbeitsplatz mit Kapp- und Gehrungssäge DeWalt DWS774-QS und Tisch- und Zugsäge Festool CS 70 zuschneiden."
+    },
+    {
+     "id": "T-042",
+     "name": "Smart Repair lackierter Oberflächen",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Kleinere Oberflächenfehler an den Elementen direkt am Arbeitsplatz ausbessern."
+    },
+    {
+     "id": "T-026",
+     "name": "Aufgabe und Abnahme an Anlagen",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Große Elemente auf Rollenbahnen bewegen und nach Abschluss an die Endkontrolle (A2.10.050 / A2.10.060) übergeben."
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0022",
+     "name": "Hebebühne",
+     "kategorie": "Hebebühne",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0057",
+     "name": "Kapp- und Gehrungssäge",
+     "kategorie": "Kapp- und Gehrungssäge (handbedient)",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0058",
+     "name": "Tisch- und Zugsäge",
+     "kategorie": "Tisch- und Zugsäge (handbedient)",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0039",
+     "name": "Rollenbahn",
+     "kategorie": "Fördertechnik",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0059",
+     "name": "Arbeitsplatz Versiegeln, Sprossenmontage Strecke 1",
+     "kategorie": "manueller Montagearbeitsplatz",
+     "werkzeuge": [
+      {
+       "id": "WZ-0020",
+       "name": "Pneumatische Kartuschenpistole",
+       "art": "CSG II 400, max. 10 bar"
+      },
+      {
+       "id": "WZ-0021",
+       "name": "Fugenglätter und Spezialspachtel",
+       "art": "Fugenglätter, Spezialspachtel"
+      },
+      {
+       "id": "WZ-0022",
+       "name": "Glasscheibenabzieher / Glasschaber",
+       "art": "Glasschaber mit Klinge"
+      },
+      {
+       "id": "WZ-0023",
+       "name": "Hilfsmittel Versiegeln",
+       "art": "Pinsel, Mischbehälter, Kartuschen, Dosier- und Reinigungszubehör"
+      },
+      {
+       "id": "WZ-0024",
+       "name": "Montage- und Ausrichthilfen Aufsatzsprossen",
+       "art": "Ausrichthilfen"
+      },
+      {
+       "id": "WZ-0005",
+       "name": "Hilfsmittel Smart Repair",
+       "art": "Handschleifmittel, Spachtel, Handdosierer mit Pinsel"
+      },
+      {
+       "id": "WZ-0007",
+       "name": "Druckluftschlauch mit Schlauchaufroller",
+       "art": null
+      }
+     ]
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0001",
+     "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+     "verwendung": "Fixieren von Aufsatzsprossen auf Glas",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0002",
+     "name": "Lack/Farbe für Ausbesserung",
+     "verwendung": "Ausbessern kleinerer Oberflächenfehler",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0003",
+     "name": "Korrektur-Anlöser",
+     "verwendung": "Anlösen/Korrigieren lackierter Oberflächen",
+     "h": [
+      "H225",
+      "H304",
+      "H319",
+      "H336",
+      "H411"
+     ],
+     "sdb_datum": "2021-07-27",
+     "signalwort": "Gefahr"
+    },
+    {
+     "id": "GS-0005",
+     "name": "Acrylspachtel",
+     "verwendung": "Ausbessern kleinerer Oberflächenfehler",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0021",
+     "name": "OTTOSEAL S 120 Premium-Fenster-/Glasfalz-Silikon",
+     "verwendung": "Versiegeln von Glasfalzen",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0022",
+     "name": "Sikasil WT-480 Komponente A",
+     "verwendung": "Versiegeln und Abdichten (2K, Komponente A)",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0023",
+     "name": "Sikasil WT-480 Komponente B",
+     "verwendung": "Versiegeln und Abdichten (2K, Komponente B)",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0024",
+     "name": "Kerafix Brandschutzsilikon",
+     "verwendung": "Versiegeln von Brandschutzelementen",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0025",
+     "name": "Sika Cleaner P",
+     "verwendung": "Reinigen von Glasflächen",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0026",
+     "name": "ARAGLIDE 100",
+     "verwendung": "Glätten der Dichtstofffugen",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0027",
+     "name": "Brennspiritus",
+     "verwendung": "Korrektur und Reinigung",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": [
+    {
+     "gm": "GM-00742",
+     "g": "G-001",
+     "relevant": "ja",
+     "feststellung": "Beim Sägen und Zuschneiden bewegen sich Werkzeuge und Vorschubeinrichtungen, in die Holzprofile eingezogen, erfasst oder gequetscht werden können. Beim Zuführen und Entnehmen an Anlagen besteht unmittelbarer Kontakt zu Förder- und Spannsystemen mit Einzieh- und Quetschrisiko."
+    },
+    {
+     "gm": "GM-00743",
+     "g": "G-002",
+     "relevant": "ja",
+     "feststellung": "Scharfe Sägeblätter und bearbeitete Holzkanten können Schnitt- und Stichverletzungen verursachen. Kleinflächiges Schleifen und Spachteln an Bauteilkanten kann Schnitt- oder Scheuerverletzungen verursachen. Beim Handling von Werkstückkanten und Spannmitteln können Schnittverletzungen auftreten."
+    },
+    {
+     "gm": "GM-00744",
+     "g": "G-003",
+     "relevant": "ja",
+     "feststellung": "Zuschnittteile können unkontrolliert auswerfen, herabfallen oder von Förderern abstürzen. Werkstücke können beim Aufgabe- oder Abnahmevorgang herabfallen, kippen oder weggeschleudert werden."
+    },
+    {
+     "gm": "GM-00745",
+     "g": "G-004",
+     "relevant": "ja",
+     "feststellung": "Beim Sägen entsteht Holzstaub, der im Arbeitsbereich eingeatmet werden kann. Handgroßes Anschleifen lackierter Oberflächen und von Acrylspachtel setzt geringe Mengen Schleifstaub im Atembereich frei. Beim Aufgabe- und Abnahmebereich können Staub-, Rauch- oder Dampfbelastungen nach vorangehenden Bearbeitungsprozessen auftreten."
+    },
+    {
+     "gm": "GM-00746",
+     "g": "G-005",
+     "relevant": "ja",
+     "feststellung": "Beim Farbauftrag mit Pinsel und beim Spachteln entstehen Haut- und Atemwegskontakt mit Lacken, Farben und Spachtelmassen."
+    },
+    {
+     "gm": "GM-00747",
+     "g": "G-006",
+     "relevant": "ja",
+     "feststellung": "Feiner Holzstaub kann bei ausreichender Konzentration und Zündquelle zu Brand- oder Explosionsereignissen beitragen. Dichtstoffe, Sika Cleaner P (Isopropanol) und Brennspiritus sind teils entzündbar. Bei offenem Umgang und Zündquellen besteht Brandgefahr."
+    },
+    {
+     "gm": "GM-00748",
+     "g": "G-007",
+     "relevant": "ja",
+     "feststellung": "Der Sägevorgang erzeugt typischen Maschinenlärm, der dauerhaft auf Beschäftigte wirkt. Gelegentliches Trockenblasen mit Druckluft erzeugt kurzzeitig Lärm. Aggregate der Anlage erzeugen Lärm, der insbesondere an Aufgabe- und Abnahmestationen wirkt."
+    },
+    {
+     "gm": "GM-00749",
+     "g": "G-008",
+     "relevant": "ja",
+     "feststellung": "Handgeführte Maschinen oder vibrierende Auflagetische können zu Hand-Arm-Vibration führen."
+    },
+    {
+     "gm": "GM-00750",
+     "g": "G-009",
+     "relevant": "ja",
+     "feststellung": "Holzprofile und Bauteile müssen manuell gehoben, getragen oder umgesetzt werden. Werkstücke müssen für die Aufgabe und Abnahme gehoben, gedreht und transportiert werden."
+    },
+    {
+     "gm": "GM-00751",
+     "g": "G-010",
+     "relevant": "ja",
+     "feststellung": "Beim Auflegen und Ausrichten entstehen gebückte oder verdrehte Körperhaltungen sowie repetitive Bewegungen. Wiederholte Schleif-, Spachtel- und Pinselbewegungen belasten Hände und Handgelenke. Kontroll- und Übergabebewegungen sind wiederholt und können mit ungünstigen Haltungen einhergehen."
+    },
+    {
+     "gm": "GM-00752",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": "Späne, Abschnitte und Holzreste auf dem Boden können Stolper- oder Rutschgefahren verursachen. Material und Verpackungen an Übergabestellen können Stolperstellen bilden."
+    },
+    {
+     "gm": "GM-00753",
+     "g": "G-015",
+     "relevant": "ja",
+     "feststellung": "Beim Beseitigen von Störungen oder Reinigen in unmittelbarer Maschinenumgebung können Schutzwirkungen eingeschränkt sein. Bei Kurzstopps, Störungen und Reinigungen an Übergabestellen kann Schutzwirkung eingeschränkt sein."
+    },
+    {
+     "gm": "GM-00754",
+     "g": "G-019",
+     "relevant": "ja",
+     "feststellung": "Direkter Hautkontakt mit Farbe und Acrylspachtel beim Ausbessern."
+    },
+    {
+     "gm": "GM-00755",
+     "g": "G-023",
+     "relevant": "ja",
+     "feststellung": "Spritzer beim Farbauftrag und aufgewirbelte Partikel beim Trockenblasen können ins Auge gelangen. Beim Reinigen von Glas mit Sika Cleaner P und bei Korrekturen mit Brennspiritus entstehen Lösemitteldämpfe und Hautkontakt."
+    }
+   ]
+  },
+  {
+   "id": "A2.10.040",
+   "name": "Versiegeln, Sprossenmontage Strecke 2",
+   "kostenstelle": "A2.10",
+   "teilbereich": "Verglasung GESP ww",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": "Die von der Glasleistenmontage (A2.10.020) zugeführten Fensterelemente werden auf Wetter- und Raumseite abgedichtet. Fugen und wassergefährdete Übergänge, insbesondere an Glasfalzen, Regenschienen, Flügeln und Schwellen, werden mit Dichtstoffen gefüllt und geglättet. Glasflächen werden mit Sika Cleaner P gereinigt. Je nach Ausführung werden Aufsatzsprossen bzw. Sprossenkreuze auf den Glasscheiben positioniert, befestigt und versiegelt. Anpassungen erfolgen direkt am Arbeitsplatz, dazu werden Profile und Sprossenteile zugeschnitten und kleinere Oberflächenfehler ausgebessert. Arbeit überwiegend stehend. Große Elemente werden auf Rollenbahnen bewegt. Danach Übergabe an die Endkontrolle (A2.10.050 / A2.10.060).",
+   "taetigkeiten": [
+    {
+     "id": "T-011",
+     "name": "Versiegeln und Abdichten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Fugen und Übergänge an Glasfalzen, Regenschienen, Flügeln und Schwellen auf Wetter- und Raumseite mit pneumatischer Kartuschenpistole füllen und mit Fugenglätter und Glättmittel abziehen. Glasflächen mit Sika Cleaner P reinigen."
+    },
+    {
+     "id": "T-033",
+     "name": "Sprossen- und Glasleistenmontage",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Vorbereitete Aufsatzsprossen bzw. Sprossenkreuze auf den Glasscheiben positionieren, mit Cyanacrylat-Klebstoff fixieren, ausrichten und versiegeln."
+    },
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Profile und Sprossenteile direkt am Arbeitsplatz mit Kapp- und Gehrungssäge DeWalt DWS774-QS und Tisch- und Zugsäge Festool CS 70 zuschneiden."
+    },
+    {
+     "id": "T-042",
+     "name": "Smart Repair lackierter Oberflächen",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Kleinere Oberflächenfehler an den Elementen direkt am Arbeitsplatz ausbessern."
+    },
+    {
+     "id": "T-026",
+     "name": "Aufgabe und Abnahme an Anlagen",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Große Elemente auf Rollenbahnen bewegen und nach Abschluss an die Endkontrolle (A2.10.050 / A2.10.060) übergeben."
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0057",
+     "name": "Kapp- und Gehrungssäge",
+     "kategorie": "Kapp- und Gehrungssäge (handbedient)",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0058",
+     "name": "Tisch- und Zugsäge",
+     "kategorie": "Tisch- und Zugsäge (handbedient)",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0039",
+     "name": "Rollenbahn",
+     "kategorie": "Fördertechnik",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0060",
+     "name": "Arbeitsplatz Versiegeln, Sprossenmontage Strecke 2",
+     "kategorie": "manueller Montagearbeitsplatz",
+     "werkzeuge": [
+      {
+       "id": "WZ-0020",
+       "name": "Pneumatische Kartuschenpistole",
+       "art": "CSG II 400, max. 10 bar"
+      },
+      {
+       "id": "WZ-0021",
+       "name": "Fugenglätter und Spezialspachtel",
+       "art": "Fugenglätter, Spezialspachtel"
+      },
+      {
+       "id": "WZ-0022",
+       "name": "Glasscheibenabzieher / Glasschaber",
+       "art": "Glasschaber mit Klinge"
+      },
+      {
+       "id": "WZ-0023",
+       "name": "Hilfsmittel Versiegeln",
+       "art": "Pinsel, Mischbehälter, Kartuschen, Dosier- und Reinigungszubehör"
+      },
+      {
+       "id": "WZ-0024",
+       "name": "Montage- und Ausrichthilfen Aufsatzsprossen",
+       "art": "Ausrichthilfen"
+      },
+      {
+       "id": "WZ-0005",
+       "name": "Hilfsmittel Smart Repair",
+       "art": "Handschleifmittel, Spachtel, Handdosierer mit Pinsel"
+      },
+      {
+       "id": "WZ-0007",
+       "name": "Druckluftschlauch mit Schlauchaufroller",
+       "art": null
+      }
+     ]
+    },
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0022",
+     "name": "Hebebühne",
+     "kategorie": "Hebebühne",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0001",
+     "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+     "verwendung": "Fixieren von Aufsatzsprossen auf Glas",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0002",
+     "name": "Lack/Farbe für Ausbesserung",
+     "verwendung": "Ausbessern kleinerer Oberflächenfehler",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0003",
+     "name": "Korrektur-Anlöser",
+     "verwendung": "Anlösen/Korrigieren lackierter Oberflächen",
+     "h": [
+      "H225",
+      "H304",
+      "H319",
+      "H336",
+      "H411"
+     ],
+     "sdb_datum": "2021-07-27",
+     "signalwort": "Gefahr"
+    },
+    {
+     "id": "GS-0005",
+     "name": "Acrylspachtel",
+     "verwendung": "Ausbessern kleinerer Oberflächenfehler",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0021",
+     "name": "OTTOSEAL S 120 Premium-Fenster-/Glasfalz-Silikon",
+     "verwendung": "Versiegeln von Glasfalzen",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0022",
+     "name": "Sikasil WT-480 Komponente A",
+     "verwendung": "Versiegeln und Abdichten (2K, Komponente A)",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0023",
+     "name": "Sikasil WT-480 Komponente B",
+     "verwendung": "Versiegeln und Abdichten (2K, Komponente B)",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0024",
+     "name": "Kerafix Brandschutzsilikon",
+     "verwendung": "Versiegeln von Brandschutzelementen",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0025",
+     "name": "Sika Cleaner P",
+     "verwendung": "Reinigen von Glasflächen",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0026",
+     "name": "ARAGLIDE 100",
+     "verwendung": "Glätten der Dichtstofffugen",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0027",
+     "name": "Brennspiritus",
+     "verwendung": "Korrektur und Reinigung",
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": [
+    {
+     "gm": "GM-00756",
+     "g": "G-001",
+     "relevant": "ja",
+     "feststellung": "Beim Sägen und Zuschneiden bewegen sich Werkzeuge und Vorschubeinrichtungen, in die Holzprofile eingezogen, erfasst oder gequetscht werden können. Beim Zuführen und Entnehmen an Anlagen besteht unmittelbarer Kontakt zu Förder- und Spannsystemen mit Einzieh- und Quetschrisiko."
+    },
+    {
+     "gm": "GM-00757",
+     "g": "G-002",
+     "relevant": "ja",
+     "feststellung": "Scharfe Sägeblätter und bearbeitete Holzkanten können Schnitt- und Stichverletzungen verursachen. Kleinflächiges Schleifen und Spachteln an Bauteilkanten kann Schnitt- oder Scheuerverletzungen verursachen. Beim Handling von Werkstückkanten und Spannmitteln können Schnittverletzungen auftreten."
+    },
+    {
+     "gm": "GM-00758",
+     "g": "G-003",
+     "relevant": "ja",
+     "feststellung": "Zuschnittteile können unkontrolliert auswerfen, herabfallen oder von Förderern abstürzen. Werkstücke können beim Aufgabe- oder Abnahmevorgang herabfallen, kippen oder weggeschleudert werden."
+    },
+    {
+     "gm": "GM-00759",
+     "g": "G-004",
+     "relevant": "ja",
+     "feststellung": "Beim Sägen entsteht Holzstaub, der im Arbeitsbereich eingeatmet werden kann. Handgroßes Anschleifen lackierter Oberflächen und von Acrylspachtel setzt geringe Mengen Schleifstaub im Atembereich frei. Beim Aufgabe- und Abnahmebereich können Staub-, Rauch- oder Dampfbelastungen nach vorangehenden Bearbeitungsprozessen auftreten."
+    },
+    {
+     "gm": "GM-00760",
+     "g": "G-005",
+     "relevant": "ja",
+     "feststellung": "Beim Farbauftrag mit Pinsel und beim Spachteln entstehen Haut- und Atemwegskontakt mit Lacken, Farben und Spachtelmassen."
+    },
+    {
+     "gm": "GM-00761",
+     "g": "G-006",
+     "relevant": "ja",
+     "feststellung": "Feiner Holzstaub kann bei ausreichender Konzentration und Zündquelle zu Brand- oder Explosionsereignissen beitragen. Dichtstoffe, Sika Cleaner P (Isopropanol) und Brennspiritus sind teils entzündbar. Bei offenem Umgang und Zündquellen besteht Brandgefahr."
+    },
+    {
+     "gm": "GM-00762",
+     "g": "G-007",
+     "relevant": "ja",
+     "feststellung": "Der Sägevorgang erzeugt typischen Maschinenlärm, der dauerhaft auf Beschäftigte wirkt. Gelegentliches Trockenblasen mit Druckluft erzeugt kurzzeitig Lärm. Aggregate der Anlage erzeugen Lärm, der insbesondere an Aufgabe- und Abnahmestationen wirkt."
+    },
+    {
+     "gm": "GM-00763",
+     "g": "G-008",
+     "relevant": "ja",
+     "feststellung": "Handgeführte Maschinen oder vibrierende Auflagetische können zu Hand-Arm-Vibration führen."
+    },
+    {
+     "gm": "GM-00764",
+     "g": "G-009",
+     "relevant": "ja",
+     "feststellung": "Holzprofile und Bauteile müssen manuell gehoben, getragen oder umgesetzt werden. Werkstücke müssen für die Aufgabe und Abnahme gehoben, gedreht und transportiert werden."
+    },
+    {
+     "gm": "GM-00765",
+     "g": "G-010",
+     "relevant": "ja",
+     "feststellung": "Beim Auflegen und Ausrichten entstehen gebückte oder verdrehte Körperhaltungen sowie repetitive Bewegungen. Wiederholte Schleif-, Spachtel- und Pinselbewegungen belasten Hände und Handgelenke. Kontroll- und Übergabebewegungen sind wiederholt und können mit ungünstigen Haltungen einhergehen."
+    },
+    {
+     "gm": "GM-00766",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": "Späne, Abschnitte und Holzreste auf dem Boden können Stolper- oder Rutschgefahren verursachen. Material und Verpackungen an Übergabestellen können Stolperstellen bilden."
+    },
+    {
+     "gm": "GM-00767",
+     "g": "G-015",
+     "relevant": "ja",
+     "feststellung": "Beim Beseitigen von Störungen oder Reinigen in unmittelbarer Maschinenumgebung können Schutzwirkungen eingeschränkt sein. Bei Kurzstopps, Störungen und Reinigungen an Übergabestellen kann Schutzwirkung eingeschränkt sein."
+    },
+    {
+     "gm": "GM-00768",
+     "g": "G-019",
+     "relevant": "ja",
+     "feststellung": "Direkter Hautkontakt mit Farbe und Acrylspachtel beim Ausbessern."
+    },
+    {
+     "gm": "GM-00769",
+     "g": "G-023",
+     "relevant": "ja",
+     "feststellung": "Spritzer beim Farbauftrag und aufgewirbelte Partikel beim Trockenblasen können ins Auge gelangen. Beim Reinigen von Glas mit Sika Cleaner P und bei Korrekturen mit Brennspiritus entstehen Lösemitteldämpfe und Hautkontakt."
+    }
+   ]
+  },
+  {
+   "id": "A2.10.050",
+   "name": "Endkontrolle, Abstapeln GESP ww Strecke 1",
+   "kostenstelle": "A2.10",
+   "teilbereich": "Verglasung GESP ww",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-027",
+     "name": "Freigabe, Kontrolle und Sortierung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Freigabe, Kontrolle und Sortierung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.10.060",
+   "name": "Endkontrolle, Abstapeln GESP ww Strecke 2",
+   "kostenstelle": "A2.10",
+   "teilbereich": "Verglasung GESP ww",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-027",
+     "name": "Freigabe, Kontrolle und Sortierung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Freigabe, Kontrolle und Sortierung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.11.010",
+   "name": "Hochzeit",
+   "kostenstelle": "A2.11",
+   "teilbereich": "Endmontage Hochzeit GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-034",
+     "name": "Hochzeit und Endzusammenbau",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Hochzeit und Endzusammenbau"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-00789",
+     "g": "G-025",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.11.020",
+   "name": "Endkontrolle, Abstapeln",
+   "kostenstelle": "A2.11",
+   "teilbereich": "Endmontage Hochzeit GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-027",
+     "name": "Freigabe, Kontrolle und Sortierung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Freigabe, Kontrolle und Sortierung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.11.030",
+   "name": "Sprossenmontage - Ausführung im SZ oder Holz",
+   "kostenstelle": "A2.11",
+   "teilbereich": "Endmontage Hochzeit GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-033",
+     "name": "Sprossen- und Glasleistenmontage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sprossen- und Glasleistenmontage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.11.040",
+   "name": "Endmontage Übergrößen, Sonder-Arbeitsinhalte",
+   "kostenstelle": "A2.11",
+   "teilbereich": "Endmontage Hochzeit GESP wa",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.12.010",
+   "name": "Flügelanschlag",
+   "kostenstelle": "A2.12",
+   "teilbereich": "HST-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.12.020",
+   "name": "Schalenmontage Rahmen",
+   "kostenstelle": "A2.12",
+   "teilbereich": "HST-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.12.030",
+   "name": "Schalenmontage Flügel",
+   "kostenstelle": "A2.12",
+   "teilbereich": "HST-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.12.040",
+   "name": "Rahmenmontage",
+   "kostenstelle": "A2.12",
+   "teilbereich": "HST-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0008",
+     "name": "Ständerbohrmaschine",
+     "kategorie": "Bohrmaschine",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0012",
+     "name": "Vulkanisieranlage Dichtungen",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.12.050",
+   "name": "Hochzeit HST",
+   "kostenstelle": "A2.12",
+   "teilbereich": "HST-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-034",
+     "name": "Hochzeit und Endzusammenbau",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Hochzeit und Endzusammenbau"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.12.060",
+   "name": "Verglasen, Versiegeln",
+   "kostenstelle": "A2.12",
+   "teilbereich": "HST-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-011",
+     "name": "Versiegeln und Abdichten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Versiegeln und Abdichten"
+    },
+    {
+     "id": "T-010",
+     "name": "Glas einsetzen und positionieren",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Glas einsetzen und positionieren"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.12.070",
+   "name": "Endkontrolle",
+   "kostenstelle": "A2.12",
+   "teilbereich": "HST-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-027",
+     "name": "Freigabe, Kontrolle und Sortierung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Freigabe, Kontrolle und Sortierung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.010",
+   "name": "HST Vorfertigung Rahmen",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-00871",
+     "g": "G-001",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.13.020",
+   "name": "HST Vorfertigung Flügel",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.030",
+   "name": "CNC-Fräse Rundbogen",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-002",
+     "name": "CNC-Bearbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "CNC-Bearbeiten"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.040",
+   "name": "Lehrlingsausbildung",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-030",
+     "name": "Ausbildungs- und Schulungstätigkeit",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Ausbildungs- und Schulungstätigkeit"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.050",
+   "name": "Leistenzuschnitt",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-00921",
+     "g": "G-012",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.13.060",
+   "name": "Vorbereitung, Verputzen",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-025",
+     "name": "Verputzen und Oberflächenkosmetik",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verputzen und Oberflächenkosmetik"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.070",
+   "name": "Presse Haustüren",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-007",
+     "name": "Pressen und Fügen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Pressen und Fügen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.080",
+   "name": "Zapfenschneider",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.090",
+   "name": "Sprossenfertigung",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-033",
+     "name": "Sprossen- und Glasleistenmontage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sprossen- und Glasleistenmontage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.100",
+   "name": "Kleinmaschinen",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0029",
+     "name": "Breitbandschleifmaschine",
+     "kategorie": "Schleifmaschine",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-00959",
+     "g": "G-001",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.13.110",
+   "name": "Maschinenbediener Conturex 114",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-002",
+     "name": "CNC-Bearbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "CNC-Bearbeiten"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.120",
+   "name": "Maschinenbediener Conturex 216 Compact",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-002",
+     "name": "CNC-Bearbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "CNC-Bearbeiten"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.130",
+   "name": "Plattenzuschnitt",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.140",
+   "name": "Powermat",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.150",
+   "name": "Presse Sonderbau",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-007",
+     "name": "Pressen und Fügen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Pressen und Fügen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.160",
+   "name": "Fräse",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0043",
+     "name": "Fräse",
+     "kategorie": "Fräsmaschine",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.170",
+   "name": "Opticut Sonderbau",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.180",
+   "name": "4-Seiten Hobelautomat",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.190",
+   "name": "Messerwechselplatz",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-015",
+     "name": "Werkzeug- und Messerwechsel",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Werkzeug- und Messerwechsel"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.13.200",
+   "name": "Füllungsfertigung",
+   "kostenstelle": "A2.13",
+   "teilbereich": "Sonderbau Gebäude VI",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 93,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.14.010",
+   "name": "Anschlag",
+   "kostenstelle": "A2.14",
+   "teilbereich": "Sonderbau, Haustür, PSK",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.14.020",
+   "name": "Hochzeit",
+   "kostenstelle": "A2.14",
+   "teilbereich": "Sonderbau, Haustür, PSK",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-034",
+     "name": "Hochzeit und Endzusammenbau",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Hochzeit und Endzusammenbau"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.14.030",
+   "name": "Beschlagsmontage",
+   "kostenstelle": "A2.14",
+   "teilbereich": "Sonderbau, Haustür, PSK",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.14.040",
+   "name": "Verglasung",
+   "kostenstelle": "A2.14",
+   "teilbereich": "Sonderbau, Haustür, PSK",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-010",
+     "name": "Glas einsetzen und positionieren",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Glas einsetzen und positionieren"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0042",
+     "name": "Glasleistennagler",
+     "kategorie": "Nagelgerät",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.14.050",
+   "name": "Versiegeln",
+   "kostenstelle": "A2.14",
+   "teilbereich": "Sonderbau, Haustür, PSK",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-011",
+     "name": "Versiegeln und Abdichten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Versiegeln und Abdichten"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0033",
+     "name": "Handhubwagen",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.14.060",
+   "name": "Endkontrolle",
+   "kostenstelle": "A2.14",
+   "teilbereich": "Sonderbau, Haustür, PSK",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-027",
+     "name": "Freigabe, Kontrolle und Sortierung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Freigabe, Kontrolle und Sortierung"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.010",
+   "name": "Wareneingang",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalen-Kommissionierung",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-021",
+     "name": "Wareneingang und Materialannahme",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Wareneingang und Materialannahme"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0027",
+     "name": "FOM-Säge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0014",
+     "name": "Aluminiumstaub (entsteht bei der Bearbeitung)",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.020",
+   "name": "Kommissionierung",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalen-Kommissionierung",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-012",
+     "name": "Kommissionieren und Lagern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Kommissionieren und Lagern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.030",
+   "name": "Lagerverwaltung",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalen-Kommissionierung",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-035",
+     "name": "Lagerverwaltung und Magazin",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Lagerverwaltung und Magazin"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0032",
+     "name": "Entwässerungsfräse",
+     "kategorie": "Fräsmaschine",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-01139",
+     "g": "G-015",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.16.010",
+   "name": "Zuschnitt Säge FOM 1",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 92,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-018",
+     "name": "Aluminium- und Blechbearbeitung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aluminium- und Blechbearbeitung"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0006",
+     "name": "Regale und Lagereinrichtungen",
+     "kategorie": "Lagereinrichtung",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0012",
+     "name": "GFK-Stäube und Fasern (entsteht)",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": [
+    {
+     "gm": "GM-01146",
+     "g": "G-007",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01150",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.16.020",
+   "name": "Regenschienenzuschnitt, Zubehör",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-018",
+     "name": "Aluminium- und Blechbearbeitung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aluminium- und Blechbearbeitung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0011",
+     "name": "Dämpfe aus der EPDM-Vulkanisierung (entsteht)",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.030",
+   "name": "Fräsen Entwässerungsschlitze",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 93,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-018",
+     "name": "Aluminium- und Blechbearbeitung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aluminium- und Blechbearbeitung"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0046",
+     "name": "Feinschneider",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.040",
+   "name": "Sonderelemente - HST, rund, schräg, Rapid-Einkopfsäge",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 96,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-018",
+     "name": "Aluminium- und Blechbearbeitung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aluminium- und Blechbearbeitung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.050",
+   "name": "Rahmen punzen",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-038",
+     "name": "Kanten, Punzen und Umformen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Kanten, Punzen und Umformen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.060",
+   "name": "Flügel punzen",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 82,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-038",
+     "name": "Kanten, Punzen und Umformen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Kanten, Punzen und Umformen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.070",
+   "name": "Rahmen-Dichtung einziehen",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 80,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-009",
+     "name": "Dichtungen einziehen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Dichtungen einziehen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.080",
+   "name": "Flügel-Dichtung einziehen",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-009",
+     "name": "Dichtungen einziehen",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Dichtungen einziehen"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.090",
+   "name": "Zuschnitt Säge FOM 2",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-018",
+     "name": "Aluminium- und Blechbearbeitung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aluminium- und Blechbearbeitung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.100",
+   "name": "Rapid-Doppelgehrungssäge",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-018",
+     "name": "Aluminium- und Blechbearbeitung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aluminium- und Blechbearbeitung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.110",
+   "name": "SBZ, Sonderfräsung",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-018",
+     "name": "Aluminium- und Blechbearbeitung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aluminium- und Blechbearbeitung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.120",
+   "name": "Konterfräsen",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 109,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-018",
+     "name": "Aluminium- und Blechbearbeitung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aluminium- und Blechbearbeitung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.130",
+   "name": "Dichtung vulkanisieren",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-029",
+     "name": "Dichtungen schweißen oder vulkanisieren",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Dichtungen schweißen oder vulkanisieren"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.140",
+   "name": "Füllungskomponenten und Lüftungsklappen",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.150",
+   "name": "Zuschnitt",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-018",
+     "name": "Aluminium- und Blechbearbeitung",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Aluminium- und Blechbearbeitung"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.160",
+   "name": "Kantbank",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": 83,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.16.170",
+   "name": "Rahmenabdeckung",
+   "kostenstelle": "A2.16",
+   "teilbereich": "Aluschalen-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.17.010",
+   "name": "GFK-Fertigung, Säge, Vorfertigung",
+   "kostenstelle": "A2.17",
+   "teilbereich": "GFK-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-001",
+     "name": "Sägen und Zuschneiden",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Sägen und Zuschneiden"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0006",
+     "name": "Regale und Lagereinrichtungen",
+     "kategorie": "Lagereinrichtung",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0024",
+     "name": "Kraftbetätigte Tore",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.17.020",
+   "name": "Dichtung schweißen",
+   "kostenstelle": "A2.17",
+   "teilbereich": "GFK-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-029",
+     "name": "Dichtungen schweißen oder vulkanisieren",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Dichtungen schweißen oder vulkanisieren"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.17.030",
+   "name": "HST-Schwellen Komplettierung",
+   "kostenstelle": "A2.17",
+   "teilbereich": "GFK-Fertigung",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.18.010",
+   "name": "Versandlogistik allgemein",
+   "kostenstelle": "A2.18",
+   "teilbereich": "Versand",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-024",
+     "name": "Allgemeine manuelle Montage",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Allgemeine manuelle Montage"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0006",
+     "name": "Regale und Lagereinrichtungen",
+     "kategorie": "Lagereinrichtung",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0007",
+     "name": "Gabelstapler",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0015",
+     "name": "Elektro-Hubwagen (Ameise)",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0024",
+     "name": "Kraftbetätigte Tore",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0031",
+     "name": "Wickelmaschine",
+     "kategorie": "Verpackungsmaschine",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0034",
+     "name": "LKW",
+     "kategorie": "Fahrzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0053",
+     "name": "Kehrmaschine",
+     "kategorie": "Fahrzeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-01340",
+     "g": "G-002",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01341",
+     "g": "G-003",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01348",
+     "g": "G-012",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01350",
+     "g": "G-017",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01353",
+     "g": "G-003",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.18.020",
+   "name": "Kommissionierung",
+   "kostenstelle": "A2.18",
+   "teilbereich": "Versand",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-012",
+     "name": "Kommissionieren und Lagern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Kommissionieren und Lagern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.18.030",
+   "name": "Verladung HST",
+   "kostenstelle": "A2.18",
+   "teilbereich": "Versand",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-014",
+     "name": "Verladen und Ladung sichern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verladen und Ladung sichern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0015",
+     "name": "Elektro-Hubwagen (Ameise)",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.18.040",
+   "name": "Verladung GESP ww",
+   "kostenstelle": "A2.18",
+   "teilbereich": "Versand",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-014",
+     "name": "Verladen und Ladung sichern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verladen und Ladung sichern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0021",
+     "name": "Kran",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0035",
+     "name": "Zugsäge Graule",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.18.050",
+   "name": "Verladung GESP wa",
+   "kostenstelle": "A2.18",
+   "teilbereich": "Versand",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-014",
+     "name": "Verladen und Ladung sichern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Verladen und Ladung sichern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0007",
+     "name": "Gabelstapler",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0034",
+     "name": "LKW",
+     "kategorie": "Fahrzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-01378",
+     "g": "G-003",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01380",
+     "g": "G-009",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01383",
+     "g": "G-012",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.18.060",
+   "name": "Innerbetrieblicher Transport",
+   "kostenstelle": "A2.18",
+   "teilbereich": "Versand",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0007",
+     "name": "Gabelstapler",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0015",
+     "name": "Elektro-Hubwagen (Ameise)",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0034",
+     "name": "LKW",
+     "kategorie": "Fahrzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0037",
+     "name": "Kipptisch",
+     "kategorie": "Hebe- und Kippvorrichtung",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-01387",
+     "g": "G-003",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01390",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01391",
+     "g": "G-012",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01394",
+     "g": "G-025",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.18.070",
+   "name": "Kommissionierung Zubehör GESP ww - wa",
+   "kostenstelle": "A2.18",
+   "teilbereich": "Versand",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-012",
+     "name": "Kommissionieren und Lagern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Kommissionieren und Lagern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0006",
+     "name": "Regale und Lagereinrichtungen",
+     "kategorie": "Lagereinrichtung",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-01402",
+     "g": "G-009",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.19.010",
+   "name": "Kommissionierung",
+   "kostenstelle": "A2.19",
+   "teilbereich": "Materiallager",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-012",
+     "name": "Kommissionieren und Lagern",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Kommissionieren und Lagern"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.19.020",
+   "name": "Wareneingang",
+   "kostenstelle": "A2.19",
+   "teilbereich": "Materiallager",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-021",
+     "name": "Wareneingang und Materialannahme",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Wareneingang und Materialannahme"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.19.030",
+   "name": "Lagerverwaltung Holz",
+   "kostenstelle": "A2.19",
+   "teilbereich": "Materiallager",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-035",
+     "name": "Lagerverwaltung und Magazin",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Lagerverwaltung und Magazin"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.19.040",
+   "name": "Wareneingang Holz",
+   "kostenstelle": "A2.19",
+   "teilbereich": "Materiallager",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-021",
+     "name": "Wareneingang und Materialannahme",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Wareneingang und Materialannahme"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.19.050",
+   "name": "Wareneingang Glas",
+   "kostenstelle": "A2.19",
+   "teilbereich": "Materiallager",
+   "art": "wechselnd",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-021",
+     "name": "Wareneingang und Materialannahme",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Wareneingang und Materialannahme"
+    },
+    {
+     "id": "T-013",
+     "name": "Innerbetrieblicher Transport",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innerbetrieblicher Transport"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.20.010",
+   "name": "Büro",
+   "kostenstelle": "A2.20",
+   "teilbereich": "Maschinenmanagement",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-020",
+     "name": "Bildschirm- und Organisationsarbeit",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Bildschirm- und Organisationsarbeit"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0008",
+     "name": "Ständerbohrmaschine",
+     "kategorie": "Bohrmaschine",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0028",
+     "name": "Bearbeitungszentrum Schirmer (BAZ)",
+     "kategorie": "Bearbeitungszentrum",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0032",
+     "name": "Entwässerungsfräse",
+     "kategorie": "Fräsmaschine",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0047",
+     "name": "SBZ",
+     "kategorie": "Bearbeitungszentrum",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0001",
+     "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    },
+    {
+     "id": "GS-0016",
+     "name": "Lixton Walzenreiniger",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.20.020",
+   "name": "Werkstatt",
+   "kostenstelle": "A2.20",
+   "teilbereich": "Maschinenmanagement",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-031",
+     "name": "Werkstatt- und Reparaturarbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Werkstatt- und Reparaturarbeiten"
+    },
+    {
+     "id": "T-039",
+     "name": "Schaltschrank außen reinigen",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Außenreinigung geschlossener Schaltschränke im Rahmen von Wartung und Instandhaltung."
+    },
+    {
+     "id": "T-040",
+     "name": "Schaltschrank innen spannungsfrei reinigen",
+     "haupt": "nein",
+     "haeufigkeit": "gelegentlich",
+     "beschreibung": "Innenreinigung von Schaltschränken im spannungsfreien Zustand nach elektrotechnischer Freigabe."
+    },
+    {
+     "id": "T-041",
+     "name": "Schaltschrank innen unter Spannung reinigen",
+     "haupt": "nein",
+     "haeufigkeit": "selten",
+     "beschreibung": "Innenreinigung im eingeschalteten Zustand oder unter Volllast als AuS-Sonderfall."
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0002",
+     "name": "Elektrische Schaltanlage / Schaltschrank (konkret zu identifizieren)",
+     "kategorie": "Niederspannungs-Schaltanlage / Schaltschrank",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0008",
+     "name": "Ständerbohrmaschine",
+     "kategorie": "Bohrmaschine",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0035",
+     "name": "Zugsäge Graule",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0001",
+     "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.20.030",
+   "name": "Heißarbeitsplatz",
+   "kostenstelle": "A2.20",
+   "teilbereich": "Maschinenmanagement",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-017",
+     "name": "Heißarbeiten",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Heißarbeiten"
+    }
+   ],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0008",
+     "name": "Ständerbohrmaschine",
+     "kategorie": "Bohrmaschine",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0014",
+     "name": "Schweißmaschinen 1 bis 3",
+     "kategorie": "Schweißmaschine",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0028",
+     "name": "Bearbeitungszentrum Schirmer (BAZ)",
+     "kategorie": "Bearbeitungszentrum",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0032",
+     "name": "Entwässerungsfräse",
+     "kategorie": "Fräsmaschine",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.20.040",
+   "name": "Magazin",
+   "kostenstelle": "A2.20",
+   "teilbereich": "Maschinenmanagement",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-035",
+     "name": "Lagerverwaltung und Magazin",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Lagerverwaltung und Magazin"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.20.050",
+   "name": "Lager Halle IV",
+   "kostenstelle": "A2.20",
+   "teilbereich": "Maschinenmanagement",
+   "art": "stationär",
+   "status": "aktiv",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [
+    {
+     "id": "T-035",
+     "name": "Lagerverwaltung und Magazin",
+     "haupt": "ja",
+     "haeufigkeit": "regelmäßig",
+     "beschreibung": "Lagerverwaltung und Magazin"
+    }
+   ],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.0.010",
+   "name": "Verwaltungsgebäude 1 Außenstandort",
+   "kostenstelle": "A2.0",
+   "teilbereich": "Bürogebäude",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.0.030",
+   "name": "Verwaltungsgebäude Gommla",
+   "kostenstelle": "A2.0",
+   "teilbereich": "Bürogebäude",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.00",
+   "name": "Allgemein",
+   "kostenstelle": "A2.00",
+   "teilbereich": "Allgemein",
+   "art": "wechselnd",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.1.040",
+   "name": "Intralogistik Zuschnitt",
+   "kostenstelle": "A2.1",
+   "teilbereich": "Zuschnitt / Holzlager",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0024",
+     "name": "Kraftbetätigte Tore",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.040",
+   "name": "Sonderelemente ( HST, rund, schräg)",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalenfertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.050",
+   "name": "Rahmen Punzen",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalenfertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0030",
+     "name": "Druckluftstanze",
+     "kategorie": "Stanze",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.060",
+   "name": "Flügel Punzen",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalenfertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0030",
+     "name": "Druckluftstanze",
+     "kategorie": "Stanze",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.070",
+   "name": "Rahmen-Dichtung einziehen",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalenfertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0012",
+     "name": "Vulkanisieranlage Dichtungen",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0013",
+     "name": "Alu-Stanze",
+     "kategorie": "Stanze",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0003",
+     "name": "Arbeitstisch Dichtungseinzug",
+     "kategorie": "manueller Montagearbeitsplatz",
+     "werkzeuge": [
+      {
+       "id": "WZ-0002",
+       "name": "Dichtungseinziehzange mit Schneidfunktion (Dichtungsschere)",
+       "art": "Dichtungszange mit Plexiglasabdeckung am Schneidbereich"
+      },
+      {
+       "id": "WZ-0003",
+       "name": "Handwerkzeuge Nacharbeit Dichtungseinzug",
+       "art": "Handsäge, Stemmeisen, Sicherheitsmesser, Krampenzieher"
+      },
+      {
+       "id": "WZ-0004",
+       "name": "Druckluft-Blaspistole",
+       "art": "Druckluft-Blaspistole"
+      },
+      {
+       "id": "WZ-0005",
+       "name": "Hilfsmittel Smart Repair",
+       "art": "Handschleifmittel, Spachtel, Handdosierer mit Pinsel"
+      }
+     ]
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0001",
+     "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.080",
+   "name": "Flügel-Dichtung einziehen",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalenfertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0001",
+     "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.090",
+   "name": "Zuschnitt Säge FOM 2",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalenfertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0027",
+     "name": "FOM-Säge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.100",
+   "name": "Rapid-Doppelgehrungsäge",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalenfertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0051",
+     "name": "Doppelgehrungssäge Rapid",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.110",
+   "name": "Konterfräsen",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalenfertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0050",
+     "name": "Konterfräse Aluschale",
+     "kategorie": "Fräsmaschine",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.120",
+   "name": "Rapid-Einkopfsäge",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalenfertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0006",
+     "name": "Regale und Lagereinrichtungen",
+     "kategorie": "Lagereinrichtung",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.15.130",
+   "name": "Dichtung Vulkanisieren",
+   "kostenstelle": "A2.15",
+   "teilbereich": "Aluschalenfertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0012",
+     "name": "Vulkanisieranlage Dichtungen",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.17.040",
+   "name": "Lagerverwaltung",
+   "kostenstelle": "A2.17",
+   "teilbereich": "Materiallager",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0007",
+     "name": "Gabelstapler",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0034",
+     "name": "LKW",
+     "kategorie": "Fahrzeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0004",
+     "name": "Silikonspray 500 ml",
+     "verwendung": null,
+     "h": [
+      "H222",
+      "H229",
+      "H315",
+      "H336",
+      "H411"
+     ],
+     "sdb_datum": "2019-02-22",
+     "signalwort": "Gefahr"
+    }
+   ],
+   "beurteilung": [
+    {
+     "gm": "GM-01519",
+     "g": "G-006",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01520",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.17.050",
+   "name": "Wareneingang Holz",
+   "kostenstelle": "A2.17",
+   "teilbereich": "Materiallager",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0006",
+     "name": "Regale und Lagereinrichtungen",
+     "kategorie": "Lagereinrichtung",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.17.060",
+   "name": "WAEG Glas",
+   "kostenstelle": "A2.17",
+   "teilbereich": "Materiallager",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-01524",
+     "g": "G-002",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01526",
+     "g": "G-012",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.17.070",
+   "name": "WAEG Aluschalenprofile",
+   "kostenstelle": "A2.17",
+   "teilbereich": "Materiallager",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0006",
+     "name": "Regale und Lagereinrichtungen",
+     "kategorie": "Lagereinrichtung",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.21.010",
+   "name": "FL Handbeschlag",
+   "kostenstelle": "A2.21",
+   "teilbereich": "Rahmenmontage / Flügelbeschlag Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.21.020",
+   "name": "Colorieren,Gummieren",
+   "kostenstelle": "A2.21",
+   "teilbereich": "Rahmenmontage / Flügelbeschlag Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0043",
+     "name": "Fräse",
+     "kategorie": "Fräsmaschine",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0001",
+     "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.21.030",
+   "name": "FL Beschlag+FBA",
+   "kostenstelle": "A2.21",
+   "teilbereich": "Rahmenmontage / Flügelbeschlag Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0009",
+     "name": "Kappsäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0014",
+     "name": "Schweißmaschinen 1 bis 3",
+     "kategorie": "Schweißmaschine",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0001",
+     "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.21.040",
+   "name": "RA Montage",
+   "kostenstelle": "A2.21",
+   "teilbereich": "Rahmenmontage / Flügelbeschlag Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0037",
+     "name": "Kipptisch",
+     "kategorie": "Hebe- und Kippvorrichtung",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0039",
+     "name": "Rollenbahn",
+     "kategorie": "Fördertechnik",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.21.050",
+   "name": "Stulp+Kämpfervorbereitung",
+   "kostenstelle": "A2.21",
+   "teilbereich": "Rahmenmontage / Flügelbeschlag Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0052",
+     "name": "Olivenbohrmaschine",
+     "kategorie": "Bohrmaschine",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.21.060",
+   "name": "Hochzeit",
+   "kostenstelle": "A2.21",
+   "teilbereich": "Rahmenmontage / Flügelbeschlag Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.22.010",
+   "name": "Verglasung",
+   "kostenstelle": "A2.22",
+   "teilbereich": "Endmontage Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0033",
+     "name": "Handhubwagen",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0015",
+     "name": "Cosmo SL-660",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.22.020",
+   "name": "Endkontrolle",
+   "kostenstelle": "A2.22",
+   "teilbereich": "Endmontage Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0021",
+     "name": "Kran",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.22.030",
+   "name": "Glaskommissionierung",
+   "kostenstelle": "A2.22",
+   "teilbereich": "Endmontage Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.23.010",
+   "name": "Anschlag",
+   "kostenstelle": "A2.23",
+   "teilbereich": "Sonderbau Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0004",
+     "name": "Flügel-Beschlags-Automat (FBA)",
+     "kategorie": "automatische Montageanlage",
+     "werkzeuge": [
+      {
+       "id": "WZ-0006",
+       "name": "Akku-Schrauber",
+       "art": "Akku-Schrauber"
+      },
+      {
+       "id": "WZ-0003",
+       "name": "Handwerkzeuge Nacharbeit Dichtungseinzug",
+       "art": "Handsäge, Stemmeisen, Sicherheitsmesser, Krampenzieher"
+      },
+      {
+       "id": "WZ-0004",
+       "name": "Druckluft-Blaspistole",
+       "art": "Druckluft-Blaspistole"
+      }
+     ]
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.23.020",
+   "name": "Glasstabsäge",
+   "kostenstelle": "A2.23",
+   "teilbereich": "Sonderbau Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0044",
+     "name": "Glasleistensäge",
+     "kategorie": "Säge",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.23.030",
+   "name": "Schweißen / Putzen",
+   "kostenstelle": "A2.23",
+   "teilbereich": "Sonderbau Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.23.040",
+   "name": "Verglasung",
+   "kostenstelle": "A2.23",
+   "teilbereich": "Sonderbau Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0011",
+     "name": "Leitern und Tritte",
+     "kategorie": "Leiter",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.25.020",
+   "name": "Montage",
+   "kostenstelle": "A2.25",
+   "teilbereich": "HSA Kunststoff",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.26.040",
+   "name": "Vormontage Einzelstäbe",
+   "kostenstelle": "A2.26",
+   "teilbereich": "Aluelementefertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.26.060",
+   "name": "Verglasung",
+   "kostenstelle": "A2.26",
+   "teilbereich": "Aluelementefertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0024",
+     "name": "Kraftbetätigte Tore",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    },
+    {
+     "id": "AM-0038",
+     "name": "Vakuumhebegerät",
+     "kategorie": "Hebezeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-01584",
+     "g": "G-011",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.26.070",
+   "name": "Verladung",
+   "kostenstelle": "A2.26",
+   "teilbereich": "Aluelementefertigung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0007",
+     "name": "Gabelstapler",
+     "kategorie": "Flurförderzeug",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-01585",
+     "g": "G-003",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.27.020",
+   "name": "Zuschnitt",
+   "kostenstelle": "A2.27",
+   "teilbereich": "Blechbearbeitung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.27.030",
+   "name": "Kantbank",
+   "kostenstelle": "A2.27",
+   "teilbereich": "Blechbearbeitung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.27.040",
+   "name": "Füllungsfertigung",
+   "kostenstelle": "A2.27",
+   "teilbereich": "Blechbearbeitung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.28.010",
+   "name": "Anlieferung / Abholung / Lager",
+   "kostenstelle": "A2.28",
+   "teilbereich": "Zuschnitt / Holzlager",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.29",
+   "name": "Außenbereich",
+   "kostenstelle": "A2.29",
+   "teilbereich": "Außenbereich",
+   "art": "wechselnd",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.29.010",
+   "name": "Außenbereich Außenstandort",
+   "kostenstelle": "A2.29",
+   "teilbereich": "Außenbereich",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-01593",
+     "g": "G-006",
+     "relevant": "ja",
+     "feststellung": null
+    }
+   ]
+  },
+  {
+   "id": "A2.29.020",
+   "name": "Außenbereich Gommla",
+   "kostenstelle": "A2.29",
+   "teilbereich": "Außenbereich",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0016",
+     "name": "Transportgestelle und Fachwagen",
+     "kategorie": "Transportmittel",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.3.160",
+   "name": "Sonderverschraubung",
+   "kostenstelle": "A2.3",
+   "teilbereich": "Eckverbindung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.30.020",
+   "name": "Werkstatt/Magazin",
+   "kostenstelle": "A2.30",
+   "teilbereich": "Instandhaltung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": [
+    {
+     "gm": "GM-01597",
+     "g": "G-001",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01598",
+     "g": "G-014",
+     "relevant": "ja",
+     "feststellung": null
+    },
+    {
+     "gm": "GM-01600",
+     "g": "G-001",
+     "relevant": "ja",
+     "feststellung": "Ungeschulter Umgang mit Akkuschraubern. Bezug: Akkuschrauber. Gefährdungsfaktor alt: 1.2 Arbeitsplatzbez. Betriebsanweisung"
+    }
+   ]
+  },
+  {
+   "id": "A2.30.050",
+   "name": "Holzfeuerungsanlage",
+   "kostenstelle": "A2.30",
+   "teilbereich": "Instandhaltung",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0056",
+     "name": "Holzfeuerungsanlage",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [
+    {
+     "id": "GS-0020",
+     "name": "Verbrennungsrückstände Holzfeuerung (entsteht)",
+     "verwendung": null,
+     "h": [],
+     "sdb_datum": null,
+     "signalwort": null
+    }
+   ],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.5.110",
+   "name": "Abkleben Sonderbauteile, 2 farbig, Reparaturplatz Handlackierung",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.5.120",
+   "name": "Rezyklat",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  },
+  {
+   "id": "A2.5.130",
+   "name": "Koagulierung",
+   "kostenstelle": "A2.5",
+   "teilbereich": "Oberfläche",
+   "art": "stationär",
+   "status": "in Klaerung",
+   "laerm_db": null,
+   "ablauf": null,
+   "taetigkeiten": [],
+   "arbeitsmittel": [
+    {
+     "id": "AM-0026",
+     "name": "Koagulieranlage",
+     "kategorie": "Anlage",
+     "werkzeuge": []
+    }
+   ],
+   "gefahrstoffe": [],
+   "beurteilung": []
+  }
+ ]
+}

@@ -1,0 +1,5035 @@
+{
+ "id": "fensterwerk-excel",
+ "name": "Fensterwerk, aus der GBU-Excel übersetzt (anonym)",
+ "hinweis": "Automatisch aus dem anonymen Paket erzeugt (bruecke/lauf.js). Jede Station ist ein Arbeitsplatz der Excel.",
+ "angaben": {},
+ "annahmen": [
+  "Umgebung je Arbeitsplatz als Halle mit Arbeitsplätzen in der Nähe angenommen, weil die Excel keine Umgebung führt."
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "A2.1.010 Kantelzuschnitt Opticut",
+   "kennung": "A2.1.010",
+   "bereich": "Zuschnitt, Holzlager",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 85
+   },
+   "schritte": [
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "schneidwerkzeug"
+     ],
+     "vorgang": "werkzeug_wechseln",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "name": "A2.1.020 Kommissionierung",
+   "kennung": "A2.1.020",
+   "bereich": "Zuschnitt, Holzlager",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 85
+   },
+   "schritte": [
+    {
+     "material": [
+      "kantelpaket"
+     ],
+     "vorgang": "lagern_gestapelt",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0013"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "name": "A2.1.030 Intralogistik Zuschnitt",
+   "kennung": "A2.1.030",
+   "bereich": "Zuschnitt, Holzlager",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 4,
+   "name": "A1.1.040 Holz einstapeln",
+   "kennung": "A1.1.040",
+   "bereich": "Zuschnitt, Holzlager",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 89
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 5,
+   "name": "A2.2.010 Säge NF Lager",
+   "kennung": "A2.2.010",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 90
+   },
+   "schritte": [
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "schneidwerkzeug"
+     ],
+     "vorgang": "werkzeug_wechseln",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0019"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 6,
+   "name": "A2.2.020 Aufgabe Conturex 2018",
+   "kennung": "A2.2.020",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 83
+   },
+   "schritte": [
+    {
+     "material": [
+      "kantel_profiliert"
+     ],
+     "vorgang": "fraesen",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 7,
+   "name": "A2.2.030 Abnahme Conturex 2018",
+   "kennung": "A2.2.030",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 86
+   },
+   "schritte": [
+    {
+     "material": [
+      "kantel_profiliert"
+     ],
+     "vorgang": "fraesen",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 8,
+   "name": "A2.2.040 Aufgabe Conturex 2020",
+   "kennung": "A2.2.040",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 86
+   },
+   "schritte": [
+    {
+     "material": [
+      "kantel_profiliert"
+     ],
+     "vorgang": "fraesen",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 9,
+   "name": "A2.2.050 Abnahme Conturex 2020",
+   "kennung": "A2.2.050",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 86
+   },
+   "schritte": [
+    {
+     "material": [
+      "kantel_profiliert"
+     ],
+     "vorgang": "fraesen",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 10,
+   "name": "A2.2.060 Messerwechselraum",
+   "kennung": "A2.2.060",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "schneidwerkzeug"
+     ],
+     "vorgang": "werkzeug_wechseln",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 11,
+   "name": "A2.2.070 Kosmetik Einzelstab 1",
+   "kennung": "A2.2.070",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 82
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0018"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 12,
+   "name": "A2.2.080 Kosmetik Einzelstab 2",
+   "kennung": "A2.2.080",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 82
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 13,
+   "name": "A2.2.090 Kosmetik Einzelstab 3",
+   "kennung": "A2.2.090",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 82
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 14,
+   "name": "A2.2.100 Kosmetik Einzelstab 4",
+   "kennung": "A2.2.100",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 82
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 15,
+   "name": "A2.2.110 Kosmetik Einzelstab 5",
+   "kennung": "A2.2.110",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 82
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 16,
+   "name": "A2.2.120 Kosmetik Einzelstab 6",
+   "kennung": "A2.2.120",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 82
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 17,
+   "name": "A2.2.140 Aufgabe Schleifstrecke",
+   "kennung": "A2.2.140",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 90
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 18,
+   "name": "A2.2.150 Imprägnierung",
+   "kennung": "A2.2.150",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 87
+   },
+   "schritte": [
+    {
+     "material": [
+      "impraegnierung"
+     ],
+     "vorgang": "impraegnieren",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 19,
+   "name": "A2.2.160 IR Trocknung",
+   "kennung": "A2.2.160",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 89
+   },
+   "schritte": [
+    {
+     "material": [
+      "element_lackiert"
+     ],
+     "vorgang": "einbrennen",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 20,
+   "name": "A2.2.170 Fladder",
+   "kennung": "A2.2.170",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 85
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 21,
+   "name": "A2.2.180 Restholzzerkleinerer",
+   "kennung": "A2.2.180",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "restholz"
+     ],
+     "vorgang": "zerkleinern",
+     "ausfuehrung": "zerkleinerer"
+    },
+    {
+     "material": [
+      "holzstaub"
+     ],
+     "vorgang": "staub_foerdern",
+     "ausfuehrung": "absauganlage"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 22,
+   "name": "A2.2.190 Abnahme Fladder",
+   "kennung": "A2.2.190",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 80
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 23,
+   "name": "A2.3.010 Dübelautomat GESP ww",
+   "kennung": "A2.3.010",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 82
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "pressen_verschrauben",
+     "ausfuehrung": "halbautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 24,
+   "name": "A2.3.020 Flügelpresse GESP ww",
+   "kennung": "A2.3.020",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 87
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "pressen_verschrauben",
+     "ausfuehrung": "halbautomat"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 25,
+   "name": "A2.3.030 Rahmenpresse GESP ww",
+   "kennung": "A2.3.030",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "pressen_verschrauben",
+     "ausfuehrung": "presse"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 26,
+   "name": "A2.3.040 Montage Anbauteile GESP ww",
+   "kennung": "A2.3.040",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 81
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    }
+   ]
+  },
+  {
+   "nr": 27,
+   "name": "A2.3.050 Verputzen Rahmen",
+   "kennung": "A2.3.050",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 28,
+   "name": "A2.3.060 Verputzen Flügel",
+   "kennung": "A2.3.060",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 29,
+   "name": "A2.3.070 BSA 1 Verschraubung Flügel GESP wa",
+   "kennung": "A2.3.070",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 83
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 30,
+   "name": "A2.3.080 BSA 2 Verschraubung Flügel / Rahmen GESP wa",
+   "kennung": "A2.3.080",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 84
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 31,
+   "name": "A2.3.090 BSA 3 Verschrauben Flügel / Rahmen GESP wa",
+   "kennung": "A2.3.090",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 84
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 32,
+   "name": "A2.3.100 Montage Anbauteile NGWA Flügel",
+   "kennung": "A2.3.100",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 101
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 33,
+   "name": "A2.3.110 Montage Anbauteile NGWA Flügel / Rahmen 1",
+   "kennung": "A2.3.110",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 34,
+   "name": "A2.3.120 Montage Anbauteile NGWA Flügel / Rahmen 2",
+   "kennung": "A2.3.120",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 35,
+   "name": "A2.3.130 Glasleistenzuschnitt, Schwalbenschwanz",
+   "kennung": "A2.3.130",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "glasleiste"
+     ],
+     "vorgang": "eintreiben",
+     "ausfuehrung": "druckluft_klammergeraet"
+    },
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 36,
+   "name": "A2.3.140 Glasleistenrahmenmontage",
+   "kennung": "A2.3.140",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "glasleiste"
+     ],
+     "vorgang": "eintreiben",
+     "ausfuehrung": "druckluft_klammergeraet"
+    }
+   ]
+  },
+  {
+   "nr": 37,
+   "name": "A2.3.150 Sonderverschraubung",
+   "kennung": "A2.3.150",
+   "bereich": "Eckverbindung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 38,
+   "name": "A2.4.010 Vorbereitung Leisten, Leistenrahmen, Kommissionierung",
+   "kennung": "A2.4.010",
+   "bereich": "Übergabe, Abnahme Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantelpaket"
+     ],
+     "vorgang": "lagern_gestapelt",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    }
+   ]
+  },
+  {
+   "nr": 39,
+   "name": "A2.4.020 Zubehörkommissionierung, Bereitstellung Aufträge, Aufhängen Zubehör",
+   "kennung": "A2.4.020",
+   "bereich": "Übergabe, Abnahme Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantelpaket"
+     ],
+     "vorgang": "lagern_gestapelt",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    }
+   ]
+  },
+  {
+   "nr": 40,
+   "name": "A2.4.030 Bereitstellung Aufträge Sonderbau und Holz",
+   "kennung": "A2.4.030",
+   "bereich": "Übergabe, Abnahme Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantelpaket"
+     ],
+     "vorgang": "lagern_gestapelt",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    }
+   ]
+  },
+  {
+   "nr": 41,
+   "name": "A2.4.040 Aufhängen Elemente",
+   "kennung": "A2.4.040",
+   "bereich": "Übergabe, Abnahme Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 42,
+   "name": "A2.4.050 Freigabe und Kontrolle",
+   "kennung": "A2.4.050",
+   "bereich": "Übergabe, Abnahme Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 43,
+   "name": "A2.4.060 Abnahme Elemente",
+   "kennung": "A2.4.060",
+   "bereich": "Übergabe, Abnahme Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 44,
+   "name": "A2.4.070 Handlackierung - Lackieren",
+   "kennung": "A2.4.070",
+   "bereich": "Übergabe, Abnahme Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 45,
+   "name": "A2.4.080 Abkleben Sonderbauteile, zweifarbig, Reparaturplatz Handlackierung",
+   "kennung": "A2.4.080",
+   "bereich": "Übergabe, Abnahme Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 46,
+   "name": "A2.5.010 Farbverwaltung inkl. Mischanlagen",
+   "kennung": "A2.5.010",
+   "bereich": "Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0013"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 47,
+   "name": "A2.5.020 Grundierung - Flutanlagen, Mischanlage",
+   "kennung": "A2.5.020",
+   "bereich": "Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "vollautomat",
+     "stoffe": [
+      "gs-0010"
+     ]
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 48,
+   "name": "A2.5.030 Zwischenbeschichtung Konturanlage ZBA, Rezyklat",
+   "kennung": "A2.5.030",
+   "bereich": "Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "vollautomat",
+     "stoffe": [
+      "gs-0008"
+     ]
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 49,
+   "name": "A2.5.040 Zwischenschliff, Fugenschutz",
+   "kennung": "A2.5.040",
+   "bereich": "Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 50,
+   "name": "A2.5.050 Endlack - Konturanlage EBA, Rezyklat",
+   "kennung": "A2.5.050",
+   "bereich": "Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "vollautomat",
+     "stoffe": [
+      "gs-0017"
+     ]
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 51,
+   "name": "A2.5.060 Endlack - Roboter 1",
+   "kennung": "A2.5.060",
+   "bereich": "Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 52,
+   "name": "A2.5.070 Endlack - Roboter 2",
+   "kennung": "A2.5.070",
+   "bereich": "Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 53,
+   "name": "A2.5.080 Abkleben Sonderbauteile, zweifarbig, Reparaturplatz Hauptlackierung",
+   "kennung": "A2.5.080",
+   "bereich": "Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 54,
+   "name": "A2.5.090 Lager",
+   "kennung": "A2.5.090",
+   "bereich": "Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "packgut"
+     ],
+     "vorgang": "lagern_regal",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 55,
+   "name": "A2.5.100 Koagulierung",
+   "kennung": "A2.5.100",
+   "bereich": "Oberfläche",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "lackreste"
+     ],
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 56,
+   "name": "A2.6.010 Glaspuffer",
+   "kennung": "A2.6.010",
+   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantelpaket"
+     ],
+     "vorgang": "lagern_gestapelt",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    }
+   ]
+  },
+  {
+   "nr": 57,
+   "name": "A2.6.020 Dichtungseinzug",
+   "kennung": "A2.6.020",
+   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "dichtung"
+     ],
+     "vorgang": "einsetzen",
+     "ausfuehrung": "dichtungsschere"
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0004"
+     ]
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 58,
+   "name": "A2.6.030 Flügelanschlag",
+   "kennung": "A2.6.030",
+   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 59,
+   "name": "A2.6.040 Beschlagssondermontage - Brandschutz - inaktiver Hochzeit Holz AP",
+   "kennung": "A2.6.040",
+   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 60,
+   "name": "A2.6.050 Primern",
+   "kennung": "A2.6.050",
+   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "glasreiniger"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    }
+   ]
+  },
+  {
+   "nr": 61,
+   "name": "A2.6.060 Flügelclips",
+   "kennung": "A2.6.060",
+   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 62,
+   "name": "A2.6.070 KBA",
+   "kennung": "A2.6.070",
+   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 63,
+   "name": "A2.6.080 Glasrandreinigung",
+   "kennung": "A2.6.080",
+   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "glasreiniger"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 64,
+   "name": "A2.6.090 Klebeanlage",
+   "kennung": "A2.6.090",
+   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "glasreiniger"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 65,
+   "name": "A2.6.100 Glasklötze, Kontrolle Verkleben, Montage Alu",
+   "kennung": "A2.6.100",
+   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "glasreiniger"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    }
+   ]
+  },
+  {
+   "nr": 66,
+   "name": "A2.7.010 Dichtungseinzug",
+   "kennung": "A2.7.010",
+   "bereich": "Flügelmontage GESP ww",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "dichtung"
+     ],
+     "vorgang": "einsetzen",
+     "ausfuehrung": "dichtungsschere"
+    },
+    {
+     "material": [
+      "element_lackiert"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0005"
+     ]
+    },
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0002"
+     ]
+    },
+    {
+     "material": [
+      "element_lackiert"
+     ],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0003"
+     ]
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0004"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 67,
+   "name": "A2.7.020 Flügelanschlag",
+   "kennung": "A2.7.020",
+   "bereich": "Flügelmontage GESP ww",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "kantelpaket"
+     ],
+     "vorgang": "lagern_gestapelt",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0004"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 68,
+   "name": "A2.8.010 Aufgabe Rahmenclipser",
+   "kennung": "A2.8.010",
+   "bereich": "Rahmenmontage GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "senken",
+     "ausfuehrung": "hubsenkstation"
+    }
+   ]
+  },
+  {
+   "nr": 69,
+   "name": "A2.8.020 Rahmenarbeitsplatz 0 - Montage Schwelle / Verbreiterung",
+   "kennung": "A2.8.020",
+   "bereich": "Rahmenmontage GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 70,
+   "name": "A2.8.030 Rahmenarbeitsplatz 1 - Montage Schwelle / Verbreiterung",
+   "kennung": "A2.8.030",
+   "bereich": "Rahmenmontage GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "hubarbeitsbuehne"
+    }
+   ]
+  },
+  {
+   "nr": 71,
+   "name": "A2.8.040 Rahmenarbeitsplatz 2 - Montage Aluschale",
+   "kennung": "A2.8.040",
+   "bereich": "Rahmenmontage GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    }
+   ]
+  },
+  {
+   "nr": 72,
+   "name": "A2.8.050 Rahmenarbeitsplatz 3 - Montage Aluschale",
+   "kennung": "A2.8.050",
+   "bereich": "Rahmenmontage GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 73,
+   "name": "A2.8.060 Rahmenarbeitsplatz 4 - Rahmenanschlag",
+   "kennung": "A2.8.060",
+   "bereich": "Rahmenmontage GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "hubarbeitsbuehne"
+    }
+   ]
+  },
+  {
+   "nr": 74,
+   "name": "A2.8.070 Rahmenarbeitsplatz 5 - Rahmenanschlag",
+   "kennung": "A2.8.070",
+   "bereich": "Rahmenmontage GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    }
+   ]
+  },
+  {
+   "nr": 75,
+   "name": "A2.8.080 Rahmenarbeitsplatz 6 - Festverglasung",
+   "kennung": "A2.8.080",
+   "bereich": "Rahmenmontage GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "isolierglas"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "isolierglas"
+     ],
+     "vorgang": "einsetzen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "senken",
+     "ausfuehrung": "hubsenkstation"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    }
+   ]
+  },
+  {
+   "nr": 76,
+   "name": "A2.9.010 Rahmenanschlag, Rahmendichtung, Regenschiene HO, Schwellenmontage",
+   "kennung": "A2.9.010",
+   "bereich": "Rahmenmontage GESP ww",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0004"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 77,
+   "name": "A2.9.020 Hochzeit, Rahmenanschlag",
+   "kennung": "A2.9.020",
+   "bereich": "Rahmenmontage GESP ww",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 78,
+   "name": "A2.10.010 Verglasung",
+   "kennung": "A2.10.010",
+   "bereich": "Verglasung GESP ww",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "isolierglas"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "isolierglas"
+     ],
+     "vorgang": "einsetzen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    }
+   ]
+  },
+  {
+   "nr": 79,
+   "name": "A2.10.020 Glasleistenmontage",
+   "kennung": "A2.10.020",
+   "bereich": "Verglasung GESP ww",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "glasleiste"
+     ],
+     "vorgang": "eintreiben",
+     "ausfuehrung": "druckluft_klammergeraet"
+    }
+   ]
+  },
+  {
+   "nr": 80,
+   "name": "A2.10.030 Versiegeln, Sprossenmontage Strecke 1",
+   "kennung": "A2.10.030",
+   "bereich": "Verglasung GESP ww",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "silikon_dichtstoff"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "glasleiste"
+     ],
+     "vorgang": "eintreiben",
+     "ausfuehrung": "druckluft_klammergeraet"
+    },
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "element_lackiert"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0005"
+     ]
+    },
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0002"
+     ]
+    },
+    {
+     "material": [
+      "element_lackiert"
+     ],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "hubarbeitsbuehne"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0003",
+      "gs-0025",
+      "gs-0027"
+     ]
+    },
+    {
+     "material": [
+      "kleber_2k"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0022",
+      "gs-0023"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 81,
+   "name": "A2.10.040 Versiegeln, Sprossenmontage Strecke 2",
+   "kennung": "A2.10.040",
+   "bereich": "Verglasung GESP ww",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "silikon_dichtstoff"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "glasleiste"
+     ],
+     "vorgang": "eintreiben",
+     "ausfuehrung": "druckluft_klammergeraet"
+    },
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "element_lackiert"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0005"
+     ]
+    },
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0002"
+     ]
+    },
+    {
+     "material": [
+      "element_lackiert"
+     ],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "hubarbeitsbuehne"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0003",
+      "gs-0025",
+      "gs-0027"
+     ]
+    },
+    {
+     "material": [
+      "kleber_2k"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0022",
+      "gs-0023"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 82,
+   "name": "A2.10.050 Endkontrolle, Abstapeln GESP ww Strecke 1",
+   "kennung": "A2.10.050",
+   "bereich": "Verglasung GESP ww",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 83,
+   "name": "A2.10.060 Endkontrolle, Abstapeln GESP ww Strecke 2",
+   "kennung": "A2.10.060",
+   "bereich": "Verglasung GESP ww",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 84,
+   "name": "A2.11.010 Hochzeit",
+   "kennung": "A2.11.010",
+   "bereich": "Endmontage Hochzeit GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    }
+   ]
+  },
+  {
+   "nr": 85,
+   "name": "A2.11.020 Endkontrolle, Abstapeln",
+   "kennung": "A2.11.020",
+   "bereich": "Endmontage Hochzeit GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 86,
+   "name": "A2.11.030 Sprossenmontage - Ausführung im SZ oder Holz",
+   "kennung": "A2.11.030",
+   "bereich": "Endmontage Hochzeit GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "glasleiste"
+     ],
+     "vorgang": "eintreiben",
+     "ausfuehrung": "druckluft_klammergeraet"
+    }
+   ]
+  },
+  {
+   "nr": 87,
+   "name": "A2.11.040 Endmontage Übergrößen, Sonder-Arbeitsinhalte",
+   "kennung": "A2.11.040",
+   "bereich": "Endmontage Hochzeit GESP wa",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 88,
+   "name": "A2.12.010 Flügelanschlag",
+   "kennung": "A2.12.010",
+   "bereich": "HST-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 89,
+   "name": "A2.12.020 Schalenmontage Rahmen",
+   "kennung": "A2.12.020",
+   "bereich": "HST-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 90,
+   "name": "A2.12.030 Schalenmontage Flügel",
+   "kennung": "A2.12.030",
+   "bereich": "HST-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 91,
+   "name": "A2.12.040 Rahmenmontage",
+   "kennung": "A2.12.040",
+   "bereich": "HST-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 92,
+   "name": "A2.12.050 Hochzeit HST",
+   "kennung": "A2.12.050",
+   "bereich": "HST-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    }
+   ]
+  },
+  {
+   "nr": 93,
+   "name": "A2.12.060 Verglasen, Versiegeln",
+   "kennung": "A2.12.060",
+   "bereich": "HST-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "silikon_dichtstoff"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "isolierglas"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "isolierglas"
+     ],
+     "vorgang": "einsetzen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    }
+   ]
+  },
+  {
+   "nr": 94,
+   "name": "A2.12.070 Endkontrolle",
+   "kennung": "A2.12.070",
+   "bereich": "HST-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 95,
+   "name": "A2.13.010 HST Vorfertigung Rahmen",
+   "kennung": "A2.13.010",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 96,
+   "name": "A2.13.020 HST Vorfertigung Flügel",
+   "kennung": "A2.13.020",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 97,
+   "name": "A2.13.030 CNC-Fräse Rundbogen",
+   "kennung": "A2.13.030",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel_profiliert"
+     ],
+     "vorgang": "fraesen",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 98,
+   "name": "A2.13.050 Leistenzuschnitt",
+   "kennung": "A2.13.050",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 99,
+   "name": "A2.13.060 Vorbereitung, Verputzen",
+   "kennung": "A2.13.060",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 100,
+   "name": "A2.13.070 Presse Haustüren",
+   "kennung": "A2.13.070",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "pressen_verschrauben",
+     "ausfuehrung": "halbautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 101,
+   "name": "A2.13.080 Zapfenschneider",
+   "kennung": "A2.13.080",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 102,
+   "name": "A2.13.090 Sprossenfertigung",
+   "kennung": "A2.13.090",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "glasleiste"
+     ],
+     "vorgang": "eintreiben",
+     "ausfuehrung": "druckluft_klammergeraet"
+    }
+   ]
+  },
+  {
+   "nr": 103,
+   "name": "A2.13.100 Kleinmaschinen",
+   "kennung": "A2.13.100",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 104,
+   "name": "A2.13.110 Maschinenbediener Conturex 114",
+   "kennung": "A2.13.110",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel_profiliert"
+     ],
+     "vorgang": "fraesen",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 105,
+   "name": "A2.13.120 Maschinenbediener Conturex 216 Compact",
+   "kennung": "A2.13.120",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel_profiliert"
+     ],
+     "vorgang": "fraesen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 106,
+   "name": "A2.13.130 Plattenzuschnitt",
+   "kennung": "A2.13.130",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 107,
+   "name": "A2.13.140 Powermat",
+   "kennung": "A2.13.140",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 108,
+   "name": "A2.13.150 Presse Sonderbau",
+   "kennung": "A2.13.150",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "pressen_verschrauben",
+     "ausfuehrung": "halbautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 109,
+   "name": "A2.13.160 Fräse",
+   "kennung": "A2.13.160",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 110,
+   "name": "A2.13.170 Opticut Sonderbau",
+   "kennung": "A2.13.170",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 111,
+   "name": "A2.13.180 4-Seiten Hobelautomat",
+   "kennung": "A2.13.180",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 112,
+   "name": "A2.13.190 Messerwechselplatz",
+   "kennung": "A2.13.190",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "schneidwerkzeug"
+     ],
+     "vorgang": "werkzeug_wechseln",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 113,
+   "name": "A2.13.200 Füllungsfertigung",
+   "kennung": "A2.13.200",
+   "bereich": "Sonderbau Gebäude VI",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 93
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 114,
+   "name": "A2.14.010 Anschlag",
+   "kennung": "A2.14.010",
+   "bereich": "Sonderbau, Haustür, PSK",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 115,
+   "name": "A2.14.020 Hochzeit",
+   "kennung": "A2.14.020",
+   "bereich": "Sonderbau, Haustür, PSK",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 116,
+   "name": "A2.14.030 Beschlagsmontage",
+   "kennung": "A2.14.030",
+   "bereich": "Sonderbau, Haustür, PSK",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    }
+   ]
+  },
+  {
+   "nr": 117,
+   "name": "A2.14.040 Verglasung",
+   "kennung": "A2.14.040",
+   "bereich": "Sonderbau, Haustür, PSK",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "isolierglas"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "isolierglas"
+     ],
+     "vorgang": "einsetzen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    }
+   ]
+  },
+  {
+   "nr": 118,
+   "name": "A2.14.050 Versiegeln",
+   "kennung": "A2.14.050",
+   "bereich": "Sonderbau, Haustür, PSK",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "silikon_dichtstoff"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    }
+   ]
+  },
+  {
+   "nr": 119,
+   "name": "A2.14.060 Endkontrolle",
+   "kennung": "A2.14.060",
+   "bereich": "Sonderbau, Haustür, PSK",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    }
+   ]
+  },
+  {
+   "nr": 120,
+   "name": "A2.15.010 Wareneingang",
+   "kennung": "A2.15.010",
+   "bereich": "Aluschalen-Kommissionierung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "palette_gestapelt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    }
+   ]
+  },
+  {
+   "nr": 121,
+   "name": "A2.15.020 Kommissionierung",
+   "kennung": "A2.15.020",
+   "bereich": "Aluschalen-Kommissionierung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantelpaket"
+     ],
+     "vorgang": "lagern_gestapelt",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    }
+   ]
+  },
+  {
+   "nr": 122,
+   "name": "A2.15.030 Lagerverwaltung",
+   "kennung": "A2.15.030",
+   "bereich": "Aluschalen-Kommissionierung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "packgut"
+     ],
+     "vorgang": "lagern_regal",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 123,
+   "name": "A2.16.010 Zuschnitt Säge FOM 1",
+   "kennung": "A2.16.010",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 92
+   },
+   "schritte": [
+    {
+     "material": [
+      "aluprofil"
+     ],
+     "vorgang": "saegen_metall",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 124,
+   "name": "A2.16.020 Regenschienenzuschnitt, Zubehör",
+   "kennung": "A2.16.020",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "aluprofil"
+     ],
+     "vorgang": "saegen_metall",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 125,
+   "name": "A2.16.030 Fräsen Entwässerungsschlitze",
+   "kennung": "A2.16.030",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 93
+   },
+   "schritte": [
+    {
+     "material": [
+      "aluprofil"
+     ],
+     "vorgang": "saegen_metall",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 126,
+   "name": "A2.16.040 Sonderelemente - HST, rund, schräg, Rapid-Einkopfsäge",
+   "kennung": "A2.16.040",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 96
+   },
+   "schritte": [
+    {
+     "material": [
+      "aluprofil"
+     ],
+     "vorgang": "saegen_metall",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 127,
+   "name": "A2.16.050 Rahmen punzen",
+   "kennung": "A2.16.050",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "blech"
+     ],
+     "vorgang": "umformen",
+     "ausfuehrung": "presse"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 128,
+   "name": "A2.16.060 Flügel punzen",
+   "kennung": "A2.16.060",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 82
+   },
+   "schritte": [
+    {
+     "material": [
+      "blech"
+     ],
+     "vorgang": "umformen",
+     "ausfuehrung": "presse"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 129,
+   "name": "A2.16.070 Rahmen-Dichtung einziehen",
+   "kennung": "A2.16.070",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 80
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "dichtung"
+     ],
+     "vorgang": "einsetzen",
+     "ausfuehrung": "dichtungsschere"
+    }
+   ]
+  },
+  {
+   "nr": 130,
+   "name": "A2.16.080 Flügel-Dichtung einziehen",
+   "kennung": "A2.16.080",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "dichtung"
+     ],
+     "vorgang": "einsetzen",
+     "ausfuehrung": "dichtungsschere"
+    }
+   ]
+  },
+  {
+   "nr": 131,
+   "name": "A2.16.090 Zuschnitt Säge FOM 2",
+   "kennung": "A2.16.090",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "aluprofil"
+     ],
+     "vorgang": "saegen_metall",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 132,
+   "name": "A2.16.100 Rapid-Doppelgehrungssäge",
+   "kennung": "A2.16.100",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "aluprofil"
+     ],
+     "vorgang": "saegen_metall",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 133,
+   "name": "A2.16.110 SBZ, Sonderfräsung",
+   "kennung": "A2.16.110",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "aluprofil"
+     ],
+     "vorgang": "saegen_metall",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 134,
+   "name": "A2.16.120 Konterfräsen",
+   "kennung": "A2.16.120",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 109
+   },
+   "schritte": [
+    {
+     "material": [
+      "aluprofil"
+     ],
+     "vorgang": "saegen_metall",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 135,
+   "name": "A2.16.130 Dichtung vulkanisieren",
+   "kennung": "A2.16.130",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "dichtung",
+      "heisses_maschinenteil"
+     ],
+     "vorgang": "maschine_bedienen",
+     "ausfuehrung": "halbautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 136,
+   "name": "A2.16.140 Füllungskomponenten und Lüftungsklappen",
+   "kennung": "A2.16.140",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 137,
+   "name": "A2.16.150 Zuschnitt",
+   "kennung": "A2.16.150",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "aluprofil"
+     ],
+     "vorgang": "saegen_metall",
+     "ausfuehrung": "stationaer_handvorschub"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 138,
+   "name": "A2.16.160 Kantbank",
+   "kennung": "A2.16.160",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 83
+   },
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 139,
+   "name": "A2.16.170 Rahmenabdeckung",
+   "kennung": "A2.16.170",
+   "bereich": "Aluschalen-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 140,
+   "name": "A2.17.010 GFK-Fertigung, Säge, Vorfertigung",
+   "kennung": "A2.17.010",
+   "bereich": "GFK-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantel"
+     ],
+     "vorgang": "saegen",
+     "ausfuehrung": "vollautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 141,
+   "name": "A2.17.020 Dichtung schweißen",
+   "kennung": "A2.17.020",
+   "bereich": "GFK-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "dichtung",
+      "heisses_maschinenteil"
+     ],
+     "vorgang": "maschine_bedienen",
+     "ausfuehrung": "halbautomat"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 142,
+   "name": "A2.17.030 HST-Schwellen Komplettierung",
+   "kennung": "A2.17.030",
+   "bereich": "GFK-Fertigung",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 143,
+   "name": "A2.18.010 Versandlogistik allgemein",
+   "kennung": "A2.18.010",
+   "bereich": "Versand",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    }
+   ]
+  },
+  {
+   "nr": 144,
+   "name": "A2.18.020 Kommissionierung",
+   "kennung": "A2.18.020",
+   "bereich": "Versand",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantelpaket"
+     ],
+     "vorgang": "lagern_gestapelt",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    }
+   ]
+  },
+  {
+   "nr": 145,
+   "name": "A2.18.030 Verladung HST",
+   "kennung": "A2.18.030",
+   "bereich": "Versand",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "ladung_sichern",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    }
+   ]
+  },
+  {
+   "nr": 146,
+   "name": "A2.18.040 Verladung GESP ww",
+   "kennung": "A2.18.040",
+   "bereich": "Versand",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "ladung_sichern",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    }
+   ]
+  },
+  {
+   "nr": 147,
+   "name": "A2.18.050 Verladung GESP wa",
+   "kennung": "A2.18.050",
+   "bereich": "Versand",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "fensterelement"
+     ],
+     "vorgang": "ladung_sichern",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    }
+   ]
+  },
+  {
+   "nr": 148,
+   "name": "A2.18.060 Innerbetrieblicher Transport",
+   "kennung": "A2.18.060",
+   "bereich": "Versand",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "senken",
+     "ausfuehrung": "hubsenkstation"
+    }
+   ]
+  },
+  {
+   "nr": 149,
+   "name": "A2.18.070 Kommissionierung Zubehör GESP ww - wa",
+   "kennung": "A2.18.070",
+   "bereich": "Versand",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantelpaket"
+     ],
+     "vorgang": "lagern_gestapelt",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    }
+   ]
+  },
+  {
+   "nr": 150,
+   "name": "A2.19.010 Kommissionierung",
+   "kennung": "A2.19.010",
+   "bereich": "Materiallager",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "kantelpaket"
+     ],
+     "vorgang": "lagern_gestapelt",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    }
+   ]
+  },
+  {
+   "nr": 151,
+   "name": "A2.19.020 Wareneingang",
+   "kennung": "A2.19.020",
+   "bereich": "Materiallager",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "palette_gestapelt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    }
+   ]
+  },
+  {
+   "nr": 152,
+   "name": "A2.19.030 Lagerverwaltung Holz",
+   "kennung": "A2.19.030",
+   "bereich": "Materiallager",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "packgut"
+     ],
+     "vorgang": "lagern_regal",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 153,
+   "name": "A2.19.040 Wareneingang Holz",
+   "kennung": "A2.19.040",
+   "bereich": "Materiallager",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "palette_gestapelt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    }
+   ]
+  },
+  {
+   "nr": 154,
+   "name": "A2.19.050 Wareneingang Glas",
+   "kennung": "A2.19.050",
+   "bereich": "Materiallager",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "palette_gestapelt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    }
+   ]
+  },
+  {
+   "nr": 155,
+   "name": "A2.20.010 Büro",
+   "kennung": "A2.20.010",
+   "bereich": "Maschinenmanagement",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [],
+     "vorgang": "bildschirmarbeit",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0016"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 156,
+   "name": "A2.20.020 Werkstatt",
+   "kennung": "A2.20.020",
+   "bereich": "Maschinenmanagement",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "metallwerkstueck"
+     ],
+     "vorgang": "trennschleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [
+      "elektrische_anlage"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "elektrische_anlage"
+     ],
+     "vorgang": "elektroarbeiten",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "elektrische_anlage"
+     ],
+     "vorgang": "elektroarbeiten",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 157,
+   "name": "A2.20.030 Heißarbeitsplatz",
+   "kennung": "A2.20.030",
+   "bereich": "Maschinenmanagement",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "metallwerkstueck",
+      "druckgasflasche"
+     ],
+     "vorgang": "schweissen",
+     "ausfuehrung": "schweissgeraet"
+    }
+   ]
+  },
+  {
+   "nr": 158,
+   "name": "A2.20.040 Magazin",
+   "kennung": "A2.20.040",
+   "bereich": "Maschinenmanagement",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "packgut"
+     ],
+     "vorgang": "lagern_regal",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  },
+  {
+   "nr": 159,
+   "name": "A2.20.050 Lager Halle IV",
+   "kennung": "A2.20.050",
+   "bereich": "Maschinenmanagement",
+   "umgebung": [
+    "halle"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "material": [
+      "packgut"
+     ],
+     "vorgang": "lagern_regal",
+     "ausfuehrung": "von_hand"
+    }
+   ]
+  }
+ ],
+ "stoffe": [
+  {
+   "id": "gs-0013",
+   "name": "Lacke und Farben in Gebinden",
+   "material": "lack",
+   "h": []
+  },
+  {
+   "id": "gs-0019",
+   "name": "LocTite SF 7063",
+   "material": "spruehdose",
+   "h": []
+  },
+  {
+   "id": "gs-0018",
+   "name": "Förch 2K-Füllspachtel",
+   "material": "spachtel",
+   "h": []
+  },
+  {
+   "id": "gs-0010",
+   "name": "Remmers GW-306",
+   "material": "lack",
+   "h": []
+  },
+  {
+   "id": "gs-0008",
+   "name": "Remmers ZW-504",
+   "material": "lack",
+   "h": []
+  },
+  {
+   "id": "gs-0017",
+   "name": "Remmers Wasserlacke",
+   "material": "lack",
+   "h": []
+  },
+  {
+   "id": "gs-0004",
+   "name": "Silikonspray 500 ml",
+   "material": "spruehdose",
+   "h": [
+    "H222",
+    "H229",
+    "H315",
+    "H336",
+    "H411"
+   ],
+   "sdb": {
+    "version": "laut Excel unbekannt",
+    "datum": "2019-02-22"
+   }
+  },
+  {
+   "id": "gs-0001",
+   "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+   "material": "sekundenkleber",
+   "h": []
+  },
+  {
+   "id": "gs-0002",
+   "name": "Lack/Farbe für Ausbesserung",
+   "material": "lack",
+   "h": []
+  },
+  {
+   "id": "gs-0003",
+   "name": "Korrektur-Anlöser",
+   "material": "loesemittel",
+   "h": [
+    "H225",
+    "H304",
+    "H319",
+    "H336",
+    "H411"
+   ],
+   "sdb": {
+    "version": "laut Excel unbekannt",
+    "datum": "2021-07-27"
+   }
+  },
+  {
+   "id": "gs-0005",
+   "name": "Acrylspachtel",
+   "material": "spachtel",
+   "h": []
+  },
+  {
+   "id": "gs-0022",
+   "name": "Sikasil WT-480 Komponente A",
+   "material": "kleber_2k",
+   "h": []
+  },
+  {
+   "id": "gs-0023",
+   "name": "Sikasil WT-480 Komponente B",
+   "material": "kleber_2k",
+   "h": []
+  },
+  {
+   "id": "gs-0025",
+   "name": "Sika Cleaner P",
+   "material": "loesemittel",
+   "h": []
+  },
+  {
+   "id": "gs-0027",
+   "name": "Brennspiritus",
+   "material": "loesemittel",
+   "h": []
+  },
+  {
+   "id": "gs-0016",
+   "name": "Lixton Walzenreiniger",
+   "material": "loesemittel",
+   "h": []
+  }
+ ],
+ "betrieb": {}
+}

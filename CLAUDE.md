@@ -24,9 +24,9 @@ Sprache: Deutsch, klar, ohne Fachjargon aus der Softwareentwicklung. Andre ist F
 - Selbstlern-Zyklus: `node lernen/zyklus.js weiter` sagt, was zu tun ist und welche Agenten mit welchem Modell zu starten sind. Lücken schließt dort nur `lernen/uebernehmen.js` innerhalb seiner Schranken (`docs/05_Lernkreislauf.md`). Die Schranken nicht lockern, ohne dass Andre es sagt.
 - Lern-Routine (geplante Aufgabe jede Nacht, bremst bei mehr als 100 offenen Freigaben): `node lernen/routine.js weiter` bis FERTIG, Agenten genau wie angegeben starten. Die Bremse (`lernen/bremse.json`) löst nur Andre (`node lernen/routine.js bremse-loesen` erst nach seinem ausdrücklichen Wort).
 - Protokolle in `protokolle/` nie verändern.
-- Keine Unterlagen von Andres Arbeitgeber verwenden.
+- Keine Unterlagen von Andres Arbeitgeber verwenden. Ausnahme (Andre, 05.12.2026): die anonymisierte GBU-Excel (Musterwerk, Namen als N. N.) und das daraus gezogene Paket unter `bruecke/`. Die Original-Excel kommt nie ins Repository. Ablauf in `bruecke/README.md`.
 - Protokolle und Fälle enthalten keinen Firmennamen, keinen Ort und keine Personennamen. Taucht so etwas in einem Diktat auf, vor dem Ablegen durch eine neutrale Bezeichnung ersetzen und Andre darauf hinweisen.
-- Kein Microsoft Office. Dokumente als Markdown, HTML oder Claude Docs.
+- Kein Microsoft Office. Dokumente als Markdown, HTML oder Claude Docs. Ausnahme: die Brücke zur GBU-Excel (`bruecke/`) liest und erzeugt Excel-Dateien; sie gehört nicht zum Produktkern.
 
 ## Nach jeder Änderung
 

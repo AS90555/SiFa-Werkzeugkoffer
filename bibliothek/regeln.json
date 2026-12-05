@@ -7660,5 +7660,101 @@
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R166",
+  "name": "Materialfluss mit Wagen und sperrigen Teilen in der Halle",
+  "wenn": {
+   "alle": [
+    "u.halle_fussgaenger",
+    {
+     "eine": [
+      "m.ladungstraeger_hoch",
+      "m.sperrig",
+      "m.paket"
+     ]
+    }
+   ]
+  },
+  "entsteht": "Abgestellte Wagen, Gestelle, Teile und Reste liegen in Lauf- und Verkehrswegen",
+  "gefaehrdung": "g-sturz",
+  "massnahmen": [
+   {
+    "id": "R166-M1",
+    "art": "O",
+    "text": "Verkehrswege freihalten, Abstellflächen für Wagen und Gestelle festlegen und kennzeichnen"
+   },
+   {
+    "id": "R166-M2",
+    "art": "T",
+    "text": "Behälter für Reste und Abschnitte am Arbeitsplatz bereitstellen"
+   },
+   {
+    "id": "R166-M3",
+    "art": "O",
+    "text": "Ordnung am Arbeitsplatz bei Begehungen prüfen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbstaettv",
+    "stelle": "§ 4 Abs. 4"
+   },
+   {
+    "id": "asr-a1-8",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf",
+  "herkunft": "Abgleich mit der GBU-Excel des Fensterwerks am 05.12.2026: an allen vier gründlich beurteilten Plätzen relevant, von der Bibliothek nicht gefunden"
+ },
+ {
+  "id": "R167",
+  "name": "Aufsprühen aus der Sprühdose von Hand",
+  "wenn": {
+   "alle": [
+    "m.aerosol",
+    "v.stoff_auftragen"
+   ]
+  },
+  "entsteht": "Sprühnebel und Rückprall gelangen in Augen und auf die Haut",
+  "gefaehrdung": "g-haut-augen",
+  "massnahmen": [
+   {
+    "id": "R167-M1",
+    "art": "P",
+    "text": "Schutzbrille, bei starkem Sprühnebel Korbbrille"
+   },
+   {
+    "id": "R167-M2",
+    "art": "P",
+    "text": "Schutzhandschuhe nach Abschnitt 8 des Sicherheitsdatenblatts"
+   },
+   {
+    "id": "R167-M3",
+    "art": "O",
+    "text": "Nur in Richtung Werkstück sprühen, nie gegen Personen; nur Tagesbedarf am Platz"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": "§ 7"
+   },
+   {
+    "id": "trgs-401",
+    "stelle": null
+   },
+   {
+    "id": "sdb",
+    "stelle": "Abschnitt 8"
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf",
+  "herkunft": "Abgleich mit der GBU-Excel des Fensterwerks am 05.12.2026: Haut- und Augenkontakt mit Silikonspray an zwei Plätzen relevant, von der Bibliothek nicht gefunden"
  }
 ]

@@ -14,12 +14,12 @@ Nichts.
 
 | Größe | Wert |
 | --- | --- |
-| Regeln | 166 |
+| Regeln | 168 |
 | Organisationspflichten | 20 |
 | Gefährdungen | 68 |
 | Stammdaten | 283 |
 | Wörterbuch | 263 |
-| Regeln doppelt belegt | 100 von 166 (60 %) |
+| Regeln doppelt belegt | 100 von 168 (60 %) |
 | Regeln nur einfach geprüft | 0 |
 | Pflichten doppelt belegt | 20 von 20 |
 | Von Andre freigegeben | 100 Regeln, 20 Pflichten |

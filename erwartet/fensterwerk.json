@@ -144,6 +144,14 @@
       1
      ],
      "fehlt": []
+    },
+    {
+     "regel": "R166",
+     "status": "trifft zu",
+     "schritte": [
+      1
+     ],
+     "fehlt": []
     }
    ]
   },
@@ -250,6 +258,14 @@
       2
      ],
      "fehlt": []
+    },
+    {
+     "regel": "R167",
+     "status": "trifft zu",
+     "schritte": [
+      3
+     ],
+     "fehlt": []
     }
    ]
   },
@@ -326,6 +342,14 @@
     },
     {
      "regel": "R53",
+     "status": "trifft zu",
+     "schritte": [
+      1
+     ],
+     "fehlt": []
+    },
+    {
+     "regel": "R166",
      "status": "trifft zu",
      "schritte": [
       1
@@ -948,6 +972,16 @@
       3
      ],
      "fehlt": []
+    },
+    {
+     "regel": "R166",
+     "status": "trifft zu",
+     "schritte": [
+      1,
+      2,
+      3
+     ],
+     "fehlt": []
     }
    ]
   },
@@ -990,6 +1024,14 @@
       1
      ],
      "fehlt": []
+    },
+    {
+     "regel": "R166",
+     "status": "trifft zu",
+     "schritte": [
+      1
+     ],
+     "fehlt": []
     }
    ]
   },
@@ -1009,6 +1051,15 @@
      "regel": "R29",
      "status": "trifft zu",
      "schritte": [
+      2
+     ],
+     "fehlt": []
+    },
+    {
+     "regel": "R166",
+     "status": "trifft zu",
+     "schritte": [
+      1,
       2
      ],
      "fehlt": []
@@ -1071,6 +1122,15 @@
      "regel": "R113",
      "status": "trifft zu",
      "schritte": [
+      2
+     ],
+     "fehlt": []
+    },
+    {
+     "regel": "R166",
+     "status": "trifft zu",
+     "schritte": [
+      1,
       2
      ],
      "fehlt": []
@@ -1137,6 +1197,14 @@
     },
     {
      "regel": "R114",
+     "status": "trifft zu",
+     "schritte": [
+      1
+     ],
+     "fehlt": []
+    },
+    {
+     "regel": "R166",
      "status": "trifft zu",
      "schritte": [
       1
@@ -1278,6 +1346,17 @@
       4
      ],
      "fehlt": []
+    },
+    {
+     "regel": "R166",
+     "status": "trifft zu",
+     "schritte": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "fehlt": []
     }
    ]
   },
@@ -1348,6 +1427,14 @@
       1
      ],
      "fehlt": []
+    },
+    {
+     "regel": "R166",
+     "status": "trifft zu",
+     "schritte": [
+      1
+     ],
+     "fehlt": []
     }
    ]
   },
@@ -1370,6 +1457,14 @@
       1
      ],
      "fehlt": []
+    },
+    {
+     "regel": "R166",
+     "status": "trifft zu",
+     "schritte": [
+      1
+     ],
+     "fehlt": []
     }
    ]
   },
@@ -1379,6 +1474,14 @@
    "treffer": [
     {
      "regel": "R113",
+     "status": "trifft zu",
+     "schritte": [
+      1
+     ],
+     "fehlt": []
+    },
+    {
+     "regel": "R166",
      "status": "trifft zu",
      "schritte": [
       1
@@ -1454,6 +1557,14 @@
     },
     {
      "regel": "R113",
+     "status": "trifft zu",
+     "schritte": [
+      1
+     ],
+     "fehlt": []
+    },
+    {
+     "regel": "R166",
      "status": "trifft zu",
      "schritte": [
       1
@@ -1628,6 +1739,14 @@
     },
     {
      "regel": "R82",
+     "status": "trifft zu",
+     "schritte": [
+      1
+     ],
+     "fehlt": []
+    },
+    {
+     "regel": "R166",
      "status": "trifft zu",
      "schritte": [
       1
@@ -2101,6 +2220,29 @@
    ]
   },
   {
+   "id": "g-sturz",
+   "faktor": 1,
+   "name": "Stolpern, Rutschen, Stürzen",
+   "stationen": [
+    3,
+    6,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    25
+   ],
+   "regeln": [
+    "R166"
+   ]
+  },
+  {
    "id": "g-fehlbedienung",
    "faktor": 1,
    "name": "Unfall durch falsche Bedienung der Maschine",
@@ -2199,10 +2341,12 @@
    "faktor": 3,
    "name": "Verätzung, Reizung oder Verkleben von Haut und Augen",
    "stationen": [
+    4,
     19,
     30
    ],
    "regeln": [
+    "R167",
     "R35",
     "R49"
    ]
