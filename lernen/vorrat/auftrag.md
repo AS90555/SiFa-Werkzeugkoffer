@@ -8,16 +8,16 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 
 ## Gruppen und bisherige Zahl der Aufträge
 
-- t01: 22
-- t02: 22
-- t03: 23
-- t04: 21
-- t05: 26
-- t06: 22
-- t07: 22
-- t08: 22
-- t09: 22
-- t10: 22
+- t01: 27
+- t02: 26
+- t03: 27
+- t04: 30
+- t05: 29
+- t06: 27
+- t07: 27
+- t08: 26
+- t09: 26
+- t10: 27
 
 ## Die elf Gefährdungsfaktoren
 
@@ -33,39 +33,25 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 10. Psychische Belastung
 11. Sonstige Gefährdungen
 
-## Vorgemerkte Themen, die einen zweiten Fall brauchen (39)
+## Vorgemerkte Themen, die einen zweiten Fall brauchen (37)
 
-- Blei an Auswuchtgewichten: Hautkontakt und Staub
-- Elektrolyt aus beschädigten oder offenen Akkus
-- Zündquellen im explosionsgefährdeten Bereich
 - Nachschlagen mit dem Hammer in Zwangshaltung beim Richten von Stahl
 - Abtrennen des Angussrests mit dem Stanzwerkzeug: Schneiden oder Quetschen der Hände
-- Nachlaufender Motor nach dem Abschalten
-- Warme Luft ohne Fenster
 - Wasserstoff und Kurzschluss bei Altbatterien ohne Lüftung
-- Wegspringende Ventilfeder beim Spannen von Hand
 - Unbeteiligte am Durchgang im Gefahrenbereich einer Säge
-- Bremsbelagstaub aus dem Ausblasen
 - Erfassen der Hände an Drahtführung und Werkzeug eines Federwindeautomaten
 - Schwingendes Rohr beim Einheben mit dem Bagger in den Graben
 - Wegrollen eines Fahrzeugs auf dem Rollenprüfstand bei versagender Gurtsicherung
 - Herabfallendes Werkzeug aus dem Korb auf Passanten
 - Kippende schwere Drahtrolle quetscht Füße oder Hände
-- Schweres Brett rutscht vom Rollengang
 - Gabelhubwagen ohne Angabe zum Antrieb
-- Wasserstoffperoxid-Kanister ohne Auffangwanne
-- Verkehrsunfall bei der Probefahrt im Straßenverkehr
 - Kippen eines schweren Stapels beim Schichten
-- Absturz von wackeligem Bock
 - Laserstrahlung im Schutzgehäuse
-- Verbrühen am heißen Bad beim Einhängen
 - Quetschen eines Helfers beim Absenken der Hebebühne
 - Fehlende Rettungsausrüstung beim Behältereinstieg
 - Aufwirbelndes feines Restpulver im Silo
 - Absturz auf steiler Leiter im Behälter
-- Glühende Asche entzündet brennbares Material
 - Handkurbel und Schlammkübel überlasten Schultern und Rücken
-- Beschädigte Akkuzellen: Brand beim Öffnen und Löten
 - Seitenschneider von Hand: Schnitt an Drahtenden
 - Chemikalien in Kanistern an der Dunkelkammer
 - Quetschen der Hand beim Entnehmen von Angüssen am Spritzgießwerkzeug
@@ -74,6 +60,18 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Alleinarbeit bei Nacht und Störung: psychischer Druck
 - Staub der Zinkasche beim Abziehen und Schaufeln
 - Dämmschaum spritzen: Haut und Atemwege
+- Stromschlag an Handleuchte oder Schweißgerät bei Nässe
+- Verbrennen an warmer Ofentür
+- Rückschlag eines motorbetriebenen Erdbohrers
+- Notaus sitzt seitlich und wird im Störfall nicht genutzt
+- Revisionsklappe nur mit Schrauben gehalten, ohne Zuhaltung
+- Lose Grubenwand ohne Verbau: Verschütten
+- In den Durchgang ragende Palette mit Rohren: Anstoßen und Herabfallen
+- Anstoßen des Kopfes an niedriger Decke im Keller
+- Erfassen durch laufenden Kühlerventilator am Prüfstand
+- Brand durch heiße ölgetränkte Späne im Sammelbehälter
+- Hautkontakt mit kesseldruckimprägniertem Holz
+- Schleifen mit Handvorschub: Werkzeug wird ohne dichte Auflage weggerissen
 
 ## Schon vorhanden (Branche: Bereich), nicht wiederholen
 
@@ -333,5 +331,53 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Holz, Furnierschälerei: Schälen von Rundholz und Trockner
 - Metall, Brückenbau: Montage von Stahlteilen am Wasser
 - Holz, Biomasseheizwerk: Beschicken der Hackschnitzelfeuerung und Aschentsorgung
+- Metall, Antriebstechnik: Auswuchten von Kurbelwellen mit Zusatzgewichten
+- Metall, Fahrzeugumbau: Rückbau von Akkus aus Elektrorollern
+- Holz, Mühlenbetrieb für Holzmehl: Mahlwerk reinigen und warten
+- Metall, Landmaschinenbau: Richten von Pflugrahmen am Richtplatz
+- Kunststoff, Haushaltswaren: Abtrennen der Anguss an der Stanze neben dem Spritzgießautomaten
+- Metall, Schrotthandel: Sortieren von Altbatterien im Sammelcontainer
+- Metall, Armaturenbau: Einstellen von Federn an Sicherheitsventilen in der Presse
+- Metall, Gerüstbau: Ablängen von Rohren an der Kaltsäge am Durchgang der Werkstatt
+- Metall, Schienenfahrzeugwartung: Bremsklötze tauschen und Drehgestell reinigen
+- Metall, Bürstenfertigung: Bürstenautomat mit Drahtführung und Wickelwerkzeug
+- Metall, Kabeltiefbau: Einheben von Schutzrohren mit dem Bagger
+- Kfz, Motorsportwerkstatt: Leistungsmessung auf dem Rollenprüfstand
+- Metall, Schilderbau: Montage von Portalschildern vom Hubsteiger über dem Gehweg
+- Metall, Kabelwerk: Drahtspulen umsetzen mit dem Handwagen
+- Holz, Massivholzverarbeitung: Brettzuführung an der Kehlmaschine mit Rollenbahn
+- Metall, Lebensmittelmaschinenbau: Passivieren von Tanks und Lager der Chemikalien
+- Kfz, Wohnmobilwerkstatt: Probefahrt nach der Reparatur
+- Holz, Baustoffhandel: Schichten von Kanthölzern auf dem Lagerplatz
+- Holz, Zimmerei: Verschalen eines Giebels in der Halle von Böcken
+- Metall, Beschriftungstechnik: Laserbeschriftung in der Kabine
+- Metall, Phosphatierbetrieb: Einhängen von Teilen in das beheizte Bad
+- Metall, Heizöltankbau: Reinigung eines Erdtanks
+- Metall, Wasserbehälterbau: Inspektion eines Löschwasserbehälters
+- Holz, Spanplattenwerk: Ascheleerung am Späneofen
+- Metall, Schrottaufbereitung: Scherenanlage beschicken
+- Holz, Spielplatzgerätebau: Zuschnitt und Montage im Freien
+- Metall, Werkzeugausgabe: Lager und Schleifen von Bohrern
+- Holz, Sargtischlerei: Fertigung und Oberflächenbehandlung
+- Metall, Kranbahnservice: Prüfung der Laufschienen von der Arbeitsbühne
+- Holz, Fassbau: Dauben biegen mit Dampf
+- Metall, Waagenbau: Eichung und Montage großer Plattformwaagen
+- Metall, Betriebsdienste: Wartung der Lüftung auf dem Hallendach
+- Holz, Musikinstrumentenbau: Lackieren und Polieren von Gitarrenkörpern
+- Metall, Zahnradfertigung: Verzahnmaschine mit Ölnebel und Spänen
+- Metall, Großküchentechnik: Montage von Edelstahlmöbeln im Kundenbetrieb
+- Kunststoff, Fensterprofile: Schweißen und Verputzen von Profilen
+- Metall, Rolltorbau: Federspannen und Einstellen der Torwelle
+- Metall, Fördertechnik: Inbetriebnahme eines Förderbands beim Kunden
+- Holz, Saunabau: Montage von Kabinen im Gebäude
+- Metall, Messerschmiede: Schleifen und Härten von Klingen
+- Metall, Druckbehälterprüfung: Abdrücken von Behältern in der Prüfhalle
+- Holz, Zaunbau: Imprägnieren und Aufstellen von Zaunfeldern
+- Metall, Reinigungsgerätebau: Hochdruckreiniger am Prüfstand
+- Metall, Feuerlöscherservice: Prüfen und Befüllen von Löschern
+- Holz, Gießereimodellbau: Modelle fräsen und lackieren
+- Metall, Textilmaschinenbau: Wartung beim Kunden an laufenden Anlagen
+- Metall, Wasserbau: Wartung von Schleusentoren am Wasser
+- Metall, Grillgerätefertigung: Emaillieren und Montage von Brennerteilen
 
 Ändere nichts außer deiner Vorschlagsdatei. Antworte am Ende nur mit einer Zeile: Zahl der Aufträge, davon zu vorgemerkten Themen.
