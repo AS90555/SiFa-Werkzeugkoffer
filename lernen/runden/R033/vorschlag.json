@@ -1,0 +1,20 @@
+{"runde": "R033",
+ "merkmale": [],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "kraetze", "name": "Krätze, Zinkasche, Schlacke von der Schmelze", "merkmale": ["m.staub", "m.heiss"],
+   "anlass": [{"kennung": "R033-05", "stelle": "Die Krätze ist grau und staubt beim Abziehen"}]}
+ ],
+ "woerter": [
+  {"worte": ["krätze", "zinkkrätze", "zinkasche"], "material": ["kraetze"]},
+  {"worte": ["druckluftschlauch", "mit druckluft"], "vorgang": "abblasen"},
+  {"worte": ["steigleiter"], "ausfuehrung": "leiter"}
+ ],
+ "regeln": [],
+ "nicht_aufgenommen": [
+  {"thema": "Ausrutschen auf dem Gitterrost dicht vor dem heißen Ofen", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R033-05", "stelle": "der Mitarbeiter steht dabei auf einem Gitterrost direkt vor dem Ofen"}]},
+  {"thema": "Schieben eines schweren Behälters von Hand über den Hallenboden belastet Rücken und Gelenke", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R033-05", "stelle": "wird am Schichtende von Hand in eine Mulde am Hallentor geschoben"}]}
+ ],
+ "erledigt": ["Staub der Zinkasche beim Abziehen und Schaufeln"]}
