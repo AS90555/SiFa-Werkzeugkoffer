@@ -1,0 +1,27 @@
+{"id":"R033-03","name":"R033-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Spritzgießmaschine für Gartenmöbelteile","bereich":"Kunststoffverarbeitung","personen":1,"umgebung":["kalt","boden","zwangshaltung","taktarbeit"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"spritzgiessen","ausfuehrung":"halbautomat","material":["heisses_werkstueck","prozessrauch"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"hebezeug","material":["anlage"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"eine Rückenlehne wiegt etwa vier Kilo, die Tischplatte deutlich mehr","fehlt":"Eindeutiges Gewicht je Griff; Tischplatte unbekannt, last_kg bleibt offen"},
+  {"text":"Die Maschine läuft im Takt, etwa alle eineinhalb Minuten ein neues Teil","fehlt":"Griffe je Stunde nicht ausdrücklich genannt, griffe_h bleibt offen"},
+  {"text":"überall liegt Granulat","fehlt":"Material Kunststoffgranulat"},
+  {"text":"Das Werkzeug öffnet sich nach oben, die Maschine fährt hydraulisch auf","fehlt":"Ausführung Spritzgießmaschine mit Entnahme von Hand zwischen den Formhälften; als Halbautomat angenommen"},
+  {"text":"Der Geruch ist süßlich-chemisch, man riecht das Material vom Heizen","fehlt":"Stoff mit Datenblatt unbekannt; als Prozessrauch erfasst"}
+ ],
+ "maengel":[
+  {"text":"Die Schutztür ist offen, weil das Teil sonst nicht herauskommt","art":"schutzeinrichtung","gegenstand":"Schutztür der Spritzgießmaschine"},
+  {"text":"Der Not-Halt-Taster ist mit Klebeband überklebt","art":"schutzeinrichtung","gegenstand":"Not-Halt-Taster"},
+  {"text":"Eine Absaugung über der Maschine gibt es nicht","art":"lueftung","gegenstand":"Absaugung über der Maschine"},
+  {"text":"man hält sie mit bloßen Händen oder mit einem Lappen","art":"psa","gegenstand":"Handschutz bei warmen Teilen"},
+  {"text":"überall liegt Granulat, der Boden ist glatt","art":"weg_boden","gegenstand":"Boden mit Granulat"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"dann greift man von Hand zwischen die Formhälften und zieht das Teil heraus","sicher":false},
+  {"schritt":2,"stelle":"Gerüstet wird der Werkzeugwechsel vom Einrichter mit einem Kran","sicher":true},
+  {"schritt":3,"stelle":"gereinigt wird der Boden mit einem Besen","sicher":true}
+ ]}

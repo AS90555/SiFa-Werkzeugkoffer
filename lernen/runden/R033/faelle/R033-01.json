@@ -1,0 +1,29 @@
+{"id":"R033-01","name":"R033-01","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Elektrolyt (Batteriesäure) der Blei-Säure-Batterien","material":"beize_saeure","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Ladestation für Staplerbatterien","bereich":"Nebenraum neben dem Plattenlager","personen":2,"umgebung":["stickig","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["schweres_geraet"]},
+   {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":["schweres_geraet"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["oel_schmierstoff","beize_saeure"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Dann fährt man sie zu einem der vier Ladegeräte; die Batterie wird nach dem Laden vom Stapler zurück gerollt","fehlt":"Ausführung für den Rollwagen (nicht Handhubwagen); als Ziehen und Schieben von Hand angenommen"},
+  {"text":"Die Ladezeit dauert acht Stunden","fehlt":"Vorgang Batterie laden am Ladegerät (Ladegase, Überwachung); nicht als Schritt angelegt"},
+  {"text":"Gerüstet wird der Platz vom Schichtführer","fehlt":"Beschreibung, was beim Rüsten getan wird; kein Schritt"},
+  {"text":"gereinigt wird einmal pro Woche vom Lagerpersonal mit einem Besen und Wasser","fehlt":"Material Elektrolytlache oder Verschmutzung am Boden für das Kehren"},
+  {"text":"Gewogen wird nichts, die Batterien sind schwer","fehlt":"Gewicht der Batterie nicht genannt, Angabe last_kg bleibt offen"},
+  {"text":"Ein Entlüftungsventil gibt es nicht, nur die Tür; es riecht leicht säuerlich","fehlt":"Material Ladegase oder Säuredämpfe als freigesetzter Stoff"}
+ ],
+ "maengel":[
+  {"text":"die Kabel hängen teilweise lose von der Decke","art":"elektrik","gegenstand":"Kabel der Ladegeräte"},
+  {"text":"an zwei Steckdosen sind Verlängerungen mit Mehrfachsteckern angeschlossen","art":"elektrik","gegenstand":"Verlängerungen mit Mehrfachsteckern"},
+  {"text":"Am Boden liegt eine Pfütze aus Elektrolyt, die schon länger da zu sein scheint","art":"weg_boden","gegenstand":"Boden mit Elektrolytlache"},
+  {"text":"Ein Entlüftungsventil gibt es nicht, nur die Tür","art":"lueftung","gegenstand":"Raumlüftung der Ladestation"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"jeweils mit einem Kran aus dem Stapler gehoben","sicher":true},
+  {"schritt":2,"stelle":"auf einen Rollwagen gestellt. Dann fährt man sie zu einem der vier Ladegeräte","sicher":false},
+  {"schritt":3,"stelle":"die Pole mit einer Drahtbürste gereinigt und mit Fett eingestrichen","sicher":true},
+  {"schritt":4,"stelle":"gereinigt wird einmal pro Woche vom Lagerpersonal mit einem Besen und Wasser","sicher":true}
+ ]}

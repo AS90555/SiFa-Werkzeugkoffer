@@ -1,0 +1,24 @@
+{"id":"R033-04","name":"R033-04","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Bremsenreiniger","material":"kaltreiniger","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Rollenprüfstand für Bremsprüfung","bereich":"Werkstatt eines Kleinfahrzeugservice","personen":2,"umgebung":["werkstatt","laerm_umgebung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["bremsbelagstaub"]}
+  ]}],
+ "wuensche":[
+  {"text":"Hier wird auf dem Rollenprüfstand die Bremse geprüft; die Rollen laufen bis etwa sechzig Stundenkilometer, dann bremst der Fahrer voll","fehlt":"Ausführung Rollenprüfstand mit Elektromotor; Schritt Bremsprüfung weggelassen"},
+  {"text":"Der Fahrer setzt das Fahrzeug mit einem Vorderrad und einem Hinterrad auf die Rollen","fehlt":"Vorgang Fahrzeug auf den Prüfstand fahren und Material Quad oder Motorroller"},
+  {"text":"Das Fahrzeug wird nur mit einem Spanngurt am Lenker gesichert","fehlt":"Material Quad oder Motorroller für Ladung sichern; Schritt weggelassen"},
+  {"text":"gereinigt wird mit einem Druckluftschlauch","fehlt":"Druckluftschlauch als Ausführung; als Von Hand angenommen"},
+  {"text":"jeder Fahrer schaltet die Anlage selbst ein","fehlt":"Mangelart oder Umgebung für Bedienung durch wechselnde Fahrer ohne Einweisung"},
+  {"text":"Gerüstet wird die Maschine vom Meister","fehlt":"Beschreibung, was beim Rüsten getan wird; kein Schritt"}
+ ],
+ "maengel":[
+  {"text":"Ein Abdeckgitter fehlt, die Rollen liegen offen","art":"schutzeinrichtung","gegenstand":"Abdeckgitter der Rollen"},
+  {"text":"Das Fahrzeug wird nur mit einem Spanngurt am Lenker gesichert, der hängt an einer Stahlkette","art":"last_ungesichert","gegenstand":"Fahrzeug auf dem Prüfstand"},
+  {"text":"Die Rollen sind verschmiert und laufen stellenweise ungleichmäßig","art":"arbeitsmittel_defekt","gegenstand":"Rollen des Prüfstands"},
+  {"text":"gereinigt wird mit einem Druckluftschlauch, dabei wirbeln Staub und Bremsabrieb hoch","art":"arbeitsweise","gegenstand":"Reinigen mit Druckluft"},
+  {"text":"der Abzug läuft nur nebenbei","art":"lueftung","gegenstand":"Abzug in der Werkstatt"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"gereinigt wird mit einem Druckluftschlauch, dabei wirbeln Staub und Bremsabrieb hoch","sicher":false}
+ ]}

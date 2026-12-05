@@ -1,0 +1,31 @@
+{"id":"R033-02","name":"R033-02","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Montagelinie für Schränke","bereich":"Möbelfertigung","personen":6,"umgebung":["halle","taktarbeit","zeitdruck","laerm_umgebung","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"einsetzen","ausfuehrung":"von_hand","material":["plattenware"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["plattenware","beschlag"]},
+   {"vorgang":"foerdern","ausfuehrung":"stetigfoerderer","material":["plattenware"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["plattenware"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["holzstaub"]}
+  ]}],
+ "wuensche":[
+  {"text":"genau in dieser Viertelstunde übergibt der Frühschichtführer dem Spätdienst die offenen Teile","fehlt":"Schichtübergabe als Vorgang oder Umgebung (Ablenkung bei der Übergabe)"},
+  {"text":"Rüsten macht der Vorarbeiter am Anfang der Schicht","fehlt":"Beschreibung, was beim Rüsten getan wird; kein Schritt"},
+  {"text":"Pausen sind um neun und um eins, werden aber oft verkürzt","fehlt":"Stammdaten für Pausen und Arbeitszeit"},
+  {"text":"jeder stellt sie selbst ein (Drehmomentbegrenzung)","fehlt":"Mangelart oder Umgebung für eigenmächtig eingestellte Maschinenwerte"},
+  {"text":"Gereinigt wird nach Feierabend mit Druckluft","fehlt":"Druckluftpistole als Ausführung; als Von Hand angenommen"},
+  {"text":"die Platten kommen auf Rollen über ein Förderband","fehlt":"Gewicht der Platten nicht genannt, last_kg und griffe_h bleiben offen"}
+ ],
+ "maengel":[
+  {"text":"Heute liegen Leisten am Boden","art":"weg_boden","gegenstand":"Leisten am Boden der Linie"},
+  {"text":"das Band steht an einer Stelle still, der Mann daneben hebt die Platten von Hand über die Lücke","art":"arbeitsweise","gegenstand":"Platten von Hand über die Förderlücke heben"},
+  {"text":"Gereinigt wird nach Feierabend mit Druckluft, dabei fliegen die Späne durch die Halle","art":"arbeitsweise","gegenstand":"Reinigen mit Druckluft"},
+  {"text":"Der Staub hängt in der Luft, man sieht ihn im Licht vom Fenster","art":"lueftung","gegenstand":"Staub in der Hallenluft"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"jeder setzt sein Teil ein","sicher":true},
+  {"schritt":2,"stelle":"schraubt mit einem Akkuschrauber nach","sicher":true},
+  {"schritt":3,"stelle":"Die Platten kommen auf Rollen über ein Förderband","sicher":true},
+  {"schritt":4,"stelle":"der Mann daneben hebt die Platten von Hand über die Lücke","sicher":true},
+  {"schritt":5,"stelle":"Gereinigt wird nach Feierabend mit Druckluft, dabei fliegen die Späne durch die Halle","sicher":false}
+ ]}

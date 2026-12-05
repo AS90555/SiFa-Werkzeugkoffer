@@ -1,0 +1,24 @@
+{"id":"R033-05","name":"R033-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Schmelzofen Zinkdruckguss, Krätze abziehen","bereich":"Zinkdruckgussfertigung","personen":2,"umgebung":["sommerwaerme","dunkel"],"angaben":{},
+  "schritte":[
+   {"vorgang":"giessen","ausfuehrung":"von_hand","material":["metallschmelze","prozessrauch"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":[]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Die Krätze wird in einen offenen Stahlbehälter geschoben und am Schichtende von Hand in eine Mulde am Hallentor geschoben","fehlt":"Material Krätze (Zinkabfall, staubt); Gewicht des Behälters unbekannt, daher kein Material und keine Last"},
+  {"text":"Die zweite Person füllt nach und bedient die Dosierung","fehlt":"Schritt Nachfüllen und Dosieren der Schmelze (Ausführung der Dosierung nicht genannt), deshalb weggelassen"},
+  {"text":"Die Tiegel werden alle paar Monate von der Instandhaltung mit Kran gewechselt","fehlt":"Material Tiegel; Schritt als Heben mit Kran ohne Material angelegt"},
+  {"text":"Gereinigt wird am Schichtende mit Besen und Schaufel","fehlt":"Material Krätze oder Zinkstaub am Boden"},
+  {"text":"Lüftung gibt es nur über zwei Dachlüfter","fehlt":"Umgebung für unzureichende Lüftung ohne Hitze (nur als Mangel notiert)"},
+  {"text":"Der Mitarbeiter steht auf einem Gitterrost direkt vor dem Ofen mit einer einen Meter langen Kelle","fehlt":"Umgebung oder Angabe für Nähe zur Schmelze und Spritzgefahr"}],
+ "maengel":[
+  {"text":"Schutzhandschuhe und Gesichtsschild hängen an einem Haken etwas abseits, werden aber nicht immer getragen","art":"psa","gegenstand":"Schutzhandschuhe und Gesichtsschild"},
+  {"text":"Die Beleuchtung über dem Ofen ist schwach, man sieht die Oberfläche schlecht","art":"beleuchtung","gegenstand":"Beleuchtung über dem Ofen"},
+  {"text":"Lüftung gibt es nur über zwei Dachlüfter","art":"lueftung","gegenstand":"Lüftung der Halle"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Krätze wird mit einer langstieligen Stahlkelle von Hand von der Oberfläche abgezogen","sicher":true},
+  {"schritt":2,"stelle":"wird am Schichtende von Hand in eine Mulde am Hallentor geschoben","sicher":false},
+  {"schritt":3,"stelle":"die Tiegel werden alle paar Monate gewechselt, dafür kommt ein Kran zum Einsatz","sicher":false},
+  {"schritt":4,"stelle":"Gereinigt wird der Bereich am Schichtende ... mit Besen und Schaufel","sicher":true}]}

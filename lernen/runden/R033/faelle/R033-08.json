@@ -1,0 +1,21 @@
+{"id":"R033-08","name":"R033-08","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kühlschmierstoff","material":"kuehlschmierstoff","sdb":null,"h":[]},
+  {"id":"s2","name":"Reinigungsmittel auf Lösemittelbasis","material":"kaltreiniger","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Reinigung der Dreh- und Fräsmaschinen","bereich":"Fertigung Maschinenbau","personen":1,"umgebung":["werkstatt"],"angaben":{},
+  "schritte":[
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["metallspaene","kuehlschmierstoff","anlage"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["kaltreiniger","anlage"]}]}],
+ "wuensche":[
+  {"text":"Mit einer Druckluftpistole, die mit rund sechs bar läuft","fehlt":"Ausführung Druckluftpistole; Angabe Druck in bar"},
+  {"text":"In der Nähe läuft die Schweißerei weiter, es gibt einen Schweißplatz ein paar Meter entfernt","fehlt":"Umgebung Nachbararbeit Schweißen ohne ausdrücklich genannten Funkenflug, daher nicht gewählt (offener Kanister mit Lösemittel in der Nähe)"},
+  {"text":"Die Reinigung dauert zehn bis fünfzehn Minuten je Maschine und wird ohne Pause gemacht","fehlt":"Angabe Dauer oder Häufigkeit"},
+  {"text":"gelüftet wird nur über ein Fenster am Hallenende","fehlt":"Umgebung für schwache Lüftung bei hoher Decke (nur als Mangel notiert)"}],
+ "maengel":[
+  {"text":"Dabei fliegen sie quer durch den Raum","art":"arbeitsweise","gegenstand":"Abblasen der Späne mit Druckluft"},
+  {"text":"Der Kanister steht offen neben der Maschine","art":"stoff_lagerung","gegenstand":"Kanister mit Reiniger auf Lösemittelbasis"},
+  {"text":"Die Schutzbrille hängt am Regal und wird oft nicht aufgesetzt","art":"psa","gegenstand":"Schutzbrille"},
+  {"text":"Am Schaltkasten der Maschine liegen Späne und Öl, der Deckel ist nicht immer geschlossen","art":"elektrik","gegenstand":"Schaltkasten der Maschine"},
+  {"text":"gelüftet wird nur über ein Fenster am Hallenende","art":"lueftung","gegenstand":"Lüftung der Werkstatt"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Mit einer Druckluftpistole ... werden die Späne von den Führungen und aus dem Arbeitsraum geblasen","sicher":true},
+  {"schritt":2,"stelle":"mit einem Lappen oder einer Sprühflasche Reinigungsmittel auf Lösemittelbasis aufgetragen","sicher":true}]}

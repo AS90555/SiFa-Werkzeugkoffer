@@ -1,0 +1,22 @@
+{"id":"R033-07","name":"R033-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Werkzeugwechsel an der Tiefziehpresse","bereich":"Pressenstraße Blechumformung","personen":3,"umgebung":["gefahrbereich","laerm_umgebung","boden","zeitdruck"],"angaben":{},
+  "schritte":[
+   {"vorgang":"anschlagen","ausfuehrung":"hebezeug","material":[]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":[]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"presse","material":["anlage"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Das Werkzeug ist ein schwerer Stahlblock, rund vier Tonnen","fehlt":"Material Pressenwerkzeug oder Stahlblock über eine Tonne (stahlplatte_schwer passt nur für Platten über hundert Kilo)"},
+  {"text":"Die Presse läuft im Hintergrund","fehlt":"Schritt Maschine bedienen für die laufende Presse: unklar, ob dieselbe Presse und welche Ausführung"},
+  {"text":"Gereinigt wird die Werkzeugauflage mit Druckluft","fehlt":"Ausführung Druckluftpistole von Hand"},
+  {"text":"Der Kranführer sitzt in der Kabine am Hallenende und sieht den Vorgang nicht immer vollständig","fehlt":"Umgebung für fehlende Sichtverbindung beim Kranbetrieb (nur als Mangel notiert)"}],
+ "maengel":[
+  {"text":"Dafür muss man unter dem Stößel zwischen den Werkzeughälften stehen, wenn das Werkzeug fast ausgerichtet ist","art":"arbeitsweise","gegenstand":"Stehen unter dem Stößel"},
+  {"text":"Der Kranführer sitzt in der Kabine am Hallenende und sieht den Vorgang nicht immer vollständig","art":"arbeitsweise","gegenstand":"Kranführung ohne Sicht auf den Vorgang"},
+  {"text":"Am Boden unter der Presse liegt meistens Hydrauliköl","art":"weg_boden","gegenstand":"Boden unter der Presse"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Mitarbeiter am Boden legt die Anschlagmittel an und gibt Zeichen","sicher":true},
+  {"schritt":2,"stelle":"Das alte Werkzeug wird aus der Presse gehoben, das neue eingesetzt","sicher":true},
+  {"schritt":3,"stelle":"mit Spannpratzen festgeschraubt; Gerüstet wird ein- bis zweimal in der Woche","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird die Werkzeugauflage mit Druckluft","sicher":false}]}

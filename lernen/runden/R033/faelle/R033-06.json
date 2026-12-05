@@ -1,0 +1,23 @@
+{"id":"R033-06","name":"R033-06","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Staubsilo der Schleifstraße reinigen","bereich":"Staubsilo Schleifstraße","personen":2,"umgebung":["silo","witterung","dunkel","eng"],"angaben":{"einstieg":true},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"absauganlage","material":["anlage","schleifstaub"]},
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["schleifstaub"]}]}],
+ "wuensche":[
+  {"text":"Eine Person steigt außen auf die Steigleiter","fehlt":"Ausführung feste Steigleiter am Silo (nur Leiter oder Tritt vorhanden); Material für Höhenarbeit nicht nötig"},
+  {"text":"Der Schneckenauslauf läuft beim Reinigen manchmal weiter","fehlt":"Umgebung oder Material für laufende Förderschnecke am Auslauf (nur als Mangel notiert)"},
+  {"text":"Die zweite Person steht unten am Auslauf","fehlt":"eigener Schritt für Arbeiten am Auslauf"},
+  {"text":"Der Staub ist fein und hell, bei trockenem Wetter steht er wie eine Wolke über dem Deckel","fehlt":"Umgebung oder Material für Staubwolke im Freien"},
+  {"text":"Die Leiter ist außen mit Regen nass und rutschig, im Winter liegt Schnee darauf","fehlt":"Umgebung für nasse oder vereiste Leiter, nur als Witterung und Mangel gefasst"}],
+ "maengel":[
+  {"text":"Unten am Silo sitzt ein Schneckenauslauf, der läuft beim Reinigen manchmal weiter, weil der Schalter an der Schaltwarte nicht abgeschaltet wird","art":"schutzeinrichtung","gegenstand":"Schneckenauslauf am Silo"},
+  {"text":"Vor dem Arbeiten wird der Auslauf nicht immer abgesperrt","art":"schutzeinrichtung","gegenstand":"Auslauf des Silos"},
+  {"text":"Hilfsmittel für die Höhe gibt es keine","art":"hilfsmittel","gegenstand":"Absturzsicherung oder Hilfsmittel für die Höhe"},
+  {"text":"Die Leiter ist außen mit Regen nass und rutschig, im Winter liegt Schnee darauf","art":"weg_boden","gegenstand":"Steigleiter"},
+  {"text":"Innen ist es eng und dunkel, eine Lampe hängt oben","art":"beleuchtung","gegenstand":"Beleuchtung im Silo"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"schiebt von oben mit einem langen Stab den verklumpten Staub nach; Das Reinigen macht die Instandhaltung","sicher":true},
+  {"schritt":2,"stelle":"Eine Person steigt außen auf die Steigleiter","sicher":false},
+  {"schritt":3,"stelle":"Der Bereich wird nach der Reinigung nur grob gefegt","sicher":true}]}
