@@ -1,0 +1,19 @@
+{"id":"R032-07",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","grund":"Der Mangel-Eintrag nennt die ungeschützte, berührbare Ofenhaube, Maßnahme Schutzeinrichtung wirksam machen passt."},
+  {"nr":2,"urteil":"getroffen","system":"Brand oder Staubexplosion","grund":"Aufgewirbelter Pulverstaub, Maßnahmen Ablagerungen entfernen und Zündquellen vermeiden passen."},
+  {"nr":3,"urteil":"getroffen","system":"Atemwegserkrankung durch Staub","grund":"Pulverstaub, Maßnahmen Absaugung und Atemschutz passen."},
+  {"nr":4,"urteil":"getroffen","system":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","grund":"Heben von 25 Kilo, Maßnahme Hebehilfe passt."},
+  {"nr":5,"urteil":"getroffen","system":"Gehörschaden durch Lärm","grund":"Lauter Ventilator, Maßnahme Gehörschutz passt."},
+  {"nr":6,"urteil":"getroffen","system":"Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge","grund":"Taktarbeit und knappe Pausen, Maßnahme Arbeitsabläufe gestalten passt."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf","urteil":"berechtigt","grund":"Am Ofeneingang flimmert die Hitze, die Haube ist berührbar."},
+  {"gefaehrdung":"Belastung durch Kälte, Hitze oder Zugluft","urteil":"berechtigt","grund":"Hitze am Ofeneingang."},
+  {"gefaehrdung":"Muskel-Skelett-Beschwerden durch Zwangshaltung","urteil":"berechtigt","grund":"Der Bediener arbeitet ständig in gebückter Haltung."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"Bedienung von Pulverkabine und Ofen, Unterweisung und Betriebsanweisung gehören dazu."},
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"Pulverreste werden mit Druckluft abgeblasen."},
+  {"gefaehrdung":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","urteil":"berechtigt","grund":"Die Absaugung läuft, aber die Tür zur Halle steht offen."},
+  {"gefaehrdung":"Hand-Arm-Beschwerden durch gleichförmige Arbeit","urteil":"typisch","grund":"Von Hand geführte Pulverpistole und Auflegen der Teile im Takt der Kette sind gleichförmige Handarbeit."},
+  {"gefaehrdung":"Schnitt- und Stichverletzung","urteil":"unbegruendet","grund":"Das Protokoll nennt keine scharfen Kanten, nur Stahlprofile mit Rippen."}
+ ]}

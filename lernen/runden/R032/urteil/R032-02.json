@@ -1,0 +1,15 @@
+{"id":"R032-02",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf","grund":"Verbrennung am heißen Kleber, die Maßnahme hitzebeständige Handschuhe passt zum Anfassen des frischen Klebers."},
+  {"nr":2,"urteil":"verfehlt","system":null,"grund":"Der Eintrag Unfall durch gefährliche Arbeitsweise nennt weder Brand noch Entzündung; Brand oder Staubexplosion meint die Staubschicht, nicht das erwärmte Papier."},
+  {"nr":3,"urteil":"verfehlt","system":null,"grund":"Die Einträge zum elektrischen Schlag meinen Stromschlag, nicht Stolpern oder Herunterreißen der heißen Pistole."},
+  {"nr":4,"urteil":"getroffen","system":"Atemwegserkrankung durch Holzstaub","grund":"Gleiche Gefahr, Maßnahmen zu Staubbeseitigung durch Saugen passen zu Staub auf dem Arbeitsplatz."},
+  {"nr":5,"urteil":"getroffen","system":"Muskel-Skelett-Beschwerden durch Zwangshaltung","grund":"Dauerndes Vorbeugen, Maßnahme Arbeitshöhe und Erreichbarkeit gestalten passt."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Brand oder Staubexplosion","urteil":"typisch","grund":"Späne und feiner Staub liegen auf dem Arbeitsplatz, Heißklebepistole als Wärmequelle."},
+  {"gefaehrdung":"Schnitt- und Stichverletzung","urteil":"berechtigt","grund":"Scheren und Cutter liegen neben dem Stück."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"Die Pistole stellt jeder selbst ein und wechselt die Sticks; Unterweisung und Betriebsanweisung gehören dazu."},
+  {"gefaehrdung":"Elektrischer Schlag, Störlichtbogen","urteil":"berechtigt","grund":"Kabel der Pistole und Verlängerung hängen über die Tischkante, Steckdosenleiste liegt am Boden."},
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"Die Pistole wird einfach auf den Holztisch gelegt, das Papier darunter wird warm."}
+ ]}

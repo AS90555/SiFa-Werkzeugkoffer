@@ -1,0 +1,15 @@
+{"id":"R032-01",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Absturz aus der Höhe","grund":"Der Mangel-Eintrag nennt die alte Leiter mit angerosteter Sprosse, die Maßnahme Absturzsicherung herstellen passt zum Sturz in den Schacht."},
+  {"nr":2,"urteil":"getroffen","system":"Absturz aus der Höhe","grund":"Der Eintrag zur offenen Öffnung im Boden verlangt Öffnungen abdecken oder umwehren, das passt zum ungesicherten Schachtrand."},
+  {"nr":3,"urteil":"getroffen","system":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","grund":"Gemeint ist das Einatmen von Kraftstoffdämpfen, die Maßnahme wirksam lüften passt zur Ursache im Schacht."},
+  {"nr":4,"urteil":"verfehlt","system":null,"grund":"Der Eintrag zu den Abgasen heißt nur Unfall durch gefährliche Arbeitsweise und nennt keine Vergiftung; die Einatmen-Gefährdung ist schon für die Schachtdämpfe vergeben."},
+  {"nr":5,"urteil":"getroffen","system":"Brand oder Explosion durch entzündbare Stoffe oder Gase","grund":"Entzündbare Dämpfe, Maßnahme Zündquellen fernhalten passt zum Benzinmotor neben dem Schacht."},
+  {"nr":6,"urteil":"getroffen","system":"Verätzung, Reizung oder Verkleben von Haut und Augen","grund":"Hautreizung durch Öl, Maßnahme geeignete Schutzhandschuhe passt zu den vollgesogenen Baumwollhandschuhen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"Das Protokoll nennt den Saugwagen mit Benzinmotor direkt neben dem Schacht, Abgase ziehen über den Hof."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"Baumwollhandschuhe sind vollgesogen, eine Atemschutzmaske sieht der Sprecher nicht."},
+  {"gefaehrdung":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","urteil":"unbegruendet","grund":"Das Protokoll nennt keine Last; der Mangel-Eintrag entsteht nur aus dem fehlenden Gasmessgerät und ist falsch zugeordnet."},
+  {"gefaehrdung":"Infektion durch Krankheitserreger bei Kontakt mit Menschen, Tieren, Abwasser oder Abfall","urteil":"unbegruendet","grund":"Das Protokoll nennt Öl, Schlamm und Kraftstoff, aber keine Krankheitserreger."}
+ ]}

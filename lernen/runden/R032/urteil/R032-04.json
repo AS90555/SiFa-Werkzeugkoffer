@@ -1,0 +1,17 @@
+{"id":"R032-04",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Brand oder Staubexplosion","grund":"Staub auf Boden und Leitungen, Maßnahmen Reinigungsplan und Zündquellen vermeiden passen."},
+  {"nr":2,"urteil":"getroffen","system":"Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf","grund":"Warme Reinigungsklappe, Maßnahme hitzebeständige Handschuhe passt."},
+  {"nr":3,"urteil":"verfehlt","system":null,"grund":"Kohlenmonoxid im geschlossenen Raum wird von keinem Eintrag gemeint; die Alleinarbeit-Gefährdung meint verspätete Hilfe."},
+  {"nr":4,"urteil":"getroffen","system":"Gehörschaden durch Lärm","grund":"Dauernd laufendes Gebläse, Maßnahmen Gehörschutz und Lärmminderung passen."},
+  {"nr":5,"urteil":"getroffen","system":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","grund":"Tragen des Aschebehälters von Hand, Maßnahme Hebehilfe passt."},
+  {"nr":6,"urteil":"verfehlt","system":null,"grund":"Unerwarteter Anlauf im Sonderbetrieb meint das Wiederanlaufen bei Wartung, nicht das Erfassen durch die Schnecke bei der Kontrolle."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Unerwarteter Anlauf im Sonderbetrieb","urteil":"typisch","grund":"Wartung an Kessel und Schnecke durch eine Person gehört typischerweise zum Sonderbetrieb."},
+  {"gefaehrdung":"Atemwegserkrankung durch Holzstaub","urteil":"berechtigt","grund":"Staub auf Boden, Rohren und Gebläse wird mit Druckluft ausgeblasen."},
+  {"gefaehrdung":"Atemwegserkrankung durch Staub","urteil":"berechtigt","grund":"Staub wird mit Druckluft ausgeblasen, also aufgewirbelt."},
+  {"gefaehrdung":"Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät","urteil":"berechtigt","grund":"Die Person ist allein im Raum."},
+  {"gefaehrdung":"Brand oder Explosion durch entzündbare Stoffe oder Gase","urteil":"typisch","grund":"Asche aus der Holzfeuerung wird in einen Eimer geschaufelt, Glutnester sind dabei typisch."},
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"Staub wird mit Druckluft ausgeblasen."}
+ ]}

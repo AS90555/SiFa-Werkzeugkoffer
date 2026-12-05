@@ -1,0 +1,16 @@
+{"id":"R032-05",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","grund":"Der Mangel-Eintrag nennt offene Tür und fehlende Abdeckung am Spindelkopf, die Maßnahme Schutzeinrichtung wirksam machen passt."},
+  {"nr":2,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Arbeiten unter Spannung bei offenem Schaltschrank, Maßnahme spannungsfreien Zustand herstellen passt."},
+  {"nr":3,"urteil":"getroffen","system":"Schwebende Last fällt herab","grund":"Kranlast bis 80 Kilo, Maßnahmen Anschlagmittel prüfen und niemand unter der Last passen."},
+  {"nr":4,"urteil":"getroffen","system":"Stolpern, Rutschen, Stürzen","grund":"Der Mangel-Eintrag nennt den nassen Boden mit Spänen, Maßnahme Verunreinigungen beseitigen passt."},
+  {"nr":5,"urteil":"getroffen","system":"Haut- und Atemwegserkrankung durch Kühlschmierstoff","grund":"Kühlschmierstoff spritzt, Maßnahmen Hautschutz, Handschuhe und Absaugung passen."},
+  {"nr":6,"urteil":"getroffen","system":"Gehörschaden durch Lärm","grund":"Laute Maschine, Maßnahme Gehörschutz passt."},
+  {"nr":7,"urteil":"getroffen","system":"Unfall oder Fehlgriff durch unzureichende Beleuchtung","grund":"Schwache Beleuchtung über der Zelle, Maßnahme angemessene Beleuchtung passt."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Unerwarteter Anlauf im Sonderbetrieb","urteil":"typisch","grund":"Der Inbetriebnehmer stellt im Einrichtbetrieb Werkstücke im Inneren der Zelle ein."},
+  {"gefaehrdung":"Schnitt- und Stichverletzung","urteil":"berechtigt","grund":"Späne fliegen und der Boden ist mit Metallspänen übersät."},
+  {"gefaehrdung":"Atemwegserkrankung durch Staub","urteil":"berechtigt","grund":"Gereinigt wird mit Druckluft ohne Absaugung."},
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"Der Inbetriebnehmer steht im Einrichtbetrieb im Inneren der Zelle, Reinigung mit Druckluft."}
+ ]}

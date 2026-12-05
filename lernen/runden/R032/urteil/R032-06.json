@@ -1,0 +1,16 @@
+{"id":"R032-06",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Unerwarteter Anlauf im Sonderbetrieb","grund":"Förderer nicht gesperrt, Maßnahme abschalten und gegen Wiedereinschalten sichern passt."},
+  {"nr":2,"urteil":"getroffen","system":"Einzug von Hand oder Arm","grund":"Freiliegende Zahnräder und Umlenkrollen, Maßnahme Einzugsstellen verkleiden passt."},
+  {"nr":3,"urteil":"verfehlt","system":null,"grund":"Kein Eintrag nennt Absturz; Unfall durch gefährliche Arbeitsweise ist zu allgemein und nennt den Sturz nicht."},
+  {"nr":4,"urteil":"getroffen","system":"Stolpern, Rutschen, Stürzen","grund":"Der Mangel-Eintrag nennt Betonkanten und glatten Boden bei Regen, Maßnahme Verkehrswege freihalten passt."},
+  {"nr":5,"urteil":"getroffen","system":"Infektion durch Krankheitserreger bei Kontakt mit Menschen, Tieren, Abwasser oder Abfall","grund":"Ratten und Vögel, Maßnahmen Waschgelegenheit und nicht essen passen."},
+  {"nr":6,"urteil":"getroffen","system":"Atemwegserkrankung durch Holzstaub","grund":"Gleiche Gefahr Holzstaub, die Maßnahmen zu Staubbeseitigung passen zum Staub aus den Spänen."},
+  {"nr":7,"urteil":"verfehlt","system":null,"grund":"Keine Gefährdung zu Muskel-Skelett-Belastung durch Schaufeln in der Liste."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Brand oder Staubexplosion","urteil":"typisch","grund":"Sägespäne und Staub am Förderer gehören typisch zu Staubbrand."},
+  {"gefaehrdung":"Belastung und Unfallgefahr durch Witterung im Freien","urteil":"berechtigt","grund":"Es regnet, der Boden ist glatt, Arbeit draußen."},
+  {"gefaehrdung":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","urteil":"berechtigt","grund":"An der Antriebsseite fehlt eine Abdeckung, der Hauptschalter hängt ohne Schloss."},
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"Der Schlosser steigt auf das Geländer zum Kettenspanner."}
+ ]}
