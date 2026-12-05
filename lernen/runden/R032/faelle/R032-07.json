@@ -1,0 +1,27 @@
+{"id":"R032-07","name":"R032-07","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Pulverlack","material":"pulverlack","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Pulverkabine und Durchlaufofen","bereich":"Lackierstraße der Heizkörperfertigung","personen":2,"umgebung":["hitze","laerm_umgebung","zwangshaltung","taktarbeit"],"angaben":{"last_kg":25,"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["stahlprofil"]},
+   {"vorgang":"pulverbeschichten","ausfuehrung":"handmaschine","material":["pulverlack"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"vollautomat","material":["heisses_maschinenteil"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["pulverlack"]}
+  ]}],
+ "wuensche":[
+  {"text":"Am Brenner hört man ein ständiges Rauschen.","fehlt":"Es steht nicht, ob Gas oder Öl; Brennstoff nicht benannt"},
+  {"text":"Rüsten macht der Schichtführer, der an den Brenner muss, wenn die Temperatur nicht stimmt.","fehlt":"Es steht nicht, was am Brenner getan wird; kein Schritt angelegt"},
+  {"text":"Die Pulverpistole wird von Hand geführt","fehlt":"Ausführung Pistole von Hand nicht genau in den Stammdaten; handgeführte Maschine als Näherung"},
+  {"text":"Ein Bediener betreibt die Pulverkabine und den Durchlaufofen","fehlt":"Ausführung des Ofens (Durchlaufofen) nicht eindeutig; vollautomatisch ist Näherung"},
+  {"text":"Pausen sind knapp.","fehlt":"Umgebung Zeitdruck nicht ausdrücklich genannt; nicht gewählt"}
+ ],
+ "maengel":[
+  {"text":"Die Absaugung läuft, aber die Tür zur Halle steht offen.","art":"lueftung","gegenstand":"Tür zur Halle bei laufender Absaugung"},
+  {"text":"die Ofenhaube ist ungeschützt, man kann sie berühren","art":"schutzeinrichtung","gegenstand":"Schutz der Ofenhaube"},
+  {"text":"Die Pulverreste werden am Schichtende mit Druckluft abgeblasen, aus dem Filter rieselt Staub.","art":"arbeitsweise","gegenstand":"Abblasen mit Druckluft"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Bediener hebt sie vom Wagen auf die Kette, ständig in gebückter Haltung.","sicher":true},
+  {"schritt":2,"stelle":"Die Pulverpistole wird von Hand geführt, der Sprühnebel setzt sich in der Kabine ab.","sicher":false},
+  {"schritt":3,"stelle":"Ein Bediener betreibt die Pulverkabine und den Durchlaufofen","sicher":false},
+  {"schritt":4,"stelle":"Die Pulverreste werden am Schichtende mit Druckluft abgeblasen","sicher":true}
+ ]}

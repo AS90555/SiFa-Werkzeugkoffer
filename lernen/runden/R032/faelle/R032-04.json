@@ -1,0 +1,23 @@
+{"id":"R032-04","name":"R032-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Wartung Heizanlage","bereich":"Kesselraum hinter der Tischlerei","personen":1,"umgebung":["laerm_umgebung","alleinarbeit"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","asche_glut","heisses_maschinenteil"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["asche_glut"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["holzstaub"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Heizanlage, die mit Holzresten aus der Produktion betrieben wird","fehlt":"Material oder Ausführung Holzfeuerung, Kessel mit Schnecke und Silo (Brand, Staubexplosion)"},
+  {"text":"Der Raum hat nur ein kleines Fenster, die Tür ist geschlossen.","fehlt":"Umgebung eindeutig stickig oder eng ist nicht genannt, daher nicht gewählt"},
+  {"text":"Staub liegt auf dem Boden, auf den Rohrleitungen und auf dem Gebläse","fehlt":"Umgebung Staubablagerung auf Flächen (Brand und Explosion), Material Holzstaub abgelagert"},
+  {"text":"Gerüstet wird die Anlage vom Heizungsbauer, der die Einstellungen am Bedienfeld macht.","fehlt":"Kein Vorgang am Bedienfeld beschrieben, daher kein Schritt"},
+  {"text":"Heute macht eine Person die Wartung, sie ist allein im Raum.","fehlt":"Ob Ruf- und Sichtweite besteht, ist nicht genannt; Alleinarbeit nach Wortlaut gewählt"}],
+ "maengel":[
+  {"text":"Staub liegt auf dem Boden, auf den Rohrleitungen und auf dem Gebläse, und das wird mit Druckluft ausgeblasen.","art":"arbeitsweise","gegenstand":"Staub mit Druckluft ausblasen"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Heute macht eine Person die Wartung ... die Reinigungsklappe ist noch warm.","sicher":false},
+  {"schritt":2,"stelle":"Die Asche wird in einen Metalleimer geschaufelt und von Hand zur Tonne getragen.","sicher":true},
+  {"schritt":3,"stelle":"und das wird mit Druckluft ausgeblasen.","sicher":true},
+  {"schritt":4,"stelle":"Nach der Arbeit wird der Boden mit einem Besen gekehrt","sicher":true},
+  {"schritt":5,"stelle":"und die Schnecke kontrolliert.","sicher":false}]}

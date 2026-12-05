@@ -1,0 +1,26 @@
+{"id":"R032-06","name":"R032-06","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Späneförderer (Kettenförderer) zum Silo","bereich":"Außengelände am Sägewerk","personen":2,"umgebung":["aussen","witterung","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"stetigfoerderer","material":["anlage"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"stetigfoerderer","material":["anlage","holzstaub","schimmel"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["holzstaub"]}
+  ]}],
+ "wuensche":[
+  {"text":"Zwischen den Spänen laufen Ratten umher, und Vögel haben im Gerüst genistet.","fehlt":"Material oder Umgebung für Schädlinge und Vogelnester"},
+  {"text":"Kettenglieder liegen als Ersatzteile auf dem Boden, einige Kilo schwer.","fehlt":"Es steht nicht, dass sie gehoben oder getragen werden; Material Kettenteile fehlt"},
+  {"text":"Der Schlosser steigt auf das Geländer und greift zum Kettenspanner","fehlt":"Vorgang Höhenarbeit ohne passende Ausführung (Geländer als Standfläche); nur als Mangel notiert"},
+  {"text":"Im Sommer riecht es stark nach Schimmel und moderndem Holz, Staub weht herüber.","fehlt":"Jahreszeitliche Belastung durch Schimmelsporen; Umgebung nicht eindeutig"}
+ ],
+ "maengel":[
+  {"text":"Der Förderer ist abgeschaltet, aber nicht gesperrt, der Hauptschalter hängt ohne Schloss am Schaltkasten.","art":"schutzeinrichtung","gegenstand":"fehlende Sicherung gegen Wiedereinschalten am Hauptschalter"},
+  {"text":"an der Antriebsseite fehlt eine Abdeckung, die Zahnräder liegen frei","art":"schutzeinrichtung","gegenstand":"Abdeckung an der Antriebsseite"},
+  {"text":"Der Schlosser steigt auf das Geländer und greift zum Kettenspanner, um ihn nachzustellen.","art":"arbeitsweise","gegenstand":"Standort auf dem Geländer"},
+  {"text":"darunter stehen Betonkanten, über die man stolpern kann. Es regnet, der Boden ist glatt.","art":"weg_boden","gegenstand":"Betonkanten und glatter Boden"},
+  {"text":"Kettenglieder liegen als Ersatzteile auf dem Boden","art":"weg_boden","gegenstand":"Kettenglieder auf dem Boden"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Schlosser steigt auf das Geländer und greift zum Kettenspanner, um ihn nachzustellen.","sicher":true},
+  {"schritt":2,"stelle":"Der Helfer schiebt mit der Schaufel die nassen Späne aus dem Gerinne","sicher":false},
+  {"schritt":3,"stelle":"wöchentlich wird das Gerinne mit dem Schlauch ausgespült","sicher":false}
+ ]}

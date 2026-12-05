@@ -1,0 +1,82 @@
+{
+ "id": "R032-03",
+ "name": "R032-03",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Kühlmittel der Maschinen",
+   "material": "kuehlschmierstoff",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Prüfplatz ortsveränderliche Geräte",
+   "bereich": "Metallwerkstatt",
+   "personen": 1,
+   "umgebung": [
+    "halle",
+    "boden",
+    "zeitdruck"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "elektro_betriebsmittel",
+      "oel_schmierstoff",
+      "metallspaene"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Prüfung läuft mit einem Prüfgerät, auf das man den Stecker steckt, dann werden Schutzleiter und Isolation gemessen.",
+   "fehlt": "Vorgang elektrische Geräteprüfung mit Prüfgerät (Elektroprüfung ortsveränderlicher Betriebsmittel)"
+  },
+  {
+   "text": "Der Boden am Prüfplatz ist nass vom Kühlmittel der Maschinen.",
+   "fehlt": "Umgebung nasser Boden (nur verschmutzter oder unebener Boden vorhanden), elektrische Prüfung im Nassen"
+  },
+  {
+   "text": "Eingestellt wird das Prüfgerät vom Prüfer selbst, er hat den Schlüssel.",
+   "fehlt": "Kein Vorgang beschrieben, daher kein Schritt"
+  },
+  {
+   "text": "das macht jeder selbst mit einem Lappen",
+   "fehlt": "Unklar, was gereinigt wird; kein Schritt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Eine Verlängerung hat einen Stecker mit offenen Kontakten, und die Ummantelung der Verlängerung ist eingerissen.",
+   "art": "elektrik",
+   "gegenstand": "Verlängerungsleitung"
+  },
+  {
+   "text": "das Kabel quer über den Boden gezogen",
+   "art": "elektrik",
+   "gegenstand": "Prüfkabel quer über den Boden"
+  },
+  {
+   "text": "Der Boden am Prüfplatz ist nass vom Kühlmittel der Maschinen.",
+   "art": "weg_boden",
+   "gegenstand": "Boden am Prüfplatz"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Hier prüft eine Person die ortsveränderlichen Geräte ... Schutzleiter und Isolation gemessen.",
+   "sicher": false
+  }
+ ]
+}

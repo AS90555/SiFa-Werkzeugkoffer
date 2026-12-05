@@ -1,0 +1,28 @@
+{"id":"R032-05","name":"R032-05","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kühlschmierstoff","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Bearbeitungszelle (Fräszentrum) in Inbetriebnahme","bereich":"Montagehalle","personen":2,"umgebung":["boden","laerm_umgebung","dunkel"],"angaben":{"last_kg":80},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","metallspaene","kuehlschmierstoff"]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["metallwerkstueck"]},
+   {"vorgang":"elektroarbeiten","ausfuehrung":"von_hand","material":["elektrische_anlage","elektro_betriebsmittel"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["metallspaene","anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Rüsten übernimmt der Instandhalter mit Werkzeugwagen und Hebebühne","fehlt":"Es steht nicht, was beim Rüsten an der Maschine getan wird; kein Schritt angelegt"},
+  {"text":"Die Zelle wird gerade in Betrieb genommen","fehlt":"Passender Vorgang für Inbetriebnahme einer Zelle nicht ausdrücklich beschrieben; Probelauf nicht genannt"}
+ ],
+ "maengel":[
+  {"text":"Die Tür ist offen, die Sicherheitsabdeckung über dem Spindelkopf liegt daneben auf dem Boden.","art":"schutzeinrichtung","gegenstand":"Sicherheitsabdeckung und Schiebetür der Zelle"},
+  {"text":"Der Inbetriebnehmer steht im Inneren der Zelle an der Spindel und stellt Werkstücke ein, während die Maschine im Einrichtbetrieb läuft.","art":"arbeitsweise","gegenstand":"Aufenthalt in der laufenden Zelle"},
+  {"text":"Der Elektriker hat die Schaltschranktür offen und misst an Klemmen unter Spannung","art":"elektrik","gegenstand":"offener Schaltschrank unter Spannung"},
+  {"text":"Das Schild mit dem Not-Halt ist verdeckt.","gegenstand":"Not-Halt-Kennzeichnung"},
+  {"text":"der Boden ist nass und mit Metallspänen übersät","art":"weg_boden","gegenstand":"Boden in der Zelle"},
+  {"text":"Die Beleuchtung über der Zelle ist schwach.","art":"beleuchtung","gegenstand":"Beleuchtung über der Zelle"},
+  {"text":"Reinigen macht der Bediener nach Schichtende mit Druckluft, ohne Absaugung.","art":"arbeitsweise","gegenstand":"Reinigen mit Druckluft ohne Absaugung"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"stellt Werkstücke ein, während die Maschine im Einrichtbetrieb läuft. Die Späne fliegen, Kühlschmierstoff spritzt","sicher":true},
+  {"schritt":2,"stelle":"Stahlwerkstücke, bis zu 80 Kilo schwer, werden mit einem Kran eingelegt","sicher":true},
+  {"schritt":3,"stelle":"Der Elektriker hat die Schaltschranktür offen und misst an Klemmen unter Spannung, daneben liegt ein Kabelbaum","sicher":true},
+  {"schritt":4,"stelle":"Reinigen macht der Bediener nach Schichtende mit Druckluft","sicher":true}
+ ]}

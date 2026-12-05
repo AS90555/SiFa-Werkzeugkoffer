@@ -1,0 +1,103 @@
+{
+ "id": "R032-02",
+ "name": "R032-02",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Kaschieren am Arbeitstisch",
+   "bereich": "Montagehalle Dekorationsbau",
+   "personen": 1,
+   "umgebung": [
+    "halle",
+    "zwangshaltung"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "kleben",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "schmelzkleber",
+      "heisses_maschinenteil",
+      "elektro_betriebsmittel"
+     ]
+    },
+    {
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer",
+     "material": []
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "holzstaub"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Stoff oder Bastpapier wird auf Platten aus Styropor und Pappe gespannt",
+   "fehlt": "Material Stoff, Papier, Styropor, Pappe"
+  },
+  {
+   "text": "am Tisch stehen zeitweise zwei Helfer beim Zuschneiden ... Scheren und ein Cutter",
+   "fehlt": "Material Stoff, Papier, Styropor; Ausführung Schere"
+  },
+  {
+   "text": "Der Kleber ist sehr heiß, man fasst den Stoff direkt nach dem Auftragen an",
+   "fehlt": "Material heißer Kleber auf der Haut, Verbrennung"
+  },
+  {
+   "text": "Die Pistole stellt jeder selbst ein und wechselt die Sticks.",
+   "fehlt": "Kein Vorgang an der Maschine beschrieben, daher kein Schritt"
+  },
+  {
+   "text": "Am Nachbartisch wird Holz zugeschnitten, Späne und feiner Staub liegen auf dem Arbeitsplatz.",
+   "fehlt": "Umgebung Staub und Späne von Nachbararbeitsplatz"
+  },
+  {
+   "text": "Die Pistole schmilzt die Klebesticks",
+   "fehlt": "Schmelzkleber ist kein Gefahrstoff-Stammdatum, nur Material"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Kabel der Pistole und einer Verlängerung hängen über die Tischkante",
+   "art": "elektrik",
+   "gegenstand": "Kabel der Heißklebepistole und Verlängerung"
+  },
+  {
+   "text": "die Steckdosenleiste liegt auf dem Boden unter dem Tisch",
+   "art": "elektrik",
+   "gegenstand": "Steckdosenleiste"
+  },
+  {
+   "text": "Die Pistole wird zwischendurch einfach auf den Holztisch gelegt, dabei wird das Papier darunter warm.",
+   "art": "arbeitsweise",
+   "gegenstand": "Heißklebepistole ohne Ablage"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "mit einer Heißklebepistole festgeklebt. Die Pistole schmilzt die Klebesticks",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "am Tisch stehen zeitweise zwei Helfer beim Zuschneiden. ... Scheren und ein Cutter",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Gereinigt wird der Tisch am Feierabend mit einem Besen.",
+   "sicher": false
+  }
+ ]
+}

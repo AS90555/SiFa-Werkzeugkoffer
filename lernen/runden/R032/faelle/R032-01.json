@@ -1,0 +1,134 @@
+{
+ "id": "R032-01",
+ "name": "R032-01",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Kraftstoff im Schacht",
+   "material": "benzin",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Reinigung Leichtflüssigkeitsabscheider",
+   "bereich": "Betriebshof",
+   "personen": 2,
+   "umgebung": [
+    "aussen",
+    "bodenoeffnung"
+   ],
+   "angaben": {
+    "einstieg": true
+   },
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "benzin",
+      "oel_schmierstoff",
+      "abwasser"
+     ]
+    },
+    {
+     "vorgang": "maschine_bedienen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "abgase",
+      "oel_schmierstoff",
+      "abwasser"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Zuerst wird der Deckel abgehoben, er sitzt fest, deshalb wird er mit einer Brechstange abgehebelt.",
+   "fehlt": "Material Schachtdeckel, schwer, fest sitzend; Vorgang Hebeln mit Brechstange"
+  },
+  {
+   "text": "Dann wird ein Saugwagen an den Stutzen angeschlossen, und der Schlamm und das Öl werden abgesaugt.",
+   "fehlt": "Ausführung Saugwagen / Tankwagen; Vorgang Absaugen von Flüssigkeit und Schlamm"
+  },
+  {
+   "text": "Im Schacht steht Wasser mit einem Ölfilm, teilweise hüfthoch",
+   "fehlt": "Umgebung Stehen im Wasser im Schacht, Ertrinken, Wasserstand"
+  },
+  {
+   "text": "es riecht stark nach Kraftstoff ... kein Gasmessgerät",
+   "fehlt": "Material explosionsfähige oder giftige Dämpfe im Schacht, Sauerstoffmangel"
+  },
+  {
+   "text": "einer steigt in den Schacht, der andere steht oben am Deckel und sichert",
+   "fehlt": "Umgebung Einstieg in Schacht mit Sicherung von oben (Abscheider ist kein Silo)"
+  },
+  {
+   "text": "Gerüstet muss der Fahrer des Saugwagens, er hat den Schlüssel.",
+   "fehlt": "Kein Vorgang beschrieben, daher kein Schritt"
+  },
+  {
+   "text": "Schlamm und das Öl werden abgesaugt",
+   "fehlt": "Öl ist als Stoff mit Datenblatt nicht vorgesehen, nur als Material"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Leiter ist alt, eine Sprosse ist angerostet.",
+   "art": "absturzsicherung",
+   "gegenstand": "Leiter im Schacht"
+  },
+  {
+   "text": "Ein Gitter oder eine Absperrung um den offenen Schacht gibt es nicht, nur ein Kegel steht daneben.",
+   "art": "absturzsicherung",
+   "gegenstand": "offener Schacht"
+  },
+  {
+   "text": "Der Saugwagen hat einen Benzinmotor und steht direkt neben dem Schacht, die Abgase ziehen über den Hof.",
+   "art": "arbeitsweise",
+   "gegenstand": "Saugwagen neben dem Schacht"
+  },
+  {
+   "text": "Der Mitarbeiter unten trägt Baumwollhandschuhe, die vollgesogen sind.",
+   "art": "psa",
+   "gegenstand": "Handschuhe"
+  },
+  {
+   "text": "Eine Atemschutzmaske sehe ich nicht",
+   "art": "psa",
+   "gegenstand": "Atemschutz"
+  },
+  {
+   "text": "auch kein Gasmessgerät",
+   "art": "hilfsmittel",
+   "gegenstand": "Gasmessgerät"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Zuerst wird der Deckel abgehoben, ... mit einer Brechstange abgehebelt.",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Der Mitarbeiter unten im Schacht putzt die Wände mit einem Lappen und einem Eimer nach.",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "ein Saugwagen ... Schlamm und das Öl werden abgesaugt ... Abgase",
+   "sicher": false
+  }
+ ]
+}

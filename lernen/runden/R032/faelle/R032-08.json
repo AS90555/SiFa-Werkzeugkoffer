@@ -1,0 +1,28 @@
+{"id":"R032-08","name":"R032-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Richtplatz mit hydraulischer Presse und Brennschneiden","bereich":"Waggon-Instandsetzung","personen":2,"umgebung":["boden","kalt","laerm_umgebung","zwangshaltung","funkenflug"],"angaben":{"last_kg":1500},
+  "schritte":[
+   {"vorgang":"anschlagen","ausfuehrung":"hebezeug","material":["stahlgestell"]},
+   {"vorgang":"umformen","ausfuehrung":"presse","material":["stahlgestell"]},
+   {"vorgang":"loeten_brennschneiden","ausfuehrung":"schweissgeraet","material":["druckgasflasche"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["metallspaene"]}
+  ]}],
+ "wuensche":[
+  {"text":"verzogene Rahmenteile aus Stahl gerichtet, die zwischen 500 und 1500 Kilo wiegen","fehlt":"Passendes Material für Waggon-Rahmenteile; Stahlgestell als Näherung. Gewicht ist eine Spanne, 1500 als oberer Wert eingetragen"},
+  {"text":"Rüsten übernimmt der Vorarbeiter mit Stahlkeilen und Hammer.","fehlt":"Es steht nicht, was an der Presse getan wird; kein Schritt angelegt"},
+  {"text":"dabei springen Zunderteile weg","fehlt":"Material Zunder oder heiße Partikel beim Pressen nicht in den Stammdaten; Umgebung Funkenflug gewählt"},
+  {"text":"Der Schweißer wechselt zwischen Presse und Brenner","fehlt":"Eigener Schritt für Presse bedienen per Handpult nicht nötig; Handpult seitlich nur beschrieben"}
+ ],
+ "maengel":[
+  {"text":"Der Rahmen liegt auf Unterlegklötzen, von denen einige abgerutscht sind.","art":"last_ungesichert","gegenstand":"Rahmen auf abgerutschten Unterlegklötzen"},
+  {"text":"die Ketten sind rostig, ein Haken ist aufgebogen","art":"arbeitsmittel_defekt","gegenstand":"Anschlagketten und Kranhaken"},
+  {"text":"Sauerstoff- und Acetylenflaschen stehen ungesichert nebeneinander","art":"stoff_lagerung","gegenstand":"Gasflaschen ohne Sicherung"},
+  {"text":"Der Boden ist uneben, mit Pfützen und Ölfilm.","art":"weg_boden","gegenstand":"Boden am Richtplatz"},
+  {"text":"Gereinigt wird nach Schichtende mit dem Besen, Späne bleiben liegen.","art":"weg_boden","gegenstand":"liegengebliebene Späne"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Helfer hängt die Last mit Ketten an den Kranhaken","sicher":true},
+  {"schritt":2,"stelle":"Die Presse drückt gegen den Rahmen","sicher":true},
+  {"schritt":3,"stelle":"Parallel schneidet man mit Gasflaschen Stahl auseinander","sicher":false},
+  {"schritt":4,"stelle":"Gereinigt wird nach Schichtende mit dem Besen","sicher":true}
+ ]}
