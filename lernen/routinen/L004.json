@@ -1,9 +1,12 @@
 {
  "id": "L004",
  "begonnen": "2026-12-05",
- "schritt": "vorrat",
+ "schritt": "zyklus",
  "notizen": [],
- "vorrat": null,
+ "vorrat": {
+  "neu": 48,
+  "abgelehnt": 0
+ },
  "zyklus": null,
  "beleglauf": null,
  "fertig": false,
