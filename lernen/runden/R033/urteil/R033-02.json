@@ -1,0 +1,76 @@
+{
+ "id": "R033-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Leisten am Boden sind als Stolperstelle erfasst, Maßnahme Verkehrswege freihalten passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Holzstaub und Aufwirbeln sind erfasst; Abblasen nicht zulässig passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Dauerlärm der Fördergeräte, Gehörschutz-Maßnahmen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Knappe Taktzeit und Hektik sind erfasst."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "'hebt die Platten von Hand über die Lücke'."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "typisch",
+   "grund": "Holzstaub in der Luft; Staubexplosion und Reinigungsplan gehören typisch dazu."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "typisch",
+   "grund": "Dauerndes Nachschrauben mit Akkuschrauber im Takt."
+  },
+  {
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "urteil": "typisch",
+   "grund": "Platten laufen auf Rollen über ein Förderband; Einzugsstellen sind dort typisch."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "berechtigt",
+   "grund": "Platten werden von Hand über die Bandlücke gehoben, Fingergefahr."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "'Gereinigt wird ... mit Druckluft, dabei fliegen die Späne durch die Halle'."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Akkuschrauber, jeder stellt die Drehmomentbegrenzung selbst ein; Unterweisung typisch."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Platten von Hand über die Lücke heben, Reinigen mit Druckluft."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "unbegruendet",
+   "grund": "Aus Staub in der Luft entstanden; Gase oder Dämpfe kommen im Protokoll nicht vor."
+  }
+ ]
+}

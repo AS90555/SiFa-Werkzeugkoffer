@@ -1,0 +1,46 @@
+{
+ "id": "R033-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Fehlendes Abdeckgitter an den offenen Rollen ist erfasst, Maßnahme passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Nur Spanngurt am Lenker; Maßnahme gegen Kippen, Rollen und Rutschen sichern passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Bremsenreiniger-Dämpfe bei nur nebenbei laufendem Abzug; Lüftung/Absaugung passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laute Werkstatt durch die Rollen, Gehörschutz-Maßnahmen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "'wirbeln Staub und Bremsabrieb hoch'."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Reinigen mit Druckluftschlauch."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "'Die Rollen sind verschmiert und laufen stellenweise ungleichmäßig'."
+  }
+ ]
+}

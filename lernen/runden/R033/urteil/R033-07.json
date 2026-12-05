@@ -1,0 +1,57 @@
+{
+ "id": "R033-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Vier-Tonnen-Werkzeug am Kran; Niemand unter der Last passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Stehen unter dem Stößel zwischen den Werkzeughälften; Schutzeinrichtung passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Man muss schreien; Gehörschutz-Maßnahmen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Hydrauliköl am Boden; Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Auftrag drängt, Hektik als Maßnahmenfeld erfasst."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Stehen unter dem Stößel, während 'die Presse im Hintergrund läuft'."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "typisch",
+   "grund": "Reinigen der Werkzeugauflage mit Druckluft."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Hydraulische Presse und Kran; Unterweisung und Betriebsanweisung typisch."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Stehen zwischen den Werkzeughälften, Kranführer sieht den Vorgang nicht vollständig."
+  }
+ ]
+}

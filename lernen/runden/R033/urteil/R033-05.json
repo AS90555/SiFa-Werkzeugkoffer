@@ -1,0 +1,63 @@
+{
+ "id": "R033-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verbrennung durch flüssiges Metall, Auswurf von Schmelze bei Feuchtigkeit",
+   "grund": "Schmelze mit 430 Grad; Hitzeschutzkleidung und Gesichtsschutz passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Schwache Beleuchtung über dem Ofen, Oberfläche schlecht zu sehen; Beleuchtung instand setzen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hitze in der Halle; Abschirmung, Lüftung, Trinkpausen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Rauch beim Abziehen; Erfassen/Lüften passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Ausrutschen auf dem Gitterrost wird vom System nicht genannt."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Schieben des schweren Behälters; der Eintrag Heben/Tragen mit Hebehilfen meint nicht Schieben."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Kein Heben oder Tragen im Protokoll; nur Kelle und Schieben."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "berechtigt",
+   "grund": "Heiße Schmelze und Krätze, Schutzhandschuhe und Gesichtsschild genannt."
+  },
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "'die Tiegel werden alle paar Monate gewechselt, dafür kommt ein Kran zum Einsatz'."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "'werden aber nicht immer getragen'."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "R033-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Späne fliegen beim Ausblasen mit Druckluft quer durch den Raum; sichere Arbeitsweise festlegen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Lösemittelreiniger mit Dämpfen und Hautkontakt; Einstufung und Maßnahmen passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Offener Kanister nahe dem Schweißplatz; Behälter schließen, von Zündquellen fernhalten passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Späne und Öl am Schaltkasten, Deckel offen; Maßnahme passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Scharfe Stahl- und Aluminiumspäne, Reinigung mit Lappen von Hand."
+  },
+  {
+   "gefaehrdung": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "urteil": "berechtigt",
+   "grund": "'dazu kommt Kühlschmierstoff'."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "typisch",
+   "grund": "Kühlschmierstoff, Späne und Öl an der Maschine; Rutschgefahr typisch."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Reinigungsmittel auf Lösemittelbasis wird mit Lappen und Sprühflasche aufgetragen."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "typisch",
+   "grund": "Ausblasen mit Druckluft wirbelt Späne und Feinstaub auf."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "'Die Schutzbrille hängt am Regal und wird oft nicht aufgesetzt'."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Lösemitteldämpfe, 'gelüftet wird nur über ein Fenster am Hallenende'."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Lärm wird im Protokoll nicht erwähnt."
+  }
+ ]
+}

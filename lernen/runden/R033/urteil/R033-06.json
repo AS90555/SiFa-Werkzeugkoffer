@@ -1,0 +1,67 @@
+{
+ "id": "R033-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Steigleiter außen bei acht Metern Höhe; Absturzsicherung passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Feiner Staub beim Reinigen; Absaugung und Atemschutz passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verschüttung, Sauerstoffmangel oder Absturz in Silos, Behältern und engen Räumen",
+   "grund": "Einstieg in das Silo, Erlaubnisschein und Sicherungsposten passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Unerwarteter Anlauf im Sonderbetrieb",
+   "grund": "Schnecke läuft beim Reinigen weiter; Abschalten und Sichern passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Staubwolke, Zündquellen; Explosionsschutz-Maßnahmen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Stab und Schaufel in acht Metern Höhe, eine zweite Person steht unten am Auslauf."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "'Innen ist es eng und dunkel'."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Silo im Freien, Regen und Schnee."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "'Die Leiter ist außen mit Regen nass und rutschig'."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Schneckenauslauf nicht abgeschaltet und nicht abgesperrt."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "'Hilfsmittel für die Höhe' meint Absturzschutz, nicht Heben; Anlass falsch zugeordnet."
+  }
+ ]
+}

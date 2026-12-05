@@ -1,0 +1,62 @@
+{
+ "id": "R033-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Gequetschte Hände/Füße beim Absetzen schwerer Teile; Maßnahme Finger nicht unter die Last und Sicherheitsschuhe passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Lose Kabel und Mehrfachstecker sind ausdrücklich als Mangel erfasst."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Säure auf Haut und Augen; säurefeste Handschuhe und Schutzbrille passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Wasserstoffexplosion steht nur als Rückfrage 'Brand oder Explosion durch entzündbare Stoffe oder Gase'."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch verbrauchte oder stickige Luft",
+   "grund": "Stickige Luft ohne Entlüftung ist genau so erfasst."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "'die Batterien sind schwer, man merkt es beim Heben'."
+  },
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "Batterien werden 'mit einem Kran aus dem Stapler gehoben'."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "'Am Boden liegt eine Pfütze aus Elektrolyt'."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "berechtigt",
+   "grund": "Batterien werden auf einem Rollwagen zu den Ladegeräten gefahren."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "'es riecht leicht säuerlich', 'Ein Entlüftungsventil gibt es nicht'."
+  }
+ ]
+}
