@@ -948,6 +948,20 @@
     "m.staub",
     "m.heiss"
    ]
+  },
+  {
+   "id": "buerste_draht",
+   "name": "Bürste mit Drahtbüscheln, scharfe Drahtspitzen",
+   "merkmale": [
+    "m.scharfkantig"
+   ]
+  },
+  {
+   "id": "kunststoff_spritzteil",
+   "name": "Kunststoff-Spritzteil mit scharfen Graten",
+   "merkmale": [
+    "m.scharfkantig"
+   ]
   }
  ],
  "vorgang": [
@@ -2116,6 +2130,13 @@
    "name": "Nasser Boden oder stehendes Wasser",
    "merkmale": [
     "u.nass"
+   ]
+  },
+  {
+   "id": "monotone_arbeit",
+   "name": "Eintönige, gleichförmige Arbeit über die ganze Schicht",
+   "merkmale": [
+    "u.monoton"
    ]
   }
  ]

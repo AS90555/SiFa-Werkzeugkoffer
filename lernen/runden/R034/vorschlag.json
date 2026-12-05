@@ -1,0 +1,38 @@
+{"runde": "R034",
+ "merkmale": [
+  {"id": "u.monoton", "name": "Eintönige, gleichförmige Arbeit über die ganze Schicht"}
+ ],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "umgebung", "id": "monotone_arbeit", "name": "Eintönige, gleichförmige Arbeit über die ganze Schicht", "merkmale": ["u.monoton"],
+   "anlass": [{"kennung": "R034-10", "stelle": "Die Arbeit ist eintönig, eine Schicht dauert acht Stunden."}]},
+  {"typ": "material", "id": "buerste_draht", "name": "Bürste mit Drahtbüscheln, scharfe Drahtspitzen", "merkmale": ["m.scharfkantig"],
+   "anlass": [{"kennung": "R034-10", "stelle": "an den Enden der Büschel stehen scharfe Spitzen heraus"}]},
+  {"typ": "material", "id": "kunststoff_spritzteil", "name": "Kunststoff-Spritzteil mit scharfen Graten", "merkmale": ["m.scharfkantig"],
+   "anlass": [{"kennung": "R034-12", "stelle": "scharfe Grate hängen oft daran"}]}
+ ],
+ "woerter": [
+  {"worte": ["kabeltrommel"], "material": ["elektro_betriebsmittel"]},
+  {"worte": ["drahtbüschel", "drahtbürste", "bürstenkörper"], "material": ["buerste_draht"]},
+  {"worte": ["spritzteil", "spritzteile", "spritzgussteil"], "material": ["kunststoff_spritzteil"]},
+  {"worte": ["eintönig", "eintönige", "monoton", "monotone"], "umgebung": ["monotone_arbeit"]}
+ ],
+ "regeln": [
+  {"name": "Eintönige Arbeit", "wenn": "u.monoton", "entsteht": "Lange, gleichförmige Arbeit ohne Abwechslung belastet auf Dauer die Aufmerksamkeit und die psychische Gesundheit", "gefaehrdung": "g-psychisch",
+   "massnahmen": [
+    {"art": "O", "text": "Tätigkeiten im Wechsel einsetzen, soweit der Arbeitsablauf es zulässt"},
+    {"art": "O", "text": "Psychische Belastung in der Gefährdungsbeurteilung erfassen"}],
+   "quellen": ["arbschg"],
+   "anlass": [{"kennung": "R034-10", "stelle": "Die Arbeit ist eintönig, eine Schicht dauert acht Stunden."}, {"kennung": "R034-12", "stelle": "Das passiert gut tausend Mal am Tag."}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Schlechte Sicht im Behälter bei nur einer Handlampe", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R034-03", "stelle": "Im Behälter wird mit einer Handlampe gearbeitet"}]},
+  {"thema": "Hautkontakt mit Farbe beim Auftragen von Hand", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R034-06", "stelle": "trägt die Tusche, eine rote Farbe, mit der Hand auf die Auflage auf"}]},
+  {"thema": "Streusalz in Augen und auf der Haut", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R034-16", "stelle": "Gestreut wird Salz aus dem Silo"}]},
+  {"thema": "Wegfliegende Kunststoffstücke beim Ausstanzen", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R034-12", "stelle": "Beim Ausstanzen fliegen manchmal Kunststoffstücke weg"}]}
+ ],
+ "erledigt": []}

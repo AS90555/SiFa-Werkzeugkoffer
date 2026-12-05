@@ -7817,5 +7817,33 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R170",
+  "name": "Eintönige Arbeit",
+  "wenn": "u.monoton",
+  "entsteht": "Lange, gleichförmige Arbeit ohne Abwechslung belastet auf Dauer die Aufmerksamkeit und die psychische Gesundheit",
+  "gefaehrdung": "g-psychisch",
+  "massnahmen": [
+   {
+    "id": "R170-M1",
+    "art": "O",
+    "text": "Tätigkeiten im Wechsel einsetzen, soweit der Arbeitsablauf es zulässt"
+   },
+   {
+    "id": "R170-M2",
+    "art": "O",
+    "text": "Psychische Belastung in der Gefährdungsbeurteilung erfassen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

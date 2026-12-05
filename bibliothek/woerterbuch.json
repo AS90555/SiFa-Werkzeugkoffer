@@ -2602,5 +2602,44 @@
    "steigleiter"
   ],
   "ausfuehrung": "leiter"
+ },
+ {
+  "worte": [
+   "kabeltrommel"
+  ],
+  "material": [
+   "elektro_betriebsmittel"
+  ]
+ },
+ {
+  "worte": [
+   "drahtbüschel",
+   "drahtbürste",
+   "bürstenkörper"
+  ],
+  "material": [
+   "buerste_draht"
+  ]
+ },
+ {
+  "worte": [
+   "spritzteil",
+   "spritzteile",
+   "spritzgussteil"
+  ],
+  "material": [
+   "kunststoff_spritzteil"
+  ]
+ },
+ {
+  "worte": [
+   "eintönig",
+   "eintönige",
+   "monoton",
+   "monotone"
+  ],
+  "umgebung": [
+   "monotone_arbeit"
+  ]
  }
 ]
