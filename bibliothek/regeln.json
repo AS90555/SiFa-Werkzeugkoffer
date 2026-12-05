@@ -7756,5 +7756,66 @@
   "beleg": "offen",
   "freigabe": "entwurf",
   "herkunft": "Abgleich mit der GBU-Excel des Fensterwerks am 05.12.2026: Haut- und Augenkontakt mit Silikonspray an zwei Plätzen relevant, von der Bibliothek nicht gefunden"
+ },
+ {
+  "id": "R168",
+  "name": "Heißes Handgerät auf brennbarer Unterlage",
+  "wenn": "a.heissgeraet",
+  "entsteht": "Das heiße Gerät wird ohne Halter auf Holz oder Papier abgelegt und kann die Unterlage entzünden",
+  "gefaehrdung": "g-brand-ex-stoff",
+  "massnahmen": [
+   {
+    "id": "R168-M1",
+    "art": "T",
+    "text": "Halter oder nicht brennbare Ablage für das heiße Gerät bereitstellen"
+   },
+   {
+    "id": "R168-M2",
+    "art": "O",
+    "text": "Gerät nur im Halter ablegen und nach der Arbeit ausstecken"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R169",
+  "name": "Elektrisches Betriebsmittel bei Nässe",
+  "wenn": {
+   "alle": [
+    "u.nass",
+    "m.elektro_betriebsmittel"
+   ]
+  },
+  "entsteht": "Nässe am Boden erhöht die Gefahr eines Stromschlags an Leitungen, Handleuchten und Geräten",
+  "gefaehrdung": "g-elektrisch",
+  "massnahmen": [
+   {
+    "id": "R169-M1",
+    "art": "T",
+    "text": "Leitungen und Geräte vom nassen Boden fernhalten, Schutzeinrichtung gegen Fehlerstrom verwenden"
+   },
+   {
+    "id": "R169-M2",
+    "art": "O",
+    "text": "Leitungen und Stecker vor Gebrauch auf Schäden prüfen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

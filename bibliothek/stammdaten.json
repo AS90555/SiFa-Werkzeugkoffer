@@ -1821,6 +1821,13 @@
    "merkmale": [
     "a.arbeitsbock"
    ]
+  },
+  {
+   "id": "heissklebepistole",
+   "name": "Heißklebepistole",
+   "merkmale": [
+    "a.heissgeraet"
+   ]
   }
  ],
  "umgebung": [
@@ -2094,6 +2101,13 @@
    "name": "Gebinde mit Flüssigkeit ohne Auffangwanne",
    "merkmale": [
     "u.ohne_auffangwanne"
+   ]
+  },
+  {
+   "id": "nasser_boden",
+   "name": "Nasser Boden oder stehendes Wasser",
+   "merkmale": [
+    "u.nass"
    ]
   }
  ]

@@ -2561,5 +2561,23 @@
   "material": [
    "walze_schwer"
   ]
+ },
+ {
+  "worte": [
+   "heißklebepistole",
+   "klebepistole",
+   "heißkleber"
+  ],
+  "vorgang": "kleben",
+  "ausfuehrung": "heissklebepistole"
+ },
+ {
+  "worte": [
+   "nasser boden",
+   "nasse füße"
+  ],
+  "umgebung": [
+   "nasser_boden"
+  ]
  }
 ]

@@ -218,16 +218,6 @@
   ]
  },
  {
-  "thema": "Heiße Klebepistole ohne Halter auf dem Holztisch: Brand",
-  "seit": "R025",
-  "anlass": [
-   {
-    "kennung": "R025-03",
-    "stelle": "liegt die Pistole auf dem Holztisch, ohne Halter"
-   }
-  ]
- },
- {
   "thema": "Alleinarbeit bei Nacht und Störung: psychischer Druck",
   "seit": "R025",
   "anlass": [
@@ -254,16 +244,6 @@
    {
     "kennung": "R025-06",
     "stelle": "mit einer Mischung aus Schaum auf die Rohre gespritzt"
-   }
-  ]
- },
- {
-  "thema": "Stromschlag an Handleuchte oder Schweißgerät bei Nässe",
-  "seit": "R026",
-  "anlass": [
-   {
-    "kennung": "R026-06",
-    "stelle": "die Beleuchtung ist eine Handleuchte auf einem Kabel"
    }
   ]
  },
@@ -378,6 +358,46 @@
    {
     "kennung": "R031-05",
     "stelle": "meist von Hand am Auflageblech angesetzt"
+   }
+  ]
+ },
+ {
+  "thema": "Brand durch beschädigte Verlängerungsleitung",
+  "seit": "R032",
+  "anlass": [
+   {
+    "kennung": "R032-03",
+    "stelle": "die Ummantelung der Verlängerung ist eingerissen"
+   }
+  ]
+ },
+ {
+  "thema": "Absturz beim Stehen auf dem Geländer",
+  "seit": "R032",
+  "anlass": [
+   {
+    "kennung": "R032-06",
+    "stelle": "Der Schlosser steigt auf das Geländer und greift zum Kettenspanner"
+   }
+  ]
+ },
+ {
+  "thema": "Kohlenmonoxid aus Holzfeuerung im geschlossenen Raum",
+  "seit": "R032",
+  "anlass": [
+   {
+    "kennung": "R032-04",
+    "stelle": "Der Raum hat nur ein kleines Fenster, die Tür ist geschlossen."
+   }
+  ]
+ },
+ {
+  "thema": "Schaufeln nasser Späne belastet Rücken und Schultern",
+  "seit": "R032",
+  "anlass": [
+   {
+    "kennung": "R032-06",
+    "stelle": "Der Helfer schiebt mit der Schaufel die nassen Späne aus dem Gerinne"
    }
   ]
  }

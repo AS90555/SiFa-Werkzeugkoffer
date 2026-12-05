@@ -1,0 +1,40 @@
+{"runde": "R032",
+ "merkmale": [
+  {"id": "a.heissgeraet", "name": "Heißes Handgerät, das zwischendurch abgelegt wird, zum Beispiel Heißklebepistole"},
+  {"id": "u.nass", "name": "Nasser Boden oder stehendes Wasser am Arbeitsplatz"}],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "ausfuehrung", "id": "heissklebepistole", "name": "Heißklebepistole", "merkmale": ["a.heissgeraet"],
+   "anlass": [{"kennung": "R032-02", "stelle": "Die Pistole schmilzt die Klebesticks"}]},
+  {"typ": "umgebung", "id": "nasser_boden", "name": "Nasser Boden oder stehendes Wasser", "merkmale": ["u.nass"],
+   "anlass": [{"kennung": "R032-03", "stelle": "Der Boden am Prüfplatz ist nass vom Kühlmittel der Maschinen."}]}],
+ "woerter": [
+  {"worte": ["heißklebepistole", "klebepistole", "heißkleber"], "vorgang": "kleben", "ausfuehrung": "heissklebepistole"},
+  {"worte": ["nasser boden", "nasse füße"], "umgebung": ["nasser_boden"]}],
+ "regeln": [
+  {"name": "Heißes Handgerät auf brennbarer Unterlage", "wenn": "a.heissgeraet",
+   "entsteht": "Das heiße Gerät wird ohne Halter auf Holz oder Papier abgelegt und kann die Unterlage entzünden",
+   "gefaehrdung": "g-brand-ex-stoff",
+   "massnahmen": [
+    {"art": "T", "text": "Halter oder nicht brennbare Ablage für das heiße Gerät bereitstellen"},
+    {"art": "O", "text": "Gerät nur im Halter ablegen und nach der Arbeit ausstecken"}],
+   "quellen": ["betrsichv"],
+   "anlass": [
+    {"kennung": "R025-03", "stelle": "liegt die Pistole auf dem Holztisch, ohne Halter"},
+    {"kennung": "R032-02", "stelle": "Die Pistole wird zwischendurch einfach auf den Holztisch gelegt, dabei wird das Papier darunter warm."}]},
+  {"name": "Elektrisches Betriebsmittel bei Nässe", "wenn": {"alle": ["u.nass", "m.elektro_betriebsmittel"]},
+   "entsteht": "Nässe am Boden erhöht die Gefahr eines Stromschlags an Leitungen, Handleuchten und Geräten",
+   "gefaehrdung": "g-elektrisch",
+   "massnahmen": [
+    {"art": "T", "text": "Leitungen und Geräte vom nassen Boden fernhalten, Schutzeinrichtung gegen Fehlerstrom verwenden"},
+    {"art": "O", "text": "Leitungen und Stecker vor Gebrauch auf Schäden prüfen"}],
+   "quellen": ["betrsichv"],
+   "anlass": [
+    {"kennung": "R026-06", "stelle": "die Beleuchtung ist eine Handleuchte auf einem Kabel"},
+    {"kennung": "R032-03", "stelle": "Der Boden am Prüfplatz ist nass vom Kühlmittel der Maschinen."}]}],
+ "nicht_aufgenommen": [
+  {"thema": "Brand durch beschädigte Verlängerungsleitung", "grund": "Einzelfall", "anlass": [{"kennung": "R032-03", "stelle": "die Ummantelung der Verlängerung ist eingerissen"}]},
+  {"thema": "Absturz beim Stehen auf dem Geländer", "grund": "Einzelfall", "anlass": [{"kennung": "R032-06", "stelle": "Der Schlosser steigt auf das Geländer und greift zum Kettenspanner"}]},
+  {"thema": "Kohlenmonoxid aus Holzfeuerung im geschlossenen Raum", "grund": "Einzelfall", "anlass": [{"kennung": "R032-04", "stelle": "Der Raum hat nur ein kleines Fenster, die Tür ist geschlossen."}]},
+  {"thema": "Schaufeln nasser Späne belastet Rücken und Schultern", "grund": "Einzelfall", "anlass": [{"kennung": "R032-06", "stelle": "Der Helfer schiebt mit der Schaufel die nassen Späne aus dem Gerinne"}]}],
+ "erledigt": ["Heiße Klebepistole ohne Halter auf dem Holztisch: Brand", "Stromschlag an Handleuchte oder Schweißgerät bei Nässe"]}
