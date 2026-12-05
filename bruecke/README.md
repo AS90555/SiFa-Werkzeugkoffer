@@ -20,3 +20,17 @@ Die GBU-Excel bleibt die Oberfläche im Werk. Die Bibliothek ist das Gehirn dahi
 - Zwei Regeln der Übersetzung: an jeder Maschine wird Störungsbeseitigung angenommen; Treffer an Schritten mit Lösemittel oder Reiniger zählen auch für G-023.
 
 Zeilen mit „unsicher“ oder „Lücke“ sind Annahmen und gehen an Andre.
+
+## Muster-Excel und Erzeuger (seit 05.12.2026)
+
+Die Bibliothek führt das Fachwissen, das System erzeugt die GBU-Excel je Branche oder Betrieb.
+
+1. **Branchenvorlage ziehen:** `python3 bruecke/erzeuger.py branche <anonyme.xlsx> bruecke/branchen/fensterbau.json`
+   Stammdaten, Zuordnungen, Tätigkeitskatalog und bisherige Beurteilungen der anonymen Excel als Daten.
+2. **Leere Muster-Vorlage:** `python3 bruecke/erzeuger.py vorlage <anonyme.xlsx> <Muster-Vorlage.xlsx>`
+   Alle betrieblichen Tabellen leer; Gefährdungskatalog G-001 bis G-034 mit Spalte Faktor; in 06 neu „Regel / Quelle“, ausgeblendet „Herkunft“ und „Im Audit bestätigt am“.
+3. **Erzeugen:** `python3 bruecke/erzeuger.py erzeugen <Muster-Vorlage.xlsx> bruecke/branchen/fensterbau.json <Ziel.xlsx> [Betriebsname]`
+   Füllt die Vorlage, rechnet die Bibliothek für jeden Arbeitsplatz, schreibt Tätigkeit zu Gefährdung (05) und Gefährdungen mit Maßnahmen, Quelle und Bewertung (06). Beurteilungen der Fachkraft bleiben unverändert (Herkunft „Sifa“).
+4. **Prüfen:** `python3 bruecke/pruefen.py <Muster-Vorlage.xlsx> <Ziel.xlsx>` – jede Datenzeile trägt die Formeln der Vorlage, Auswahllisten und bedingte Formate sind vollständig und reichen bis ans Tabellenende.
+
+Bewertung: Schwere je Gefährdung und Wahrscheinlichkeit aus der Häufigkeit stehen in `bibliothek/bewertung.json` (Entwurf, geeicht an 22 Bewertungen der Fachkraft: Risikoklasse in 19 Fällen gleich). Bestätigt wird im Audit anhand der Arbeitsplatzkarte.

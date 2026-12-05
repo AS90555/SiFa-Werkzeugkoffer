@@ -37,7 +37,7 @@ const fall = { id: 'fensterwerk-excel', name: 'Fensterwerk, aus der GBU-Excel ü
   hinweis: 'Automatisch aus dem anonymen Paket erzeugt (bruecke/lauf.js). Jede Station ist ein Arbeitsplatz der Excel.',
   angaben: {}, annahmen: ['Umgebung je Arbeitsplatz als Halle mit Arbeitsplätzen in der Nähe angenommen, weil die Excel keine Umgebung führt.'],
   stationen: [], stoffe: [], betrieb: {} };
-const uebersetzung = []; const ohneSchritt = [];
+const uebersetzung = []; const ohneSchritt = []; const schrittQuelle = new Map();
 const stoffIds = new Map();
 let nr = 0;
 for (const p of paket.arbeitsplaetze) {
@@ -99,6 +99,7 @@ for (const p of paket.arbeitsplaetze) {
   // Stoffe nur am Schritt nennen, wenn alle Stoffe dieses Materials am Platz bekannt sind
   fall.stationen.push({ nr, name: `${p.id} ${p.name}`, kennung: p.id, bereich: p.teilbereich || p.kostenstelle, umgebung, angaben,
     schritte: schritte.map(({ quelle, ...s }) => s) });
+  schrittQuelle.set(nr, schritte.map(s => s.quelle));
   uebersetzung.push({ nr, ap: p.id, notiz, schritte: schritte.map(s => `${s.quelle}: ${s.vorgang} / ${s.ausfuehrung} / ${s.material.join('+') || '–'}`) });
 }
 // Stoffe ohne Datenblatt: das Material bleibt Gefahrstoff, die Einstufung offen (wird nachgefragt)
@@ -109,6 +110,7 @@ fs.writeFileSync(fallDatei, JSON.stringify(fall, null, 1));
 const e = auswerten(b, fall);
 const R = new Map(b.regeln.map(r => [r.id, r])); const G = new Map(b.gefaehrdungen.map(g => [g.id, g]));
 const Q = new Map(b.quellen.map(q => [q.id, q])); const A = new Map(b.angaben.map(a => [a.id, a]));
+const BEW = JSON.parse(fs.readFileSync(path.join(wurzel, 'bibliothek', 'bewertung.json'), 'utf8'));
 const zuExcel = Z.gefaehrdung_bibliothek_zu_excel;
 // Regel der Übersetzung: Treffer an einem Schritt mit Lösemittel oder Reiniger zählt auch für G-023
 const LOESER = new Set(b.stammdaten.material.filter(m => m.merkmale.some(x => x === 'm.loesemittel' || x === 'm.reiniger')).map(m => m.id));
@@ -133,10 +135,33 @@ for (const s of e.stationen) {
       massnahmen: r.massnahmen.map(m => `${m.art}: ${m.text}`).join('\n'),
       quellen: r.quellen.map(q => `${(Q.get(q.id) || { titel: q.id }).titel}${q.stelle ? ', ' + q.stelle : ' (Fundstelle offen)'}`).join('; ') || 'ohne Quelle',
       beleg: r.beleg, freigabe: r.freigabe || 'offen',
-      excel: gx ? gl.map(x => `${x}: ${urteil.get(x) || (werksweitJa.has(x) ? 'werksweit ja' : 'nicht beurteilt')}`).join(', ') : 'kein G im Katalog' });
+      excel: gx ? gl.map(x => `${x}: ${urteil.get(x) || (werksweitJa.has(x) ? 'werksweit ja' : 'nicht beurteilt')}`).join(', ') : 'kein G im Katalog',
+      g_liste: gl, gefaehrdung_id: g.id, regel_name: r.name, entsteht: r.entsteht || '', massnahmen_liste: r.massnahmen.map(m => ({ art: m.art, text: m.text })),
+      taetigkeiten: [...new Set(t.schritte.map(i => schrittQuelle.get(s.nr)[i - 1]).filter(q => /^T-\d+$/.test(q)))],
+      schwere: BEW.schwere[g.id] || null });
   }
 }
 const ausOrdner = path.join(wurzel, 'ausgabe', 'bruecke'); fs.mkdirSync(ausOrdner, { recursive: true });
+{
+  const tf = { id: 'taetigkeiten', name: 'Tätigkeitskatalog', stationen: [], stoffe: [], angaben: {}, betrieb: {} };
+  const tn = [];
+  for (const [tid, z] of Object.entries(Z.taetigkeit)) {
+    const sch = z.schritte.map(x => ({ material: [...x.material], vorgang: x.vorgang, ausfuehrung: x.ausfuehrung === 'maschine' ? 'stationaer_handvorschub' : x.ausfuehrung }));
+    if (!sch.length) continue;
+    tn.push(tid); tf.stationen.push({ nr: tn.length, name: tid, umgebung: ['halle'], schritte: sch });
+  }
+  const et = auswerten(b, tf); const zeilenT = [];
+  for (const st of et.stationen) {
+    const proG = new Map();
+    for (const t of st.treffer) { const r = R.get(t.regel);
+      for (const gx of (zuExcel[r.gefaehrdung] ? [zuExcel[r.gefaehrdung]] : [])) {
+        const e = proG.get(gx) || { regeln: [], gefaehrdungen: new Set(), offen: true, fehlt: new Set() };
+        e.regeln.push(r.id); e.gefaehrdungen.add(G.get(r.gefaehrdung).name); if (t.status === 'trifft zu') e.offen = false; t.fehlt.forEach(a => e.fehlt.add(A.get(a).frage)); proG.set(gx, e); } }
+    for (const [gx, e] of proG) zeilenT.push({ t: tn[st.nr - 1], g: gx, relevanz: e.offen ? 'mittel' : 'hoch',
+      begruendung: [...e.gefaehrdungen].join('; ') + ` (Regeln ${e.regeln.join(', ')})`, pruefen: [...e.fehlt].join(' ') });
+  }
+  fs.writeFileSync(path.join(ausOrdner, 'taetigkeit_gefaehrdung.json'), JSON.stringify(zeilenT, null, 1));
+}
 fs.writeFileSync(path.join(ausOrdner, 'vorschlaege.json'), JSON.stringify({ stand: new Date().toISOString().slice(0, 10),
   bibliothek: `${b.regeln.length} Regeln`, zeilen: vorschlaege }, null, 1));
 

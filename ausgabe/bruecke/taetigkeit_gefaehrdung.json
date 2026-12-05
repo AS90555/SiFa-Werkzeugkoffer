@@ -1,0 +1,1003 @@
+[
+ {
+  "t": "T-001",
+  "g": "G-004",
+  "relevanz": "hoch",
+  "begruendung": "Atemwegserkrankung durch Holzstaub; Krebs der Nase durch Hartholzstaub (Regeln R09, R10, R114)",
+  "pruefen": "Wird an dieser Station Hartholz wie Eiche oder Buche bearbeitet?"
+ },
+ {
+  "t": "T-001",
+  "g": "G-007",
+  "relevanz": "hoch",
+  "begruendung": "Gehörschaden durch Lärm (Regeln R11)",
+  "pruefen": "Wie hoch ist der Tages-Lärmexpositionspegel in dB(A)?"
+ },
+ {
+  "t": "T-001",
+  "g": "G-006",
+  "relevanz": "hoch",
+  "begruendung": "Brand oder Staubexplosion (Regeln R18)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-001",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Kontakt mit laufendem Werkzeug; Unfall durch falsche Bedienung der Maschine (Regeln R21, R56, R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-002",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Kontakt mit laufendem Werkzeug; Unfall durch falsche Bedienung der Maschine (Regeln R08, R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-002",
+  "g": "G-004",
+  "relevanz": "hoch",
+  "begruendung": "Atemwegserkrankung durch Holzstaub; Krebs der Nase durch Hartholzstaub (Regeln R09, R10, R114)",
+  "pruefen": "Wird an dieser Station Hartholz wie Eiche oder Buche bearbeitet?"
+ },
+ {
+  "t": "T-002",
+  "g": "G-007",
+  "relevanz": "hoch",
+  "begruendung": "Gehörschaden durch Lärm (Regeln R11)",
+  "pruefen": "Wie hoch ist der Tages-Lärmexpositionspegel in dB(A)?"
+ },
+ {
+  "t": "T-002",
+  "g": "G-006",
+  "relevanz": "hoch",
+  "begruendung": "Brand oder Staubexplosion (Regeln R18)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-003",
+  "g": "G-004",
+  "relevanz": "hoch",
+  "begruendung": "Atemwegserkrankung durch Holzstaub; Krebs der Nase durch Hartholzstaub (Regeln R09, R10, R114)",
+  "pruefen": "Wird an dieser Station Hartholz wie Eiche oder Buche bearbeitet?"
+ },
+ {
+  "t": "T-003",
+  "g": "G-007",
+  "relevanz": "hoch",
+  "begruendung": "Gehörschaden durch Lärm (Regeln R11)",
+  "pruefen": "Wie hoch ist der Tages-Lärmexpositionspegel in dB(A)?"
+ },
+ {
+  "t": "T-003",
+  "g": "G-006",
+  "relevanz": "hoch",
+  "begruendung": "Brand oder Staubexplosion; Brand oder Explosion durch entzündbare Stoffe oder Gase (Regeln R18, R88)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt entzündbar?"
+ },
+ {
+  "t": "T-003",
+  "g": "G-005",
+  "relevanz": "mittel",
+  "begruendung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung; Schädigung des ungeborenen Kindes (Regeln R22, R50, R54)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt als gefährlich eingestuft? Weist das Sicherheitsdatenblatt H360 oder H361 aus? Kann der Stoff laut Sicherheitsdatenblatt Allergien auslösen (H317, H334, EUH208)?"
+ },
+ {
+  "t": "T-003",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-003",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Unfall durch falsche Bedienung der Maschine; Kontakt mit laufendem Werkzeug (Regeln R113, R159)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-003",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-004",
+  "g": "G-005",
+  "relevanz": "hoch",
+  "begruendung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung; Schädigung des ungeborenen Kindes (Regeln R22, R23, R50, R54)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt als gefährlich eingestuft? Weist das Sicherheitsdatenblatt H360 oder H361 aus? Kann der Stoff laut Sicherheitsdatenblatt Allergien auslösen (H317, H334, EUH208)?"
+ },
+ {
+  "t": "T-004",
+  "g": "G-006",
+  "relevanz": "mittel",
+  "begruendung": "Brand oder Explosion durch entzündbare Stoffe oder Gase (Regeln R88)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt entzündbar?"
+ },
+ {
+  "t": "T-004",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Unfall durch falsche Bedienung der Maschine (Regeln R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-005",
+  "g": "G-005",
+  "relevanz": "hoch",
+  "begruendung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung; Schädigung des ungeborenen Kindes (Regeln R22, R30, R50, R54)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt als gefährlich eingestuft? Liegt das aktuelle Sicherheitsdatenblatt vor? Weist das Sicherheitsdatenblatt H360 oder H361 aus? Kann der Stoff laut Sicherheitsdatenblatt Allergien auslösen (H317, H334, EUH208)?"
+ },
+ {
+  "t": "T-005",
+  "g": "G-006",
+  "relevanz": "mittel",
+  "begruendung": "Brand oder Explosion durch entzündbare Stoffe oder Gase (Regeln R30b, R88)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt entzündbar?"
+ },
+ {
+  "t": "T-005",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Unfall durch falsche Bedienung der Maschine (Regeln R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-006",
+  "g": "G-005",
+  "relevanz": "mittel",
+  "begruendung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung; Schädigung des ungeborenen Kindes (Regeln R22, R50, R54)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt als gefährlich eingestuft? Weist das Sicherheitsdatenblatt H360 oder H361 aus? Kann der Stoff laut Sicherheitsdatenblatt Allergien auslösen (H317, H334, EUH208)?"
+ },
+ {
+  "t": "T-006",
+  "g": "G-006",
+  "relevanz": "mittel",
+  "begruendung": "Brand oder Explosion durch entzündbare Stoffe oder Gase (Regeln R30b, R88)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt entzündbar?"
+ },
+ {
+  "t": "T-006",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-007",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen; Unfall durch falsche Bedienung der Maschine (Regeln R36, R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-007",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-008",
+  "g": "G-009",
+  "relevanz": "hoch",
+  "begruendung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen (Regeln R12, R26)",
+  "pruefen": "Wie viele Hebe- oder Umsetzvorgänge je Arbeitstag? Wie schwer ist die Last je Griff in kg?"
+ },
+ {
+  "t": "T-008",
+  "g": "G-010",
+  "relevanz": "hoch",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R27, R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-008",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen; Unfall durch falsche Bedienung der Maschine (Regeln R82, R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-008",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-009",
+  "g": "G-009",
+  "relevanz": "hoch",
+  "begruendung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen (Regeln R12, R26)",
+  "pruefen": "Wie viele Hebe- oder Umsetzvorgänge je Arbeitstag? Wie schwer ist die Last je Griff in kg?"
+ },
+ {
+  "t": "T-009",
+  "g": "G-002",
+  "relevanz": "hoch",
+  "begruendung": "Schnitt- und Stichverletzung (Regeln R34)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-009",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-009",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen (Regeln R82)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-009",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-010",
+  "g": "G-009",
+  "relevanz": "hoch",
+  "begruendung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen (Regeln R12)",
+  "pruefen": "Wie viele Hebe- oder Umsetzvorgänge je Arbeitstag? Wie schwer ist die Last je Griff in kg?"
+ },
+ {
+  "t": "T-010",
+  "g": "G-002",
+  "relevanz": "hoch",
+  "begruendung": "Schnitt- und Stichverletzung (Regeln R38)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-010",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-011",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-011",
+  "g": "G-019",
+  "relevanz": "hoch",
+  "begruendung": "Verätzung, Reizung oder Verkleben von Haut und Augen (Regeln R146)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-012",
+  "g": "G-012",
+  "relevanz": "hoch",
+  "begruendung": "Person wird von Fahrzeug angefahren oder überrollt (Regeln R01, R53)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-012",
+  "g": "G-003",
+  "relevanz": "hoch",
+  "begruendung": "Last fällt, rutscht oder trifft Personen; Stapel, Wagen oder Paket kippt (Regeln R03, R06)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-012",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-013",
+  "g": "G-012",
+  "relevanz": "hoch",
+  "begruendung": "Person wird von Fahrzeug angefahren oder überrollt (Regeln R01, R53)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-013",
+  "g": "G-003",
+  "relevanz": "hoch",
+  "begruendung": "Last fällt, rutscht oder trifft Personen (Regeln R15)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-013",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-014",
+  "g": "G-012",
+  "relevanz": "hoch",
+  "begruendung": "Person wird von Fahrzeug angefahren oder überrollt (Regeln R01, R53)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-014",
+  "g": "G-009",
+  "relevanz": "hoch",
+  "begruendung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen (Regeln R26, R133, R143)",
+  "pruefen": "Wie schwer ist die Last je Griff in kg?"
+ },
+ {
+  "t": "T-014",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-014",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen (Regeln R82)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-014",
+  "g": "G-003",
+  "relevanz": "hoch",
+  "begruendung": "Last fällt, rutscht oder trifft Personen (Regeln R148)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-014",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-015",
+  "g": "G-002",
+  "relevanz": "hoch",
+  "begruendung": "Schnitt- und Stichverletzung (Regeln R48)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-015",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-016",
+  "g": "G-015",
+  "relevanz": "hoch",
+  "begruendung": "Unerwarteter Anlauf im Sonderbetrieb (Regeln R16)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-016",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-017",
+  "g": "G-005",
+  "relevanz": "hoch",
+  "begruendung": "Atemwegserkrankung durch Schweißrauch (Regeln R57)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-017",
+  "g": "G-028",
+  "relevanz": "hoch",
+  "begruendung": "Augen- und Hautschaden durch optische Strahlung (Regeln R58)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-017",
+  "g": "G-014",
+  "relevanz": "hoch",
+  "begruendung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf (Regeln R59, R119)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-017",
+  "g": "G-006",
+  "relevanz": "hoch",
+  "begruendung": "Brand oder Explosion durch entzündbare Stoffe oder Gase (Regeln R60)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-017",
+  "g": "G-003",
+  "relevanz": "hoch",
+  "begruendung": "Umfallende Druckgasflasche, abgerissenes Ventil (Regeln R61)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-018",
+  "g": "G-007",
+  "relevanz": "hoch",
+  "begruendung": "Gehörschaden durch Lärm (Regeln R11, R43)",
+  "pruefen": "Wie hoch ist der Tages-Lärmexpositionspegel in dB(A)?"
+ },
+ {
+  "t": "T-018",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Kontakt mit laufendem Werkzeug; Einzug von Hand oder Arm; Unfall durch falsche Bedienung der Maschine (Regeln R21, R56, R81, R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-018",
+  "g": "G-006",
+  "relevanz": "hoch",
+  "begruendung": "Brand oder Staubexplosion (Regeln R44)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-018",
+  "g": "G-004",
+  "relevanz": "hoch",
+  "begruendung": "Atemwegserkrankung durch Staub (Regeln R83)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-019",
+  "g": "G-009",
+  "relevanz": "hoch",
+  "begruendung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen (Regeln R12, R26)",
+  "pruefen": "Wie viele Hebe- oder Umsetzvorgänge je Arbeitstag? Wie schwer ist die Last je Griff in kg?"
+ },
+ {
+  "t": "T-019",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-019",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen (Regeln R82)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-019",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-020",
+  "g": "G-010",
+  "relevanz": "hoch",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit; Beschwerden durch Bildschirmarbeit und langes Sitzen (Regeln R78, R105)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-021",
+  "g": "G-012",
+  "relevanz": "hoch",
+  "begruendung": "Person wird von Fahrzeug angefahren oder überrollt (Regeln R01, R53)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-021",
+  "g": "G-003",
+  "relevanz": "hoch",
+  "begruendung": "Stapel, Wagen oder Paket kippt (Regeln R69)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-022",
+  "g": "G-005",
+  "relevanz": "mittel",
+  "begruendung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung; Schädigung des ungeborenen Kindes (Regeln R22, R50, R54)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt als gefährlich eingestuft? Weist das Sicherheitsdatenblatt H360 oder H361 aus? Kann der Stoff laut Sicherheitsdatenblatt Allergien auslösen (H317, H334, EUH208)?"
+ },
+ {
+  "t": "T-022",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-022",
+  "g": "G-006",
+  "relevanz": "mittel",
+  "begruendung": "Brand oder Explosion durch entzündbare Stoffe oder Gase (Regeln R88)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt entzündbar?"
+ },
+ {
+  "t": "T-023",
+  "g": "G-005",
+  "relevanz": "hoch",
+  "begruendung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung; Schädigung des ungeborenen Kindes (Regeln R22, R41, R50, R54)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt als gefährlich eingestuft? Ist der Stoff laut Sicherheitsdatenblatt entzündbar? Liegt das aktuelle Sicherheitsdatenblatt vor? Weist das Sicherheitsdatenblatt H360 oder H361 aus? Kann der Stoff laut Sicherheitsdatenblatt Allergien auslösen (H317, H334, EUH208)?"
+ },
+ {
+  "t": "T-023",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-023",
+  "g": "G-006",
+  "relevanz": "mittel",
+  "begruendung": "Brand oder Explosion durch entzündbare Stoffe oder Gase (Regeln R88)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt entzündbar?"
+ },
+ {
+  "t": "T-024",
+  "g": "G-009",
+  "relevanz": "hoch",
+  "begruendung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen (Regeln R12, R26)",
+  "pruefen": "Wie viele Hebe- oder Umsetzvorgänge je Arbeitstag? Wie schwer ist die Last je Griff in kg?"
+ },
+ {
+  "t": "T-024",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-024",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen (Regeln R82)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-024",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-025",
+  "g": "G-004",
+  "relevanz": "hoch",
+  "begruendung": "Atemwegserkrankung durch Holzstaub; Krebs der Nase durch Hartholzstaub (Regeln R09, R10, R114)",
+  "pruefen": "Wird an dieser Station Hartholz wie Eiche oder Buche bearbeitet?"
+ },
+ {
+  "t": "T-025",
+  "g": "G-006",
+  "relevanz": "hoch",
+  "begruendung": "Brand oder Staubexplosion; Brand oder Explosion durch entzündbare Stoffe oder Gase (Regeln R18, R88)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt entzündbar?"
+ },
+ {
+  "t": "T-025",
+  "g": "G-005",
+  "relevanz": "mittel",
+  "begruendung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung; Schädigung des ungeborenen Kindes (Regeln R22, R50, R54)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt als gefährlich eingestuft? Weist das Sicherheitsdatenblatt H360 oder H361 aus? Kann der Stoff laut Sicherheitsdatenblatt Allergien auslösen (H317, H334, EUH208)?"
+ },
+ {
+  "t": "T-025",
+  "g": "G-009",
+  "relevanz": "hoch",
+  "begruendung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen (Regeln R26)",
+  "pruefen": "Wie schwer ist die Last je Griff in kg?"
+ },
+ {
+  "t": "T-025",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-025",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen (Regeln R82)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-025",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-026",
+  "g": "G-009",
+  "relevanz": "hoch",
+  "begruendung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen (Regeln R12, R26)",
+  "pruefen": "Wie viele Hebe- oder Umsetzvorgänge je Arbeitstag? Wie schwer ist die Last je Griff in kg?"
+ },
+ {
+  "t": "T-026",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Einzug von Hand oder Arm; Quetschen und Scheren an bewegten Teilen (Regeln R66, R82)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-026",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-026",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-027",
+  "g": "G-009",
+  "relevanz": "hoch",
+  "begruendung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen (Regeln R12, R26)",
+  "pruefen": "Wie viele Hebe- oder Umsetzvorgänge je Arbeitstag? Wie schwer ist die Last je Griff in kg?"
+ },
+ {
+  "t": "T-027",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-027",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen (Regeln R82)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-027",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-028",
+  "g": "G-007",
+  "relevanz": "hoch",
+  "begruendung": "Gehörschaden durch Lärm (Regeln R11)",
+  "pruefen": "Wie hoch ist der Tages-Lärmexpositionspegel in dB(A)?"
+ },
+ {
+  "t": "T-028",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-028",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Unfall durch falsche Bedienung der Maschine; Kontakt mit laufendem Werkzeug (Regeln R113, R159)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-029",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen; Unfall durch falsche Bedienung der Maschine (Regeln R36, R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-029",
+  "g": "G-014",
+  "relevanz": "hoch",
+  "begruendung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf (Regeln R59)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-031",
+  "g": "G-007",
+  "relevanz": "hoch",
+  "begruendung": "Gehörschaden durch Lärm (Regeln R11)",
+  "pruefen": "Wie hoch ist der Tages-Lärmexpositionspegel in dB(A)?"
+ },
+ {
+  "t": "T-031",
+  "g": "G-015",
+  "relevanz": "hoch",
+  "begruendung": "Unerwarteter Anlauf im Sonderbetrieb (Regeln R16)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-031",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Kontakt mit laufendem Werkzeug; Unfall durch falsche Bedienung der Maschine (Regeln R19, R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-031",
+  "g": "G-006",
+  "relevanz": "hoch",
+  "begruendung": "Brand oder Explosion durch entzündbare Stoffe oder Gase (Regeln R60)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-031",
+  "g": "G-003",
+  "relevanz": "hoch",
+  "begruendung": "Getroffen werden von Klammer oder Teil (Regeln R74)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-031",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-031",
+  "g": "G-004",
+  "relevanz": "hoch",
+  "begruendung": "Atemwegserkrankung durch Staub (Regeln R83)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-031",
+  "g": "G-014",
+  "relevanz": "hoch",
+  "begruendung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf (Regeln R119)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-032",
+  "g": "G-005",
+  "relevanz": "mittel",
+  "begruendung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung; Schädigung des ungeborenen Kindes (Regeln R22, R50, R54)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt als gefährlich eingestuft? Weist das Sicherheitsdatenblatt H360 oder H361 aus? Kann der Stoff laut Sicherheitsdatenblatt Allergien auslösen (H317, H334, EUH208)?"
+ },
+ {
+  "t": "T-032",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-032",
+  "g": "G-006",
+  "relevanz": "mittel",
+  "begruendung": "Brand oder Explosion durch entzündbare Stoffe oder Gase (Regeln R88)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt entzündbar?"
+ },
+ {
+  "t": "T-033",
+  "g": "G-003",
+  "relevanz": "hoch",
+  "begruendung": "Getroffen werden von Klammer oder Teil (Regeln R28)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-034",
+  "g": "G-009",
+  "relevanz": "hoch",
+  "begruendung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen (Regeln R12, R26, R133, R143)",
+  "pruefen": "Wie viele Hebe- oder Umsetzvorgänge je Arbeitstag? Wie schwer ist die Last je Griff in kg?"
+ },
+ {
+  "t": "T-034",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-034",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen (Regeln R82)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-034",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-035",
+  "g": "G-003",
+  "relevanz": "hoch",
+  "begruendung": "Last fällt, rutscht oder trifft Personen (Regeln R75)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-035",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-036",
+  "g": "G-014",
+  "relevanz": "hoch",
+  "begruendung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf (Regeln R59)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-036",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Unfall durch falsche Bedienung der Maschine (Regeln R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-036",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-037",
+  "g": "G-004",
+  "relevanz": "hoch",
+  "begruendung": "Atemwegserkrankung durch Holzstaub; Krebs der Nase durch Hartholzstaub (Regeln R09, R10, R114)",
+  "pruefen": "Wird an dieser Station Hartholz wie Eiche oder Buche bearbeitet?"
+ },
+ {
+  "t": "T-037",
+  "g": "G-007",
+  "relevanz": "hoch",
+  "begruendung": "Gehörschaden durch Lärm (Regeln R11)",
+  "pruefen": "Wie hoch ist der Tages-Lärmexpositionspegel in dB(A)?"
+ },
+ {
+  "t": "T-037",
+  "g": "G-006",
+  "relevanz": "hoch",
+  "begruendung": "Brand oder Staubexplosion (Regeln R18, R45)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-037",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Einzug von Hand oder Arm; Unfall durch falsche Bedienung der Maschine (Regeln R47, R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-038",
+  "g": "G-007",
+  "relevanz": "hoch",
+  "begruendung": "Gehörschaden durch Lärm (Regeln R11)",
+  "pruefen": "Wie hoch ist der Tages-Lärmexpositionspegel in dB(A)?"
+ },
+ {
+  "t": "T-038",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen; Unfall durch falsche Bedienung der Maschine (Regeln R79, R113)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-038",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-039",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-040",
+  "g": "G-013",
+  "relevanz": "hoch",
+  "begruendung": "Elektrischer Schlag, Störlichtbogen (Regeln R70)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-040",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-041",
+  "g": "G-013",
+  "relevanz": "hoch",
+  "begruendung": "Elektrischer Schlag, Störlichtbogen (Regeln R70)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-041",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-042",
+  "g": "G-004",
+  "relevanz": "hoch",
+  "begruendung": "Atemwegserkrankung durch Holzstaub; Krebs der Nase durch Hartholzstaub; Atemwegserkrankung durch Staub (Regeln R09, R10, R86, R114)",
+  "pruefen": "Wird an dieser Station Hartholz wie Eiche oder Buche bearbeitet?"
+ },
+ {
+  "t": "T-042",
+  "g": "G-007",
+  "relevanz": "hoch",
+  "begruendung": "Gehörschaden durch Lärm (Regeln R11)",
+  "pruefen": "Wie hoch ist der Tages-Lärmexpositionspegel in dB(A)?"
+ },
+ {
+  "t": "T-042",
+  "g": "G-006",
+  "relevanz": "hoch",
+  "begruendung": "Brand oder Staubexplosion; Brand oder Explosion durch entzündbare Stoffe oder Gase (Regeln R18, R30b, R88)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt entzündbar?"
+ },
+ {
+  "t": "T-042",
+  "g": "G-005",
+  "relevanz": "hoch",
+  "begruendung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung; Schädigung des ungeborenen Kindes (Regeln R22, R32, R50, R54)",
+  "pruefen": "Ist der Stoff laut Sicherheitsdatenblatt als gefährlich eingestuft? Liegt das aktuelle Sicherheitsdatenblatt vor? Weist das Sicherheitsdatenblatt H360 oder H361 aus? Kann der Stoff laut Sicherheitsdatenblatt Allergien auslösen (H317, H334, EUH208)?"
+ },
+ {
+  "t": "T-042",
+  "g": "G-009",
+  "relevanz": "hoch",
+  "begruendung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen (Regeln R26)",
+  "pruefen": "Wie schwer ist die Last je Griff in kg?"
+ },
+ {
+  "t": "T-042",
+  "g": "G-010",
+  "relevanz": "mittel",
+  "begruendung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit (Regeln R78)",
+  "pruefen": "Wird dieselbe Handbewegung sehr oft wiederholt, zum Beispiel hunderte Male je Schicht?"
+ },
+ {
+  "t": "T-042",
+  "g": "G-001",
+  "relevanz": "hoch",
+  "begruendung": "Quetschen und Scheren an bewegten Teilen (Regeln R82)",
+  "pruefen": ""
+ },
+ {
+  "t": "T-042",
+  "g": "G-011",
+  "relevanz": "hoch",
+  "begruendung": "Stolpern, Rutschen, Stürzen (Regeln R166)",
+  "pruefen": ""
+ }
+]

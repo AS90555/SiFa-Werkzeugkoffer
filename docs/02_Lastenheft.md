@@ -38,7 +38,7 @@ Stand: 12.11.2026. Was der SiFa-Werkzeugkoffer aus Sicht der Sifa können muss. 
 | Nr. | Anforderung | Priorität | Stand |
 | --- | --- | --- | --- |
 | C1 | Gefährdungsbeurteilung je Arbeitsplatz, dokumentiert mit Beurteilung, Maßnahmen, Wirksamkeit | Muss | teilweise, Inhalt ja, Dokument nein |
-| C2 | Risikobewertung nach Nohl, umstellbar auf andere Verfahren | Muss | offen im neuen Kern, im Prototyp vorhanden |
+| C2 | Risikobewertung nach Nohl, umstellbar auf andere Verfahren | Muss | teilweise: Schwere je Gefährdung und Wahrscheinlichkeit aus Häufigkeit als Entwurf (`bibliothek/bewertung.json`), geeicht an Andres Bewertungen, im Erzeuger der GBU-Excel genutzt; Freigabe offen |
 | C3 | Maßnahmenplan: Verantwortlicher, Termin, erledigt, Wirksamkeit geprüft | Muss | offen im neuen Kern, im Prototyp vorhanden |
 | C4 | Pflichten-Check der Organisation mit Ist und Soll | Muss | teilweise, ohne Dokument |
 | C5 | Gefahrstoffverzeichnis | Muss | teilweise |

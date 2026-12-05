@@ -104,6 +104,51 @@
   "G-025": {
    "faktor": 1,
    "name": "Absturz"
+  },
+  "G-026": {
+   "faktor": 8,
+   "name": "Enge Räume, Silos, Behälter",
+   "hinweis": "neu aus der Bibliothek (05.12.2026)"
+  },
+  "G-027": {
+   "faktor": 11,
+   "name": "Fremdfirmen, fehlende Abstimmung",
+   "hinweis": "neu aus der Bibliothek (05.12.2026)"
+  },
+  "G-028": {
+   "faktor": 7,
+   "name": "Optische Strahlung",
+   "hinweis": "neu aus der Bibliothek (05.12.2026)"
+  },
+  "G-029": {
+   "faktor": 11,
+   "name": "Alleinarbeit",
+   "hinweis": "neu aus der Bibliothek (05.12.2026)"
+  },
+  "G-030": {
+   "faktor": 11,
+   "name": "PSA fehlt oder ungeeignet",
+   "hinweis": "neu aus der Bibliothek (05.12.2026)"
+  },
+  "G-031": {
+   "faktor": 11,
+   "name": "Unterweisung, Prüfung, Kennzeichnung fehlt",
+   "hinweis": "neu aus der Bibliothek (05.12.2026)"
+  },
+  "G-032": {
+   "faktor": 11,
+   "name": "Gefährliche Arbeitsweise",
+   "hinweis": "neu aus der Bibliothek (05.12.2026)"
+  },
+  "G-033": {
+   "faktor": 7,
+   "name": "Ionisierende Strahlung",
+   "hinweis": "neu aus der Bibliothek (05.12.2026)"
+  },
+  "G-034": {
+   "faktor": 11,
+   "name": "Arbeiten am oder über Wasser",
+   "hinweis": "neu aus der Bibliothek (05.12.2026)"
   }
  },
  "gefaehrdung_bibliothek_zu_excel": {
@@ -130,15 +175,15 @@
   "g-laerm": "G-007",
   "g-heben-tragen": "G-009",
   "g-repetitiv": "G-010",
-  "g-enger-raum": null,
-  "g-abstimmung": null,
+  "g-enger-raum": "G-026",
+  "g-abstimmung": "G-027",
   "g-sturz": "G-011",
   "g-druckgas": "G-003",
   "g-elektrisch": "G-013",
   "g-schweissrauch": "G-005",
   "g-kss": "G-005",
   "g-bio": "G-018",
-  "g-strahlung": null,
+  "g-strahlung": "G-028",
   "g-klima": "G-017",
   "g-staub": "G-004",
   "g-psychisch": "G-016",
@@ -154,15 +199,15 @@
   "g-freigesetzt": "G-005",
   "g-schmelze": "G-014",
   "g-flucht": "G-006",
-  "g-alleinarbeit": null,
+  "g-alleinarbeit": "G-029",
   "g-zwangshaltung": "G-010",
   "g-fehlbedienung": "G-001",
   "g-schutz-unwirksam": "G-001",
   "g-stoff-unkontrolliert": "G-005",
-  "g-psa-fehlt": null,
+  "g-psa-fehlt": "G-030",
   "g-arbeitsmittel-defekt": "G-001",
-  "g-organisation": null,
-  "g-arbeitsweise": null,
+  "g-organisation": "G-031",
+  "g-arbeitsweise": "G-032",
   "g-sauerstoffmangel": "G-005",
   "g-quarzstaub": "G-004",
   "g-ziehen-schieben": "G-009",
@@ -171,12 +216,12 @@
   "g-pyrotechnik": "G-006",
   "g-hand-arm-vibration": "G-008",
   "g-anstossen-eng": "G-003",
-  "g-ionisierend": null,
+  "g-ionisierend": "G-033",
   "g-strassenverkehr": "G-012",
-  "g-ertrinken": null,
+  "g-ertrinken": "G-034",
   "g-augen-splitter": "G-003"
  },
- "luecken_im_excel_katalog": "Für Gefährdungen mit null gibt es im Excel-Katalog keine passende G-Nummer: enge Räume, Abstimmung mit Fremdfirmen, optische und ionisierende Strahlung, Alleinarbeit, fehlende PSA, Organisation, Arbeitsweise, Ertrinken. Vorschlag: neue G-Nummern ab G-026, wenn sie im Werk vorkommen.",
+ "luecken_im_excel_katalog": "Seit 05.12.2026 als G-026 bis G-034 ergänzt, damit jede Gefährdung der Bibliothek eine G-Nummer hat.",
  "maschinenkategorie": {
   "Anlage": "vollautomat",
   "Säge": {
