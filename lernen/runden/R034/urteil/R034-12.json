@@ -1,0 +1,67 @@
+{
+ "id": "R034-12",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangel-Eintrag nennt fehlende Abdeckung am Stempel nah an der Hand."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Der Staub-Eintrag meint Atemwege; Augenverletzung durch Wegfliegendes steht nicht als eigene Gefahr da."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Mangel-Eintrag nennt gebeugten Rücken am niedrigen Tisch."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Mangel-Eintrag nennt die schwache Beleuchtung und die schlecht sichtbaren Kanten."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Psychische Belastung fehlt; Hand-Arm-Beschwerden sind eine andere Gefahr."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Rüsten und Reinigen der Stanze."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keinen Lärm, eine Handstanze mit Fußpedal ist nicht typisch laut."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "berechtigt",
+   "grund": "\"gut tausend Mal am Tag\" immer gleiche Bewegung."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "berechtigt",
+   "grund": "Stempel mit Hebel und Fußpedal, Hand nah am Stempel."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "typisch",
+   "grund": "Reinigung mit Druckluft wirbelt Staub und Kunststoffteile auf."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Stanze, Unterweisung und Betriebsanweisung sind zu prüfen."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "R034-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Düse am defekten Hebezeug; Last nicht unterstellen und Hebezeug prüfen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Boden mit Granulat übersät; Boden freihalten passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Freiliegende Heizbänder und Kabel am Gerüst; Betriebsmittel instand setzen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Beißender Dampf, Absaugung nicht an der Düse; Absaugung instand setzen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Zylinder mit etwa 200 Grad; Hitzeschutz passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Keine Gefährdung für Heben von Hand oder Rückenbelastung in der Systemliste."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "Hebezeug an der Kette defekt."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "berechtigt",
+   "grund": "Der Lärm der Schnecke ist im Hintergrund da."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Schutzbrille liegt am Schrank, wird nicht immer getragen."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Reinigung und Düsenwechsel an der Maschine sind typischer Sonderbetrieb."
+  }
+ ]
+}

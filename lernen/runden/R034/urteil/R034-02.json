@@ -1,0 +1,78 @@
+{
+ "id": "R034-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Wasserstoff im Verschlag neben dem Schweißbereich; Funkenbereich freimachen und Feuerlöscher passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Umfallende Druckgasflasche, abgerissenes Ventil",
+   "grund": "Flaschen nur teilweise gesichert; Flasche gegen Umfallen sichern passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schwere Stahlflaschen von Hand gehoben; Hebehilfe passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Schweißrauch",
+   "grund": "Absaugung abgeschaltet beim Handschweißen; Absaugung an der Entstehungsstelle passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Augen- und Hautschaden durch optische Strahlung",
+   "grund": "Lichtbogen ohne Schweißschutzwand; Abschirmen zu Nachbarplätzen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Kabel liegen quer über dem Boden; Stolperstellen beseitigen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Absaugung ist abgeschaltet, weil sie laut ist."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Schutzkappen fehlen zur Hälfte, Lichtbogen ohne Schweißschutzwand."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "berechtigt",
+   "grund": "Flaschen nur teilweise mit Kette gesichert, zwei liegen am Boden."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "berechtigt",
+   "grund": "Flaschen werden mit der Sackkarre transportiert."
+  },
+  {
+   "gefaehrdung": "Elektrischer Schlag, Störlichtbogen",
+   "urteil": "berechtigt",
+   "grund": "Kabel der Schweißstromquelle liegen quer über dem Boden."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Handschweißen und Roboterzelle erzeugen Funken und heiße Spritzer."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Schweißstromquelle und Roboter sind kraftbetriebene Maschinen."
+  }
+ ]
+}

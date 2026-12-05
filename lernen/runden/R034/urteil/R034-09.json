@@ -1,0 +1,103 @@
+{
+ "id": "R034-09",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Mangel-Eintrag nennt Leiter auf unebenem Pflaster ohne Gurt, Absturzsicherung passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Handgeführte Trennschleifmaschine mit Schutzhaube und Werkstück fixieren passt zu Abrutschen und Scheibenbruch."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Mangel-Eintrag nennt die Verlängerung durch die Pfütze, beschädigte Betriebsmittel entziehen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lösemitteldämpfe beim Verbinden, Lüften und Exposition ermitteln passt zur Ursache."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Funkenbereich von brennbaren Stoffen freimachen passt zu Holzresten in der Funkenbahn."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Dreißig-Kilo-Rohre von Hand, Hebehilfe und Bewertung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "urteil": "unbegruendet",
+   "grund": "Nur ein Hubwagen für Rohre genannt, kein Fahrzeug, das kippt."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Handtrennschleifer an Edelstahlrohr ist typischerweise laut."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Frisch getrennte Edelstahlrohre haben scharfe Kanten und Grate."
+  },
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "typisch",
+   "grund": "Schwere Rohre werden mit dem Hubwagen zur Leiter gebracht."
+  },
+  {
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "urteil": "typisch",
+   "grund": "Trennscheibe an der Handmaschine, Funken und Splitter sind typisch."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Verlängerung quer über den Hof und Holzreste liegen am Boden."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "typisch",
+   "grund": "Trennen von Edelstahl erzeugt Schleif- und Metallstaub."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt niemanden unter dem Montierenden."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Trennschleifmaschine, Unterweisung und Betriebsanweisung sind zu prüfen."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "typisch",
+   "grund": "Hubwagen mit schweren Rohren über unebenes Pflaster."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Funkenflug beim Trennen trifft Haut und Kleidung."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "\"eine offene Dose steht daneben\"."
+  }
+ ]
+}

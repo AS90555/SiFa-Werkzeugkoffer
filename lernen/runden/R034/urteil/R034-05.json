@@ -1,0 +1,88 @@
+{
+ "id": "R034-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Umrüsten an der Spindel bei eingeschalteter Maschine; sichere Arbeitsweise festlegen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Schutztür schließt nicht; Schutzeinrichtung wirksam machen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Schnitt- und Stichverletzung",
+   "grund": "Späne von Hand mit der Schaufel leeren; Schnittfeste Handschuhe passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Abgerissener Absaugschlauch und alter Filter; Absaugung instand setzen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Brennbarer Metallstaub; Metallstaub gesondert erfassen passt zur Ursache."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Warme Halle, Fenster zu; Lüftung passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "berechtigt",
+   "grund": "Fräser an der Spindel, Schutztür schließt nicht."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Aluminiumstaub tritt beim Fräsen aus, Absaugung defekt."
+  },
+  {
+   "gefaehrdung": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "urteil": "berechtigt",
+   "grund": "Kühlschmiermittel läuft in den Späneschlamm und stinkt."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "berechtigt",
+   "grund": "Die Luft steht, ein Fenster ist zu."
+  },
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "Profile werden mit dem Kran auf die Auflage gelegt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "CNC-Fräsmaschinen sind kraftbetrieben, Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Lärm wird nicht erwähnt."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "unbegruendet",
+   "grund": "Emulsion auf dem Boden wird nicht erwähnt."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Zwischen Last und festem Teil wird nichts beschrieben, die Profile liegen auf der Auflage."
+  }
+ ]
+}

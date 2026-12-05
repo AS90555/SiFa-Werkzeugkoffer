@@ -1,0 +1,57 @@
+{
+ "id": "R034-10",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel-Eintrag nennt genau das Hineingreifen bei hängendem Draht."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangel-Eintrag nennt die aufgeklappte Schutzhaube, Maßnahme passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Keine Stich- oder Schnittverletzung in der Liste."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm des Automaten, Kapselung und Gehörschutz passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Psychische Belastung fehlt; die Rückfrage zu Hand-Arm-Beschwerden meint eine andere Gefahr."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "typisch",
+   "grund": "Material holen und Bürsten stapeln."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Rüsten, Reinigen und Beheben von Drahtstau an der Maschine."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "berechtigt",
+   "grund": "Draht wird durch zwei Rollen gezogen, Hand greift in die Führung."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebener Automat, Unterweisung und Betriebsanweisung sind zu prüfen."
+  }
+ ]
+}

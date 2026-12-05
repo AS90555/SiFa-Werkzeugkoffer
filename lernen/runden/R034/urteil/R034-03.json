@@ -1,0 +1,63 @@
+{
+ "id": "R034-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Einstieg über die Schweißnaht ohne Leiter; Absturzsicherung herstellen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Steckdose ohne Schutzkontakt und FI beim Handlampenbetrieb; Betriebsmittel instand setzen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Beizdämpfe, Lüftung nicht angeschlossen; Lüftung instand setzen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts in der Systemliste meint schlechte Sicht oder Beleuchtung im Behälter."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Enger Zeitplan, Kontrolle in einer Stunde; Arbeitsgestaltung passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Verschüttung, Sauerstoffmangel oder Absturz in Silos, Behältern und engen Räumen",
+   "grund": "Einstieg ins Mannloch; Sicherungsposten und Erlaubnisschein passen zur Bergung."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Anstoßen oder Einklemmen beim Durchstieg durch enge Öffnungen",
+   "urteil": "berechtigt",
+   "grund": "Mannloch mit knapp achtzig Zentimeter Durchmesser."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Beizreste im Behälter, es riecht stechend."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Im Protokoll wird nichts gehoben oder getragen, nur die Lampe gehalten."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Kein Absetzen schwerer Teile und keine bewegten Teile beschrieben."
+  }
+ ]
+}

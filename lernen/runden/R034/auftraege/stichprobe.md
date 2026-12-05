@@ -1,0 +1,20 @@
+# Auftrag Stichprobe, Runde R034
+
+Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoffer/agenten/stichprobe.md`
+
+Lies diese Treffer-Urteile gegen:
+
+- `R034-01`, Wahrheit Nr. 1: Protokoll `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/protokolle/R034-01.md`, Wahrheit `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/wahrheit/R034-01.json`, Systemliste `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/system/R034-01.json`, Urteil `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/urteil/R034-01.json`
+- `R034-02`, Wahrheit Nr. 3: Protokoll `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/protokolle/R034-02.md`, Wahrheit `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/wahrheit/R034-02.json`, Systemliste `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/system/R034-02.json`, Urteil `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/urteil/R034-02.json`
+- `R034-03`, Wahrheit Nr. 6: Protokoll `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/protokolle/R034-03.md`, Wahrheit `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/wahrheit/R034-03.json`, Systemliste `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/system/R034-03.json`, Urteil `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/urteil/R034-03.json`
+- `R034-05`, Wahrheit Nr. 3: Protokoll `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/protokolle/R034-05.md`, Wahrheit `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/wahrheit/R034-05.json`, Systemliste `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/system/R034-05.json`, Urteil `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/urteil/R034-05.json`
+- `R034-06`, Wahrheit Nr. 6: Protokoll `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/protokolle/R034-06.md`, Wahrheit `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/wahrheit/R034-06.json`, Systemliste `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/system/R034-06.json`, Urteil `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/urteil/R034-06.json`
+- `R034-08`, Wahrheit Nr. 3: Protokoll `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/protokolle/R034-08.md`, Wahrheit `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/wahrheit/R034-08.json`, Systemliste `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/system/R034-08.json`, Urteil `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/urteil/R034-08.json`
+- `R034-09`, Wahrheit Nr. 6: Protokoll `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/protokolle/R034-09.md`, Wahrheit `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/wahrheit/R034-09.json`, Systemliste `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/system/R034-09.json`, Urteil `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/urteil/R034-09.json`
+- `R034-11`, Wahrheit Nr. 6: Protokoll `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/protokolle/R034-11.md`, Wahrheit `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/wahrheit/R034-11.json`, Systemliste `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/system/R034-11.json`, Urteil `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/urteil/R034-11.json`
+- `R034-13`, Wahrheit Nr. 5: Protokoll `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/protokolle/R034-13.md`, Wahrheit `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/wahrheit/R034-13.json`, Systemliste `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/system/R034-13.json`, Urteil `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/urteil/R034-13.json`
+- `R034-15`, Wahrheit Nr. 2: Protokoll `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/protokolle/R034-15.md`, Wahrheit `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/wahrheit/R034-15.json`, Systemliste `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/system/R034-15.json`, Urteil `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/urteil/R034-15.json`
+
+Schreibe das Ergebnis nach `/home/claude/sifa-werkzeugkoffer/lernen/runden/R034/stichprobe.json`, ein Eintrag je Zeile oben.
+
+Antworte am Ende nur mit einer Zeile: Zahl bestätigt, Zahl zweifelhaft.

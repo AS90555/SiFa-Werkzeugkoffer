@@ -1,0 +1,87 @@
+{
+ "id": "R034-13",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Spachtelmasse mit Härter, Dämpfe und Allergien, Maßnahmen nach Sicherheitsdatenblatt passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Hand-Arm-Vibrationen schädigen auf Dauer Durchblutung und Nerven der Hände",
+   "grund": "Druckluft-Exzenterschleifer den ganzen Vormittag, Maßnahmen passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel-Eintrag nennt Schleifstaub und Spachtelreste am Boden."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Maßnahmen zu getränkten Lappen und Zündquellen passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Gebückt arbeiten an tiefliegenden Teilen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Druckluft-Schleifer rattern, Schleifen ist typischerweise laut."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Spachtel mit Härter und Verdünnung, Hautkontakt ist typisch."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Schleifen mit Schleifstaub am Boden, Absaugschlauch hängt am Boden."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "typisch",
+   "grund": "Feiner Schleifstaub von Aluminium und Lack."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "\"grell über den Tischen, weiter hinten dunkel\"."
+  },
+  {
+   "gefaehrdung": "Augenbeschwerden durch Blendung und Spiegelungen",
+   "urteil": "berechtigt",
+   "grund": "\"Die Beleuchtung ist grell über den Tischen\"."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Schleifer, Unterweisung und Betriebsanweisung sind zu prüfen."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "typisch",
+   "grund": "Handgeführte Schleifmaschine, Hand kann ans laufende Schleifmittel geraten."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "\"Den Geruch merkt man im ganzen Raum\", Lüftung sieht verstopft aus."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Mit Verdünnung getränkte Lappen liegen auf dem Boden."
+  }
+ ]
+}
