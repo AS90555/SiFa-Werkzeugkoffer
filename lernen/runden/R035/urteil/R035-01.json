@@ -1,0 +1,57 @@
+{
+ "id": "R035-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kein Eintrag zu Heben von Gestängestücken über Kopf."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Offene Schachtöffnung, Abdecken und Sichern der Abdeckung passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Brand durch Diesel steht nur unter den Rückfragen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "grund": "Handschuhe liegen im Container und werden nicht getragen, Maßnahme sorgt für Benutzung."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Aufgeweichter Boden und querliegender Schlauch, Maßnahmen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Diesel wird bei laufendem Motor nachgefüllt."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Ein Warnschild fehlt am Schacht."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Schlamm spritzt beim Umlenken, Diesel wird nachgefüllt; Hautkontakt ist typisch."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "unbegruendet",
+   "grund": "Das Umsetzen der Pumpe ist keine Störungs- oder Instandhaltungsarbeit im Sinne dieser Gefährdung."
+  }
+ ]
+}

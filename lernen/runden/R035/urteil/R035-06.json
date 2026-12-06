@@ -1,0 +1,83 @@
+{
+ "id": "R035-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Quetschen beim Einsetzen mit dem Kran; Herabfallen der Last meint eine andere Gefahr."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Absaugung am Ölbad verschlissen, instand setzen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Ölbad, Abdecken und Zündquellen fernhalten passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heiße Kammer, Handschuhe und Schutzkleidung."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Warme Halle, Lüftung und Aufenthalt begrenzen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "grund": "Abends allein an der Anlage."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "Werkzeugeinsätze von dreißig bis vierzig Kilo von Hand in den Korb."
+  },
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "Einsatz mit dem Hallenkran."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Störungen quittieren, Rüsten und Reinigen an der Anlage."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Ofen mit Touchpanel ist eine kraftbetriebene Anlage."
+  },
+  {
+   "gefaehrdung": "Ersticken durch Gase, die den Sauerstoff verdrängen",
+   "urteil": "typisch",
+   "grund": "Abschrecken mit Stickstoff, Gasflaschen hinter dem Ofen."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt Wärme, keine verbrauchte Luft."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Ölbad, mit Zange umgerührt, Hautkontakt mit Öl."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "urteil": "berechtigt",
+   "grund": "Handgriff der Ofentür liegt ungünstig."
+  }
+ ]
+}

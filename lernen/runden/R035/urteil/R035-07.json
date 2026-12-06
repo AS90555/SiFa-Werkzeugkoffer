@@ -1,0 +1,67 @@
+{
+ "id": "R035-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Absperrung aus Hütchen und Flatterband, wirksame Absperrung herstellen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Leuchte und Vorschaltgerät, Spannungsfreiheit herstellen."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts zu Quecksilber oder Lampenbruch."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Kälte im Korb, Kleidung gegen Kälte passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Lose Werkzeuge im Korb, Werkzeug sichern passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Absturz aus der Höhe",
+   "urteil": "berechtigt",
+   "grund": "Leuchte in sechs bis acht Metern Höhe, Korb schwankt."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Es ist schon dunkel."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Kalt und windig."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Hubarbeitsbühne wird vom Fahrer bedient, Unterweisung zu prüfen."
+  },
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "urteil": "typisch",
+   "grund": "Hubarbeitsbühne mit ausgefahrenem Korb bei Wind."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Der Kollege am Boden hat keinen Helm auf."
+  }
+ ]
+}

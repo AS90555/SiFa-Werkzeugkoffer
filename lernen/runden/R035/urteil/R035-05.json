@@ -1,0 +1,63 @@
+{
+ "id": "R035-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Schweres Teil wird von Hand abgelegt, Finger nicht unter die Last passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Fünfzig-Kilo-Flügel mehrfach, Hebehilfe passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Enger Takt, feste Stückzahl."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Rutschiger Boden durch Späne und Folienreste."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Offene Kartuschen, geschlossen halten passt zur Ursache."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Gemeint ist Verständigung und Überhören, nicht Gehörschaden; Lärm-Maßnahmen treffen die Ursache nicht."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "berechtigt",
+   "grund": "Es ist laut, die Hallenlüftung rauscht."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Holzstaub",
+   "urteil": "typisch",
+   "grund": "Späne am Boden im Fensterbau, Reinigung mit Druckluft."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Reinigung am Schichtende mit Druckluft, keine Absaugung am Tisch."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "unbegruendet",
+   "grund": "Keine brennbare Staubschicht beschrieben."
+  }
+ ]
+}

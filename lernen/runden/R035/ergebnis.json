@@ -1,0 +1,154 @@
+{
+ "runde": "R035",
+ "blind": true,
+ "regeln": 171,
+ "quote": 81,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 39,
+  "schritte": 28,
+  "maengel": 36
+ },
+ "faelle": [
+  {
+   "id": "R035-01",
+   "arbeitsplatz": "Brunnenschacht, Spülen und Entschlammen",
+   "branche": "Metall, Brunnenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R035-02",
+   "arbeitsplatz": "Schaltraum der Halle",
+   "branche": "Metall, Elektroinstallation im Werk",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R035-03",
+   "arbeitsplatz": "Servicefahrzeug und Kundenstelle im Außendienst",
+   "branche": "Metall, Montagebetrieb",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R035-04",
+   "arbeitsplatz": "Ofenprüfstand in der Werkshalle",
+   "branche": "Metall, Kaminofenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R035-05",
+   "arbeitsplatz": "Endkontrolle für Fenster im Schichtbetrieb mit Zeitdruck",
+   "branche": "Holz, Fensterbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R035-06",
+   "arbeitsplatz": "Härten im Vakuumofen mit Stickstoffabschreckung und Ölbad",
+   "branche": "Metall, Werkzeugbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R035-07",
+   "arbeitsplatz": "Leuchtenwartung vom Korb einer Hubarbeitsbühne in der Fußgängerzone",
+   "branche": "Metall, Straßenbeleuchtung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R035-08",
+   "arbeitsplatz": "Inspektion der Rührwerke im Fermenter mit Einstieg durch das Mannloch",
+   "branche": "Metall, Biogasanlagenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 7,
+   "verfehlt": 1
+  },
+  "2": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "4": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "5": {
+   "getroffen": 3,
+   "verfehlt": 3
+  },
+  "6": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 2,
+   "verfehlt": 1
+  },
+  "8": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "9": {
+   "getroffen": 2,
+   "verfehlt": 1
+  },
+  "10": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "11": {
+   "getroffen": 5,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 81,
+  "getroffen": 34,
+  "rueckfrage": 1,
+  "verfehlt": 7,
+  "unbegruendet": 0,
+  "zBerechtigt": 34,
+  "zTypisch": 16,
+  "zUnbegruendet": 6
+ }
+}

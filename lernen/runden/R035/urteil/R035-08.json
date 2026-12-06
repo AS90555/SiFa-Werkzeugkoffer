@@ -1,0 +1,82 @@
+{
+ "id": "R035-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unerwarteter Anlauf im Sonderbetrieb",
+   "grund": "Schalter nicht abgeschlossen, Abschalten und Sichern passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Methan und Schwefelwasserstoff im Fermenter, Lüften und Exposition ermitteln passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Keine Gefährdung zu Zündquellen oder Explosion in der Liste."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Warm und feucht im Behälter, Lüftung und Aufenthalt begrenzen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Leiter fehlt, Absturzsicherung herstellen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verschüttung, Sauerstoffmangel oder Absturz in Silos, Behältern und engen Räumen",
+   "urteil": "berechtigt",
+   "grund": "Einstieg durch das Mannloch in den Fermenter."
+  },
+  {
+   "gefaehrdung": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "urteil": "berechtigt",
+   "grund": "Gearbeitet wird meist allein im Inneren."
+  },
+  {
+   "gefaehrdung": "Anstoßen oder Einklemmen beim Durchstieg durch enge Öffnungen",
+   "urteil": "berechtigt",
+   "grund": "Man muss durch das Mannloch kriechen."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Messanzeige liegt draußen auf dem Tisch."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Schalter nicht abgeschlossen."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Schild am Schaltkasten nicht mehr lesbar."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Am Rand liegt nasser Schlamm, der Boden ist eng."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Nur leichtes Werkzeug am Seil, keine schwere Last."
+  },
+  {
+   "gefaehrdung": "Infektion durch Krankheitserreger bei Kontakt mit Menschen, Tieren, Abwasser oder Abfall",
+   "urteil": "unbegruendet",
+   "grund": "Schlamm genannt, aber kein Hinweis auf Erreger."
+  }
+ ]
+}
