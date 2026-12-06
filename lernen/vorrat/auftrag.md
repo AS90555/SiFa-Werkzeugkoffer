@@ -8,16 +8,16 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 
 ## Gruppen und bisherige Zahl der Aufträge
 
-- t01: 27
-- t02: 26
-- t03: 27
-- t04: 30
-- t05: 29
-- t06: 27
-- t07: 27
-- t08: 26
-- t09: 26
-- t10: 27
+- t01: 32
+- t02: 32
+- t03: 32
+- t04: 32
+- t05: 32
+- t06: 32
+- t07: 32
+- t08: 32
+- t09: 32
+- t10: 32
 
 ## Die elf Gefährdungsfaktoren
 
@@ -33,7 +33,7 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 10. Psychische Belastung
 11. Sonstige Gefährdungen
 
-## Vorgemerkte Themen, die einen zweiten Fall brauchen (37)
+## Vorgemerkte Themen, die einen zweiten Fall brauchen (44)
 
 - Nachschlagen mit dem Hammer in Zwangshaltung beim Richten von Stahl
 - Abtrennen des Angussrests mit dem Stanzwerkzeug: Schneiden oder Quetschen der Hände
@@ -56,11 +56,8 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Chemikalien in Kanistern an der Dunkelkammer
 - Quetschen der Hand beim Entnehmen von Angüssen am Spritzgießwerkzeug
 - Kippen eines Behälters auf Böcken
-- Heiße Klebepistole ohne Halter auf dem Holztisch: Brand
 - Alleinarbeit bei Nacht und Störung: psychischer Druck
-- Staub der Zinkasche beim Abziehen und Schaufeln
 - Dämmschaum spritzen: Haut und Atemwege
-- Stromschlag an Handleuchte oder Schweißgerät bei Nässe
 - Verbrennen an warmer Ofentür
 - Rückschlag eines motorbetriebenen Erdbohrers
 - Notaus sitzt seitlich und wird im Störfall nicht genutzt
@@ -72,6 +69,16 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Brand durch heiße ölgetränkte Späne im Sammelbehälter
 - Hautkontakt mit kesseldruckimprägniertem Holz
 - Schleifen mit Handvorschub: Werkzeug wird ohne dichte Auflage weggerissen
+- Brand durch beschädigte Verlängerungsleitung
+- Absturz beim Stehen auf dem Geländer
+- Kohlenmonoxid aus Holzfeuerung im geschlossenen Raum
+- Schaufeln nasser Späne belastet Rücken und Schultern
+- Ausrutschen auf dem Gitterrost dicht vor dem heißen Ofen
+- Schieben eines schweren Behälters von Hand über den Hallenboden belastet Rücken und Gelenke
+- Schlechte Sicht im Behälter bei nur einer Handlampe
+- Hautkontakt mit Farbe beim Auftragen von Hand
+- Streusalz in Augen und auf der Haut
+- Wegfliegende Kunststoffstücke beim Ausstanzen
 
 ## Schon vorhanden (Branche: Bereich), nicht wiederholen
 
@@ -379,5 +386,53 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Metall, Textilmaschinenbau: Wartung beim Kunden an laufenden Anlagen
 - Metall, Wasserbau: Wartung von Schleusentoren am Wasser
 - Metall, Grillgerätefertigung: Emaillieren und Montage von Brennerteilen
+- Metall, Kesselbau: Anpassen von Kesselböden mit Hammer und Unterlage
+- Kunststoff, Spielwarenfertigung: Nacharbeit von Spritzteilen an der Handstanze
+- Holz, Plattenlager: Ladestation für Staplerbatterien im Nebenraum
+- Holz, Messebau: Zuschnitt an der Tischkreissäge am Durchgang der Werkhalle
+- Metall, Drahtflechterei: Maschendrahtflechtmaschine, Drahtführung und Rüsten
+- Metall, Brunnenbau: Einheben von Brunnenrohren mit dem Bagger
+- Kfz, Quad- und Kleinfahrzeugservice: Bremsprüfung auf dem Rollenprüfstand
+- Holz, Zimmerei: Dachüberstand verschalen vom Hubsteiger am Gehweg
+- Metall, Seilerei: Umsetzen von Seiltrommeln in der Halle
+- Metall, Blechhandel: Transport von Tafeln im Zuschnittlager mit dem Gabelhubwagen
+- Metall, Rohrhandel: Schichten von Rohrbündeln im Freilager
+- Metall, Zahntechnik: Laserschweißen im Schutzgehäuse
+- Metall, Fahrzeugaufbau: Montage von Kofferaufbauten auf der Hebebühne
+- Metall, Kleinbehälterbau: Innenkontrolle in einem Pufferspeicher
+- Holz, Spanplattenwerk: Reinigen des Staubsilos der Schleifstraße
+- Metall, Brauereitechnik: Inspektion im Gärtank
+- Metall, Abscheiderservice: Reinigen eines Leichtflüssigkeitsabscheiders
+- Metall, Bewehrungsbau: Binden von Bewehrungskörben in der Werkstatt
+- Metall, Metallografie: Schliffpräparation und Ätzen im Labor
+- Kunststoff, Gartenmöbel: Entnahme großer Teile am Spritzgießwerkzeug
+- Metall, Apparatebau: Zusammenbau von Wärmetauschern auf Böcken in der Halle
+- Holz, Dekorationsbau: Kaschieren und Kleben mit der Heißklebepistole
+- Metall, Stanzteilefertigung: Nachtschicht an der Pressenlinie, einzeln besetzt
+- Metall, Zinkdruckguss: Krätze abziehen am Schmelzofen
+- Metall, Kaminbau: Zuschnitt und Montage von Edelstahlschornsteinen im Hof
+- Holz, Kistenbau: Lager für Schnittholz und Versand per Lkw
+- Metall, Fördertechnik: Reinigung und Schmierung von Kettenförderern im Betrieb
+- Holz, Sägewerk: Wartung des Förderers für Sägespäne im Außenbereich
+- Metall, Schlosserei: Inventur und Lager für Kleinteile im Hochregal
+- Metall, Blechumformung: Wechsel schwerer Tiefziehwerkzeuge mit dem Kran
+- Holz, Tischlerei: Wartung der Heizanlage für Holzreste im Kesselraum
+- Metall, Rohrbiegerei: Kaltbiegen von Rohren an der Dornbiegemaschine
+- Metall, Betriebsdienste: Winterdienst und Streuen auf dem Betriebshof
+- Holz, Fenster in Serie: Wartung der Druckluftanlage und des Kompressorraums
+- Metall, Sonderfahrzeugbau: Probelauf von Hydraulikkränen auf dem Hof
+- Metall, Werkzeugmaschinenbau: Inbetriebnahme von Schutzeinrichtungen und Sicherheitsprüfung
+- Kunststoff, Rohrherstellung: Extruder reinigen und Düsen wechseln
+- Metall, Kleineisenwaren: Schleifen und Polieren an der Poliermaschine
+- Holz, Sägewerk: Winterbetrieb: Schneeräumen auf Lagerplatz und Dächern
+- Metall, Heizkörperfertigung: Lackieren und Einbrennen im Durchlaufofen
+- Holz, Treppenbau: Kundenmontage von Treppen im Altbau
+- Metall, Schraubenhandel: Kommissionieren und Verpacken schwerer Sendungen
+- Metall, Maschinenbau: Reinigen von Maschinen mit Druckluft und Lösemittel
+- Metall, Betriebselektrik: Prüfen ortsveränderlicher Geräte und Verlängerungsleitungen
+- Metall, Schweißtechnik: Wasserstoff und Flaschenlager für Schutzgase
+- Holz, Möbelfertigung: Schichtübergabe und Zeitdruck in der Montagelinie
+- Metall, Kantenschutzfertigung: Fräsen und Absaugen von Aluminiumspänen
+- Metall, Verzinkerei: Verladen und Transport verzinkter Teile auf dem Hof
 
 Ändere nichts außer deiner Vorschlagsdatei. Antworte am Ende nur mit einer Zeile: Zahl der Aufträge, davon zu vorgemerkten Themen.
