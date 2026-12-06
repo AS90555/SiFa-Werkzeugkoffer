@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 05.12.2026. 71 von 171 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 06.12.2026. 78 von 178 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -502,3 +502,52 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Gefährdung:** Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge
 - **Maßnahmen:** Tätigkeiten im Wechsel einsetzen, soweit der Arbeitsablauf es zulässt · Psychische Belastung in der Gefährdungsbeurteilung erfassen
 - **Genannte Quellen:** Arbeitsschutzgesetz
+
+## R171 Schmorstelle oder beschädigte Leitung: Brand
+
+- **Gilt, wenn:** Beschädigte oder überhitzte elektrische Leitung, Schmorstelle, Brandgeruch am Schrank
+- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
+- **Maßnahmen:** Betroffenes Betriebsmittel oder betroffenen Schrank außer Betrieb nehmen und von einer Elektrofachkraft instand setzen lassen · Schadhafte Betriebsmittel kennzeichnen und sperren, bis sie instand gesetzt sind; Brandgeruch und Schäden sofort melden · Elektrische Anlagen und Betriebsmittel regelmäßig durch eine Elektrofachkraft prüfen lassen
+- **Genannte Quellen:** Betriebssicherheitsverordnung, DGUV Vorschrift 3 Elektrische Anlagen und Betriebsmittel
+
+## R172 Säge am Durchgang: Vorbeigehende im Gefahrenbereich
+
+- **Gilt, wenn:** Sägen UND Maschine mit offenem Werkzeug direkt am Durchgang, Vorbeigehende in Reichweite
+- **Gefährdung:** Kontakt mit laufendem Werkzeug
+- **Maßnahmen:** Gefahrenbereich der Säge gegen den Durchgang abtrennen, zum Beispiel durch Schutzwand oder Absperrung · Arbeitsplatz so legen, dass kein Verkehrsweg durch den Gefahrenbereich führt, und Gang freihalten
+- **Genannte Quellen:** Betriebssicherheitsverordnung, ASR A1.8 Verkehrswege
+
+## R173 Nachtdienst allein: Störung ohne Hilfe unter Druck
+
+- **Gilt, wenn:** Nachtdienst mit nur einer Person an der Anlage, Störungen allein beheben
+- **Gefährdung:** Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge
+- **Maßnahmen:** Störungsbeseitigung für den Nachtdienst festlegen, wer was allein tun darf und wann Hilfe gerufen wird · Erreichbare Hilfe für den Nachtdienst benennen und die Beschäftigten unterweisen
+- **Genannte Quellen:** Arbeitsschutzgesetz
+
+## R174 Gärgut im Behälter: Restgase und Zündquellen
+
+- **Gilt, wenn:** Gärgut oder Gärrest im Behälter: Restgase wie Methan und Schwefelwasserstoff
+- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
+- **Maßnahmen:** Behälter vor dem Einstieg wirksam lüften und die Gasphase messen · Zündquellen im Behälter ausschließen und den Einstieg nur mit Freigabe und Sicherungsposten erlauben
+- **Genannte Quellen:** Gefahrstoffverordnung, DGUV Regel 113-004 Behälter, Silos und enge Räume
+
+## R175 Laserstrahlung im Gerät
+
+- **Gilt, wenn:** Laserstrahlung im Gerät: unsichtbarer Strahl, Gefahr für Augen und Haut bei geöffnetem Gehäuse
+- **Gefährdung:** Augen- und Hautschaden durch optische Strahlung
+- **Maßnahmen:** Gehäuse und Tür mit Verriegelung, die den Laser beim Öffnen sicher abschaltet · Reinigen der Optik, Rüsten und Einstellen nur bei ausgeschaltetem Laser; Betriebsanweisung und Unterweisung, nur beauftragte Personen · Laserschutzbrille passend zum Gerät, wenn bei offenem Gehäuse gearbeitet werden muss
+- **Genannte Quellen:** Arbeitsschutzverordnung zu künstlicher optischer Strahlung, Betriebsanleitung des Herstellers
+
+## R176 Wasserstoff aus Blockbatterien
+
+- **Gilt, wenn:** Blockbatterie oder Bleibatterie mit Säure: gibt beim Laden Wasserstoff ab
+- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
+- **Maßnahmen:** Raum wirksam lüften oder absaugen, damit sich kein Wasserstoff sammelt · Bei Störungen die Ladung abschalten statt unter Last zu messen; Zündquellen fernhalten, Pole und Messleitungen gegen Kurzschluss sichern; Betriebsanweisung · Isoliertes Werkzeug und Schutzbrille bei Arbeiten an den Polen
+- **Genannte Quellen:** Gefahrstoffverordnung, Betriebsanleitung des Herstellers
+
+## R177 Quetschen neben absenkender Hebebühne
+
+- **Gilt, wenn:** Person steht neben einer Hebebühne, die abgesenkt oder bewegt wird
+- **Gefährdung:** Quetschen und Scheren an bewegten Teilen
+- **Maßnahmen:** Absenken nur mit Steuerung, die losgelassen werden kann, und mit freier Sicht auf den Gefahrbereich · Gefahrbereich um die Hebebühne kennzeichnen; vor dem Absenken prüfen, dass niemand im Bereich steht, und Helfer zurückschicken · Sicherheitsschuhe tragen
+- **Genannte Quellen:** Betriebssicherheitsverordnung, Betriebsanleitung des Herstellers
