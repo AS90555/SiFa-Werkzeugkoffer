@@ -1,0 +1,124 @@
+{
+ "id": "R035-07",
+ "name": "R035-07",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Reinigungsmittel für das Glas",
+   "material": "kaltreiniger",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Straßenlaterne warten mit Hubarbeitsbühne",
+   "bereich": "Fußgängerzone",
+   "personen": 2,
+   "umgebung": [
+    "aussen",
+    "betriebsfremde",
+    "kalt",
+    "witterung",
+    "dunkel"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "hubarbeitsbuehne",
+     "material": [
+      "elektrische_anlage"
+     ]
+    },
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "elektrische_anlage"
+     ]
+    },
+    {
+     "vorgang": "elektroarbeiten",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "elektrische_anlage"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Das Reinigungsmittel ist für das Glas",
+   "fehlt": "Kein genau passendes Material für Glasreiniger an Leuchten; Stoff nur als Kaltreiniger eingetragen"
+  },
+  {
+   "text": "die alten Lampen, die etwas Quecksilber enthalten können, werden in den Karton am Fahrzeug gelegt",
+   "fehlt": "Kein Material und kein Gefahrstoff-Material für quecksilberhaltige Altlampen, kein Schritt für das Entsorgen"
+  },
+  {
+   "text": "Gerüstet und gereinigt wird vom Fahrer",
+   "fehlt": "Nicht beschrieben, was dabei getan wird; kein Schritt Sonderbetrieb"
+  },
+  {
+   "text": "Das Fahrzeug ist ein Lkw mit Hubarbeitsbühne, der Korb ist über den Gehweg ausgefahren",
+   "fehlt": "Kein Material für das Fahrzeug; Fahrbetrieb nicht beschrieben"
+  },
+  {
+   "text": "bei Wind schwankt der Korb merklich",
+   "fehlt": "Keine Umgebung für schwankenden Korb"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Absperrung besteht aus zwei Hütchen und einem Flatterband, das schon halb am Boden liegt",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Absperrung um das Fahrzeug"
+  },
+  {
+   "text": "Im Korb liegt Werkzeug lose herum, ein Eimer mit Reinigungsmittel steht am Geländer",
+   "art": "last_ungesichert",
+   "gegenstand": "loses Werkzeug und Eimer im Korb"
+  },
+  {
+   "text": "Der Kollege am Boden hat keinen Helm auf",
+   "art": "psa",
+   "gegenstand": "Helm beim Kollegen am Boden"
+  },
+  {
+   "text": "Passanten gehen oft direkt am Fahrzeug vorbei",
+   "gegenstand": "Passanten am Fahrzeug"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Leuchte hängt auf sechs bis acht Meter Höhe; einer im Korb",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Die Leuchte wird geöffnet, die Abdeckscheibe abgenommen; Akkuschrauber und Schraubendreher",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "dann Lampe und Vorschaltgerät geprüft",
+   "sicher": false
+  },
+  {
+   "schritt": 4,
+   "stelle": "Das Reinigungsmittel ist für das Glas",
+   "sicher": false
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{"id":"R035-08","name":"R035-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Fermenter, Inspektion Rührwerk","bereich":"Biogasanlage, Behälter","personen":2,"umgebung":["silo","enger_durchstieg","eng","alleinarbeit","nasser_boden","hitze"],"angaben":{"einstieg":true},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","faulgas","abwasser"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Werkzeug kommt mit dem Seil hinein, dazu ein Eimer, eine Lampe und Schraubenschlüssel","fehlt":"Kein Material für Werkzeug; Vorgang Handhaben nur ungefähr passend"},
+  {"text":"Es ist warm und feucht, und es riecht stark","fehlt":"Keine eigene Umgebung für feuchte Luft und Geruch; nur Hitze gewählt"},
+  {"text":"Gereinigt wird der Fermenter alle paar Monate durch eine Fremdfirma, gerüstet wird vom Betriebspersonal","fehlt":"Nicht beschrieben, was dabei getan wird; kein Schritt"},
+  {"text":"Das Rührwerk ist ein Propellerrührer an einem langen Schaft, der Motor steht oben auf dem Deckel","fehlt":"Keine Ausführung und kein Material für Rührwerk"}],
+ "maengel":[
+  {"text":"Das Gerüst im Inneren ist noch aufgestellt, aber eine Leiter fehlt","art":"absturzsicherung","gegenstand":"Leiter im Fermenter"},
+  {"text":"vorher wurde gemessen, die Anzeige am Gerät steht aber draußen auf dem Tisch","art":"arbeitsweise","gegenstand":"Gasmessgerät liegt draußen"},
+  {"text":"Der Motor läuft nicht, die Schalter sind aber nicht abgeschlossen","art":"schutzeinrichtung","gegenstand":"Schalter am Rührwerk nicht gesichert"},
+  {"text":"am Schaltkasten hängt ein Schild, das nicht mehr zu lesen ist","art":"organisation","gegenstand":"Schild am Schaltkasten"},
+  {"text":"am Rand liegt nasser Schlamm","art":"weg_boden","gegenstand":"Boden im Fermenter"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Inspektion macht heute ein Mitarbeiter; Rührwerk; Gasphase mit Methan und Schwefelwasserstoff; nasser Schlamm","sicher":false},
+  {"schritt":2,"stelle":"Werkzeug kommt mit dem Seil hinein","sicher":false}]}

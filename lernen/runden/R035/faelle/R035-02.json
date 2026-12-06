@@ -1,0 +1,23 @@
+{"id":"R035-02","name":"R035-02","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Schaltraum","bereich":"Schaltraum in der Halle","personen":2,"umgebung":["eng","stickig","dunkel","laerm_umgebung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"elektroarbeiten","ausfuehrung":"von_hand","material":["elektrische_anlage"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["elektrische_anlage"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["elektrische_anlage"]}]}],
+ "wuensche":[
+  {"text":"eine Person arbeitet am Laptop für die Messprotokolle","fehlt":"Für Bildschirmarbeit am Laptop passt keine Ausführung; Schritt weggelassen"},
+  {"text":"es riecht nach verbranntem Kunststoff an einem Schrank","fehlt":"Kein Material für Brandgeruch, Schmorstelle"},
+  {"text":"Der Kollege aus der Schicht stellt die Anlage wieder her, sobald wir fertig sind","fehlt":"Freischalten und Wiedereinschalten nicht beschrieben, kein passender Schritt"}],
+ "maengel":[
+  {"text":"Die Abdeckungen werden oft abgenommen, während die Anlage läuft","art":"elektrik","gegenstand":"Abdeckungen an den Verteilern"},
+  {"text":"Die Lüftung läuft nicht","art":"lueftung","gegenstand":"Lüftung des Schaltraums"},
+  {"text":"Eine Leuchte flackert","art":"beleuchtung","gegenstand":"Leuchte im Schaltraum"},
+  {"text":"Im Schrank liegt Kabelschutt auf dem Boden","art":"weg_boden","gegenstand":"Kabelschutt am Boden"},
+  {"text":"im Gang steht eine Leiter mit wackligem Fuß","art":"arbeitsmittel_defekt","gegenstand":"Leiter mit wackligem Fuß"},
+  {"text":"ein Drehmomentschlüssel ist nicht dabei","art":"hilfsmittel","gegenstand":"Drehmomentschlüssel"},
+  {"text":"Gereinigt wird mit einem Pinsel von Hand, mit Druckluft, wenn es schnell gehen muss","art":"arbeitsweise","gegenstand":"Abblasen mit Druckluft an elektrischer Anlage"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"An den Verteilern werden Schrauben an den Klemmen von Hand nachgezogen ... Die Schalter werden von Hand umgelegt","sicher":true},
+  {"schritt":2,"stelle":"Gereinigt wird mit einem Pinsel von Hand","sicher":true},
+  {"schritt":3,"stelle":"mit Druckluft, wenn es schnell gehen muss","sicher":true}]}

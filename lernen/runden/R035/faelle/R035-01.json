@@ -1,0 +1,23 @@
+{"id":"R035-01","name":"R035-01","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Diesel für die Schlammpumpe","material":"diesel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Schachtrand Brunnen","bereich":"Spülen und Entschlammen am Brunnenschacht","personen":2,"umgebung":["aussen","boden","nasser_boden","bodenoeffnung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["diesel"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Die Gestängestücke werden von Hand eingehängt und über Kopfhöhe auf den Schachtrand gehoben, jedes wiegt gut sechs Kilo pro Meter","fehlt":"Material Bohrgestänge fehlt; das Gewicht je Griff ist nicht genannt (nur Kilo pro Meter), daher keine Angabe und kein Schritt"},
+  {"text":"Gespült wird mit einer Schlammpumpe mit Dieselmotor, die den ganzen Tag läuft","fehlt":"Für die Schlammpumpe fehlt eine passende Ausführung (Pumpe mit Verbrennungsmotor); Schritt Maschine bedienen deshalb weggelassen"},
+  {"text":"Der Schlamm wird in eine offene Mulde gepumpt, beim Umlenken des Schlauchs spritzt es heraus","fehlt":"Material Schlamm aus dem Brunnen (kein Abwasser genannt); Vorgang Schlauch umlenken fehlt"},
+  {"text":"Zum Entschlammen wird die Pumpe umgesetzt","fehlt":"Material Pumpe, Gewicht nicht genannt"},
+  {"text":"Es riecht modrig","fehlt":"Keine Einstufung möglich, Geruch ohne Stoffangabe"}],
+ "maengel":[
+  {"text":"Handschuhe liegen im Container, werden aber nicht getragen","art":"psa","gegenstand":"Handschuhe beim Lösen von Verstopfungen im Schlamm"},
+  {"text":"Die Abdeckung des Schachtes ist eine Holzplatte, sie liegt daneben auf dem Boden","art":"absturzsicherung","gegenstand":"Schachtabdeckung"},
+  {"text":"Ein Warnschild fehlt","art":"organisation","gegenstand":"Warnschild am Schacht"},
+  {"text":"der Schlauch liegt quer über den Weg","art":"weg_boden","gegenstand":"Schlauch im Weg"},
+  {"text":"Den Diesel füllt der Kollege am Schacht nach, während der Motor läuft","art":"arbeitsweise","gegenstand":"Nachfüllen bei laufendem Motor"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Verstopfungen am Sieb lösen die Kollegen mit bloßen Händen im Schlamm","sicher":true},
+  {"schritt":2,"stelle":"Den Diesel füllt der Kollege am Schacht nach","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird der Schlauch am Ende mit Wasser vom Hahn","sicher":true}]}

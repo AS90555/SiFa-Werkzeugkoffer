@@ -1,0 +1,107 @@
+{
+ "id": "R035-05",
+ "name": "R035-05",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Endkontrolle Fenster, Prüftische",
+   "bereich": "Endkontrolle, Halle zwei",
+   "personen": 4,
+   "umgebung": [
+    "halle",
+    "laerm_umgebung",
+    "boden",
+    "taktarbeit"
+   ],
+   "angaben": {
+    "last_kg": 50
+   },
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "fensterelement"
+     ]
+    },
+    {
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "fensterelement"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "holzstaub",
+      "packmittel"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Kollegen nehmen sie vom Wagen und legen sie flach auf den Prüftisch, ungefähr alle paar Minuten",
+   "fehlt": "Keine Zahl der Griffe je Stunde genannt, daher keine Angabe eingetragen"
+  },
+  {
+   "text": "Gearbeitet wird mit einem Akkuschrauber und einem Handmessgerät",
+   "fehlt": "Nicht erkennbar, was damit getan wird; kein Schritt Verschrauben angelegt"
+  },
+  {
+   "text": "Rüsten macht der Schichtleiter",
+   "fehlt": "Nicht beschrieben, was beim Rüsten getan wird; kein Schritt Sonderbetrieb"
+  },
+  {
+   "text": "Es ist laut, die Hallenlüftung rauscht",
+   "fehlt": "Kein Pegel genannt"
+  },
+  {
+   "text": "Fenster stehen gestapelt an der Wand",
+   "fehlt": "Kein Schritt Lagern gestapelt angelegt, da kein Vorgang beschrieben ist"
+  },
+  {
+   "text": "ein Karton mit Dichtmitteltuben, die Kartuschen stehen offen",
+   "fehlt": "Kein Gefahrstoff-Material für Dichtmittel; Stoff nicht eingetragen"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "die Kartuschen stehen offen neben dem Tisch",
+   "art": "stoff_lagerung",
+   "gegenstand": "offene Dichtmittelkartuschen"
+  },
+  {
+   "text": "Der Boden ist an dieser Stelle durch Späne und Folienreste rutschig",
+   "art": "weg_boden",
+   "gegenstand": "Boden am Prüftisch"
+  },
+  {
+   "text": "Die Ablage für Nacharbeit ist voll, Fenster stehen gestapelt an der Wand",
+   "gegenstand": "gestapelte Fenster an der Wand"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Kollegen nehmen sie vom Wagen und legen sie flach auf den Prüftisch",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Dabei wird geprüft, ob die Dichtungen sitzen, die Beschläge laufen und die Glasflächen unbeschädigt sind",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "gereinigt wird am Schichtende mit Druckluft",
+   "sicher": false
+  }
+ ]
+}

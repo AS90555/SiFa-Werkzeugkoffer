@@ -1,0 +1,24 @@
+{"id":"R035-04","name":"R035-04","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Glasreiniger","material":"glasreiniger","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Prüfstand Öfen","bereich":"Prüfstand in der Werkshalle","personen":2,"umgebung":["halle","laerm_umgebung","hitze","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"maschine_bedienen","ausfuehrung":"von_hand","material":["heisses_maschinenteil","abgase"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["asche_glut"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["abgase"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Das Brennholz wird von Hand aus der Palette geladen, durch eine Glastür mit Metallgriff","fehlt":"Material Brennholz fehlt (Restholz passt nicht sicher); Schritt ohne Material nur als Teil der Ofenbedienung geführt"},
+  {"text":"Der Ofen wird mit Holzscheiten befeuert, auf Prüftemperatur bis über dreihundert Grad","fehlt":"Keine Ausführung für Ofen mit Holzfeuerung"},
+  {"text":"Gereinigt wird die Glasscheibe mit Glasreiniger","fehlt":"Material Glasreiniger für Glasscheibe (vorhandenes Material Reiniger für den Randverbund passt nicht)"},
+  {"text":"Es riecht nach Rauch, die Haube zieht nur, wenn der Ventilator läuft","fehlt":"Keine Umgebung für Rauch in der Atemluft; Rauch als Material Abgase beim Betrieb geführt"}],
+ "maengel":[
+  {"text":"Die Löschdecke hängt an der Wand, nicht am Stand","art":"rettung_verstellt","gegenstand":"Löschdecke"},
+  {"text":"an einer Stelle liegt ein Ölfleck","art":"weg_boden","gegenstand":"Ölfleck auf dem Boden"},
+  {"text":"der Eimer steht direkt neben dem Ofen","art":"arbeitsweise","gegenstand":"Aschekübel neben dem Ofen"},
+  {"text":"man fasst die Tür mit einem Lappen an","art":"arbeitsweise","gegenstand":"Anfassen der heißen Tür mit Lappen"},
+  {"text":"die Luftklappe am Ofen mit der Hand gedreht, auch wenn er heiß ist","art":"arbeitsweise","gegenstand":"Einstellen am heißen Ofen"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"die fertigen Öfen eingeschaltet und eingestellt werden ... die Luftklappe am Ofen mit der Hand gedreht, auch wenn er heiß ist","sicher":false},
+  {"schritt":2,"stelle":"Die Asche wird mit einem Schäufelchen in einen Metalleimer geschoben","sicher":true},
+  {"schritt":3,"stelle":"Die Abgasmessung läuft über einen Sensor im Rohr, der Schlauch wird per Hand gesteckt","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird die Glasscheibe mit Glasreiniger am Ende des Tages","sicher":true}]}

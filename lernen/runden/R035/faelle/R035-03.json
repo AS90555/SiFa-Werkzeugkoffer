@@ -1,0 +1,28 @@
+{"id":"R035-03","name":"R035-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Servicefahrzeug und Kundenstelle","bereich":"Außendienst","personen":1,"umgebung":["aussen","witterung","kalt","alleinarbeit"],"angaben":{},
+  "schritte":[
+   {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":["stahlprofil","blech"]},
+   {"vorgang":"bohren_stein","ausfuehrung":"handmaschine","material":["stein_komposit"]},
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["stahlprofil","druckgasflasche","heisses_werkstueck"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["stahlprofil"]},
+   {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Ein Tor wiegt über zweihundert Kilo, dann helfe ich mir mit Hebeln","fehlt":"Material Tor, Vorgang Bewegen mit Hebeln; Gewicht je Griff nicht eindeutig, daher keine Angabe"},
+  {"text":"Fahrt mit dem Kastenwagen zu den Kunden, abends bis drei Uhr nachts","fehlt":"Vorgang Straßenfahrt vorhanden, aber keine Ausführung für Fahrzeug; lange Arbeitszeit und Müdigkeit ohne Umgebung"},
+  {"text":"Hinten liegen die Werkzeugkiste, das Schweißgerät in einer Klappbox, die Gasflaschen aufrecht im Gestell und lose Ersatzteile","fehlt":"Lagern im Fahrzeug ohne passende Ausführung; Schritt weggelassen"},
+  {"text":"Ich rüste selbst und reinige selbst, wenn es nötig ist","fehlt":"Keine Beschreibung, was getan wird, kein Schritt"},
+  {"text":"Die Kunden fragen dann, wie lange es dauert","fehlt":"Störung durch Kunden, keine Umgebung dafür"},
+  {"text":"Die Teile hole ich aus dem Wagen und lege sie auf dem Boden des Kunden ab, oft auf einer Wiese oder auf Kies","fehlt":"Material Teile uneinheitlich; Boden nicht ausdrücklich uneben genannt"}],
+ "maengel":[
+  {"text":"die Gasflaschen rollen manchmal in Kurven","art":"last_ungesichert","gegenstand":"Gasflaschen im Wagen"},
+  {"text":"Der Wagen wird selten aufgeräumt","art":"last_ungesichert","gegenstand":"lose Ersatzteile im Laderaum"},
+  {"text":"Ein Feuerlöscher ist im Wagen, aber nicht geprüft","art":"organisation","gegenstand":"Feuerlöscher im Servicefahrzeug"},
+  {"text":"Das Handy ist die einzige Verbindung, ein Funkgerät gibt es nicht","art":"notfall","gegenstand":"Notruf bei Alleinarbeit"},
+  {"text":"Ein Tor wiegt über zweihundert Kilo, dann helfe ich mir mit Hebeln","art":"hilfsmittel","gegenstand":"Hebehilfe für schweres Tor"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"mit Akku-Winkelschleifer ... an Geländern, Toren und Lüftungsklappen aus Stahl","sicher":true},
+  {"schritt":2,"stelle":"Löcher in Beton bohre ich von Hand mit dem Hammerbohrer","sicher":true},
+  {"schritt":3,"stelle":"das Schweißgerät ... Gasflaschen ... Nach dem Schweißen ist die Stelle heiß","sicher":true},
+  {"schritt":4,"stelle":"Die Teile hole ich aus dem Wagen und lege sie auf dem Boden des Kunden ab","sicher":false},
+  {"schritt":5,"stelle":"Zum Heben nehme ich eine Sackkarre","sicher":true}]}
