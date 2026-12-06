@@ -1,0 +1,20 @@
+{"id":"R037-15","name":"R037-15","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Becherwerk Wartung und Reinigung","bereich":"Verladehalle","personen":2,
+  "umgebung":["gefahrbereich","bodenoeffnung","nasser_boden","boden","laerm_umgebung","kalt","dunkel"],"angaben":{},
+  "schritte":[{"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Das Material ist Kalkstein-Schotter, feucht und staubig","fehlt":"Kein passendes Material für Schüttgut (Kalkstein) und Staub"},
+  {"text":"Die Wartung macht ein Mitarbeiter ... Klappe steht offen, weil sie für Reparaturen gebraucht wird","fehlt":"Kein eigener Schritt für die Reparatur im Gehäuse: Das Protokoll beschreibt nicht, was getan wird"},
+  {"text":"Gerüstet, gereinigt und geschmiert wird von der Instandhaltung, insgesamt sind drei Personen beteiligt.","fehlt":"Rüsten und Schmieren ohne Beschreibung der Tätigkeit, kein Schritt"},
+  {"text":"Eine Leiter führt zum Oberteil","fehlt":"Kein Schritt zum Aufstieg beschrieben, nur als Mangel notiert"}],
+ "maengel":[
+  {"text":"die Klappe steht offen","art":"schutzeinrichtung","gegenstand":"Gehäuseklappe des Becherwerks"},
+  {"text":"der Schalter liegt am Geländer, ein Schild mit Sperrung fehlt","art":"schutzeinrichtung","gegenstand":"Schalter ohne Sperrung gegen Wiedereinschalten"},
+  {"text":"der Mitarbeiter steht am Gurt und wischt mit einem Lappen, während die Anlage läuft","art":"arbeitsweise","gegenstand":"Reinigen am laufenden Gurt"},
+  {"text":"Der Boden in der Grube ist nass und mit Schlamm bedeckt.","art":"weg_boden","gegenstand":"Boden in der Grube"},
+  {"text":"Eine Leiter führt zum Oberteil, sie hat keine Rückenschutz-Bügel.","art":"absturzsicherung","gegenstand":"Leiter zum Oberteil"},
+  {"text":"Die Beleuchtung im Gehäuse ist dunkel.","art":"beleuchtung","gegenstand":"Beleuchtung im Gehäuse"},
+  {"text":"Ein Gerät zum Messen der Spannung fehlt","art":"hilfsmittel","gegenstand":"Spannungsprüfer"},
+  {"text":"der Schaltschrank ist offen","art":"elektrik","gegenstand":"Schaltschrank"}],
+ "zuordnung":[{"schritt":1,"stelle":"Zum Reinigen der Becher wird die Anlage laufend auf langsamer Stufe gefahren, der Mitarbeiter steht am Gurt und wischt mit einem Lappen.","sicher":true}]}

@@ -1,0 +1,25 @@
+{"id":"R037-10","name":"R037-10","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Kappsäge für Dachlatten","bereich":"Lagergang","personen":1,"umgebung":["lager","eng","fahrverkehr","laerm_umgebung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"auflegen_hand","ausfuehrung":"von_hand","material":["kantelpaket"]},
+   {"vorgang":"saegen","ausfuehrung":"stationaer_handvorschub","material":["kantel","holzstaub"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Das Blatt läuft nach dem Schnitt noch nach","fehlt":"Ausführung Säge mit Nachlauf zusammen mit Handvorschub; nur eine Ausführung je Schritt, daher Nachlauf nicht abgebildet"},
+  {"text":"Das Bündel wird von Hand auf die Säge gelegt","fehlt":"Gewicht des Bündels nicht genannt; Zuordnung zu Langgut auflegen unsicher"},
+  {"text":"Das Blatt wechselt der Schichtleiter ungefähr einmal im Monat","fehlt":"Ablauf des Blattwechsels nicht beschrieben; zweite Person (Schichtleiter) nicht in der Personenzahl"},
+  {"text":"Der Schalter sitzt seitlich am Gehäuse, dafür muss man sich weit vorbeugen","fehlt":"Zwangshaltung nicht ausdrücklich als Arbeitshaltung beschrieben, nur als Mangel notiert"},
+  {"text":"Die Säge steht auf einem Holztisch mit Rollen","fehlt":"Standsicherheit des Tisches nicht beschrieben"}],
+ "maengel":[
+  {"text":"Die Schutzhaube über dem Blatt ist hochgeklappt, weil sie beim Schneiden von langen Latten stört","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Kappsäge"},
+  {"text":"Einen Anschlag für die Längen gibt es nicht. Die Länge wird mit dem Metermaß angezeichnet und mit der Hand gehalten","art":"arbeitsweise","gegenstand":"Latte beim Schnitt"},
+  {"text":"Der Schalter sitzt seitlich am Gehäuse, dafür muss man sich weit vorbeugen","art":"einrichtung","gegenstand":"Schalter der Kappsäge"},
+  {"text":"das Sägemehl liegt auf dem Boden und in den Regalen","art":"weg_boden","gegenstand":"Boden und Regale im Lagergang"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"das Bündel wird von Hand auf die Säge gelegt","sicher":false},
+  {"schritt":2,"stelle":"Dann wird jede Latte einzeln abgeschnitten","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird am Feierabend mit dem Besen","sicher":true},
+  {"schritt":4,"stelle":"Das Blatt wechselt der Schichtleiter ungefähr einmal im Monat","sicher":false}]}

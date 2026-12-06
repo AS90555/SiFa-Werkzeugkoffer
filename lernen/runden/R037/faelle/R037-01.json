@@ -1,0 +1,115 @@
+{
+ "id": "R037-01",
+ "name": "R037-01",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Säure (Geruch im Batterieraum, Batteriesäure)",
+   "material": "beize_saeure",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Wartung Blockbatterien Notstromanlage",
+   "bereich": "Batterieraum Untergeschoss",
+   "personen": 2,
+   "umgebung": [
+    "eng"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "elektroarbeiten",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "elektrische_anlage"
+     ]
+    },
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "elektrische_anlage"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "elektrische_anlage"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Blockbatterien, vierundzwanzig Blöcke, je grob fünfzig Kilo, in Regalen auf Stahlgestellen",
+   "fehlt": "Material Blockbatterie (Bleibatterie mit Säure, schwer); kein Schritt, wie die Blöcke bewegt werden"
+  },
+  {
+   "text": "Es riecht leicht nach Säure",
+   "fehlt": "Material für Säure oder Gase aus Batterien (Gasen, Wasserstoff); Stoff ohne Name"
+  },
+  {
+   "text": "Licht gibt nur eine einzelne Deckenlampe",
+   "fehlt": "nicht eindeutig als schwache Beleuchtung beschrieben, deshalb keine Umgebung gewählt"
+  },
+  {
+   "text": "fensterloser Raum im Untergeschoss, kleine Zuluftöffnung, keine Absaugung",
+   "fehlt": "Umgebung für Raum mit schlechter Lüftung ohne Gasbildung/Explosionsschutz (Batterieraum)"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "die Messleitungen liegen lose auf dem Boden",
+   "art": "elektrik",
+   "gegenstand": "Messleitungen"
+  },
+  {
+   "text": "Die Polabdeckungen sind teilweise abgenommen und liegen auf dem Gestell",
+   "art": "elektrik",
+   "gegenstand": "Polabdeckungen der Blockbatterien"
+  },
+  {
+   "text": "Bei Störungen schalten sie die Ladung nicht ab, sondern messen unter Last",
+   "art": "arbeitsweise",
+   "gegenstand": "Messen unter Last ohne Abschalten der Ladung"
+  },
+  {
+   "text": "Der Raum hat keine Absaugung, nur eine kleine Zuluftöffnung unter der Decke",
+   "art": "lueftung",
+   "gegenstand": "Batterieraum"
+  },
+  {
+   "text": "Ein Augenspülplatz fehlt, das nächste Waschbecken steht im Flur",
+   "art": "rettung_verstellt",
+   "gegenstand": "Augenspülplatz"
+  },
+  {
+   "text": "Der Platz zwischen Gestellen und Wand ist knapp einen halben Meter breit"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Zum Messen der Spannung nimmt der Elektriker ein digitales Messgerät",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Zum Nachziehen der Polklemmen greift er zu einem Drehmomentschlüssel und einem Ringschlüssel",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "die Blöcke wischt der Elektriker selbst mit einem feuchten Tuch ab",
+   "sicher": false
+  }
+ ]
+}

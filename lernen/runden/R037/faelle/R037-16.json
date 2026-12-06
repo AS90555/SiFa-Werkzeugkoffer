@@ -1,0 +1,109 @@
+{
+ "id": "R037-16",
+ "name": "R037-16",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Reiniger zum Entfetten",
+   "material": "kaltreiniger",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Federbein zerlegen und zusammenbauen",
+   "bereich": "Werkstatt des Federungsservice",
+   "personen": 1,
+   "umgebung": [
+    "eng",
+    "stoerlaerm"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "federspeicher",
+      "daempfe_loesemittel"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Ein Federbein wiegt zwischen zehn und zwanzig Kilogramm",
+   "fehlt": "Kein Material für Federbein; Gewicht nur als Spanne genannt, deshalb nicht als Angabe eingetragen"
+  },
+  {
+   "text": "neben ihm steht eine Hebebühne mit einem Auto, das abgesenkt wird",
+   "fehlt": "Kein Schritt und keine Umgebung für Hebebühne am Nachbarplatz"
+  },
+  {
+   "text": "Ein Reiniger zum Entfetten steht in einem offenen Kanister auf der Bank.",
+   "fehlt": "Kein Schritt beschrieben, in dem der Reiniger benutzt wird"
+  },
+  {
+   "text": "Es gibt eine Absauganlage an der Decke, die aber laut ist",
+   "fehlt": "Keine Umgebung dafür eindeutig, nur als Mangel notiert"
+  },
+  {
+   "text": "Die Federspannvorrichtung wird jeden Tag benutzt",
+   "fehlt": "Keine Angabe für tägliche Nutzung ohne Zahl der Vorgänge"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Absauganlage an der Decke, die aber laut ist und nicht eingeschaltet wird, der Raum ist dadurch von Öl- und Reinigerdunst gefüllt",
+   "art": "lueftung",
+   "gegenstand": "Absauganlage an der Decke"
+  },
+  {
+   "text": "Ein Reiniger zum Entfetten steht in einem offenen Kanister auf der Bank.",
+   "art": "stoff_lagerung",
+   "gegenstand": "Reiniger im offenen Kanister"
+  },
+  {
+   "text": "eine Sicherheitsabdeckung gibt es nicht",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Federspannvorrichtung"
+  },
+  {
+   "text": "Gegen das Herunterfallen des Federbeins ist keine Hilfe vorhanden.",
+   "art": "hilfsmittel",
+   "gegenstand": "Hilfe gegen Herunterfallen des Federbeins"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Hier werden Federbeine von Pkw zerlegt, die Feder wird gespannt, der Dämpfer ausgebaut und alles wieder zusammengebaut.",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "sie werden von Hand auf die Werkbank gehoben",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Das Lösen der Mutter oben am Dämpfer macht der Mitarbeiter mit einem Druckluftschlagschrauber",
+   "sicher": true
+  }
+ ]
+}

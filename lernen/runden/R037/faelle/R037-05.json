@@ -1,0 +1,18 @@
+{"id":"R037-05","name":"R037-05","betrieb":{},"angaben":{},"stoffe":[],
+ "stationen":[{"nr":1,"name":"Hackschnitzelheizung nachfüllen","bereich":"Heizraum mit Hackschnitzellager","personen":1,"umgebung":["dunkel","boden"],"angaben":{},
+  "schritte":[{"vorgang":"entleeren","ausfuehrung":"von_hand","material":["restholz","holzstaub"]}]}],
+ "wuensche":[
+  {"text":"steigt man auf eine feste Leiter, stellt den Schlauch des Gebläses an die Einfüllöffnung","fehlt":"Aufstieg über feste Leiter und Arbeit an der Einfüllöffnung: kein passender Vorgang mit fester Leiter, Schritt weggelassen"},
+  {"text":"eine Schnecke holt das Material automatisch aus dem Silo und schiebt es in den Brennraum","fehlt":"Automatische Beschickung des Kessels ohne Bedienung: kein Schritt beschrieben"},
+  {"text":"Das Material ist Restholz ... feucht und liegt teilweise schon mehrere Wochen","fehlt":"Schimmel wird nicht genannt, nur Feuchte und Lagerdauer; Material Schimmel nicht gesetzt"},
+  {"text":"Die Lüftung im Raum ist klein, es ist warm und riecht stark nach Holz","fehlt":"Umgebung weder stickig noch Hitze sicher genannt (warm, kleine Lüftung)"},
+  {"text":"Gewicht der Säcke","fehlt":"Gewicht und Zahl der Griffe nicht genannt, keine Angabe eingetragen"},
+  {"text":"Gereinigt wird der Aschebehälter einmal im Monat vom Hausmeister, die Wartung des Kessels macht ein Fachbetrieb","fehlt":"Fremdtätigkeit, nicht Tätigkeit dieses Arbeitsplatzes; kein Schritt"}],
+ "maengel":[
+  {"text":"Die Abdeckung der Schnecke ist an einer Stelle offen","art":"schutzeinrichtung","gegenstand":"Abdeckung der Schnecke"},
+  {"text":"eine Schraube an der Revisionsklappe fehlt","art":"schutzeinrichtung","gegenstand":"Revisionsklappe"},
+  {"text":"Im Lager gibt es keine feste Beleuchtung, man arbeitet mit einer Stirnlampe","art":"beleuchtung","gegenstand":"Hackschnitzellager"},
+  {"text":"Die Lüftung im Raum ist klein","art":"lueftung","gegenstand":"Heizraum"},
+  {"text":"auf der Leiter und am Boden liegen Späne und Rinde","art":"weg_boden","gegenstand":"Leiter und Boden"},
+  {"text":"Der Feuerlöscher hängt neben der Tür, ein Hinweisschild dazu fehlt","art":"organisation","gegenstand":"Hinweisschild Feuerlöscher"}],
+ "zuordnung":[{"schritt":1,"stelle":"kippt die Säcke aus dem Anhänger hinein ... Beim Nachfüllen steigt viel Staub auf","sicher":true}]}

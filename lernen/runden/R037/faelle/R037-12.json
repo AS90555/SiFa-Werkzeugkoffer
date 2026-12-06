@@ -1,0 +1,23 @@
+{"id":"R037-12","name":"R037-12","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Gravieren von Bohrern","bereich":"Gravierzelle in der Werkstatt","personen":1,"umgebung":["werkstatt","hitze"],"angaben":{},
+  "schritte":[
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"halbautomat","material":["metallwerkstueck","metallspaene","prozessrauch"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["metallspaene"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"mit dem Laser oder der Gravurnadel beschriftet","fehlt":"Material Laserstrahlung und Gravurnadel fehlen in den Stammdaten"},
+  {"text":"Die Gravur ist fein, dabei entstehen kleine Metallspäne","fehlt":"Vorgang Gravieren fehlt; als Maschine bedienen geführt"},
+  {"text":"Die Maschine summt den ganzen Tag, ein Lüfter im Gehäuse pfeift","fehlt":"Dauerhaftes Geräusch, kein Lärm genannt; keine Umgebung gewählt"},
+  {"text":"einem kleinen Raum, etwa zwei mal drei Meter, mit einer Tür, die dicht schließt. Hier arbeitet eine Person allein","fehlt":"Enge und Alleinarbeit nicht ausdrücklich als solche beschrieben; keine Umgebung gewählt"},
+  {"text":"Die Bohrer wechselt er nach Sicht, es gibt keine Liste","fehlt":"Kein beschriebener Vorgang an der Maschine; nur als Mangel notiert"}],
+ "maengel":[
+  {"text":"Die Absaugung läuft nur, wenn man den Schalter drückt, meistens vergisst man das","art":"lueftung","gegenstand":"Absaugung an der Gravurmaschine"},
+  {"text":"Die Bohrer wechselt er nach Sicht, es gibt keine Liste","art":"organisation","gegenstand":"Bohrerliste"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Gravierer nimmt den Bohrer mit der Hand und dreht ihn unter die Spitze","sicher":false},
+  {"schritt":2,"stelle":"Der Laser läuft automatisch, nach jedem Bohrer muss er die Tür öffnen und neu einlegen","sicher":false},
+  {"schritt":3,"stelle":"Gereinigt wird am Ende der Schicht mit Pinsel und Staubsauger","sicher":true},
+  {"schritt":4,"stelle":"Die Maschine rüstet der Gravierer selbst um, die Linse wird mit einem Tuch gereinigt","sicher":true}]}

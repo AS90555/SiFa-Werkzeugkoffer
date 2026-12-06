@@ -1,0 +1,28 @@
+{"id":"R037-03","name":"R037-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Maschendrahtflechtmaschine","bereich":"Halle Drahtflechterei","personen":2,"umgebung":["laerm_umgebung","boden","zwangshaltung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"ziehen_schieben","ausfuehrung":"mitgaenger_elektro","material":["rohr_rundmaterial"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","federdraht"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","federdraht"]},
+   {"vorgang":"schneiden","ausfuehrung":"schneidzange","material":["federdraht"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["federdraht"]}]}],
+ "wuensche":[
+  {"text":"Die Maschine läuft den ganzen Tag, bedient von Maschinenführer und Helfer","fehlt":"Schritt Maschine bedienen weggelassen, weil die Ausführung (Automatisierungsgrad der Flechtmaschine) nicht genannt ist"},
+  {"text":"Rollen, die ein Hubwagen zur Maschine bringt, wiegen bis zu fünfhundert Kilo","fehlt":"Antrieb des Hubwagens unbekannt (Handhubwagen oder elektrisch); Wörterbuch ordnet Hubwagen dem Mitgänger elektrisch zu; Material Drahtrolle nicht genau vorhanden"},
+  {"text":"setzt der Helfer die Spulen einzeln von Hand in den Flechtkopf, jede etwa zehn Kilo","fehlt":"Heben und Einsetzen der Spulen ist Teil des Rüstens; Last je Griff 10 kg, Griffe je Stunde nicht genannt, deshalb keine Angabe"},
+  {"text":"verzinktem Stahldraht","fehlt":"Material verzinkter Draht von Spulen; federdraht nur als nächste Näherung"},
+  {"text":"Nach dem Schneiden mit dem Seitenschneider stehen die Drahtenden scharf ab","fehlt":"Material Drahtende, scharfkantig, ohne Zuordnung"}],
+ "maengel":[
+  {"text":"Das Schutzgitter am Flechtkopf ist auf einer Seite hochgeklappt, weil der Draht sonst hakt","art":"schutzeinrichtung","gegenstand":"Schutzgitter am Flechtkopf"},
+  {"text":"Der Maschinenführer fädelt den Draht über Führungsrollen ein und dreht den Flechtkopf dazu im Tippbetrieb, während seine Hand noch am Draht ist","art":"arbeitsweise","gegenstand":"Einfädeln im Tippbetrieb mit Hand am Draht"},
+  {"text":"die Drahtenden stehen scharf ab und werden nicht entgratet","art":"arbeitsweise","gegenstand":"nicht entgratete Drahtenden"},
+  {"text":"Auf dem Boden liegen Drahtreste und Ölflecken vom Lager, daran bleibt man leicht hängen","art":"weg_boden","gegenstand":"Drahtreste und Ölflecken am Boden"},
+  {"text":"Die Lampe über der Maschine flackert seit einiger Zeit","art":"beleuchtung","gegenstand":"Lampe über der Maschine"},
+  {"text":"die Ölflecken bleiben liegen","art":"weg_boden","gegenstand":"Ölflecken"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Rollen, die ein Hubwagen zur Maschine bringt","sicher":false},
+  {"schritt":2,"stelle":"Zum Rüsten setzt der Helfer die Spulen einzeln von Hand in den Flechtkopf","sicher":true},
+  {"schritt":3,"stelle":"fädelt den Draht über Führungsrollen ein und dreht den Flechtkopf dazu im Tippbetrieb","sicher":true},
+  {"schritt":4,"stelle":"Nach dem Schneiden mit dem Seitenschneider","sicher":true},
+  {"schritt":5,"stelle":"Gereinigt wird am Schichtende mit Besen und Kehrblech","sicher":true}]}

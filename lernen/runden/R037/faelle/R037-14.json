@@ -1,0 +1,25 @@
+{"id":"R037-14","name":"R037-14","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Absauganlage Filterwechsel und Behälter leeren","bereich":"Schweißerei","personen":2,
+  "umgebung":["werkstatt","boden","dunkel","hitze"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"leiter","material":["anlage"]},
+   {"vorgang":"entleeren","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Der Staub ist dunkelgrau und liegt auf allen Oberflächen","fehlt":"Kein passendes Material für Schweißstaub im Filter und im Sammelbehälter"},
+  {"text":"Gereinigt wird mit einem Industriestaubsauger, der nicht als Gefahrstoffsauger gekennzeichnet ist","fehlt":"Schritt Saugen mit Industriestaubsauger weggelassen: kein passender Vorgang oder Ausführung, nur als Mangel notiert"},
+  {"text":"Hier wird einmal im Monat der Filter getauscht","fehlt":"Keine Angabe dafür in den Stammdaten (Häufigkeit je Monat)"},
+  {"text":"Gerüstet und gereinigt wird von der Schlosserei, es sind zwei Personen.","fehlt":"Kein eigener Schritt, keine Beschreibung der Arbeit an der Maschine"},
+  {"text":"die Halle ist nur über das große Tor gelüftet","fehlt":"Keine Umgebung für schwach belüftete Halle ohne Wärme, nicht sicher zuzuordnen"}],
+ "maengel":[
+  {"text":"steht dabei auf einer Trittleiter, die wackelt, weil der Boden hier uneben ist","art":"arbeitsmittel_defekt","gegenstand":"Trittleiter"},
+  {"text":"Industriestaubsauger, der nicht als Gefahrstoffsauger gekennzeichnet ist","art":"organisation","gegenstand":"Industriestaubsauger"},
+  {"text":"zusätzlich wird mit Druckluft ausgeblasen","art":"arbeitsweise","gegenstand":"Ausblasen mit Druckluft"},
+  {"text":"dabei hält er den Sack mit der Hand","art":"arbeitsweise","gegenstand":"Sack am Sammelbehälter"},
+  {"text":"Eine Handschutzausrüstung liegt in der Ecke, wird aber nicht getragen.","art":"psa","gegenstand":"Handschutz"},
+  {"text":"Die Lampe über dem Platz flackert und ist schwach.","art":"beleuchtung","gegenstand":"Lampe über dem Platz"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Hier wird einmal im Monat der Filter getauscht ... Der Kollege zieht den Filterpatronenkasten auf und steht dabei auf einer Trittleiter","sicher":true},
+  {"schritt":2,"stelle":"Das Entleeren des Sammelbehälters macht er mit einem Sack","sicher":true},
+  {"schritt":3,"stelle":"zusätzlich wird mit Druckluft ausgeblasen","sicher":true}]}

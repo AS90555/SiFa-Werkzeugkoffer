@@ -1,0 +1,28 @@
+{"id":"R037-07","name":"R037-07","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Entwickler (Pulver)","material":"galvanik_chemikalien","sdb":null,"h":[]},
+  {"id":"s2","name":"Stopper","material":"galvanik_chemikalien","sdb":null,"h":[]},
+  {"id":"s3","name":"Fixierer (Flüssigkeit)","material":"galvanik_chemikalien","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Filmentwicklung","bereich":"Filmentwicklung im Prüflabor","personen":1,"umgebung":["laerm_umgebung","nasser_boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Die Filme werden in einer Dunkelkammer in Schalen eingelegt","fehlt":"Entwickeln in offenen Schalen: kein Vorgang für Bäder von Hand, Schritt weggelassen"},
+  {"text":"Entwickler, Stopper und Fixierer","fehlt":"Material für Fotochemikalien fehlt in den Stammdaten; bei den Stoffen nur ersatzweise als Chemikalienbad eingetragen, Pflichtfeld"},
+  {"text":"Den Raum lüftet nur ein kleiner Ventilator, der ... Wärme in den Raum bringt","fehlt":"Hitze oder stickige Luft nicht sicher genannt"},
+  {"text":"Das Licht ist rot","fehlt":"Rotlicht in der Dunkelkammer: keine passende Umgebung, schwache Beleuchtung nicht ausdrücklich genannt"},
+  {"text":"ein kleiner Raum ohne Fenster, etwa zehn Quadratmeter groß","fehlt":"Enge nicht ausdrücklich genannt"},
+  {"text":"Hier arbeitet eine Person allein","fehlt":"Alleinarbeit außer Ruf- und Sichtweite nicht genannt"}],
+ "maengel":[
+  {"text":"Eine Steckdose für den Leuchtkasten sitzt über der Spüle","art":"elektrik","gegenstand":"Steckdose über der Spüle"},
+  {"text":"Der Ablauf der Spüle ist verstopft, das Wasser steht manchmal in der Schale","art":"arbeitsmittel_defekt","gegenstand":"Ablauf der Spüle"},
+  {"text":"Der Boden ist an den Schalen glatt, Wasser liegt oft auf den Fliesen","art":"weg_boden","gegenstand":"Boden an den Schalen"},
+  {"text":"Den Raum lüftet nur ein kleiner Ventilator","art":"lueftung","gegenstand":"Raum der Filmentwicklung"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Lösungen werden aus Kanistern angesetzt","sicher":true},
+  {"schritt":2,"stelle":"zum Lesen der Filme nimmt man einen Leuchtkasten mit Glasplatte","sicher":false},
+  {"schritt":3,"stelle":"gießt man die verbrauchten Lösungen in einen Behälter unter der Bank","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird die Bank täglich vom Prüfer selbst","sicher":false}]}

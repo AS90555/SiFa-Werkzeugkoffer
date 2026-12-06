@@ -1,0 +1,19 @@
+{"id":"R037-08","name":"R037-08","betrieb":{},"angaben":{},"stoffe":[],
+ "stationen":[{"nr":1,"name":"Torwelle spannen und einstellen","bereich":"Federspannen und Einstellen der Torwelle am Rolltor in der Werkstatt","personen":2,"umgebung":["kalt","eng","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":["federspeicher"]},
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":["federspeicher"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["oel_schmierstoff"]}]}],
+ "wuensche":[
+  {"text":"Die Federn werden mit einem Federspanner von Hand gespannt","fehlt":"Federspanner als Ausführung fehlt, nur von Hand erfasst"},
+  {"text":"eine Feder wiegt einige Kilo","fehlt":"Kein genaues Gewicht, keine Angabe eingetragen"},
+  {"text":"Die Arbeit geht den ganzen Tag, mehrere Tore hintereinander","fehlt":"Keine Zahl oder Takt der Handbewegung genannt, gleichfoermig nicht gesetzt"}],
+ "maengel":[
+  {"text":"Eine Sicherungskette oder eine Federbruchsicherung ist noch nicht montiert","art":"schutzeinrichtung","gegenstand":"Federbruchsicherung der Torwelle"},
+  {"text":"Die Eisenstäbe liegen auf dem Boden neben der Leiter","art":"weg_boden","gegenstand":"Eisenstäbe am Boden"},
+  {"text":"das Fett steht in einer Dose ohne Deckel auf dem Tisch","art":"stoff_lagerung","gegenstand":"Fettdose"},
+  {"text":"Schutzbrille tragen die beiden nur, wenn sie daran denken","art":"psa","gegenstand":"Schutzbrille"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"steht man auf einer Anlegeleiter, die Welle ist etwa zwei Meter über dem Boden; Federn stehen unter hoher Spannung","sicher":true},
+  {"schritt":2,"stelle":"steckt man Eisenstäbe in die Löcher der Welle und dreht","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt und gefettet wird am Ende vom Monteur selbst","sicher":false}]}

@@ -1,0 +1,18 @@
+{"id":"R037-13","name":"R037-13","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Probelauf Hydraulikkran auf Sonderfahrzeug","bereich":"Hof vor der Montagehalle","personen":2,
+  "umgebung":["aussen","fahrverkehr","laerm_umgebung","witterung","hitze","boden","nasser_boden"],"angaben":{},
+  "schritte":[{"vorgang":"probelauf","ausfuehrung":"ladekran","material":["elektro_betriebsmittel"]}]}],
+ "wuensche":[
+  {"text":"Der Ausleger wird bis zum Anschlag gefahren, dabei hängt eine Last aus Stahlgewichten an einer Kette.","fehlt":"Kein passendes Material für Stahlgewichte an der Kette (Prüfgewicht ist auf etwa fünfzig Kilo festgelegt, hier steht kein Gewicht)"},
+  {"text":"Die Last wird etwa einmal pro Stunde gewechselt, dafür fährt der Stapler auf den Hof","fehlt":"Schritt Lastwechsel mit Stapler weggelassen: kein passender Vorgang für das Wechseln der Prüflast am Ladekran, keine Angabe zum Gewicht"},
+  {"text":"Die Hydraulik wird von einer Pumpe am Fahrzeug angetrieben, die Schläuche laufen über den Boden","fehlt":"Material für Hydraulikschläuche und Pumpe unter Druck"},
+  {"text":"Gerüstet und gereinigt wird von der Schlosserei, Schläuche wechselt der Meister bei Bedarf.","fehlt":"Kein Schritt: Das Protokoll beschreibt nicht, was dabei an der Maschine getan wird"}],
+ "maengel":[
+  {"text":"das Kabel liegt quer über den Hof","art":"elektrik","gegenstand":"Kabel der Fernbedienung"},
+  {"text":"die Schläuche sind teilweise nur mit Kabelbindern fixiert und laufen über den Boden","art":"arbeitsmittel_defekt","gegenstand":"Hydraulikschläuche"},
+  {"text":"der Fahrer steigt dabei ungesichert zwischen Ausleger und Stützbeine","art":"arbeitsweise","gegenstand":"Fahrer zwischen Ausleger und Stützbeinen"},
+  {"text":"Unter der Pumpe ist ein Ölfleck deutlich zu sehen","art":"weg_boden","gegenstand":"Ölfleck unter der Pumpe"},
+  {"text":"Ölbinder liegen nicht bereit."},
+  {"text":"Eine Absperrung zum Fahrweg der Gabelstapler gibt es nicht.","art":"schutzeinrichtung","gegenstand":"Absperrung zum Staplerfahrweg"}],
+ "zuordnung":[{"schritt":1,"stelle":"Hier werden die fertigen Hydraulikkräne vor der Auslieferung probegefahren. Ein Kran ist auf einem Sonderfahrzeug aufgebaut.","sicher":true}]}

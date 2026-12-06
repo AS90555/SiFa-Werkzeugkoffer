@@ -1,0 +1,139 @@
+{
+ "id": "R037-04",
+ "name": "R037-04",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Klebstoff aus der Spritzdose, riecht stark nach Lösemittel",
+   "material": "spruehdose",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Dämmen und Verkleiden von Edelstahl-Behältern",
+   "bereich": "Halle Behälterbau",
+   "personen": 2,
+   "umgebung": [
+    "kalt",
+    "zwangshaltung"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer",
+     "material": [
+      "mineralwolle"
+     ]
+    },
+    {
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "mineralwolle",
+      "spruehdose",
+      "daempfe_loesemittel"
+     ]
+    },
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter",
+     "material": [
+      "mineralwolle"
+     ]
+    },
+    {
+     "vorgang": "schneiden",
+     "ausfuehrung": "schneidzange",
+     "material": [
+      "blech"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "mineralwolle"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "mit einer Blechschere",
+   "fehlt": "Ausführung Blechschere fehlt; Seitenschneider/Handwerkzeug mit Schneide als nächste Näherung"
+  },
+  {
+   "text": "von einer Leiter und einem Gerüst, das der Monteur selbst aufstellt",
+   "fehlt": "Ausführung Gerüst fehlt; nur Leiter eingetragen; kein Mangel genannt"
+  },
+  {
+   "text": "Die Matten hält einer über Kopf an die Wand, während der andere befestigt",
+   "fehlt": "Befestigen mit Bändern und Halten über Kopf nicht als eigener Vorgang; Teil von Höhenarbeit"
+  },
+  {
+   "text": "Beim Zuschneiden fliegen Fasern in die Luft, danach juckt die Haut an den Armen",
+   "fehlt": "Material Mineralfasern in der Luft (Staub) ohne eigene Zuordnung"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Atemschutzmaske hängt im Schrank an der Wand, getragen wird sie selten",
+   "art": "psa",
+   "gegenstand": "Atemschutzmaske"
+  },
+  {
+   "text": "Der Klebstoff riecht stark nach Lösemittel, gelüftet wird nicht",
+   "art": "lueftung",
+   "gegenstand": "Arbeitsbereich beim Kleben"
+  },
+  {
+   "text": "die Blechkanten sind scharf und nicht entgratet",
+   "art": "arbeitsweise",
+   "gegenstand": "nicht entgratete Blechkanten"
+  },
+  {
+   "text": "der Staubsauger ist seit Wochen defekt",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Staubsauger"
+  },
+  {
+   "text": "Nach der Arbeit kehrt der Helfer die Reste mit dem Besen zusammen",
+   "art": "arbeitsweise",
+   "gegenstand": "Kehren von Mineralwolle-Resten statt Absaugen"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "die Matten schneidet der Monteur auf einem Tisch mit dem Handmesser zu",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "mit Klebstoff aus der Spritzdose an die Behälterwand geklebt",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Für die Höhe von etwa vier Metern arbeiten sie von einer Leiter und einem Gerüst",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Die Bleche für die Verkleidung schneiden sie mit einer Blechschere",
+   "sicher": false
+  },
+  {
+   "schritt": 5,
+   "stelle": "kehrt der Helfer die Reste mit dem Besen zusammen",
+   "sicher": true
+  }
+ ]
+}

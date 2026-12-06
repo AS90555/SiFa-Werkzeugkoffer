@@ -1,0 +1,33 @@
+{"id":"R037-09","name":"R037-09","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Montagekleber","material":"kleber_1k","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Treppenmontage im Altbau","bereich":"Kundenmontage, Treppenhaus","personen":2,"umgebung":["eng","boden","treppe"],"angaben":{"hartholz":true,"last_kg":60},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["treppenteil"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["treppenteil"]},
+   {"vorgang":"saegen","ausfuehrung":"handmaschine","material":["treppenteil","elektro_betriebsmittel"]},
+   {"vorgang":"kleben","ausfuehrung":"von_hand","material":["treppenteil","daempfe_loesemittel"],"stoffe":["s1"]},
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Wand ist uneben und der Putz bröckelt","fehlt":"Umgebung für unebene, bröckelnde Wand"},
+  {"text":"Der Kunde steht daneben und fragt ständig nach","fehlt":"Störung durch Dritte; Zeitdruck ist nicht genannt, daher nicht gewählt"},
+  {"text":"Montagekleber riecht stark, Fenster zu","fehlt":"Art des Klebers (Einkomponenten, Isocyanat?) unbekannt; als Einkomponenten-Kleber geführt, bitte prüfen"},
+  {"text":"Gereinigt wird mit Besen und Staubsauger, Abfälle in die Restetonne","fehlt":"Material Bauschutt und Putzstaub; Abfallentsorgung"},
+  {"text":"Rüsten im Transporter","fehlt":"kein beschriebener Vorgang, daher kein Schritt"},
+  {"text":"Gewindestangen","fehlt":"Material Gewindestange"},
+  {"text":"Teile wiegen zwischen dreißig und sechzig Kilo","fehlt":"Griffe je Stunde nicht genannt; als Last 60 kg (obere Grenze) eingetragen"}],
+ "maengel":[
+  {"text":"Die Stichsäge hängt an einer Verlängerung, die quer über die Stufen liegt","art":"elektrik","gegenstand":"Verlängerung über den Stufen"},
+  {"text":"Ein fester Standplatz für Werkzeug gibt es nicht, Kabel und Stufen liegen durcheinander","art":"weg_boden","gegenstand":"Treppenhaus"},
+  {"text":"Eine Leiter steht schräg an der Wand","art":"absturzsicherung","gegenstand":"Leiter"},
+  {"text":"der Monteur, der oben arbeitet, steht auf einem Geländer-Provisorium","art":"absturzsicherung","gegenstand":"Geländer-Provisorium"},
+  {"text":"Eine Arbeitsbühne ist nicht da","art":"hilfsmittel","gegenstand":"Arbeitsbühne"},
+  {"text":"das Fenster im Treppenhaus ist zu","art":"lueftung","gegenstand":"Treppenhaus beim Kleben"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die tragen wir von Hand das Treppenhaus hoch","sicher":true},
+  {"schritt":2,"stelle":"Zum Befestigen nehmen die Monteure einen Akkuschrauber","sicher":true},
+  {"schritt":3,"stelle":"eine Stichsäge für Anpassungen","sicher":true},
+  {"schritt":4,"stelle":"Die Stufen werden mit Montagekleber verklebt","sicher":false},
+  {"schritt":5,"stelle":"Eine Leiter steht schräg an der Wand, und der Monteur, der oben arbeitet","sicher":false},
+  {"schritt":6,"stelle":"Gereinigt wird am Ende mit Besen und Staubsauger","sicher":false}]}

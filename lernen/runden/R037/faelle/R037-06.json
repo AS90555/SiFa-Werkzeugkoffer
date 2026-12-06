@@ -1,0 +1,27 @@
+{"id":"R037-06","name":"R037-06","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Magnetpulver-Prüfmittel aus der Sprühdose","material":"spruehdose","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Schweißnähte im Silo prüfen","bereich":"Prüfen der Schweißnähte im Getreidesilo","personen":2,"umgebung":["silo","aussen","stickig","hitze","nasser_boden"],"angaben":{"einstieg":true,"last_kg":12},
+  "schritte":[
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["elektro_betriebsmittel"]},
+   {"vorgang":"spruehen","ausfuehrung":"von_hand","material":["spruehdose","nebel_aerosol","daempfe_loesemittel"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["uv_strahler"]},
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Im Silo steht man auf dem Boden aus Gitterrost, darunter ist ein Hohlraum","fehlt":"Gitterrost über Hohlraum: keine passende Umgebung, keine Bodenöffnung beschrieben"},
+  {"text":"außen geht es über eine Steigleiter und ein Gerüst mit Bühne hinauf","fehlt":"Gerüst mit Bühne als Ausführung fehlt, nur Leiter erfasst"},
+  {"text":"eine Person prüft, die zweite sichert von unten","fehlt":"Sicherungsposten von unten: kein Vorgang, keine Umgebung dafür"},
+  {"text":"Die Nähte an der Innenwand werden von Hand mit der Lupe und einer Lampe angesehen","fehlt":"Material für Sichtprüfung an Stahlwand (Stahlzylinder) fehlt"},
+  {"text":"Die Geräte wiegen bis zu zwölf Kilo","fehlt":"Material für Prüfgeräte fehlt; Griffe je Stunde nicht genannt"},
+  {"text":"Geräte säubert der Prüfer selbst, die Reinigung des Silos regelt der Vertrag mit dem Betreiber","fehlt":"Reinigung ohne beschriebenen Vorgang an der Anlage, kein Schritt"},
+  {"text":"Gegessen und getrunken wird draußen","fehlt":"keine Mangelart oder Umgebung dafür"}],
+ "maengel":[
+  {"text":"das Kabel liegt über Gerüste und durch Pfützen","art":"elektrik","gegenstand":"Kabel der Lampen"},
+  {"text":"Gelüftet wird nicht, das Silo hat nur die Einstiegsöffnung","art":"lueftung","gegenstand":"Silo"},
+  {"text":"Die Leiter am Stahlzylinder hat keinen Rückenschutz auf den unteren zwei Metern","art":"absturzsicherung","gegenstand":"Steigleiter am Stahlzylinder"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Nähte an der Innenwand werden von Hand mit der Lupe und einer Lampe angesehen; Lampen über ein langes Kabel","sicher":true},
+  {"schritt":2,"stelle":"sprüht man ein Mittel aus einer Dose auf die Naht ... Das Mittel riecht stark, und der Sprühnebel setzt sich im Silo fest","sicher":true},
+  {"schritt":3,"stelle":"leuchtet mit einer UV-Lampe nach","sicher":true},
+  {"schritt":4,"stelle":"außen geht es über eine Steigleiter und ein Gerüst mit Bühne hinauf","sicher":false},
+  {"schritt":5,"stelle":"Die Ausrüstung holt man aus dem Transporter, die Geräte wiegen bis zu zwölf Kilo","sicher":true}]}

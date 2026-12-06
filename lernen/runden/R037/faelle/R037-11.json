@@ -1,0 +1,27 @@
+{"id":"R037-11","name":"R037-11","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Brennschneiden von Stahlprofil und Blech","bereich":"Lagerplatz im Freien unter offenem Blechdach","personen":2,"umgebung":["aussen","witterung","funkenflug"],"angaben":{},
+  "schritte":[
+   {"vorgang":"loeten_brennschneiden","ausfuehrung":"schweissgeraet","material":["stahlprofil","blech","druckgasflasche","prozessrauch"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["stahlprofil","blech"]},
+   {"vorgang":"anschlagen","ausfuehrung":"hebezeug","material":["stahlprofil","blech"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Neben dem Platz stehen Paletten mit Holz und ein Stapel alter Pappe","fehlt":"Brandlast in der Nähe; nur als Mangel (Zündquelle neben Brennbarem) notiert"},
+  {"text":"die Brennerflamme ist knapp zwei Meter lang","fehlt":"Angabe unklar, keine Zuordnung möglich"},
+  {"text":"zweite hilft beim Anreichen und Auflegen","fehlt":"Gewicht der von Hand bewegten Teile nicht genannt; Teile bis einige hundert Kilo, Handhabung unsicher"},
+  {"text":"Die Teile liegen auf Holzpaletten und auf dem Schotter","fehlt":"Umgebung für Schotterboden als Stolperstelle nicht ausdrücklich genannt"},
+  {"text":"Der Platz wird einmal am Wochenende gereinigt","fehlt":"Art der Reinigung nicht beschrieben, daher kein Schritt"},
+  {"text":"Der Wind kommt oft von der Halle her, das bläst den Rauch zum Eingang","fehlt":"Rauch zieht zu Nachbarbereich; nicht abbildbar"}],
+ "maengel":[
+  {"text":"Die Flaschen stehen ungesichert nebeneinander auf dem Boden, nicht angekettet","art":"last_ungesichert","gegenstand":"Sauerstoff- und Acetylenflaschen"},
+  {"text":"Neben dem Platz stehen Paletten mit Holz und ein Stapel alter Pappe","art":"stoff_lagerung","gegenstand":"Holz und Pappe neben dem Brennschneidplatz"},
+  {"text":"Eine Schweißerdecke liegt am Rand, sie ist nicht geprüft beschriftet","art":"organisation","gegenstand":"Schweißerdecke"},
+  {"text":"die Düsen wechselt er nach Gefühl","art":"arbeitsweise","gegenstand":"Düsenwechsel am Brenner"},
+  {"text":"Der Platz wird einmal am Wochenende gereinigt, die Schlacke bleibt liegen","art":"weg_boden","gegenstand":"Schlacke am Boden"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Hier wird Stahlprofil und Blech mit dem Brenner geschnitten","sicher":true},
+  {"schritt":2,"stelle":"eine zweite hilft beim Anreichen und Auflegen","sicher":false},
+  {"schritt":3,"stelle":"Für die schweren Teile steht ein kleiner Kran am Rand, der wird mit Schlaufen am Haken benutzt","sicher":true},
+  {"schritt":4,"stelle":"Der Brenner wird vom Schneider selbst gerüstet, die Düsen wechselt er nach Gefühl","sicher":false}]}
