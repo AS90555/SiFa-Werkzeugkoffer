@@ -7882,5 +7882,102 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R172",
+  "name": "Säge am Durchgang: Vorbeigehende im Gefahrenbereich",
+  "wenn": {
+   "alle": [
+    "v.saegen",
+    "u.durchgang_maschine"
+   ]
+  },
+  "entsteht": "Wer am Durchgang an der Säge vorbeigeht, kann in Reichweite des laufenden Sägeblatts oder des Plattenmaterials geraten",
+  "gefaehrdung": "g-werkzeug",
+  "massnahmen": [
+   {
+    "id": "R172-M1",
+    "art": "T",
+    "text": "Gefahrenbereich der Säge gegen den Durchgang abtrennen, zum Beispiel durch Schutzwand oder Absperrung"
+   },
+   {
+    "id": "R172-M2",
+    "art": "O",
+    "text": "Arbeitsplatz so legen, dass kein Verkehrsweg durch den Gefahrenbereich führt, und Gang freihalten"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   },
+   {
+    "id": "asr-a1-8",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R173",
+  "name": "Nachtdienst allein: Störung ohne Hilfe unter Druck",
+  "wenn": "u.nachtdienst_allein",
+  "entsteht": "Wer nachts allein an der Anlage ist, muss Störungen sofort und ohne Unterstützung beheben",
+  "gefaehrdung": "g-psychisch",
+  "massnahmen": [
+   {
+    "id": "R173-M1",
+    "art": "O",
+    "text": "Störungsbeseitigung für den Nachtdienst festlegen, wer was allein tun darf und wann Hilfe gerufen wird"
+   },
+   {
+    "id": "R173-M2",
+    "art": "O",
+    "text": "Erreichbare Hilfe für den Nachtdienst benennen und die Beschäftigten unterweisen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R174",
+  "name": "Gärgut im Behälter: Restgase und Zündquellen",
+  "wenn": "m.gaergut",
+  "entsteht": "Im Behälter können nach dem Entleeren noch explosionsfähige Gase aus dem Gärgut stehen, die sich an einer Zündquelle entzünden",
+  "gefaehrdung": "g-brand-ex-stoff",
+  "massnahmen": [
+   {
+    "id": "R174-M1",
+    "art": "T",
+    "text": "Behälter vor dem Einstieg wirksam lüften und die Gasphase messen"
+   },
+   {
+    "id": "R174-M2",
+    "art": "O",
+    "text": "Zündquellen im Behälter ausschließen und den Einstieg nur mit Freigabe und Sicherungsposten erlauben"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   },
+   {
+    "id": "dguv-r113-004",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

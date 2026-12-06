@@ -30,20 +30,6 @@
   ]
  },
  {
-  "thema": "Unbeteiligte am Durchgang im Gefahrenbereich einer Säge",
-  "seit": "R015",
-  "anlass": [
-   {
-    "kennung": "R015-06",
-    "stelle": "der Platz liegt am Durchgang"
-   },
-   {
-    "kennung": "R018-08",
-    "stelle": "Der Platz ist nicht abgesperrt, Passanten gehen am Zaun entlang"
-   }
-  ]
- },
- {
   "thema": "Erfassen der Hände an Drahtführung und Werkzeug eines Federwindeautomaten",
   "seit": "R016",
   "anlass": [
@@ -164,6 +150,10 @@
    {
     "kennung": "R026-06",
     "stelle": "steigt eine Person mit einer Leiter in den Tank"
+   },
+   {
+    "kennung": "R036-07",
+    "stelle": "sie ist rutschig, wenn Reinigungswasser darauf steht"
    }
   ]
  },
@@ -244,6 +234,10 @@
    {
     "kennung": "R026-01",
     "stelle": "Der Ofen selbst ist außen warm"
+   },
+   {
+    "kennung": "R036-01",
+    "stelle": "weil die Form beheizt wird"
    }
   ]
  },
@@ -452,16 +446,6 @@
   ]
  },
  {
-  "thema": "Explosionsfähiges Methan-Luft-Gemisch im Behälter bei Zündquelle",
-  "seit": "R035",
-  "anlass": [
-   {
-    "kennung": "R035-08",
-    "stelle": "Im Fermenter ist die Gasphase mit Methan und Schwefelwasserstoff"
-   }
-  ]
- },
- {
   "thema": "Quecksilber aus gebrochenen Altlampen",
   "seit": "R035",
   "anlass": [
@@ -488,6 +472,64 @@
    {
     "kennung": "R035-06",
     "stelle": "werden von Hand in einen Gitterkorb gelegt und mit dem Hallenkran eingesetzt"
+   }
+  ]
+ },
+ {
+  "thema": "Pumpe läuft unbemerkt an, während jemand im Tank arbeitet",
+  "seit": "R036",
+  "anlass": [
+   {
+    "kennung": "R036-07",
+    "stelle": "die Pumpe steht im Nebenraum und ist nicht sichtbar abgeschaltet"
+   }
+  ]
+ },
+ {
+  "thema": "Schwere Last von Hand heben oder hebeln: Rücken und Schultern überlastet",
+  "seit": "R036",
+  "anlass": [
+   {
+    "kennung": "R036-02",
+    "stelle": "eine Europalette wiegt rund fünfundzwanzig Kilo, und die Kartons liegen in Lagen von etwa zwölf Kilo"
+   },
+   {
+    "kennung": "R036-08",
+    "stelle": "sie werden mit einem Kran oder zu zweit mit Hebelstangen ins Loch gesetzt"
+   }
+  ]
+ },
+ {
+  "thema": "Erfassen von Kleidung und Händen am drehenden Erdbohrer beim Befreien vom Lehm",
+  "seit": "R036",
+  "anlass": [
+   {
+    "kennung": "R036-08",
+    "stelle": "Der Boden ist lehmig und hängt nach dem Regen fest am Bohrer"
+   }
+  ]
+ },
+ {
+  "thema": "Wechsel zwischen kalter Tür und warmer Presse",
+  "seit": "R036",
+  "anlass": [
+   {
+    "kennung": "R036-04",
+    "stelle": "Es ist ziemlich kühl an der Tür, aber an der Presse eher warm"
+   }
+  ]
+ },
+ {
+  "thema": "Passanten und Kinder im nicht abgesperrten Arbeitsbereich",
+  "seit": "R036",
+  "anlass": [
+   {
+    "kennung": "R018-08",
+    "stelle": "Der Platz ist nicht abgesperrt, Passanten gehen am Zaun entlang"
+   },
+   {
+    "kennung": "R036-08",
+    "stelle": "nach Schulschluss sind hier oft Kinder unterwegs"
    }
   ]
  }

@@ -1,0 +1,331 @@
+{
+ "runde": "R036",
+ "merkmale": [
+  {
+   "id": "u.durchgang_maschine",
+   "name": "Maschine mit offenem Werkzeug direkt am Durchgang, Vorbeigehende in Reichweite"
+  },
+  {
+   "id": "u.nachtdienst_allein",
+   "name": "Nachtdienst mit nur einer Person an der Anlage, Störungen allein beheben"
+  },
+  {
+   "id": "m.gaergut",
+   "name": "Gärgut oder Gärrest im Behälter: Restgase wie Methan und Schwefelwasserstoff"
+  }
+ ],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {
+   "typ": "umgebung",
+   "id": "durchgang_maschine",
+   "name": "Maschine direkt am Durchgang, Vorbeigehende in Reichweite",
+   "merkmale": [
+    "u.durchgang_maschine"
+   ],
+   "anlass": [
+    {
+     "kennung": "R036-05",
+     "stelle": "Die Säge steht so nah am Durchgang, dass Leute aus der Anlieferung oft direkt daneben vorbeilaufen"
+    }
+   ]
+  },
+  {
+   "typ": "umgebung",
+   "id": "nachtdienst_allein",
+   "name": "Nachtdienst mit nur einer Person an der Anlage",
+   "merkmale": [
+    "u.nachtdienst_allein"
+   ],
+   "anlass": [
+    {
+     "kennung": "R036-02",
+     "stelle": "im Nachtdienst ist nur eine Person an der Linie"
+    }
+   ]
+  },
+  {
+   "typ": "material",
+   "id": "gaergut_tank",
+   "name": "Gärgut und Gärgas im Behälter: Methan, Schwefelwasserstoff",
+   "merkmale": [
+    "m.gaergut",
+    "m.freigesetzt"
+   ],
+   "anlass": [
+    {
+     "kennung": "R036-07",
+     "stelle": "Der Tank war bis vor wenigen Tagen noch mit Gärgut befüllt"
+    }
+   ]
+  },
+  {
+   "typ": "material",
+   "id": "beheizte_flaeche",
+   "name": "Beheizte Form, Heizfläche oder Ofenwand, außen berührbar",
+   "merkmale": [
+    "m.heiss"
+   ],
+   "anlass": [
+    {
+     "kennung": "R036-01",
+     "stelle": "weil die Form beheizt wird"
+    }
+   ]
+  },
+  {
+   "typ": "material",
+   "id": "heissmesser",
+   "name": "Heißmesser zum Zuschnitt von Kunststoffbahnen",
+   "merkmale": [
+    "m.heiss",
+    "m.schneidwerkzeug"
+   ],
+   "anlass": [
+    {
+     "kennung": "R036-04",
+     "stelle": "am Zuschnitt mit einem Heißmesser"
+    }
+   ]
+  },
+  {
+   "typ": "material",
+   "id": "hochfrequenz_schweissgeraet",
+   "name": "Hochfrequenz-Schweißgerät mit Elektrodenfeld",
+   "merkmale": [
+    "m.spannungsfuehrend"
+   ],
+   "anlass": [
+    {
+     "kennung": "R036-04",
+     "stelle": "an der Seite fehlt eine Abdeckung über dem Elektrodenfeld"
+    }
+   ]
+  }
+ ],
+ "woerter": [
+  {
+   "worte": [
+    "am durchgang"
+   ],
+   "umgebung": [
+    "durchgang_maschine"
+   ]
+  },
+  {
+   "worte": [
+    "gärgut"
+   ],
+   "material": [
+    "gaergut_tank"
+   ]
+  },
+  {
+   "worte": [
+    "beheizte form"
+   ],
+   "material": [
+    "beheizte_flaeche"
+   ]
+  },
+  {
+   "worte": [
+    "heißmesser"
+   ],
+   "material": [
+    "heissmesser"
+   ]
+  },
+  {
+   "worte": [
+    "hochfrequenz-schweißgerät",
+    "hochfrequenzgerät"
+   ],
+   "material": [
+    "hochfrequenz_schweissgeraet"
+   ]
+  }
+ ],
+ "regeln": [
+  {
+   "name": "Säge am Durchgang: Vorbeigehende im Gefahrenbereich",
+   "wenn": {
+    "alle": [
+     "v.saegen",
+     "u.durchgang_maschine"
+    ]
+   },
+   "entsteht": "Wer am Durchgang an der Säge vorbeigeht, kann in Reichweite des laufenden Sägeblatts oder des Plattenmaterials geraten",
+   "gefaehrdung": "g-werkzeug",
+   "massnahmen": [
+    {
+     "art": "T",
+     "text": "Gefahrenbereich der Säge gegen den Durchgang abtrennen, zum Beispiel durch Schutzwand oder Absperrung"
+    },
+    {
+     "art": "O",
+     "text": "Arbeitsplatz so legen, dass kein Verkehrsweg durch den Gefahrenbereich führt, und Gang freihalten"
+    }
+   ],
+   "quellen": [
+    "betrsichv",
+    "asr-a1-8"
+   ],
+   "anlass": [
+    {
+     "kennung": "R015-06",
+     "stelle": "der Platz liegt am Durchgang, und es kommen Leute vorbei"
+    },
+    {
+     "kennung": "R036-05",
+     "stelle": "Die Säge steht so nah am Durchgang, dass Leute aus der Anlieferung oft direkt daneben vorbeilaufen"
+    }
+   ]
+  },
+  {
+   "name": "Nachtdienst allein: Störung ohne Hilfe unter Druck",
+   "wenn": "u.nachtdienst_allein",
+   "entsteht": "Wer nachts allein an der Anlage ist, muss Störungen sofort und ohne Unterstützung beheben",
+   "gefaehrdung": "g-psychisch",
+   "massnahmen": [
+    {
+     "art": "O",
+     "text": "Störungsbeseitigung für den Nachtdienst festlegen, wer was allein tun darf und wann Hilfe gerufen wird"
+    },
+    {
+     "art": "O",
+     "text": "Erreichbare Hilfe für den Nachtdienst benennen und die Beschäftigten unterweisen"
+    }
+   ],
+   "quellen": [
+    "arbschg"
+   ],
+   "anlass": [
+    {
+     "kennung": "R025-04",
+     "stelle": "Nachts ist man allein in der Halle, und wenn eine Störung kommt, muss man sofort reagieren"
+    },
+    {
+     "kennung": "R036-02",
+     "stelle": "im Nachtdienst ist nur eine Person an der Linie"
+    }
+   ]
+  },
+  {
+   "name": "Gärgut im Behälter: Restgase und Zündquellen",
+   "wenn": "m.gaergut",
+   "entsteht": "Im Behälter können nach dem Entleeren noch explosionsfähige Gase aus dem Gärgut stehen, die sich an einer Zündquelle entzünden",
+   "gefaehrdung": "g-brand-ex-stoff",
+   "massnahmen": [
+    {
+     "art": "T",
+     "text": "Behälter vor dem Einstieg wirksam lüften und die Gasphase messen"
+    },
+    {
+     "art": "O",
+     "text": "Zündquellen im Behälter ausschließen und den Einstieg nur mit Freigabe und Sicherungsposten erlauben"
+    }
+   ],
+   "quellen": [
+    "gefstoffv",
+    "dguv-r113-004"
+   ],
+   "anlass": [
+    {
+     "kennung": "R035-08",
+     "stelle": "Im Fermenter ist die Gasphase mit Methan und Schwefelwasserstoff"
+    },
+    {
+     "kennung": "R036-07",
+     "stelle": "Der Tank war bis vor wenigen Tagen noch mit Gärgut befüllt"
+    }
+   ]
+  }
+ ],
+ "nicht_aufgenommen": [
+  {
+   "thema": "Pumpe läuft unbemerkt an, während jemand im Tank arbeitet",
+   "grund": "Einzelfall",
+   "anlass": [
+    {
+     "kennung": "R036-07",
+     "stelle": "die Pumpe steht im Nebenraum und ist nicht sichtbar abgeschaltet"
+    }
+   ]
+  },
+  {
+   "thema": "Rutschige Steigleiter außen am Tank",
+   "zu": "Absturz auf steiler Leiter im Behälter",
+   "grund": "Wort steigleiter ist schon im Wörterbuch, Regel für Leiter-Absturz gibt es",
+   "anlass": [
+    {
+     "kennung": "R036-07",
+     "stelle": "sie ist rutschig, wenn Reinigungswasser darauf steht"
+    }
+   ]
+  },
+  {
+   "thema": "Schwere Last von Hand heben oder hebeln: Rücken und Schultern überlastet",
+   "grund": "bisher ein Thema ohne Regel, Zuordnung zu Heben von Hand fehlt im Übersetzer",
+   "anlass": [
+    {
+     "kennung": "R036-02",
+     "stelle": "eine Europalette wiegt rund fünfundzwanzig Kilo, und die Kartons liegen in Lagen von etwa zwölf Kilo"
+    },
+    {
+     "kennung": "R036-08",
+     "stelle": "sie werden mit einem Kran oder zu zweit mit Hebelstangen ins Loch gesetzt"
+    }
+   ]
+  },
+  {
+   "thema": "Beheizte Form des Schaumwerkzeugs: Verbrennen beim Entformen",
+   "zu": "Verbrennen an warmer Ofentür",
+   "grund": "Material beheizte_flaeche löst die vorhandene Verbrennungs-Regel aus",
+   "anlass": [
+    {
+     "kennung": "R036-01",
+     "stelle": "weil die Form beheizt wird"
+    }
+   ]
+  },
+  {
+   "thema": "Erfassen von Kleidung und Händen am drehenden Erdbohrer beim Befreien vom Lehm",
+   "grund": "Einzelfall",
+   "anlass": [
+    {
+     "kennung": "R036-08",
+     "stelle": "Der Boden ist lehmig und hängt nach dem Regen fest am Bohrer"
+    }
+   ]
+  },
+  {
+   "thema": "Wechsel zwischen kalter Tür und warmer Presse",
+   "grund": "Einzelfall",
+   "anlass": [
+    {
+     "kennung": "R036-04",
+     "stelle": "Es ist ziemlich kühl an der Tür, aber an der Presse eher warm"
+    }
+   ]
+  },
+  {
+   "thema": "Passanten und Kinder im nicht abgesperrten Arbeitsbereich",
+   "grund": "Regel nur mit Betriebsfremden allein würde einen eingefrorenen Fall ändern; Bedingung enger fassen",
+   "anlass": [
+    {
+     "kennung": "R018-08",
+     "stelle": "Der Platz ist nicht abgesperrt, Passanten gehen am Zaun entlang"
+    },
+    {
+     "kennung": "R036-08",
+     "stelle": "nach Schulschluss sind hier oft Kinder unterwegs"
+    }
+   ]
+  }
+ ],
+ "erledigt": [
+  "Unbeteiligte am Durchgang im Gefahrenbereich einer Säge",
+  "Explosionsfähiges Methan-Luft-Gemisch im Behälter bei Zündquelle"
+ ]
+}

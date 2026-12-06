@@ -1,0 +1,34 @@
+{
+ "runde": "R036",
+ "uebernommen": {
+  "merkmale": [
+   "u.durchgang_maschine",
+   "u.nachtdienst_allein",
+   "m.gaergut"
+  ],
+  "gefaehrdungen": [],
+  "stammdaten": [
+   "umgebung/durchgang_maschine",
+   "umgebung/nachtdienst_allein",
+   "material/gaergut_tank",
+   "material/beheizte_flaeche",
+   "material/heissmesser",
+   "material/hochfrequenz_schweissgeraet"
+  ],
+  "woerter": [
+   "am durchgang",
+   "gärgut",
+   "beheizte form",
+   "heißmesser",
+   "hochfrequenz-schweißgerät, hochfrequenzgerät"
+  ],
+  "regeln": [
+   "R172 Säge am Durchgang: Vorbeigehende im Gefahrenbereich",
+   "R173 Nachtdienst allein: Störung ohne Hilfe unter Druck",
+   "R174 Gärgut im Behälter: Restgase und Zündquellen"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 51
+}

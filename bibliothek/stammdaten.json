@@ -978,6 +978,36 @@
     "m.elektro_betriebsmittel",
     "m.elektro_schaden"
    ]
+  },
+  {
+   "id": "gaergut_tank",
+   "name": "Gärgut und Gärgas im Behälter: Methan, Schwefelwasserstoff",
+   "merkmale": [
+    "m.gaergut",
+    "m.freigesetzt"
+   ]
+  },
+  {
+   "id": "beheizte_flaeche",
+   "name": "Beheizte Form, Heizfläche oder Ofenwand, außen berührbar",
+   "merkmale": [
+    "m.heiss"
+   ]
+  },
+  {
+   "id": "heissmesser",
+   "name": "Heißmesser zum Zuschnitt von Kunststoffbahnen",
+   "merkmale": [
+    "m.heiss",
+    "m.schneidwerkzeug"
+   ]
+  },
+  {
+   "id": "hochfrequenz_schweissgeraet",
+   "name": "Hochfrequenz-Schweißgerät mit Elektrodenfeld",
+   "merkmale": [
+    "m.spannungsfuehrend"
+   ]
   }
  ],
  "vorgang": [
@@ -2153,6 +2183,20 @@
    "name": "Eintönige, gleichförmige Arbeit über die ganze Schicht",
    "merkmale": [
     "u.monoton"
+   ]
+  },
+  {
+   "id": "durchgang_maschine",
+   "name": "Maschine direkt am Durchgang, Vorbeigehende in Reichweite",
+   "merkmale": [
+    "u.durchgang_maschine"
+   ]
+  },
+  {
+   "id": "nachtdienst_allein",
+   "name": "Nachtdienst mit nur einer Person an der Anlage",
+   "merkmale": [
+    "u.nachtdienst_allein"
    ]
   }
  ]
