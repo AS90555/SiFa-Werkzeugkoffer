@@ -1,0 +1,68 @@
+{
+ "id": "R036-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Erfassen durch den drehenden Bohrer ist nicht eigens aufgeführt; der Zapfwellen-Eintrag gehört zur nächsten Gefahr."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Zapfwellenschutz nicht überall angebracht; Schutzeinrichtung wirksam machen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Offene Bohrlöcher; Öffnungen umwehren oder sperren passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Heben und Hebeln schwerer Stämme belastet Rücken, keine passende Gefährdung vorhanden."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kinder oder Passanten im Arbeitsbereich sind nicht erfasst."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "grund": "Regen und Sonne ohne Dach; Schutz gegen Witterung passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "Pfosten werden mit einem Kran gesetzt."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "berechtigt",
+   "grund": "Der Motor ist laut, man hört ihn bis zur Straße."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "berechtigt",
+   "grund": "Pfosten werden zu zweit mit Hebelstangen ausgerichtet."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Sonnencreme liegt im Auto."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Es liegen keine losen oder gestapelten Stämme im Protokoll vor."
+  }
+ ]
+}

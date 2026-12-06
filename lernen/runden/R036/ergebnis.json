@@ -1,0 +1,150 @@
+{
+ "runde": "R036",
+ "blind": true,
+ "regeln": 172,
+ "quote": 74,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 40,
+  "schritte": 25,
+  "maengel": 37
+ },
+ "faelle": [
+  {
+   "id": "R036-01",
+   "arbeitsplatz": "Schaumstation im Bereich Ausschäumen von Paneelen",
+   "branche": "Metall, Kühlraumbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R036-02",
+   "arbeitsplatz": "Palettieranlage am Ende der Verpackungslinie",
+   "branche": "Metall, Verpackungsmaschinenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R036-03",
+   "arbeitsplatz": "Instandhaltung der Hängebahn im Lackierbereich",
+   "branche": "Metall, Fahrzeugbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R036-04",
+   "arbeitsplatz": "Hochfrequenz-Schweißgerät und Zuschnitt in der Konfektion von Planen",
+   "branche": "Kunststoff, Folienverarbeitung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R036-05",
+   "arbeitsplatz": "Zuschnitt an der Tischkreissäge am Durchgang der Werkhalle",
+   "branche": "Holz, Messebau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R036-06",
+   "arbeitsplatz": "Reinigung der Spritzpistolen und Entsorgung von Lackresten",
+   "branche": "Kfz, Lackierwerkstatt",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R036-07",
+   "arbeitsplatz": "Inspektion im Gärtank",
+   "branche": "Metall, Brauereitechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R036-08",
+   "arbeitsplatz": "Bohren der Pfostenlöcher im Gelände",
+   "branche": "Holz, Spielplatzbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 13,
+   "verfehlt": 4
+  },
+  "2": {
+   "getroffen": 0,
+   "verfehlt": 1
+  },
+  "3": {
+   "getroffen": 10,
+   "verfehlt": 0
+  },
+  "5": {
+   "getroffen": 3,
+   "verfehlt": 1
+  },
+  "6": {
+   "getroffen": 1,
+   "verfehlt": 2
+  },
+  "7": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "9": {
+   "getroffen": 2,
+   "verfehlt": 2
+  },
+  "10": {
+   "getroffen": 0,
+   "verfehlt": 1
+  },
+  "11": {
+   "getroffen": 1,
+   "verfehlt": 1
+  }
+ },
+ "schiedsrichter": {
+  "quote": 74,
+  "getroffen": 37,
+  "rueckfrage": 1,
+  "verfehlt": 12,
+  "unbegruendet": 0,
+  "zBerechtigt": 27,
+  "zTypisch": 10,
+  "zUnbegruendet": 2
+ }
+}

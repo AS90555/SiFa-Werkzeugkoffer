@@ -1,0 +1,57 @@
+{
+ "id": "R036-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Absturz von der rutschigen Steigleiter ist nicht aufgeführt."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Unbemerktes Anlaufen der Pumpe ist nicht aufgeführt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Lauge und Reste; Handschuhe und Schutzbrille passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lüftung im Tank nur bei Bedarf; Lüftung prüfen passt zur Ursache."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "grund": "Rettungsausrüstung liegt nicht bereit; Notruf und Erste Hilfe passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verschüttung, Sauerstoffmangel oder Absturz in Silos, Behältern und engen Räumen",
+   "urteil": "berechtigt",
+   "grund": "Einstieg in den Tank durch das Mannloch."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Im Tank gibt es kein festes Licht, nur eine Taschenlampe."
+  },
+  {
+   "gefaehrdung": "Anstoßen oder Einklemmen beim Durchstieg durch enge Öffnungen",
+   "urteil": "berechtigt",
+   "grund": "Einstieg durch das Mannloch oben auf dem Deckel."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Handschuhe nicht immer."
+  }
+ ]
+}

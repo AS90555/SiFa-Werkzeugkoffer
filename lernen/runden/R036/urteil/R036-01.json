@@ -1,0 +1,79 @@
+{
+ "id": "R036-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Presse mit Zweihandschaltung; Maßnahmen zu Schutzeinrichtung und Schließbewegung passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Rutschen auf Schaumresten und Trennmittel; Maßnahmen Verunreinigungen beseitigen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Dämpfe beim Einsprühen bei Lüftung nur an der Decke; Maßnahme Lüftung prüfen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Zweikomponenten-Polyurethan, Dämpfe, Allergien; Gefahrstoff-Maßnahmen passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Lösemittel aus dem Kanister; Zündquellen fernhalten passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Verbrennung an beheizter Form nicht abgedeckt; Hitze-Eintrag meint nur Raumklima."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Ausgefallene Leuchten, dunkel unter dem Wagen; Leuchten instand setzen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "40-kg-Bleche werden von Hand in die Form gehoben."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Presse und Dosieranlage mit Reinigung des Mischkopfs am Schichtende."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Vorgekantete Bleche und Spachtel an scharfen Kanten."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Trennmittel-Spray und Lösemittel ausspülen von Hand, Haut- und Augenkontakt."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Halle ungefähr dreißig Grad, weil die Form beheizt wird."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Presse und Dosieranlage: Unterweisung und Betriebsanweisung."
+  }
+ ]
+}
