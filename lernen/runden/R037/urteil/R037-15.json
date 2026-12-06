@@ -1,0 +1,63 @@
+{
+ "id": "R037-15",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangeleintrag: Wischen am Gurt bei laufender Anlage."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unerwarteter Anlauf im Sonderbetrieb",
+   "grund": "Abschalten und sichern bei Wartung."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Mangeleintrag zur Leiter ohne Rückenschutz."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Mangeleintrag zum offenen Schaltschrank."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm der Scheiben, Gehörschutz und Kapselung."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangeleintrag zum nassen schlammigen Boden in der Grube."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Die Halle ist kühl, aber zugig."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Die Beleuchtung im Gehäuse ist dunkel."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Klappe steht offen, Sperrschild fehlt."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Spannungsmessgerät fehlt, falsch zugeordnet; kein Heben im Protokoll."
+  }
+ ]
+}

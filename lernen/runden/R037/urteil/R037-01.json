@@ -1,0 +1,47 @@
+{
+ "id": "R037-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Kurzschluss und Lichtbogen beim Messen unter Last; Maßnahme spannungsfreier Zustand passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Säuredämpfe ohne Absaugung; Maßnahme Lüftung instand setzen passt zur Ursache."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Wasserstoffansammlung und Explosion wird nicht genannt."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Quetschen oder Kippen der Blöcke wird nicht genannt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Anstoßen und Stolpern auf knappem Platz; Bewegungsflächen freihalten passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Messen unter Last statt Abschalten (Protokoll: 'messen unter Last')."
+  },
+  {
+   "gefaehrdung": "Im Brandfall sind Fluchtweg oder Löschmittel nicht erreichbar",
+   "urteil": "unbegruendet",
+   "grund": "Fehlender Augenspülplatz ist kein Fluchtweg- oder Löschmittelproblem."
+  }
+ ]
+}

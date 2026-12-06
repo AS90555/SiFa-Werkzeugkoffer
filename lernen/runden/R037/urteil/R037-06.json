@@ -1,0 +1,62 @@
+{
+ "id": "R037-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Steigleiter ohne Rückenschutz; Absturzsicherung passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Kabel durch Pfützen; Leitungen aus dem Nassen fernhalten passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Sprühmittel und Nebel ohne Lüftung; Erfassen oder Lüften passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Augen- und Hautschaden durch optische Strahlung",
+   "grund": "UV-Lampe; Abdeckung und Augenschutz passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch verbrauchte oder stickige Luft",
+   "grund": "Silo ohne Lüftung; zuträgliche Atemluft sicherstellen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Auf dem Gerüst im Sommer sehr heiß."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "Geräte wiegen bis zu zwölf Kilo."
+  },
+  {
+   "gefaehrdung": "Verschüttung, Sauerstoffmangel oder Absturz in Silos, Behältern und engen Räumen",
+   "urteil": "berechtigt",
+   "grund": "Arbeit im Silo mit nur einer Einstiegsöffnung."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Sprühnebel setzt sich im Silo fest."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Arbeiten auf Gerüst, zweite Person sichert von unten."
+  }
+ ]
+}

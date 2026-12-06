@@ -2105,5 +2105,61 @@
    }
   },
   "geschlossen": true
+ },
+ {
+  "runde": "R037",
+  "art": "pruef",
+  "datum": "2026-12-06",
+  "plaetze": 16,
+  "blind": true,
+  "feld": "bghm",
+  "mass": "schiedsrichter",
+  "quote": 85,
+  "getroffen": 77,
+  "gewertet": 91,
+  "wahrheitUnbegruendet": 0,
+  "zusatzBerechtigt": 46,
+  "zusatzTypisch": 18,
+  "zusatzUnbegruendet": 18,
+  "regeln": 175,
+  "jeFaktor": {
+   "1": {
+    "getroffen": 29,
+    "verfehlt": 5
+   },
+   "2": {
+    "getroffen": 6,
+    "verfehlt": 0
+   },
+   "3": {
+    "getroffen": 13,
+    "verfehlt": 3
+   },
+   "4": {
+    "getroffen": 0,
+    "verfehlt": 1
+   },
+   "5": {
+    "getroffen": 4,
+    "verfehlt": 2
+   },
+   "6": {
+    "getroffen": 2,
+    "verfehlt": 0
+   },
+   "7": {
+    "getroffen": 6,
+    "verfehlt": 1
+   },
+   "8": {
+    "getroffen": 11,
+    "verfehlt": 1
+   },
+   "9": {
+    "getroffen": 6,
+    "verfehlt": 1
+   }
+  },
+  "geschlossen": false
  }
 ]

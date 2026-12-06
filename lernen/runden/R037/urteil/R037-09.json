@@ -1,0 +1,89 @@
+{
+ "id": "R037-09",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Rückenbelastung durch Tragen von 30 bis 60 kg; Hebehilfe passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Quetschen von Händen beim Tragen und Absetzen schwerer Teile; Finger nicht unter die Last."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Monteur steht auf Geländer-Provisorium, Absturzsicherung herstellen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Verlängerung quer über den Stufen, beschädigte Leitungen ausmustern."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Klebstoffdämpfe bei geschlossenem Fenster, Lüften als Maßnahme."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Kabel und Stufen liegen durcheinander, Verkehrswege freihalten."
+  },
+  {
+   "nr": 7,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Bau- und Estrichstaub ist nicht gemeint; die Holzstaub-Gefährdung betrifft andere Ursache."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Holzstaub",
+   "urteil": "typisch",
+   "grund": "Stichsäge an Eichenstufen erzeugt Holzstaub."
+  },
+  {
+   "gefaehrdung": "Krebs der Nase durch Hartholzstaub",
+   "urteil": "unbegruendet",
+   "grund": "Nur Pflichtvorsorge-Hinweis, Protokoll gibt dafür nichts her."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Protokoll nennt keinen Lärm."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "unbegruendet",
+   "grund": "Keine brennbare Staubschicht beschrieben."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "typisch",
+   "grund": "Stichsäge für Anpassungen."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Akkuschrauber nur gelegentlich genannt, keine gleichförmige Arbeit."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Kein Werkzeug oder Bauteil über Personen beschrieben."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Stichsäge und Akkuschrauber sind kraftbetrieben."
+  }
+ ]
+}
