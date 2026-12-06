@@ -1008,6 +1008,36 @@
    "merkmale": [
     "m.spannungsfuehrend"
    ]
+  },
+  {
+   "id": "laserstrahlung",
+   "name": "Laser, Laserstrahlung im Gravier- oder Beschriftungsgerät",
+   "merkmale": [
+    "m.laser"
+   ]
+  },
+  {
+   "id": "blockbatterie",
+   "name": "Blockbatterie, Bleibatterie mit Säure, schwer",
+   "merkmale": [
+    "m.bleibatterie",
+    "m.schwer"
+   ]
+  },
+  {
+   "id": "fotochemikalien",
+   "name": "Entwickler, Stopper und Fixierer, Fotochemikalien",
+   "merkmale": [
+    "m.gefahrstoff"
+   ]
+  },
+  {
+   "id": "schweissstaub",
+   "name": "Schweißstaub, Metallstaub im Filter und Sammelbehälter",
+   "merkmale": [
+    "m.staub",
+    "m.metall"
+   ]
   }
  ],
  "vorgang": [
@@ -2197,6 +2227,13 @@
    "name": "Nachtdienst mit nur einer Person an der Anlage",
    "merkmale": [
     "u.nachtdienst_allein"
+   ]
+  },
+  {
+   "id": "hebebuehne_nachbar",
+   "name": "Hebebühne in Bewegung neben dem Arbeitsplatz",
+   "merkmale": [
+    "u.hebebuehne_bewegt"
    ]
   }
  ]

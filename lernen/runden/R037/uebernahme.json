@@ -1,0 +1,33 @@
+{
+ "runde": "R037",
+ "uebernommen": {
+  "merkmale": [
+   "m.laser",
+   "m.bleibatterie",
+   "u.hebebuehne_bewegt"
+  ],
+  "gefaehrdungen": [],
+  "stammdaten": [
+   "material/laserstrahlung",
+   "material/blockbatterie",
+   "material/fotochemikalien",
+   "material/schweissstaub",
+   "umgebung/hebebuehne_nachbar"
+  ],
+  "woerter": [
+   "laser, lasergravur, laserlicht, laserstrahl, laserstrahlung",
+   "blockbatterie, blockbatterien, bleibatterie, bleibatterien",
+   "fotochemikalien, entwickler, fixierer, fixierbad, entwicklerbad",
+   "schweißstaub, schweissstaub, metallstaub",
+   "estrich, estrichstaub, bauschutt"
+  ],
+  "regeln": [
+   "R175 Laserstrahlung im Gerät",
+   "R176 Wasserstoff aus Blockbatterien",
+   "R177 Quetschen neben absenkender Hebebühne"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 51
+}

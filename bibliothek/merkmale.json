@@ -170,5 +170,8 @@
  "m.elektro_schaden": "Beschädigte oder überhitzte elektrische Leitung, Schmorstelle, Brandgeruch am Schrank",
  "u.durchgang_maschine": "Maschine mit offenem Werkzeug direkt am Durchgang, Vorbeigehende in Reichweite",
  "u.nachtdienst_allein": "Nachtdienst mit nur einer Person an der Anlage, Störungen allein beheben",
- "m.gaergut": "Gärgut oder Gärrest im Behälter: Restgase wie Methan und Schwefelwasserstoff"
+ "m.gaergut": "Gärgut oder Gärrest im Behälter: Restgase wie Methan und Schwefelwasserstoff",
+ "m.laser": "Laserstrahlung im Gerät: unsichtbarer Strahl, Gefahr für Augen und Haut bei geöffnetem Gehäuse",
+ "m.bleibatterie": "Blockbatterie oder Bleibatterie mit Säure: gibt beim Laden Wasserstoff ab",
+ "u.hebebuehne_bewegt": "Person steht neben einer Hebebühne, die abgesenkt oder bewegt wird"
 }

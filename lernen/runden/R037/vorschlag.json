@@ -1,0 +1,60 @@
+{"runde": "R037",
+ "merkmale": [
+  {"id": "m.laser", "name": "Laserstrahlung im Gerät: unsichtbarer Strahl, Gefahr für Augen und Haut bei geöffnetem Gehäuse"},
+  {"id": "m.bleibatterie", "name": "Blockbatterie oder Bleibatterie mit Säure: gibt beim Laden Wasserstoff ab"},
+  {"id": "u.hebebuehne_bewegt", "name": "Person steht neben einer Hebebühne, die abgesenkt oder bewegt wird"}
+ ],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "laserstrahlung", "name": "Laser, Laserstrahlung im Gravier- oder Beschriftungsgerät", "merkmale": ["m.laser"],
+   "anlass": [{"kennung": "R037-12", "stelle": "Der Laser läuft automatisch"}]},
+  {"typ": "material", "id": "blockbatterie", "name": "Blockbatterie, Bleibatterie mit Säure, schwer", "merkmale": ["m.bleibatterie", "m.schwer"],
+   "anlass": [{"kennung": "R037-01", "stelle": "Der Raum hat keine Absaugung"}]},
+  {"typ": "material", "id": "fotochemikalien", "name": "Entwickler, Stopper und Fixierer, Fotochemikalien", "merkmale": ["m.gefahrstoff"],
+   "anlass": [{"kennung": "R037-07", "stelle": "Die Lösungen werden aus Kanistern angesetzt"}]},
+  {"typ": "material", "id": "schweissstaub", "name": "Schweißstaub, Metallstaub im Filter und Sammelbehälter", "merkmale": ["m.staub", "m.metall"],
+   "anlass": [{"kennung": "R037-14", "stelle": "Der Staub ist dunkelgrau und liegt auf allen Oberflächen"}]},
+  {"typ": "umgebung", "id": "hebebuehne_nachbar", "name": "Hebebühne in Bewegung neben dem Arbeitsplatz", "merkmale": ["u.hebebuehne_bewegt"],
+   "anlass": [{"kennung": "R037-16", "stelle": "neben ihm steht eine Hebebühne mit einem Auto, das abgesenkt wird"}]}
+ ],
+ "woerter": [
+  {"worte": ["laser", "lasergravur", "laserlicht", "laserstrahl", "laserstrahlung"], "material": ["laserstrahlung"]},
+  {"worte": ["blockbatterie", "blockbatterien", "bleibatterie", "bleibatterien"], "material": ["blockbatterie"]},
+  {"worte": ["fotochemikalien", "entwickler", "fixierer", "fixierbad", "entwicklerbad"], "material": ["fotochemikalien"]},
+  {"worte": ["schweißstaub", "schweissstaub", "metallstaub"], "material": ["schweissstaub"]},
+  {"worte": ["estrich", "estrichstaub", "bauschutt"], "material": ["stein_komposit"]}
+ ],
+ "regeln": [
+  {"name": "Laserstrahlung im Gerät", "wenn": "m.laser", "entsteht": "Unsichtbarer Laserstrahl kann bei geöffnetem Gehäuse oder geöffneter Tür die Augen und die Haut schädigen", "gefaehrdung": "g-strahlung",
+   "massnahmen": [
+    {"art": "T", "text": "Gehäuse und Tür mit Verriegelung, die den Laser beim Öffnen sicher abschaltet"},
+    {"art": "O", "text": "Reinigen der Optik, Rüsten und Einstellen nur bei ausgeschaltetem Laser; Betriebsanweisung und Unterweisung, nur beauftragte Personen"},
+    {"art": "P", "text": "Laserschutzbrille passend zum Gerät, wenn bei offenem Gehäuse gearbeitet werden muss"}],
+   "quellen": ["ostrv", "hersteller"],
+   "anlass": [{"kennung": "R022-04", "stelle": "hinter dem Glas ist das Laserlicht unsichtbar"}, {"kennung": "R037-12", "stelle": "Der Laser läuft automatisch"}]},
+  {"name": "Wasserstoff aus Blockbatterien", "wenn": "m.bleibatterie", "entsteht": "Beim Laden und bei Störungen entsteht Wasserstoff, der sich im schlecht belüfteten Raum sammelt; ein Funke oder Kurzschluss kann ihn entzünden", "gefaehrdung": "g-brand-ex-stoff",
+   "massnahmen": [
+    {"art": "T", "text": "Raum wirksam lüften oder absaugen, damit sich kein Wasserstoff sammelt"},
+    {"art": "O", "text": "Bei Störungen die Ladung abschalten statt unter Last zu messen; Zündquellen fernhalten, Pole und Messleitungen gegen Kurzschluss sichern; Betriebsanweisung"},
+    {"art": "P", "text": "Isoliertes Werkzeug und Schutzbrille bei Arbeiten an den Polen"}],
+   "quellen": ["gefstoffv", "hersteller"],
+   "anlass": [{"kennung": "R013-12", "stelle": "Die Altbatterien liegen in einer Kiste auf dem Boden"}, {"kennung": "R037-01", "stelle": "Der Raum hat keine Absaugung"}]},
+  {"name": "Quetschen neben absenkender Hebebühne", "wenn": "u.hebebuehne_bewegt", "entsteht": "Wer neben der Hebebühne steht oder anreicht, kann beim Absenken zwischen Fahrzeug und Platz eingeklemmt werden", "gefaehrdung": "g-quetschen",
+   "massnahmen": [
+    {"art": "T", "text": "Absenken nur mit Steuerung, die losgelassen werden kann, und mit freier Sicht auf den Gefahrbereich"},
+    {"art": "O", "text": "Gefahrbereich um die Hebebühne kennzeichnen; vor dem Absenken prüfen, dass niemand im Bereich steht, und Helfer zurückschicken"},
+    {"art": "P", "text": "Sicherheitsschuhe tragen"}],
+   "quellen": ["betrsichv", "hersteller"],
+   "anlass": [{"kennung": "R022-14", "stelle": "Der Auszubildende steht meist neben der Hebebühne und reicht Schrauben an"}, {"kennung": "R037-16", "stelle": "neben ihm steht eine Hebebühne mit einem Auto, das abgesenkt wird"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Schwere Last auf Schotter kippt oder rollt und klemmt Füße ein", "zu": "Kippende schwere Drahtrolle quetscht Füße oder Hände", "grund": "Gegenstand je Fall verschieden, Merkmal noch nicht sauber abgrenzbar; als zweiter Anlass vormerken",
+   "anlass": [{"kennung": "R037-11", "stelle": "Die Teile liegen auf Holzpaletten und auf dem Schotter"}]},
+  {"thema": "Herabfallendes Federbein ohne Halterung", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R037-16", "stelle": "Gegen das Herunterfallen des Federbeins ist keine Hilfe vorhanden."}]},
+  {"thema": "Wiederholtes Halten schwerer Federn", "grund": "Einzelfall, Gewicht nur als einige Kilo genannt",
+   "anlass": [{"kennung": "R037-08", "stelle": "eine Feder wiegt einige Kilo"}]},
+  {"thema": "Absturz von fester Leiter mit Last in der Hand", "grund": "Einzelfall, Leiter-Regel besteht schon",
+   "anlass": [{"kennung": "R037-05", "stelle": "Dafür steigt man auf eine feste Leiter"}]}
+ ],
+ "erledigt": ["Laserstrahlung im Schutzgehäuse", "Wasserstoff und Kurzschluss bei Altbatterien ohne Lüftung", "Quetschen eines Helfers beim Absenken der Hebebühne"]}

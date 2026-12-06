@@ -20,16 +20,6 @@
   ]
  },
  {
-  "thema": "Wasserstoff und Kurzschluss bei Altbatterien ohne Lüftung",
-  "seit": "R013",
-  "anlass": [
-   {
-    "kennung": "R013-12",
-    "stelle": "Die Altbatterien liegen in einer Kiste auf dem Boden"
-   }
-  ]
- },
- {
   "thema": "Erfassen der Hände an Drahtführung und Werkzeug eines Federwindeautomaten",
   "seit": "R016",
   "anlass": [
@@ -76,6 +66,10 @@
    {
     "kennung": "R019-08",
     "stelle": "Die Drahtrollen sind schwer, rund 300 Kilo, die setzt man mit dem Hubwagen ein"
+   },
+   {
+    "kennung": "R037-11",
+    "stelle": "Die Teile liegen auf Holzpaletten und auf dem Schotter"
    }
   ]
  },
@@ -96,26 +90,6 @@
    {
     "kennung": "R021-05",
     "stelle": "ein Stapel wiegt grob eine Tonne"
-   }
-  ]
- },
- {
-  "thema": "Laserstrahlung im Schutzgehäuse",
-  "seit": "R022",
-  "anlass": [
-   {
-    "kennung": "R022-04",
-    "stelle": "hinter dem Glas ist das Laserlicht unsichtbar"
-   }
-  ]
- },
- {
-  "thema": "Quetschen eines Helfers beim Absenken der Hebebühne",
-  "seit": "R022",
-  "anlass": [
-   {
-    "kennung": "R022-14",
-    "stelle": "Der Auszubildende steht meist neben der Hebebühne und reicht Schrauben an"
    }
   ]
  },
@@ -530,6 +504,36 @@
    {
     "kennung": "R036-08",
     "stelle": "nach Schulschluss sind hier oft Kinder unterwegs"
+   }
+  ]
+ },
+ {
+  "thema": "Herabfallendes Federbein ohne Halterung",
+  "seit": "R037",
+  "anlass": [
+   {
+    "kennung": "R037-16",
+    "stelle": "Gegen das Herunterfallen des Federbeins ist keine Hilfe vorhanden."
+   }
+  ]
+ },
+ {
+  "thema": "Wiederholtes Halten schwerer Federn",
+  "seit": "R037",
+  "anlass": [
+   {
+    "kennung": "R037-08",
+    "stelle": "eine Feder wiegt einige Kilo"
+   }
+  ]
+ },
+ {
+  "thema": "Absturz von fester Leiter mit Last in der Hand",
+  "seit": "R037",
+  "anlass": [
+   {
+    "kennung": "R037-05",
+    "stelle": "Dafür steigt man auf eine feste Leiter"
    }
   ]
  }

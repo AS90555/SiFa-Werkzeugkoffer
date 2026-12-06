@@ -7979,5 +7979,116 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R175",
+  "name": "Laserstrahlung im Gerät",
+  "wenn": "m.laser",
+  "entsteht": "Unsichtbarer Laserstrahl kann bei geöffnetem Gehäuse oder geöffneter Tür die Augen und die Haut schädigen",
+  "gefaehrdung": "g-strahlung",
+  "massnahmen": [
+   {
+    "id": "R175-M1",
+    "art": "T",
+    "text": "Gehäuse und Tür mit Verriegelung, die den Laser beim Öffnen sicher abschaltet"
+   },
+   {
+    "id": "R175-M2",
+    "art": "O",
+    "text": "Reinigen der Optik, Rüsten und Einstellen nur bei ausgeschaltetem Laser; Betriebsanweisung und Unterweisung, nur beauftragte Personen"
+   },
+   {
+    "id": "R175-M3",
+    "art": "P",
+    "text": "Laserschutzbrille passend zum Gerät, wenn bei offenem Gehäuse gearbeitet werden muss"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "ostrv",
+    "stelle": null
+   },
+   {
+    "id": "hersteller",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R176",
+  "name": "Wasserstoff aus Blockbatterien",
+  "wenn": "m.bleibatterie",
+  "entsteht": "Beim Laden und bei Störungen entsteht Wasserstoff, der sich im schlecht belüfteten Raum sammelt; ein Funke oder Kurzschluss kann ihn entzünden",
+  "gefaehrdung": "g-brand-ex-stoff",
+  "massnahmen": [
+   {
+    "id": "R176-M1",
+    "art": "T",
+    "text": "Raum wirksam lüften oder absaugen, damit sich kein Wasserstoff sammelt"
+   },
+   {
+    "id": "R176-M2",
+    "art": "O",
+    "text": "Bei Störungen die Ladung abschalten statt unter Last zu messen; Zündquellen fernhalten, Pole und Messleitungen gegen Kurzschluss sichern; Betriebsanweisung"
+   },
+   {
+    "id": "R176-M3",
+    "art": "P",
+    "text": "Isoliertes Werkzeug und Schutzbrille bei Arbeiten an den Polen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   },
+   {
+    "id": "hersteller",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R177",
+  "name": "Quetschen neben absenkender Hebebühne",
+  "wenn": "u.hebebuehne_bewegt",
+  "entsteht": "Wer neben der Hebebühne steht oder anreicht, kann beim Absenken zwischen Fahrzeug und Platz eingeklemmt werden",
+  "gefaehrdung": "g-quetschen",
+  "massnahmen": [
+   {
+    "id": "R177-M1",
+    "art": "T",
+    "text": "Absenken nur mit Steuerung, die losgelassen werden kann, und mit freier Sicht auf den Gefahrbereich"
+   },
+   {
+    "id": "R177-M2",
+    "art": "O",
+    "text": "Gefahrbereich um die Hebebühne kennzeichnen; vor dem Absenken prüfen, dass niemand im Bereich steht, und Helfer zurückschicken"
+   },
+   {
+    "id": "R177-M3",
+    "art": "P",
+    "text": "Sicherheitsschuhe tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   },
+   {
+    "id": "hersteller",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]
