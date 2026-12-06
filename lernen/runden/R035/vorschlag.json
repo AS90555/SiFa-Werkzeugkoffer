@@ -1,0 +1,35 @@
+{"runde": "R035",
+ "merkmale": [{"id": "m.elektro_schaden", "name": "Beschädigte oder überhitzte elektrische Leitung, Schmorstelle, Brandgeruch am Schrank"}],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "schmorstelle", "name": "Schmorstelle oder Brandgeruch an Schrank, Leitung oder Gerät", "merkmale": ["m.elektro_betriebsmittel", "m.elektro_schaden"],
+   "anlass": [{"kennung": "R035-02", "stelle": "es riecht nach verbranntem Kunststoff an einem Schrank"}]},
+  {"typ": "material", "id": "leitung_beschaedigt", "name": "Leitung oder Verlängerung mit eingerissener Ummantelung", "merkmale": ["m.elektro_betriebsmittel", "m.elektro_schaden"],
+   "anlass": [{"kennung": "R032-03", "stelle": "die Ummantelung der Verlängerung ist eingerissen"}]}
+ ],
+ "woerter": [
+  {"worte": ["schmorstelle", "brandgeruch"], "material": ["schmorstelle"]},
+  {"worte": ["laptop"], "vorgang": "bildschirmarbeit"},
+  {"worte": ["fermenter"], "umgebung": ["silo"]},
+  {"worte": ["methan", "biogas"], "material": ["faulgas"]}
+ ],
+ "regeln": [
+  {"name": "Schmorstelle oder beschädigte Leitung: Brand", "wenn": "m.elektro_schaden",
+   "entsteht": "Eine überhitzte oder beschädigte elektrische Leitung oder ein schmorender Schrank kann sich entzünden und einen Brand auslösen",
+   "gefaehrdung": "g-brand-ex-stoff",
+   "massnahmen": [
+    {"art": "T", "text": "Betroffenes Betriebsmittel oder betroffenen Schrank außer Betrieb nehmen und von einer Elektrofachkraft instand setzen lassen"},
+    {"art": "O", "text": "Schadhafte Betriebsmittel kennzeichnen und sperren, bis sie instand gesetzt sind; Brandgeruch und Schäden sofort melden"},
+    {"art": "O", "text": "Elektrische Anlagen und Betriebsmittel regelmäßig durch eine Elektrofachkraft prüfen lassen"}
+   ],
+   "quellen": ["betrsichv", "dguv-v3"],
+   "anlass": [{"kennung": "R035-02", "stelle": "es riecht nach verbranntem Kunststoff an einem Schrank"}, {"kennung": "R032-03", "stelle": "die Ummantelung der Verlängerung ist eingerissen"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Schwere Gestängestücke über Kopfhöhe von Hand heben", "grund": "Einzelfall", "anlass": [{"kennung": "R035-01", "stelle": "sie werden über Kopfhöhe auf den Schachtrand gehoben"}]},
+  {"thema": "Explosionsfähiges Methan-Luft-Gemisch im Behälter bei Zündquelle", "grund": "Einzelfall", "anlass": [{"kennung": "R035-08", "stelle": "Im Fermenter ist die Gasphase mit Methan und Schwefelwasserstoff"}]},
+  {"thema": "Quecksilber aus gebrochenen Altlampen", "grund": "Einzelfall", "anlass": [{"kennung": "R035-07", "stelle": "die alten Lampen, die etwas Quecksilber enthalten können"}]},
+  {"thema": "Lärm erschwert Verständigung und Warnrufe", "grund": "Einzelfall", "anlass": [{"kennung": "R035-05", "stelle": "Es ist laut, die Hallenlüftung rauscht"}]},
+  {"thema": "Quetschen der Hände beim Einsetzen schwerer Teile mit dem Kran", "grund": "Einzelfall", "anlass": [{"kennung": "R035-06", "stelle": "werden von Hand in einen Gitterkorb gelegt und mit dem Hallenkran eingesetzt"}]}
+ ],
+ "erledigt": ["Brand durch beschädigte Verlängerungsleitung"]}

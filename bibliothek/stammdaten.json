@@ -962,6 +962,22 @@
    "merkmale": [
     "m.scharfkantig"
    ]
+  },
+  {
+   "id": "schmorstelle",
+   "name": "Schmorstelle oder Brandgeruch an Schrank, Leitung oder Gerät",
+   "merkmale": [
+    "m.elektro_betriebsmittel",
+    "m.elektro_schaden"
+   ]
+  },
+  {
+   "id": "leitung_beschaedigt",
+   "name": "Leitung oder Verlängerung mit eingerissener Ummantelung",
+   "merkmale": [
+    "m.elektro_betriebsmittel",
+    "m.elektro_schaden"
+   ]
   }
  ],
  "vorgang": [

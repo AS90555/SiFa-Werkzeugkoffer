@@ -1,0 +1,25 @@
+{
+ "runde": "R035",
+ "uebernommen": {
+  "merkmale": [
+   "m.elektro_schaden"
+  ],
+  "gefaehrdungen": [],
+  "stammdaten": [
+   "material/schmorstelle",
+   "material/leitung_beschaedigt"
+  ],
+  "woerter": [
+   "schmorstelle, brandgeruch",
+   "laptop",
+   "fermenter",
+   "methan, biogas"
+  ],
+  "regeln": [
+   "R171 Schmorstelle oder beschädigte Leitung: Brand"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 48
+}

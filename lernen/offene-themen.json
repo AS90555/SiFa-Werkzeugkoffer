@@ -352,16 +352,6 @@
   ]
  },
  {
-  "thema": "Brand durch beschädigte Verlängerungsleitung",
-  "seit": "R032",
-  "anlass": [
-   {
-    "kennung": "R032-03",
-    "stelle": "die Ummantelung der Verlängerung ist eingerissen"
-   }
-  ]
- },
- {
   "thema": "Absturz beim Stehen auf dem Geländer",
   "seit": "R032",
   "anlass": [
@@ -448,6 +438,56 @@
    {
     "kennung": "R034-12",
     "stelle": "Beim Ausstanzen fliegen manchmal Kunststoffstücke weg"
+   }
+  ]
+ },
+ {
+  "thema": "Schwere Gestängestücke über Kopfhöhe von Hand heben",
+  "seit": "R035",
+  "anlass": [
+   {
+    "kennung": "R035-01",
+    "stelle": "sie werden über Kopfhöhe auf den Schachtrand gehoben"
+   }
+  ]
+ },
+ {
+  "thema": "Explosionsfähiges Methan-Luft-Gemisch im Behälter bei Zündquelle",
+  "seit": "R035",
+  "anlass": [
+   {
+    "kennung": "R035-08",
+    "stelle": "Im Fermenter ist die Gasphase mit Methan und Schwefelwasserstoff"
+   }
+  ]
+ },
+ {
+  "thema": "Quecksilber aus gebrochenen Altlampen",
+  "seit": "R035",
+  "anlass": [
+   {
+    "kennung": "R035-07",
+    "stelle": "die alten Lampen, die etwas Quecksilber enthalten können"
+   }
+  ]
+ },
+ {
+  "thema": "Lärm erschwert Verständigung und Warnrufe",
+  "seit": "R035",
+  "anlass": [
+   {
+    "kennung": "R035-05",
+    "stelle": "Es ist laut, die Hallenlüftung rauscht"
+   }
+  ]
+ },
+ {
+  "thema": "Quetschen der Hände beim Einsetzen schwerer Teile mit dem Kran",
+  "seit": "R035",
+  "anlass": [
+   {
+    "kennung": "R035-06",
+    "stelle": "werden von Hand in einen Gitterkorb gelegt und mit dem Hallenkran eingesetzt"
    }
   ]
  }

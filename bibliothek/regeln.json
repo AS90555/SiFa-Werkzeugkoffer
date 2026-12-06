@@ -7845,5 +7845,42 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R171",
+  "name": "Schmorstelle oder beschädigte Leitung: Brand",
+  "wenn": "m.elektro_schaden",
+  "entsteht": "Eine überhitzte oder beschädigte elektrische Leitung oder ein schmorender Schrank kann sich entzünden und einen Brand auslösen",
+  "gefaehrdung": "g-brand-ex-stoff",
+  "massnahmen": [
+   {
+    "id": "R171-M1",
+    "art": "T",
+    "text": "Betroffenes Betriebsmittel oder betroffenen Schrank außer Betrieb nehmen und von einer Elektrofachkraft instand setzen lassen"
+   },
+   {
+    "id": "R171-M2",
+    "art": "O",
+    "text": "Schadhafte Betriebsmittel kennzeichnen und sperren, bis sie instand gesetzt sind; Brandgeruch und Schäden sofort melden"
+   },
+   {
+    "id": "R171-M3",
+    "art": "O",
+    "text": "Elektrische Anlagen und Betriebsmittel regelmäßig durch eine Elektrofachkraft prüfen lassen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   },
+   {
+    "id": "dguv-v3",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]
