@@ -1,0 +1,30 @@
+{"id":"R036-01","name":"R036-01","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Trennmittel aus der Sprühdose","material":"spruehdose","sdb":null,"h":[]},
+  {"id":"s2","name":"Lösemittel aus dem Kanister zum Reinigen des Mischkopfs","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Schaumstation Kühlraumpaneele","bereich":"Ausschäumen","personen":2,"umgebung":["boden","hitze","dunkel"],"angaben":{"last_kg":40},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["blech"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"halbautomat","material":[]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"presse","material":[]},
+   {"vorgang":"spruehen","ausfuehrung":"von_hand","material":["spruehdose"],"stoffe":["s1"]},
+   {"vorgang":"entgraten","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","loesemittel"],"stoffe":["s2"]}]}],
+ "wuensche":[
+  {"text":"Zweikomponenten-Polyurethan wird über einen Mischkopf eingespritzt; Dosieranlage aus zwei Fässern","fehlt":"Material für Polyurethan-Schaum (Komponenten, Isocyanat) und Stoffeintrag; kein Stoff angelegt, weil kein passendes Gefahrstoff-Material"},
+  {"text":"Mischkopf wird von Hand angesetzt, Dosieranlage fördert automatisch","fehlt":"Ausführung für Dosieranlage mit Ansetzen von Hand; Halbautomat nur näherungsweise"},
+  {"text":"Form wird mit hydraulischer Presse und Zweihandschaltung geschlossen","fehlt":"Vorgang Form schließen; Ausführung Presse nur näherungsweise, kein Material Form"},
+  {"text":"Der Schaum kriecht an den Kanten heraus und wird mit dem Spachtel abgeschabt","fehlt":"Vorgang Abschaben, Entformen; Material ausgehärteter Schaum"},
+  {"text":"Entformen nach dem Aushärten","fehlt":"Vorgang Entformen, Material Paneel"},
+  {"text":"Die Form wird beheizt, ungefähr dreißig Grad in der Halle","fehlt":"Material beheizte Form (heißes Werkstück oder Maschinenteil) nicht sicher; als Umgebung Hitze gewählt"}],
+ "maengel":[
+  {"text":"Lüftung, die nur oben an der Decke hängt, beim Einsprühen im selben Raum","art":"lueftung","gegenstand":"Lüftung am Sprühplatz"},
+  {"text":"Am Boden liegen überall Schaumreste und Pfützen vom Trennmittel","art":"weg_boden","gegenstand":"Boden an der Schaumstation"},
+  {"text":"Ein Teil der Leuchten ist ausgefallen, und unter dem Wagen ist es dunkel","art":"beleuchtung","gegenstand":"Leuchten an der Decke"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"jedes wiegt ungefähr vierzig Kilo, und das heben die Leute von Hand vom Wagen in die Form","sicher":true},
+  {"schritt":2,"stelle":"über einen Mischkopf eingespritzt ... den Mischkopf setzt der Werker von Hand an","sicher":false},
+  {"schritt":3,"stelle":"Form mit einer hydraulischen Presse geschlossen, nur mit Zweihandschaltung","sicher":false},
+  {"schritt":4,"stelle":"Form mit einem Trennmittel aus der Sprühdose eingesprüht","sicher":true},
+  {"schritt":5,"stelle":"Schaum kriecht an den Kanten heraus, mit dem Spachtel abgeschabt","sicher":false},
+  {"schritt":6,"stelle":"Mischkopf am Schichtende mit einem Lösemittel aus dem Kanister gereinigt, Ausspülen macht der Werker selbst","sicher":true}]}

@@ -1,0 +1,30 @@
+{"id":"R036-04","name":"R036-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[
+  {"nr":1,"name":"Hochfrequenz-Schweißgerät","bereich":"Konfektion, Schweißen und Konfektionieren von Planen","personen":1,"umgebung":["boden"],"angaben":{},
+   "schritte":[
+    {"vorgang":"maschine_bedienen","ausfuehrung":"presse","material":[]},
+    {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+    {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]},
+  {"nr":2,"name":"Zuschnitt mit Heißmesser und Nähtisch","bereich":"Konfektion, Schweißen und Konfektionieren von Planen","personen":1,"umgebung":["boden"],"angaben":{},
+   "schritte":[
+    {"vorgang":"schneiden","ausfuehrung":"messer","material":["prozessrauch"]}]}],
+ "wuensche":[
+  {"text":"Das Gerät arbeitet mit Hochfrequenz und einer Presse, die man mit beiden Händen bedient","fehlt":"Material Hochfrequenz-Schweißgerät (induktionsanlage passt nur für Induktion); Ausführung Presse näherungsweise"},
+  {"text":"Folienbahn wird von Hand zwischen die Elektroden gelegt","fehlt":"Material PVC-beschichtetes Gewebe, Planenbahn"},
+  {"text":"Die Bahnen sind bis zu vier Meter breit und wiegen mehrere Kilo, werden über den Tisch gezogen und gedreht","fehlt":"Material Planenbahn; keine Zahl für die Last, daher keine Angabe last_kg"},
+  {"text":"Am Nähtisch arbeitet eine zweite Person","fehlt":"Vorgang Nähen fehlt in den Stammdaten; Schritt weggelassen"},
+  {"text":"Zuschnitt mit einem Heißmesser","fehlt":"Ausführung Heißmesser; messer nur näherungsweise"},
+  {"text":"Die Schweißnähte werden mit einer Rollenstanze abgeschnitten","fehlt":"Ausführung Rollenstanze; Schritt weggelassen"},
+  {"text":"Es ist ziemlich kühl an der Tür, aber an der Presse eher warm","fehlt":"Kälte nur an der Tür, nicht am Arbeitsplatz; Umgebung nicht gewählt"},
+  {"text":"Der Staub liegt auf dem Gehäuse","fehlt":"Kein Schritt oder Mangel, kein passendes Material"}],
+ "maengel":[
+  {"text":"an der Seite fehlt eine Abdeckung über dem Elektrodenfeld, und der Schalter liegt nah am Tisch","art":"schutzeinrichtung","gegenstand":"Abdeckung über dem Elektrodenfeld"},
+  {"text":"es gibt keine Absaugung an dieser Stelle; Ein Ventilator bläst Luft in die Halle, das reicht nicht","art":"lueftung","gegenstand":"Absaugung am Heißmesser"},
+  {"text":"der Stuhl ist alt und die Person sitzt den ganzen Tag","art":"einrichtung","gegenstand":"Stuhl am Nähtisch"},
+  {"text":"Am Boden liegen Stoffreste und Ösen","art":"weg_boden","gegenstand":"Boden in der Konfektion"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Folienbahn von Hand zwischen die Elektroden gelegt; Presse mit beiden Händen bedient","sicher":false},
+  {"schritt":2,"stelle":"Bahnen ... werden über den Tisch gezogen und gedreht","sicher":false},
+  {"schritt":3,"stelle":"Gereinigt wird das Schweißgerät einmal die Woche von der Elektrik","sicher":true},
+  {"schritt":4,"stelle":"Zuschnitt mit einem Heißmesser; riecht stark nach verbranntem Kunststoff","sicher":false}]}

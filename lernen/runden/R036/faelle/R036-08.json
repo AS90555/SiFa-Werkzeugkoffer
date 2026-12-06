@@ -1,0 +1,23 @@
+{"id":"R036-08","name":"R036-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Pfostenlöcher bohren und Pfosten setzen auf der Spielplatzbaustelle","bereich":"Baustelle am Waldrand, Außengelände","personen":2,"umgebung":["aussen","witterung","betriebsfremde","laerm_umgebung","bodenoeffnung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["rundholz"]},
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["rundholz"]}
+  ]}],
+ "wuensche":[
+  {"text":"Gebohrt wird mit einem Erdbohrer, der an einen Traktor angehängt ist, Antrieb über Zapfwelle, bedient vom Sitz aus","fehlt":"Ausführung für Erdbohrer am Traktor mit Zapfwelle; Schritt Erdbohren weggelassen, weil nur der handgeführte Erdbohrer vorhanden ist"},
+  {"text":"Gewartet und gereinigt wird der Bohrer abends vom Vorarbeiter","fehlt":"Protokoll sagt nicht, was an der Maschine getan wird; kein Schritt Sonderbetrieb angelegt"},
+  {"text":"Pfosten sind Lärchenstämme, etwa drei Meter lang und sehr schwer","fehlt":"Gewicht je Pfosten nicht genannt; keine Angabe last_kg eingetragen"},
+  {"text":"Der Boden ist lehmig und hängt nach dem Regen fest am Bohrer","fehlt":"Umgebung für lehmigen, nassen Boden im Gelände"},
+  {"text":"nach Schulschluss sind hier oft Kinder unterwegs","fehlt":"Umgebung für Kinder als Dritte; hier Betriebsfremde gewählt"}
+ ],
+ "maengel":[
+  {"text":"Die Bohrlöcher bleiben offen stehen, bis der Pfosten gesetzt ist, und sind mit Flatterband markiert, das schon halb abgerissen ist","art":"absturzsicherung","gegenstand":"Absicherung der offenen Bohrlöcher"},
+  {"text":"Der Zapfwellenschutz ist am Antrieb vorhanden, aber nicht überall angebracht","art":"schutzeinrichtung","gegenstand":"Zapfwellenschutz am Antrieb"},
+  {"text":"Regen und Sonne sind voll da, Sonnencreme liegt im Auto","art":"psa","gegenstand":"Sonnenschutz"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"sie werden mit einem Kran oder zu zweit mit Hebelstangen ins Loch gesetzt","sicher":false},
+  {"schritt":2,"stelle":"ein zweiter stellt die Pfosten bereit und richtet sie aus","sicher":true}
+ ]}

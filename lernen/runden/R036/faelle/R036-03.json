@@ -1,0 +1,24 @@
+{"id":"R036-03","name":"R036-03","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Lackschlamm auf den Schienen","material":"lackreste","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Hängebahn durch Spritzkabinen und Trockner","bereich":"Lackierbereich, Instandhaltung der Förderanlage","personen":2,"umgebung":["laerm_umgebung","dunkel"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"handmaschine","material":["anlage","daempfe_loesemittel"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","heisses_maschinenteil"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","lackreste","daempfe_loesemittel"],"stoffe":["s1"]}]}],
+ "wuensche":[
+  {"text":"Zum Austausch von Rollen steigt man auf eine fahrbare Bühne","fehlt":"Ausführung fahrbare Bühne (hubarbeitsbuehne gilt nur am Stapler, leiter passt nicht); Schritt Höhenarbeit deshalb weggelassen, als Mangel Absturzsicherung notiert"},
+  {"text":"Förderkette läuft über Rollen, Karosserien hängen an Trägern","fehlt":"Material Karosserie am Träger; im Stillstand nur gewartet, daher kein eigener Schritt Hängend fördern"},
+  {"text":"Ersatzteile kommen aus einem Lager","fehlt":"Kein Schritt beschrieben"},
+  {"text":"Arbeiten im Trocknertunnel über die Bahn greifen, Trockner heiß","fehlt":"Material heißer Trockner; heisses_maschinenteil nur näherungsweise"},
+  {"text":"Gewartet wird nur im Stillstand, am Hauptschalter abgeschaltet und mit Schloss gesichert","fehlt":"Keine Eintragung nötig, Sicherung ist in Ordnung beschrieben"}],
+ "maengel":[
+  {"text":"Zum Austausch von Rollen steigt man auf eine fahrbare Bühne, die ist allerdings nicht geländergesichert","art":"absturzsicherung","gegenstand":"fahrbare Bühne"},
+  {"text":"Die Schutzgitter am Trockner sind teilweise abgebaut, und man greift bei Arbeiten im Trocknertunnel über die Bahn","art":"schutzeinrichtung","gegenstand":"Schutzgitter am Trockner"},
+  {"text":"die Lüftung in der Halle läuft, reicht aber nicht überall","art":"lueftung","gegenstand":"Hallenlüftung im Lackierbereich"},
+  {"text":"Eine Maske haben die beiden meistens nicht auf","art":"psa","gegenstand":"Atemschutzmaske"},
+  {"text":"Ein Teil der Beleuchtung über der Bahn fehlt","art":"beleuchtung","gegenstand":"Beleuchtung über der Bahn"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Instandhaltung der Förderanlage; Werkzeug ist Akkuschrauber und Schlüssel; Austausch von Rollen","sicher":false},
+  {"schritt":2,"stelle":"Der Trockner ist heiß ... man greift bei Arbeiten im Trocknertunnel über die Bahn","sicher":false},
+  {"schritt":3,"stelle":"Gereinigt wird der Lackschlamm von den Schienen, das macht die Produktion","sicher":true}]}

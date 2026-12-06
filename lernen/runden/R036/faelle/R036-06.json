@@ -1,0 +1,29 @@
+{"id":"R036-06","name":"R036-06","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Lösemittel aus dem Kanister zum Reinigen der Pistolen","material":"loesemittel","sdb":null,"h":[]},
+  {"id":"s2","name":"Zweikomponenten-Lack","material":"lack","sdb":null,"h":[]},
+  {"id":"s3","name":"Härter aus separater Dose","material":"lack","sdb":null,"h":[]},
+  {"id":"s4","name":"Lackreste aus den Bechern","material":"lackreste","sdb":null,"h":[]}
+ ],
+ "stationen":[{"nr":1,"name":"Pistolenreinigung an der Spritzkabine","bereich":"Lackierbereich, hinten an der Spritzkabine","personen":2,"umgebung":["werkstatt"],"angaben":{},
+  "schritte":[
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["loesemittel","oelige_lappen"]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["lackreste"]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Lacke sind Zweikomponenten-Lacke, der Härter kommt aus einer separaten Dose","fehlt":"Eigenes Material für Härter; hier als Lack eingetragen"},
+  {"text":"das Licht kommt nur von einer Leuchtröhre über der Kabine, die Werkbank ist klein","fehlt":"Protokoll nennt die Beleuchtung nicht ausdrücklich als schwach; keine Umgebung gewählt"},
+  {"text":"die Helfer waschen sich nach dem Lappen oft nur kurz die Hände","fehlt":"Mangelart für Hautschutz und Händehygiene"},
+  {"text":"Lackreste aus den Bechern werden in einem Fass gesammelt","fehlt":"Genauer Vorgang für das Sammeln von Lackresten; hier Umfüllen gewählt"}
+ ],
+ "maengel":[
+  {"text":"Die Lappen liegen danach offen auf dem Boden neben der Bank","art":"stoff_lagerung","gegenstand":"lösemittelgetränkte Lappen"},
+  {"text":"Der Deckel steht meistens offen, weil das Fass sonst schwer zu befüllen ist","art":"stoff_lagerung","gegenstand":"Fass für Lackreste"},
+  {"text":"Gelüftet wird die Halle über das große Tor, das bei kaltem Wetter meistens zu bleibt","art":"lueftung","gegenstand":"Hallenlüftung über das Tor"},
+  {"text":"Die Schutzbrille beschlägt beim Arbeiten am Kanister, deshalb wird sie oft abgenommen","art":"psa","gegenstand":"Schutzbrille beim Umgang mit Lösemittel"},
+  {"text":"die Helfer waschen sich nach dem Lappen oft nur kurz die Hände","art":"arbeitsweise","gegenstand":"Händereinigung nach Lösemittelkontakt"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Spritzpistolen werden nach jeder Schicht von Hand gereinigt, mit einem Lösemittel ... Lappen","sicher":true},
+  {"schritt":2,"stelle":"Die Lackreste aus den Bechern werden in einem Fass gesammelt","sicher":false}
+ ]}

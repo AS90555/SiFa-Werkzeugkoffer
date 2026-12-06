@@ -1,0 +1,25 @@
+{"id":"R036-05","name":"R036-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Tischkreissäge in der Werkhalle für den Messebau","bereich":"Werkhalle Messebau, am Durchgang zur Anlieferung","personen":2,"umgebung":["halle","laerm_umgebung","dunkel","eng","zwangshaltung","taktarbeit"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"saegen","ausfuehrung":"stationaer_handvorschub","material":["plattenware","holzstaub"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["plattenware"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Leute aus der Anlieferung laufen oft direkt neben der Säge vorbei","fehlt":"Umgebung für Durchgangsverkehr von Fußgängern an der Maschine; hier nur Halle gewählt"},
+  {"text":"Platten meistens zwei mal zwei Meter, von Hand über den Tisch gezogen, Gewicht und Griffe je Stunde nicht genannt","fehlt":"Angaben zu Last und Griffen fehlen im Protokoll"}
+ ],
+ "maengel":[
+  {"text":"Die Schutzhaube ist vorhanden, sitzt aber hoch und lässt sich von Hand leicht verstellen","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Tischkreissäge"},
+  {"text":"der Gang ist am Rand mit Platten zugestellt","art":"weg_boden","gegenstand":"Gang am Durchgang zur Anlieferung"},
+  {"text":"der Anschluss ist aber an der Haube locker","art":"lueftung","gegenstand":"Absaugung an der Haube"},
+  {"text":"das Sägeblatt wechselt er bei Bedarf, dafür wird der Netzstecker nicht gezogen","art":"arbeitsweise","gegenstand":"Sägeblattwechsel ohne Trennung vom Netz"},
+  {"text":"Die Beleuchtung ist eher schwach, vor allem am Tischende","art":"beleuchtung","gegenstand":"Beleuchtung am Tischende"},
+  {"text":"Für den Anschlag muss man sich weit bücken","art":"einrichtung","gegenstand":"Anschlag der Säge"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"einer schiebt die Platten ein ... Späne werden mit einem Staubsauger abgesaugt","sicher":true},
+  {"schritt":2,"stelle":"der andere nimmt die Zuschnitte ab ... Platten ... von Hand über den Tisch zieht","sicher":false},
+  {"schritt":3,"stelle":"Gerüstet und gereinigt wird die Säge vom Schichtführer, das Sägeblatt wechselt er bei Bedarf","sicher":true}
+ ]}

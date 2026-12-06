@@ -1,0 +1,27 @@
+{"id":"R036-07","name":"R036-07","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Lauge zum Auswaschen des Tanks","material":"beize_saeure","sdb":null,"h":[]}
+ ],
+ "stationen":[{"nr":1,"name":"Inspektion eines Gärtanks aus Edelstahl","bereich":"Gärtank mit Mannloch oben und Ablauf am Boden","personen":2,"umgebung":["silo","enger_durchstieg","dunkel","nasser_boden"],"angaben":{"einstieg":true},
+  "schritte":[
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["beize_saeure"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Tank war bis vor wenigen Tagen noch mit Gärgut befüllt","fehlt":"Material für Gärgut und Gärgase im Tank; keine Gase eingetragen, weil das Protokoll sie nicht nennt"},
+  {"text":"einer steigt in den Tank, der andere steht oben an der Leiter und sichert","fehlt":"Material oder Umgebung für Alleinarbeit mit Sicherungsposten im Behälter"},
+  {"text":"Die Leiter ist eine feste Steigleiter an der Außenseite, etwa drei Meter hoch","fehlt":"Schritt für das Steigen auf der Leiter; Ausführung Leiter passt nicht zu einer festen Steigleiter"},
+  {"text":"Am Ablauf hängt noch ein Schlauch, der an der Pumpe angeschlossen war","fehlt":"Umgebung für Anschluss an eine Pumpe, die nicht gesichert abgeschaltet ist"}
+ ],
+ "maengel":[
+  {"text":"Die Leiter ... ist rutschig, wenn Reinigungswasser darauf steht"},
+  {"text":"ein Ventilator steht daneben, der nur bei Bedarf angeschaltet wird","art":"lueftung","gegenstand":"Lüftung des Tanks"},
+  {"text":"im Tank gibt es kein festes Licht","art":"beleuchtung","gegenstand":"Beleuchtung im Tank, nur Taschenlampe"},
+  {"text":"Handschuhe nicht immer","art":"psa","gegenstand":"Handschuhe bei Lauge"},
+  {"text":"die Pumpe steht im Nebenraum und ist nicht sichtbar abgeschaltet"},
+  {"text":"Eine Rettungsausrüstung liegt nicht bereit","art":"notfall","gegenstand":"Rettungsausrüstung für den Tankeinstieg"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"der Tank wird mit Wasser gespült und mit Lauge ausgewaschen","sicher":true},
+  {"schritt":2,"stelle":"Die Inspektion dauert etwa eine Stunde, danach werden die Schweißnähte mit der Hand abgetastet","sicher":true}
+ ]}
