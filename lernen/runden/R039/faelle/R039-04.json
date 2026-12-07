@@ -1,0 +1,29 @@
+{"id":"R039-04","name":"R039-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Schleif- und Poliermaschinen","bereich":"Schleifen und Polieren","personen":1,"umgebung":["werkstatt","dunkel","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"schleifen","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck"]},
+   {"vorgang":"polieren","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"stationaer_handvorschub","material":["anlage"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["schleifstaub","metallspaene"]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Polierpaste steht in einer Dose, sie wird mit der Hand auf die Scheibe gestrichen.","fehlt":"Vorgang Paste auftragen und Material Polierpaste; als Stoff nicht eintragbar, weil kein passendes Gefahrstoff-Material vorhanden"},
+  {"text":"Schrauben, Haken und Schlüsselringe aus Stahl und Messing","fehlt":"Material Kleinteile aus Stahl und Messing; Metallwerkstück als nächstliegendes gewählt"},
+  {"text":"Eine Person allein an zwei Maschinen","fehlt":"Alleinarbeit außer Sichtweite nicht ausdrücklich genannt, daher keine Umgebung Alleinarbeit"},
+  {"text":"Abfälle gehen in die Tonne neben der Tür","fehlt":"Kein Schritt nötig; keine Angabe zum Abfall"}
+ ],
+ "maengel":[
+  {"text":"Die Auflage steht etwa zwei Zentimeter von der Scheibe ab.","art":"schutzeinrichtung","gegenstand":"Werkstückauflage der Schleifscheibe"},
+  {"text":"Die Schutzhaube ist hochgeklappt.","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Schleif- und Polierscheibe"},
+  {"text":"Die Absaugung läuft nicht, der Schlauch hängt lose.","art":"lueftung","gegenstand":"Absaugung an der Poliermaschine"},
+  {"text":"Auf Maschine und Boden liegt Polierstaub.","art":"weg_boden","gegenstand":"Boden mit Polierstaub"},
+  {"text":"Der Stecker ist mit einem Adapter verlängert.","art":"elektrik","gegenstand":"Stecker mit Adapter"},
+  {"text":"Gereinigt wird mit Druckluft, die Staub und Späne vom Boden und von der Maschine wegbläst.","art":"arbeitsweise","gegenstand":"Reinigen mit Druckluft"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Standmaschinen mit Schleifscheibe ... von Hand gegen die Scheibe gedrückt","sicher":false},
+  {"schritt":2,"stelle":"Standmaschinen mit ... Polierscheibe ... von Hand gegen die Scheibe gedrückt","sicher":true},
+  {"schritt":3,"stelle":"Zum Rüsten wird die Scheibe gewechselt","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird mit Druckluft","sicher":true}
+ ]}

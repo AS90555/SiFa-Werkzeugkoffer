@@ -1,0 +1,25 @@
+{"id":"R039-01","name":"R039-01","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Einheben von Brunnenrohren an der Baugrube","bereich":"Einheben von Brunnenrohren mit dem Bagger","personen":3,"umgebung":["aussen","witterung","kalt","boden","bodenoeffnung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"anschlagen","ausfuehrung":"bagger_heben","material":["rohr_rundmaterial"]},
+   {"vorgang":"heben","ausfuehrung":"bagger_heben","material":["rohr_rundmaterial"]},
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["rohr_rundmaterial"]}
+  ]}],
+ "wuensche":[
+  {"text":"Rohre mit Gleitmittel bestreichen, Mittel steht offen im Eimer","fehlt":"Vorgang zum Bestreichen mit Gleitmittel und Material für Gleitmittel; als Stoff nicht eintragbar, weil kein passendes Gefahrstoff-Material vorhanden"},
+  {"text":"Rohre aus Kunststoff, achtzig bis hundertfünfzig Kilogramm","fehlt":"Material Kunststoffrohr; Last nur als Spanne genannt, deshalb keine Angabe eingetragen"},
+  {"text":"Gerätewartung macht der Fahrer selbst, Reinigung am Schichtende mit dem Schlauch","fehlt":"Keine Beschreibung, was an der Maschine getan wird; kein Schritt angelegt"},
+  {"text":"Grube etwa vier Meter tief, Böschung nicht abgesichert, loses Material am Rand","fehlt":"Umgebung oder Mangelart für ungesicherte Baugrube und Böschung"}
+ ],
+ "maengel":[
+  {"text":"Die Grube ist etwa vier Meter tief, eine Absicherung der Böschung sehe ich nicht.","art":"arbeitsweise","gegenstand":"Böschung der Baugrube"},
+  {"text":"das Mittel steht offen in einem Eimer auf dem Boden","art":"stoff_lagerung","gegenstand":"Gleitmittel im offenen Eimer"},
+  {"text":"Der Einweiser trägt keinen Helm.","art":"psa","gegenstand":"Helm des Einweisers"},
+  {"text":"Der Boden ist feucht und lehmig, am Rand liegt loses Material.","art":"weg_boden","gegenstand":"Boden an der Grube"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"legt die Rundschlingen um das Rohr","sicher":true},
+  {"schritt":2,"stelle":"Rohr anheben, über die Grube schwenken; am Ausleger hängt ein Greifer","sicher":true},
+  {"schritt":3,"stelle":"setzt der Einweiser es ins Führungsrohr ein ... fasst das Rohr mit der Hand an","sicher":true}
+ ]}

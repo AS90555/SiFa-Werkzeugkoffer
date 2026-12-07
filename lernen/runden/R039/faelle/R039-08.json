@@ -1,0 +1,145 @@
+{
+ "id": "R039-08",
+ "name": "R039-08",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Binden von Bewehrungskörben",
+   "bereich": "Werkstatt, zwei Bindeplätze",
+   "personen": 4,
+   "umgebung": [
+    "werkstatt",
+    "laerm_umgebung",
+    "boden",
+    "fahrverkehr",
+    "kalt"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen",
+     "material": [
+      "stahlprofil"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "stahlprofil",
+      "oel_schmierstoff"
+     ]
+    },
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "stahlprofil",
+      "federdraht",
+      "drahtende_scharf"
+     ]
+    },
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": []
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallspaene"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Ein Mann zieht die Stäbe mit einem Hubwagen auf die Arbeitstische",
+   "fehlt": "Antrieb des Hubwagens nicht genannt; Handhubwagen angenommen, unsicher"
+  },
+  {
+   "text": "Betonstahl mit acht bis sechzehn Millimeter Durchmesser, sechs bis zwölf Meter lang",
+   "fehlt": "Kein Gewicht je Griff genannt, deshalb keine Angabe; Betonstahl nur näherungsweise als Stahlprofil, Stabmaterial"
+  },
+  {
+   "text": "danach werden die Abstandhalter von Hand aufgesetzt",
+   "fehlt": "Material Abstandhalter fehlt"
+  },
+  {
+   "text": "Die fertigen Körbe von zwei mal drei Metern werden mit dem Kran über die Halle gebracht",
+   "fehlt": "Material Bewehrungskorb fehlt; Lasten über Kopf in der Halle nicht abbildbar"
+  },
+  {
+   "text": "Die Biegemaschine ist neben den Tischen aufgestellt, sie läuft laut und man hört beim Biegen das Klacken",
+   "fehlt": "Ausführung Biegemaschine für Betonstahl fehlt, wer sie bedient und was getan wird ist nicht beschrieben; Schritt weggelassen"
+  },
+  {
+   "text": "Gerüstet wird die Biegemaschine vom Schichtleiter",
+   "fehlt": "Nicht beschrieben, was beim Rüsten getan wird; kein Schritt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Arbeitshandschuhe aus Stoff hängen an den Haken, die meisten tragen sie nicht beim Binden",
+   "art": "psa",
+   "gegenstand": "Arbeitshandschuhe beim Binden"
+  },
+  {
+   "text": "Der Boden ist mit Stahlspänen und Drahtresten bedeckt",
+   "art": "weg_boden",
+   "gegenstand": "Boden im Arbeitsbereich"
+  },
+  {
+   "text": "der Gabelstapler fährt mitten durch den Bereich",
+   "art": "arbeitsweise",
+   "gegenstand": "Staplerverkehr durch den Bindebereich"
+  },
+  {
+   "text": "das lose Ende steht oft ab",
+   "gegenstand": "loses Drahtende an der Rolle"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Ein Mann zieht die Stäbe mit einem Hubwagen auf die Arbeitstische",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "legt sie zu Lagen übereinander; Die Stäbe sind mit einem dünnen Schutzöl überzogen",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "danach werden die Abstandhalter von Hand aufgesetzt",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Die Stäbe werden mit einer Bindepistole verbunden, einem Akkugerät; Der Draht kommt von einer Rolle, das lose Ende steht oft ab",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Die fertigen Körbe werden mit dem Kran über die Halle gebracht",
+   "sicher": true
+  },
+  {
+   "schritt": 6,
+   "stelle": "gereinigt wird am Ende mit dem Besen",
+   "sicher": true
+  }
+ ]
+}

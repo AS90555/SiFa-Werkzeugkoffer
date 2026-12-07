@@ -1,0 +1,133 @@
+{
+ "id": "R039-06",
+ "name": "R039-06",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Schneeräumen auf dem Lagerplatz",
+   "bereich": "Lagerplatz hinter dem Sägewerk",
+   "personen": 2,
+   "umgebung": [
+    "aussen",
+    "witterung",
+    "kalt",
+    "eng",
+    "fahrverkehr"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "oel_schmierstoff"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "name": "Schneeräumen auf dem Dach der Trockenhalle",
+   "bereich": "Dach der Trockenhalle",
+   "personen": 1,
+   "umgebung": [
+    "aussen",
+    "witterung",
+    "kalt",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Auf dem Lagerplatz räumt der Radlader den Schnee zwischen den Holzstapeln weg",
+   "fehlt": "Radlader als Ausführung fehlt in den Stammdaten; Schritt weggelassen"
+  },
+  {
+   "text": "Der zweite Mann geht mit einem Schneeschieber hinterher",
+   "fehlt": "Kein Vorgang für Schneeräumen oder Schaufeln; vorläufig Handhaben von Hand, unsicher; Schnee als Material fehlt"
+  },
+  {
+   "text": "Auf dem Dach wird mit einem Schneeschieber aus Aluminium gearbeitet",
+   "fehlt": "Kein Vorgang Schneeräumen auf dem Dach, nur Höhenarbeit mit Leiter; Schnee und Eis als Material fehlen"
+  },
+  {
+   "text": "Der Schnee rutscht von der Dachfläche ab und fällt auf den Fußweg, dort steht die Anlieferung",
+   "fehlt": "Herabfallender Schnee und Gefährdung Dritter am Fußweg nicht abbildbar"
+  },
+  {
+   "text": "Die Stapel sind gelagert, Schnittholz in Paketen, teils nass vom Schneetauwasser",
+   "fehlt": "Kein Schritt beschrieben, was mit den Stapeln getan wird; nur Umgebungsangabe Enge"
+  },
+  {
+   "text": "Gerüstet wird der Radlader morgens vom Maschinisten, der schmiert auch die Gelenke",
+   "fehlt": "Ausführung Radlader fehlt; Schmieren daher als Sonderbetrieb von Hand erfasst, unsicher"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Ein Seil zur Absicherung ist nicht angebracht",
+   "art": "absturzsicherung",
+   "gegenstand": "Absturzsicherung auf dem Dach"
+  },
+  {
+   "text": "der Mann steht auf einer Sprossenleiter, die an die Dachkante gelehnt ist",
+   "art": "absturzsicherung",
+   "gegenstand": "Leiter an der Dachkante"
+  },
+  {
+   "text": "der Weg zur Dachkante ist mit Schnee und Eisplatten bedeckt",
+   "art": "weg_boden",
+   "gegenstand": "Weg zur Dachkante"
+  },
+  {
+   "text": "Der Schnee rutscht von der Dachfläche ab und fällt auf den Fußweg, dort steht die Anlieferung",
+   "art": "arbeitsweise",
+   "gegenstand": "Schneeabwurf auf den Fußweg"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Der zweite Mann geht mit einem Schneeschieber hinterher und räumt die Stellen, an die der Radlader nicht kommt",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Gerüstet wird der Radlader morgens vom Maschinisten, der schmiert auch die Gelenke",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Gereinigt wird am Ende, wer zuletzt gefahren ist, fegt den Platz",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "der Mann steht auf einer Sprossenleiter, die an die Dachkante gelehnt ist",
+   "sicher": true
+  }
+ ]
+}

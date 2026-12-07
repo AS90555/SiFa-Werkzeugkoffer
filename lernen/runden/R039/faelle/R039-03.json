@@ -1,0 +1,27 @@
+{"id":"R039-03","name":"R039-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Rollenlager und Zuschnitt Drahtgeflecht","bereich":"Rollenlager für Drahtgeflecht und Zuschnitt","personen":2,"umgebung":["halle","laerm_umgebung","boden","eng","fahrverkehr"],"angaben":{"last_kg":25},
+  "schritte":[
+   {"vorgang":"lagern_regal","ausfuehrung":"gabelstapler","material":["rohr_rundmaterial"]},
+   {"vorgang":"foerdern","ausfuehrung":"stetigfoerderer","material":["drahtende_scharf"]},
+   {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":["drahtende_scharf"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"handmaschine","material":["anlage"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["metallspaene","drahtende_scharf"]}
+  ]}],
+ "wuensche":[
+  {"text":"Rollen mit Drahtgeflecht","fehlt":"Material Drahtgeflecht in Rollen; Rollen als nächstliegendes gewählt"},
+  {"text":"zieht das Geflecht von Hand über eine Rollenbahn","fehlt":"Vorgang Abrollen und Ziehen von Hand; als Fördern über Rollenbahn eingetragen"},
+  {"text":"Draht hat scharfe Kanten, die Enden stehen ab","fehlt":"keine"}
+ ],
+ "maengel":[
+  {"text":"dabei fährt der Fahrer rückwärts und schaut über die Schulter","art":"arbeitsweise","gegenstand":"Stapler fährt rückwärts ohne Einweiser"},
+  {"text":"Die Gehwege sind mit Rollen zugestellt, das Geflecht liegt in Schlaufen am Boden.","art":"weg_boden","gegenstand":"Gehwege und Boden"},
+  {"text":"Das Verlängerungskabel läuft quer über den Boden zur Steckdose und ist an einer Stelle mit Klebeband geflickt.","art":"elektrik","gegenstand":"Verlängerungskabel"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Rollen werden mit dem Stapler auf das Gestell gehoben","sicher":true},
+  {"schritt":2,"stelle":"zieht ein Kollege das Geflecht von Hand über eine Rollenbahn","sicher":false},
+  {"schritt":3,"stelle":"schneidet es mit einem Winkelschleifer und einer Trennscheibe zu","sicher":true},
+  {"schritt":4,"stelle":"Die Trennscheiben werden am Schleifer gewechselt","sicher":true},
+  {"schritt":5,"stelle":"Am Abend wird mit dem Besen gefegt, Drahtreste und Späne kommen in einen Eimer","sicher":true}
+ ]}

@@ -1,0 +1,101 @@
+{
+ "id": "R039-05",
+ "name": "R039-05",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Umsetzen von Seiltrommeln",
+   "bereich": "Seilerei, hinterer Hallenteil",
+   "personen": 2,
+   "umgebung": [
+    "halle",
+    "boden",
+    "dunkel",
+    "kalt"
+   ],
+   "angaben": {
+    "griffe_tag": 10
+   },
+   "schritte": [
+    {
+     "vorgang": "anschlagen",
+     "ausfuehrung": "hebezeug",
+     "material": []
+    },
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": []
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Seiltrommeln sind aus Stahlblech geschweißt, etwa 1,20 m Durchmesser, 300 bis 800 kg",
+   "fehlt": "Kein Material für eine schwere Stahlblech-Trommel (Stahlbehälter passt nicht sicher); Last je Griff nur als Spanne genannt, deshalb keine Angabe"
+  },
+  {
+   "text": "Sie wird auf einen Rollwagen abgesetzt und mit Holzkeilen gesichert",
+   "fehlt": "Kein Vorgang für Absetzen auf Rollwagen und Sichern mit Keilen als eigener Schritt; im Kranschritt enthalten"
+  },
+  {
+   "text": "Der Helfer führt die Trommel mit einer Hand an einer Leitstange, während sie schwebt",
+   "fehlt": "Führen mit einer Hand an der Leitstange ist im Vorgang Anschlagen und am Kran führen enthalten; kein Hinweis auf die Einhandführung in den Stammdaten"
+  },
+  {
+   "text": "Zum Verbinden der Seile liegt Hanf auf einer Ablage",
+   "fehlt": "Kein Vorgang für das Verbinden von Seilen, kein Material Hanf"
+  },
+  {
+   "text": "Gerüstet und gereinigt wird am Schichtende vom Helfer, er fegt auch die Hanffasern und Drahtreste vom Boden",
+   "fehlt": "Rüsten nicht beschrieben, daher kein Schritt; kein Material für Hanffasern und Drahtreste"
+  },
+  {
+   "text": "daneben eine Kartusche Schmierfett",
+   "fehlt": "Schmierfett ist als Material Öl/Schmierstoff kein Gefahrstoff-Stammdatum; kein Schritt, der es benutzt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Der Rollwagen ist alt, eine Rolle klemmt manchmal, dann wird sie mit dem Fuß angestoßen",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Rollwagen"
+  },
+  {
+   "text": "Auf dem Boden liegt an der Winde ein Ölfilm, das Blech ist dort glatt",
+   "art": "weg_boden",
+   "gegenstand": "Boden an der Winde"
+  },
+  {
+   "text": "eine davon flackert seit Wochen",
+   "art": "beleuchtung",
+   "gegenstand": "Leuchtstoffröhre unter dem Dach"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Sie stehen auf dem Boden und werden mit einem Hallenkran über einen Traversenbalken angeschlagen; Der Helfer führt die Trommel mit einer Hand an einer Leitstange",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Den Kran bedient der Vorarbeiter über eine Funkfernbedienung",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "er fegt auch die Hanffasern und Drahtreste vom Boden",
+   "sicher": true
+  }
+ ]
+}

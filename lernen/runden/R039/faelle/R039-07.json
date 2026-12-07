@@ -1,0 +1,30 @@
+{"id":"R039-07","name":"R039-07","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kettenöl in der Spraydose","material":"spruehdose","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Kettenförderer, Reinigung und Schmierung im laufenden Betrieb","bereich":"Fertigungshalle","personen":2,"umgebung":["halle","laerm_umgebung","dunkel","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"maschine_bedienen","ausfuehrung":"stetigfoerderer","material":["metallspaene"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage","metallspaene"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","spruehdose"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"auf der Kette stehen Mitnehmer, die Brennteile und Späne weiterschieben","fehlt":"Material Brennteile (ausgebranntes Blechteil) fehlt; nur Späne erfasst"},
+  {"text":"dabei fliegt der Staub hoch","fehlt":"Metallstaub in der Atemluft als Material nicht vorhanden"},
+  {"text":"Ein Teil des Öls landet auf dem Boden","fehlt":"Keine eigene Abbildung, als Umgebung Boden und als Mangel erfasst"},
+  {"text":"Die Kette hängt auf etwa zweieinhalb Meter Höhe, darunter ist der Gang","fehlt":"Kein Merkmal für Gang unter hängender Kette; keine Angabe, ob Personen darunter gehen"},
+  {"text":"er reinigt auch am Schichtende die Auffangwanne mit einem Schlauch","fehlt":"Kein Material Auffangwanne oder Wasser; Reinigen mit Schlauch nur als Reinigen von Hand erfasst"},
+  {"text":"Gerüstet wird am Morgen vom Bediener","fehlt":"Nicht beschrieben, was beim Rüsten getan wird; kein Schritt"}
+ ],
+ "maengel":[
+  {"text":"Am Antrieb ist die Schutzhaube abgeschraubt, sie liegt daneben, weil sie beim letzten Mal im Weg war","art":"schutzeinrichtung","gegenstand":"Schutzhaube am Antrieb des Förderers"},
+  {"text":"Die Umlenkrolle am Ende hat einen Spalt zwischen Rolle und Rahmen, dort wird Späne hineingedrückt","gegenstand":"Spalt an der Umlenkrolle"},
+  {"text":"mit einer Spraydose Kettenöl, die er an die Kette hält, während der Förderer langsam weiterläuft","art":"arbeitsweise","gegenstand":"Schmieren der laufenden Kette"},
+  {"text":"Ein Teil des Öls landet auf dem Boden","art":"weg_boden","gegenstand":"Boden unter dem Förderer"},
+  {"text":"bei Schmierung ist es dunkel unter der Kette","art":"beleuchtung","gegenstand":"Licht unter der Kette"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Den Förderer bedienen und warten zwei Leute, ein Instandhalter und ein Maschinenbediener","sicher":true},
+  {"schritt":2,"stelle":"Das Reinigen geschieht mit einer Druckluftpistole, mit der die Späne aus der Laufschiene geblasen werden","sicher":true},
+  {"schritt":3,"stelle":"Das Schmieren macht der Instandhalter mit einer Spraydose Kettenöl","sicher":true},
+  {"schritt":4,"stelle":"er reinigt auch am Schichtende die Auffangwanne mit einem Schlauch","sicher":false}
+ ]}

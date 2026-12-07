@@ -1,0 +1,26 @@
+{"id":"R039-02","name":"R039-02","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Entfettungslösung, wässrige alkalische Lauge","material":"beize_saeure","sdb":null,"h":[]},
+  {"id":"s2","name":"Konzentrat der Entfettungslösung im Kanister","material":"beize_saeure","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Entfettungsanlage","bereich":"Reinigung und Rüsten","personen":2,"umgebung":["werkstatt","nasser_boden"],"angaben":{"last_kg":15},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"tauchreinigen","ausfuehrung":"tauchbad","material":["beize_saeure","heisswasser_dampf"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","beize_saeure"]}
+  ]}],
+ "wuensche":[
+  {"text":"Federn aus Stahldraht in Körben","fehlt":"Material Federn oder Körbe mit Teilen; Metallwerkstück als nächstliegendes gewählt"},
+  {"text":"Becken mit Heizung, Dampf beim Öffnen des Deckels","fehlt":"Temperatur nicht genannt; Material heißes Bad nicht sicher, Dampf als heißer Dampf eingetragen"},
+  {"text":"einer rüstet, der andere reinigt; Am Schichtende wird die Anlage abgeschaltet und gesäubert","fehlt":"Rüsten ohne Beschreibung der Tätigkeit, kein eigener Schritt"},
+  {"text":"Zum Ablassen wird ein Hahn am Beckenboden geöffnet, den Rest nimmt man mit einer Schöpfkelle heraus","fehlt":"Vorgang Ablassen und Ausschöpfen von Flüssigkeit; als Sonderbetrieb mit der Reinigung zusammengefasst"}
+ ],
+ "maengel":[
+  {"text":"das Etikett ist verblasst","art":"organisation","gegenstand":"Kennzeichnung des Konzentrat-Kanisters"},
+  {"text":"Der Kollege trägt Gummihandschuhe, die Schutzbrille liegt auf dem Regal.","art":"psa","gegenstand":"Schutzbrille beim Umgang mit Lauge"},
+  {"text":"Der Boden vor der Anlage ist nass und fleckig, der Schlauch liegt quer über die Fläche.","art":"weg_boden","gegenstand":"Boden vor der Anlage mit Schlauch"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Körbe mit den Federn wiegen je etwa fünfzehn Kilogramm und werden von Hand eingesetzt","sicher":true},
+  {"schritt":2,"stelle":"Der Deckel wird geöffnet, dabei steigt Dampf aus dem Becken ... wässrige, alkalische Lauge","sicher":false},
+  {"schritt":3,"stelle":"Gereinigt wird einmal pro Woche: Schlamm am Beckenboden mit Schaufel und Wasserschlauch entfernen","sicher":true}
+ ]}
