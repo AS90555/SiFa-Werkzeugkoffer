@@ -1635,6 +1635,14 @@
     "v.abtragend",
     "v.wegfliegend"
    ]
+  },
+  {
+   "id": "last_hand_fuehren",
+   "name": "Schwebende Last mit der Hand oder an der Leitstange führen",
+   "merkmale": [
+    "v.heben",
+    "v.last_fuehren_hand"
+   ]
   }
  ],
  "ausfuehrung": [
@@ -2249,6 +2257,13 @@
    "name": "Hebebühne in Bewegung neben dem Arbeitsplatz",
    "merkmale": [
     "u.hebebuehne_bewegt"
+   ]
+  },
+  {
+   "id": "baugrube_ungesichert",
+   "name": "Baugrube oder Graben, Böschung nicht abgesichert",
+   "merkmale": [
+    "u.grubenwand"
    ]
   }
  ]

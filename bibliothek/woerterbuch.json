@@ -2816,5 +2816,21 @@
   "material": [
    "strahlmittel"
   ]
+ },
+ {
+  "worte": [
+   "leitstange"
+  ],
+  "vorgang": "last_hand_fuehren",
+  "ausfuehrung": "hebezeug"
+ },
+ {
+  "worte": [
+   "böschung",
+   "baugrube"
+  ],
+  "umgebung": [
+   "baugrube_ungesichert"
+  ]
  }
 ]

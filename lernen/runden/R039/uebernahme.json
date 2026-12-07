@@ -1,0 +1,27 @@
+{
+ "runde": "R039",
+ "uebernommen": {
+  "merkmale": [
+   "v.last_fuehren_hand",
+   "u.grubenwand"
+  ],
+  "gefaehrdungen": [
+   "g-verschuettung"
+  ],
+  "stammdaten": [
+   "vorgang/last_hand_fuehren",
+   "umgebung/baugrube_ungesichert"
+  ],
+  "woerter": [
+   "leitstange",
+   "böschung, baugrube"
+  ],
+  "regeln": [
+   "R179 Hand an schwebender Last",
+   "R180 Grube ohne Verbau oder Böschungssicherung"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 52
+}

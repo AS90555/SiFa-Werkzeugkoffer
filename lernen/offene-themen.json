@@ -36,6 +36,10 @@
    {
     "kennung": "R016-07",
     "stelle": "werden vom Bagger am Rand eingehoben"
+   },
+   {
+    "kennung": "R039-01",
+    "stelle": "über die Grube schwenken"
    }
   ]
  },
@@ -90,6 +94,10 @@
    {
     "kennung": "R021-05",
     "stelle": "ein Stapel wiegt grob eine Tonne"
+   },
+   {
+    "kennung": "R039-08",
+    "stelle": "und legt sie zu Lagen übereinander"
    }
   ]
  },
@@ -246,16 +254,6 @@
    {
     "kennung": "R028-02",
     "stelle": "sie ist nur mit zwei Schrauben gehalten"
-   }
-  ]
- },
- {
-  "thema": "Lose Grubenwand ohne Verbau: Verschütten",
-  "seit": "R028",
-  "anlass": [
-   {
-    "kennung": "R028-11",
-    "stelle": "Die Grubenwand ist lose, Erde rutscht an einer Stelle nach."
    }
   ]
  },
@@ -444,16 +442,6 @@
   ]
  },
  {
-  "thema": "Quetschen der Hände beim Einsetzen schwerer Teile mit dem Kran",
-  "seit": "R035",
-  "anlass": [
-   {
-    "kennung": "R035-06",
-    "stelle": "werden von Hand in einen Gitterkorb gelegt und mit dem Hallenkran eingesetzt"
-   }
-  ]
- },
- {
   "thema": "Pumpe läuft unbemerkt an, während jemand im Tank arbeitet",
   "seit": "R036",
   "anlass": [
@@ -562,6 +550,16 @@
    {
     "kennung": "R038-03",
     "stelle": "In der Nähe riecht es nach Kraftstoff"
+   }
+  ]
+ },
+ {
+  "thema": "Hanffasern und Schmierfett an der Seilwinde",
+  "seit": "R039",
+  "anlass": [
+   {
+    "kennung": "R039-05",
+    "stelle": "Zum Verbinden der Seile liegt Hanf auf einer Ablage"
    }
   ]
  }

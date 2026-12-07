@@ -1,0 +1,188 @@
+{
+ "runde": "R039",
+ "merkmale": [
+  {
+   "id": "v.last_fuehren_hand",
+   "name": "Schwebende Last von Hand oder an der Leitstange führen, Hand nahe an der Last"
+  },
+  {
+   "id": "u.grubenwand",
+   "name": "Grube oder Graben mit Böschung oder Wand ohne Verbau, loses Material am Rand"
+  }
+ ],
+ "gefaehrdungen": [
+  {
+   "id": "g-verschuettung",
+   "faktor": 1,
+   "name": "Verschüttung oder Absturz durch nachrutschende Grubenwand oder Böschung",
+   "anlass": [
+    {
+     "kennung": "R028-11",
+     "stelle": "Die Grubenwand ist lose, Erde rutscht an einer Stelle nach."
+    },
+    {
+     "kennung": "R039-01",
+     "stelle": "eine Absicherung der Böschung sehe ich nicht"
+    }
+   ]
+  }
+ ],
+ "stammdaten": [
+  {
+   "typ": "vorgang",
+   "id": "last_hand_fuehren",
+   "name": "Schwebende Last mit der Hand oder an der Leitstange führen",
+   "merkmale": [
+    "v.heben",
+    "v.last_fuehren_hand"
+   ],
+   "anlass": [
+    {
+     "kennung": "R039-05",
+     "stelle": "Der Helfer führt die Trommel mit einer Hand an einer Leitstange, während sie schwebt."
+    }
+   ]
+  },
+  {
+   "typ": "umgebung",
+   "id": "baugrube_ungesichert",
+   "name": "Baugrube oder Graben, Böschung nicht abgesichert",
+   "merkmale": [
+    "u.grubenwand"
+   ],
+   "anlass": [
+    {
+     "kennung": "R039-01",
+     "stelle": "eine Absicherung der Böschung sehe ich nicht"
+    }
+   ]
+  }
+ ],
+ "woerter": [
+  {
+   "worte": [
+    "leitstange"
+   ],
+   "vorgang": "last_hand_fuehren",
+   "ausfuehrung": "hebezeug"
+  },
+  {
+   "worte": [
+    "böschung",
+    "baugrube"
+   ],
+   "umgebung": [
+    "baugrube_ungesichert"
+   ]
+  }
+ ],
+ "regeln": [
+  {
+   "name": "Hand an schwebender Last",
+   "wenn": {
+    "alle": [
+     "a.hebezeug",
+     "v.last_fuehren_hand"
+    ]
+   },
+   "entsteht": "Wer eine schwebende Last von Hand führt, hat die Hand zwischen Last und festen Teilen. Pendelt die Last oder bewegt sich der Kran, werden Hand oder Finger gequetscht.",
+   "gefaehrdung": "g-quetschen",
+   "massnahmen": [
+    {
+     "art": "T",
+     "text": "Last mit Führungsstange oder Führungsseil aus sicherem Abstand führen, nicht mit der Hand an der Last"
+    },
+    {
+     "art": "O",
+     "text": "Anweisen, dass die Last erst direkt über dem Absetzort berührt wird, wenn sie ruhig hängt; Verständigung zwischen Kranführer und Helfer festlegen"
+    },
+    {
+     "art": "P",
+     "text": "Schutzhandschuhe und Sicherheitsschuhe tragen"
+    }
+   ],
+   "quellen": [
+    "betrsichv",
+    "dguv-v52"
+   ],
+   "anlass": [
+    {
+     "kennung": "R035-06",
+     "stelle": "werden von Hand in einen Gitterkorb gelegt und mit dem Hallenkran eingesetzt"
+    },
+    {
+     "kennung": "R039-05",
+     "stelle": "Der Helfer führt die Trommel mit einer Hand an einer Leitstange, während sie schwebt."
+    }
+   ]
+  },
+  {
+   "name": "Grube ohne Verbau oder Böschungssicherung",
+   "wenn": "u.grubenwand",
+   "entsteht": "Eine lose Wand oder eine ungesicherte Böschung kann nachrutschen. Wer in oder an der Grube arbeitet, kann verschüttet werden oder abstürzen.",
+   "gefaehrdung": "g-verschuettung",
+   "massnahmen": [
+    {
+     "art": "T",
+     "text": "Wand abböschen oder verbauen, Rand von losem Material freihalten"
+    },
+    {
+     "art": "O",
+     "text": "Grube vor Arbeitsbeginn und nach Regen oder Frost durch eine fachkundige Person prüfen lassen; Arbeitsbereich am Rand begrenzen"
+    }
+   ],
+   "quellen": [
+    "arbschg",
+    "dguv-v1"
+   ],
+   "anlass": [
+    {
+     "kennung": "R028-11",
+     "stelle": "Die Grubenwand ist lose, Erde rutscht an einer Stelle nach."
+    },
+    {
+     "kennung": "R039-01",
+     "stelle": "eine Absicherung der Böschung sehe ich nicht"
+    }
+   ]
+  }
+ ],
+ "nicht_aufgenommen": [
+  {
+   "thema": "Schwingendes Rohr beim Einheben mit dem Bagger in den Graben",
+   "zu": "Schwingendes Rohr beim Einheben mit dem Bagger in den Graben",
+   "grund": "Einzelfall: bereits als Regel Kran oder Hebezeug abgedeckt, Treffer in R039-01",
+   "anlass": [
+    {
+     "kennung": "R039-01",
+     "stelle": "über die Grube schwenken"
+    }
+   ]
+  },
+  {
+   "thema": "Hanffasern und Schmierfett an der Seilwinde",
+   "grund": "Einzelfall",
+   "anlass": [
+    {
+     "kennung": "R039-05",
+     "stelle": "Zum Verbinden der Seile liegt Hanf auf einer Ablage"
+    }
+   ]
+  },
+  {
+   "thema": "Kippen eines schweren Stapels beim Schichten",
+   "zu": "Kippen eines schweren Stapels beim Schichten",
+   "grund": "Regel würde eingefrorene Ergebnisse ändern; Einordnung nur nach Absprache",
+   "anlass": [
+    {
+     "kennung": "R039-08",
+     "stelle": "und legt sie zu Lagen übereinander"
+    }
+   ]
+  }
+ ],
+ "erledigt": [
+  "Lose Grubenwand ohne Verbau: Verschütten",
+  "Quetschen der Hände beim Einsetzen schwerer Teile mit dem Kran"
+ ]
+}
