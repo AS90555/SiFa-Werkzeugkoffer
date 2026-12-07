@@ -1,0 +1,27 @@
+{"id":"R040-07","name":"R040-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Warenausgabe an der Theke und Bereitstellung der Rohrbündel im Hof","bereich":"Warenausgabe","personen":2,"umgebung":["aussen","betriebsfremde","stoerlaerm","zeitdruck","laerm_umgebung","nasser_boden","gefaelle"],"angaben":{},
+   "schritte":[
+    {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["packgut","stahlprofil"]},
+    {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":["packgut","stahlprofil"]},
+    {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}
+   ]}],
+ "wuensche":[
+  {"text":"An der Bereitstellung steht eine Bandsäge, die die Rohre auf Maß ablängt. Sie läuft mit Pausen.","fehlt":"Ausführung der Bandsäge (Vorschub von Hand oder automatisch) wird nicht genannt, daher kein Schritt"},
+  {"text":"Neben der Theke stehen Dichtmittel, Kleber und Gewindepaste in offenen Kartons.","fehlt":"Kein passendes Gefahrstoff-Material für Dichtmittel, Kleber und Gewindepaste; keine Stoffe eingetragen"},
+  {"text":"Der Kunde wartet vorne, es klingelt das Telefon.","fehlt":"Vorgang Kundenbedienung und Ausgabe an der Theke fehlt in den Stammdaten"},
+  {"text":"Das einzelne Bündel wiegt zwischen zwanzig und achtzig Kilo.","fehlt":"Kein einzelner Wert für die Last je Griff, daher keine Angabe"},
+  {"text":"Die Bündel werden vom Boden aufgenommen.","fehlt":"Körperhaltung wird nicht ausdrücklich genannt, daher keine Zwangshaltung eingetragen"},
+  {"text":"Gereinigt wird der Hof samstags mit dem Besen, die Ausgabe räumt der Kollege ab.","fehlt":"Material für das Kehren fehlt; Abräumen der Ausgabe ist kein klarer Vorgang"},
+  {"text":"Eingerichtet wird morgens vom Lagerleiter.","fehlt":"Kein Schritt, weil nicht beschrieben wird, was eingerichtet wird"},
+  {"text":"Rohrbündel aus Kupfer-, Stahl- und Kunststoffrohren mit Spanngurten, auf Lagerbock und Rollwagen.","fehlt":"Material für gemischte Rohrbündel und Rollwagen als Ausführung fehlen"}
+ ],
+ "maengel":[
+  {"text":"Neben der Theke stehen Dichtmittel, Kleber und Gewindepaste in offenen Kartons, teils auf dem Boden.","art":"stoff_lagerung","gegenstand":"offene Kartons mit Dichtmittel, Kleber und Gewindepaste"},
+  {"text":"Die Rampe ist nass, weil es draußen regnet.","art":"weg_boden","gegenstand":"nasse Rampe"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Bündel stehen auf einem Lagerbock, werden von Hand heruntergezogen, auf einen Rollwagen gelegt","sicher":true},
+  {"schritt":2,"stelle":"und zur Theke gefahren.","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird der Hof samstags mit dem Besen","sicher":true}
+ ]}

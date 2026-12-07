@@ -1,0 +1,26 @@
+{"id":"R040-11","name":"R040-11","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Dieselkraftstoff","material":"diesel","sdb":null,"h":[]},
+  {"id":"s2","name":"Kühlmittel","material":"kuehlmittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Probelauf von Motoren auf dem Hof","bereich":"Werkstatthof","personen":2,"umgebung":["aussen","gefaelle","laerm_umgebung","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["diesel","oel_schmierstoff","kuehlmittel"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["heisses_maschinenteil","oel_schmierstoff"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"hochdruckreiniger","material":["oel_schmierstoff"]}
+  ]}],
+ "wuensche":[
+  {"text":"Schmieröl wird nachgefüllt","fehlt":"Schmieröl ist als Material, aber nicht als Gefahrstoff mit Datenblatt vorgesehen; daher kein Stoffeintrag"},
+  {"text":"Den Probelauf machen zwei Leute, einer sitzt im Führerhaus, einer steht am Motor","fehlt":"Ausführung für den Probelauf eines Motors an einer Baumaschine fehlt, deshalb kein Probelauf-Schritt"},
+  {"text":"Die Abgase ziehen bei offenem Rolltor in die Halle, wenn der Wind dreht","fehlt":"Abgase hängen am fehlenden Probelauf-Schritt; Material Abgase deshalb nicht vergeben"},
+  {"text":"Gerüstet wird vom Mechaniker, der die Maschine vorher auf dem Hof abstellt","fehlt":"Rüsten ist nicht beschrieben (nur Abstellen), kein Sonderbetrieb-Schritt"},
+  {"text":"Gereinigt wird mit dem Hochdruckreiniger, die Ölspur auf dem Schotter wird abgespült","fehlt":"Reinigen des Bodens mit Hochdruckreiniger ist nur als Reinigen von Hand erfasst"},
+  {"text":"Raupenbagger, Motor läuft im Leerlauf und kurz unter Last","fehlt":"Material Baumaschine, laufender Motor"}
+ ],
+ "maengel":[
+  {"text":"Die Leitungen unter dem Motor sind teils undicht, da tropft nach dem Schrauben manchmal Diesel und Öl auf den heißen Motorblock","art":"arbeitsmittel_defekt","gegenstand":"undichte Leitungen unter dem Motor"},
+  {"text":"Die Abgase ziehen bei offenem Rolltor in die Halle, wenn der Wind dreht","art":"lueftung","gegenstand":"Abgasabführung beim Probelauf"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Schmieröl und Kühlmittel werden nach der Reparatur nachgefüllt; Kraftstoff ist Dieselkraftstoff","sicher":false},
+  {"schritt":2,"stelle":"der Ölstand wird dann noch einmal mit dem Peilstab kontrolliert, Motor ist heiß","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird mit dem Hochdruckreiniger","sicher":false}
+ ]}

@@ -1,0 +1,27 @@
+{"id":"R040-03","name":"R040-03","betrieb":{},
+ "angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Ende der Hobelanlage","bereich":"Hobelanlage, Rollengang","personen":3,
+  "umgebung":["halle","laerm_umgebung","boden","fahrverkehr","eng"],
+  "angaben":{"hartholz":true,"last_kg":30,"griffe_tag":200},
+  "schritte":[
+   {"vorgang":"foerdern","ausfuehrung":"stetigfoerderer","material":["schnittholz","holzstaub"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["schnittholz"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]},
+   {"vorgang":"abblasen","ausfuehrung":"handmaschine","material":["holzstaub"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"einer fährt den Gabelstapler","fehlt":"Schritt Stapler fahren nicht beschrieben (was wird bewegt, wie schwer); Schritt weggelassen, Umgebung Fahrverkehr gesetzt"},
+  {"text":"bei Eiche wird es noch schwerer","fehlt":"Gewicht der Eichenbretter nicht genannt; Last mit 30 kg eingetragen, Hartholz wegen Eiche gesetzt"},
+  {"text":"Druckluft","fehlt":"Ausführung Druckluftpistole; als handgeführte Maschine angelegt"},
+  {"text":"stellt er die Hobelmesser neu ein","fehlt":"Einstellen der Messer; als Sonderbetrieb mit Anlage angelegt"}],
+ "maengel":[
+  {"text":"Der Rollengang hat eine Abdeckung an einer Seite, die fehlt auf der anderen","art":"schutzeinrichtung","gegenstand":"Abdeckung am Rollengang"},
+  {"text":"Der Boden ist mit Holzspänen bedeckt, die rutschig werden, wenn es nass ist","art":"weg_boden","gegenstand":"Boden mit Holzspänen"},
+  {"text":"Die Stapelwagen stehen im Gang, teils gegen den Rollengang gedrückt","art":"weg_boden","gegenstand":"Stapelwagen im Gang"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"gehobelten Bretter auf einem Rollengang herauskommen, man sortiert sie nach Breite und Länge","sicher":true},
+  {"schritt":2,"stelle":"Man hebt sie von Hand auf den Stapel, rund zweihundert Stück pro Schicht","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird am Ende der Schicht mit Besen","sicher":true},
+  {"schritt":4,"stelle":"und Druckluft, die Späne sammeln sich unter den Rollen","sicher":false},
+  {"schritt":5,"stelle":"Die Anlage wird vom Schichtleiter umgerüstet","sicher":false}]}

@@ -1,0 +1,28 @@
+{"id":"R040-05","name":"R040-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Einheben von Stahlrohren mit dem Bagger am Grabenrand","bereich":"Baustelle Gasleitung, Einheben von Stahlrohren","personen":2,"umgebung":["aussen","baugrube_ungesichert","boden","witterung","kalt"],"angaben":{},
+   "schritte":[
+    {"vorgang":"anschlagen","ausfuehrung":"bagger_heben","material":["stahlprofil"]},
+    {"vorgang":"heben","ausfuehrung":"bagger_heben","material":["stahlprofil"]},
+    {"vorgang":"last_hand_fuehren","ausfuehrung":"bagger_heben","material":["stahlprofil"]}
+   ]}],
+ "wuensche":[
+  {"text":"Der Anschläger legt die Rohre mit Rundschlingen an, die am Haken hängen.","fehlt":"Anschlagmittel (Rundschlinge) als Material fehlt in den Stammdaten"},
+  {"text":"Vorne hängt ein Greifer. Raupenbagger mit etwa zwanzig Tonnen.","fehlt":"Bagger mit Greifer als eigene Ausführung (nur Bagger als Hebezeug vorhanden)"},
+  {"text":"Der Baggerfahrer sieht ihn nur über den Spiegel. Die Verständigung läuft über Handzeichen und Zuruf, Funkgerät hat keiner.","fehlt":"Umgebung Sichtverbindung und Verständigung zwischen Fahrer und Anschläger fehlt"},
+  {"text":"Der Boden ist aufgeweicht, die Raupen sinken leicht ein.","fehlt":"Umgebung Standsicherheit des Geräts auf weichem Boden fehlt"},
+  {"text":"Der Graben ist an einer Seite offen, etwa zwei Meter tief, ohne Verbau.","fehlt":"Tiefe und Verbau des Grabens lassen sich nicht angeben, nur die Umgebung Baugrube"},
+  {"text":"Gerüstet wird am Morgen vom Baggerfahrer selbst, gereinigt wird nach Feierabend mit dem Schlauch.","fehlt":"Kein Schritt, weil das Protokoll nicht beschreibt, was am Bagger getan wird"},
+  {"text":"Die Rohre sind zwölf Meter lang, rund einen halben Meter im Durchmesser, und jedes wiegt ein paar Tonnen.","fehlt":"Keine genaue Zahl für das Gewicht, daher keine Angabe eingetragen"}
+ ],
+ "maengel":[
+  {"text":"Die Schlingen liegen zum Teil im Schlamm, und eine davon ist eingerissen.","art":"arbeitsmittel_defekt","gegenstand":"Rundschlinge, eingerissen"},
+  {"text":"Der Anschläger steht dabei direkt am Rohr, ein Stück neben dem Graben, weil er das Ende führen muss. Der Baggerfahrer sieht ihn nur über den Spiegel.","art":"arbeitsweise","gegenstand":"Anschläger am schwebenden Rohr"},
+  {"text":"Der Graben ist an einer Seite offen, etwa zwei Meter tief, ohne Verbau."},
+  {"text":"Der Boden ist aufgeweicht, die Raupen sinken leicht ein.","art":"weg_boden","gegenstand":"Standfläche des Baggers"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Anschläger legt die Rohre mit Rundschlingen an, die am Haken hängen.","sicher":true},
+  {"schritt":2,"stelle":"Dann wird das Rohr hochgehoben, geschwenkt und über dem Graben abgesenkt.","sicher":true},
+  {"schritt":3,"stelle":"Der Anschläger steht dabei direkt am Rohr, ... weil er das Ende führen muss.","sicher":true}
+ ]}

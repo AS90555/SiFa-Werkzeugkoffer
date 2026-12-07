@@ -1,0 +1,147 @@
+{
+ "id": "R040-04",
+ "name": "R040-04",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Exzenterpresse für Sicherheitsventile",
+   "bereich": "Montage Armaturenbau",
+   "personen": 1,
+   "umgebung": [
+    "werkstatt",
+    "boden",
+    "taktarbeit"
+   ],
+   "angaben": {
+    "last_kg": 8
+   },
+   "schritte": [
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "presse",
+     "material": [
+      "federspeicher"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallwerkstueck"
+     ]
+    },
+    {
+     "vorgang": "druckpruefen",
+     "ausfuehrung": "hochdruckgeraet",
+     "material": [
+      "metallwerkstueck"
+     ]
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "oel_schmierstoff"
+     ]
+    },
+    {
+     "vorgang": "werkzeug_wechseln",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "federspeicher"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Feder wird von Hand mit einem Schraubenschlüssel nachgestellt, während die Presse gerade ruht, aber der Fußschalter direkt am Boden liegt",
+   "fehlt": "Einstellen einer Feder an der Presse; als Montieren mit Presse angelegt"
+  },
+  {
+   "text": "Sicherheitsventil",
+   "fehlt": "Eigenes Material für das Ventil; als Metallwerkstück angelegt"
+  },
+  {
+   "text": "Gewicht der Federn",
+   "fehlt": "Gewicht der Federn beim Sortieren nicht genannt"
+  },
+  {
+   "text": "Bei den Federn liegt ein Ölfilm, den man an den Fingern spürt",
+   "fehlt": "Hautkontakt mit Öl und Fett; Öl ist als Stoff mit Datenblatt nicht vorgesehen, nur als Material angelegt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Lichtschranke vor der Presse ist mit einem Klebestreifen überbrückt, damit der Takt schneller geht",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Lichtschranke vor der Presse"
+  },
+  {
+   "text": "Die Feder wird von Hand mit einem Schraubenschlüssel nachgestellt, während die Presse gerade ruht, aber der Fußschalter direkt am Boden liegt",
+   "art": "arbeitsweise",
+   "gegenstand": "Nachstellen der Feder bei erreichbarem Fußschalter"
+  },
+  {
+   "text": "Der Boden besteht aus Stahlplatten, auf denen sich das Öl leicht verteilt",
+   "art": "weg_boden",
+   "gegenstand": "Stahlplattenboden mit Öl"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Ein Sicherheitsventil wird in eine Vorrichtung auf dem Pressentisch gesetzt, die Feder wird mit einem Hebel auf den Sollwert vorgespannt",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Das Ventil wiegt etwa acht Kilogramm und wird von Hand aus der Vorrichtung gehoben",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Druckprüfstand, der an einer Schlauchleitung hängt und mit Druckluft gespeist wird",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Gereinigt wird am Ende der Schicht mit Lappen und Pinsel",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Gefettet wird der Stößel einmal pro Woche mit einer Fettpresse",
+   "sicher": true
+  },
+  {
+   "schritt": 6,
+   "stelle": "eine zweite kommt nur zum Wechseln der Werkzeuge",
+   "sicher": true
+  },
+  {
+   "schritt": 7,
+   "stelle": "der Schichtleiter, der auch die Federn sortiert",
+   "sicher": false
+  }
+ ]
+}

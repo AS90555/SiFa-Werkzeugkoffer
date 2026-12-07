@@ -1,0 +1,27 @@
+{"id":"R040-10","name":"R040-10","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Versandhalle, Drahtrollen umsetzen und verladen","bereich":"Versand","personen":3,"umgebung":["fahrverkehr","betriebsfremde","boden","zwangshaltung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["rohr_rundmaterial"]},
+   {"vorgang":"anschlagen","ausfuehrung":"hebezeug","material":["rohr_rundmaterial"]},
+   {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":["rohr_rundmaterial"]},
+   {"vorgang":"band_loesen","ausfuehrung":"von_hand","material":["packmittel","oel_schmierstoff"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Gehoben wird mit dem Hallenkran an einer Traverse mit zwei Haken","fehlt":"Traverse als eigene Ausführung; Kran nur als Hebezeug erfasst"},
+  {"text":"Gereinigt wird am Feierabend mit der Kehrmaschine","fehlt":"Ausführung Kehrmaschine (aufsitzend oder geschoben) fehlt, deshalb kein Reinigungsschritt"},
+  {"text":"Gerüstet wird vom Schichtführer, der die Traverse prüft","fehlt":"Prüfen der Traverse als Rüsten ist nur als Prüfschritt von Hand erfasst, Anschlagmittelprüfung fehlt"},
+  {"text":"Rollen wiegen zwischen 150 und 300 Kilo, stehen auf Holzpaletten","fehlt":"Material Rolle auf Palette; Gewicht je Griff gilt hier für den Kran, nicht als Handlast"}
+ ],
+ "maengel":[
+  {"text":"zu Fuß geht man dabei oft mitten zwischen den Rollen","art":"arbeitsweise","gegenstand":"Fußgänger zwischen Rollen bei fahrendem Stapler"},
+  {"text":"die Ölflecken auf dem Boden bleiben stehen","art":"weg_boden","gegenstand":"Boden mit Ölflecken"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Gehoben wird mit dem Hallenkran an einer Traverse mit zwei Haken","sicher":true},
+  {"schritt":2,"stelle":"das Anschlagen macht einer der beiden am Boden","sicher":true},
+  {"schritt":3,"stelle":"Kleine Rollen schiebt man zum Tor auch von Hand über den Hallenboden","sicher":true},
+  {"schritt":4,"stelle":"Beim Lösen der Umreifung bückt man sich tief und zieht die Bänder mit der Hand ab","sicher":true},
+  {"schritt":5,"stelle":"Gerüstet wird vom Schichtführer, der die Traverse prüft","sicher":false}
+ ]}

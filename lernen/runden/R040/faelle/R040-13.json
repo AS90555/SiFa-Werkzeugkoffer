@@ -1,0 +1,26 @@
+{"id":"R040-13","name":"R040-13","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Säure-Alkohol-Lösung zum Ätzen","material":"beize_saeure","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Schliffpräparation","bereich":"Metallografielabor","personen":2,"umgebung":["blendung","laerm_umgebung","boden","nasser_boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"trennschleifen","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck"]},
+   {"vorgang":"schleifen","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck"]},
+   {"vorgang":"beizen","ausfuehrung":"von_hand","material":["beize_saeure"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Dann wird die Probe in Kunststoff eingebettet, die Einbettpresse steht auf dem Tisch ... mit Hitze und Druck","fehlt":"Keine Ausführung für eine Einbettpresse mit Hitze und Druck; Schritt weggelassen"},
+  {"text":"Poliert wird an einer Poliermaschine mit Tuch und Diamantsuspension","fehlt":"Protokoll sagt nicht, ob die Probe von Hand geführt wird; Diamantsuspension fehlt als Material; Schritt weggelassen"},
+  {"text":"Kühlmittel läuft darüber","fehlt":"Ob es Kühlschmierstoff ist, nennt das Protokoll nicht; Material nicht eingetragen"},
+  {"text":"der Geruch ist im ganzen Raum spürbar","fehlt":"Dämpfe von Säure-Alkohol-Lösung: kein passendes Material (nur Lösemittel, Kleber, Lack, Trennmittel)"},
+  {"text":"Die Probe wird mit einem Wattebausch betupft oder kurz in die Schale getaucht","fehlt":"Offene Schale mit Stoff als Ausführung nur als Tauchwanne vorhanden, Protokoll nennt sie nicht als Wanne; als Handarbeit eingetragen"}],
+ "maengel":[
+  {"text":"die Haube ist offen, weil die Probe sonst nicht draufpasst","art":"schutzeinrichtung","gegenstand":"Haube der Trennmaschine"},
+  {"text":"Die Späne und Spritzer liegen auf dem Boden","art":"weg_boden","gegenstand":"Boden an der Trennmaschine"},
+  {"text":"dabei läuft Wasser, das auf den Boden spritzt","art":"weg_boden","gegenstand":"Boden an der Schleifmaschine"},
+  {"text":"die Schale ist offen","art":"stoff_lagerung","gegenstand":"Ätzschale"},
+  {"text":"der Abzug läuft, aber der Geruch ist im ganzen Raum spürbar","art":"lueftung","gegenstand":"Abzug am Ätzplatz"},
+  {"text":"Handschuhe liegen in einer Box an der Wand, nicht jeder greift zu","art":"psa","gegenstand":"Handschuhe beim Ätzen"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Probenstück an der Trennmaschine abgetrennt ... dünne rotierende Scheibe","sicher":false},
+  {"schritt":2,"stelle":"Geschliffen wird an einer Schleifmaschine mit drehender Scheibe, die Probe wird von Hand angedrückt","sicher":true},
+  {"schritt":3,"stelle":"Zum Ätzen steht eine Flasche mit einer Säure-Alkohol-Lösung ... betupft oder getaucht","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird der Labortisch mit einem Lappen","sicher":true}]}

@@ -1,0 +1,26 @@
+{"id":"R040-06","name":"R040-06","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Transport von Blechtafeln mit dem Gabelhubwagen","bereich":"Zuschnittlager","personen":1,"umgebung":["lager","eng","dunkel","boden"],"angaben":{},
+   "schritte":[
+    {"vorgang":"bewegen","ausfuehrung":"mitgaenger_elektro","material":["blech","palette_gestapelt"]},
+    {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}
+   ]}],
+ "wuensche":[
+  {"text":"Eine Person arbeitet allein, zwei Kollegen kommen beim Abladen dazu.","fehlt":"Abladen wird nicht beschrieben, daher kein Schritt; Personenzahl wechselt"},
+  {"text":"Der Fahrer ... fährt zur Kreissäge und setzt die Last dort ab.","fehlt":"Das Sägen selbst wird nicht beschrieben, nur das Absetzen an der Kreissäge"},
+  {"text":"Die Hubwagen lädt jeder selbst.","fehlt":"Vorgang Batterie laden oder Ladegerät bedienen fehlt in den Stammdaten"},
+  {"text":"Gerüstet wird von der Schichtleitung.","fehlt":"Kein Schritt, weil nicht beschrieben wird, was gerüstet wird"},
+  {"text":"Gereinigt wird der Boden einmal pro Woche mit dem Besen.","fehlt":"Material für das Kehren fehlt, Schritt ohne Material angelegt"},
+  {"text":"Die Tafeln liegen auf Holzpaletten, bis knapp zwei Tonnen je Stapel.","fehlt":"Holzpalette als Material fehlt; Gewicht je Stapel ist keine Last je Griff, daher keine Angabe"},
+  {"text":"Hinten an der Rampe steht ein Ladegerät, das Kabel liegt quer über den Boden.","fehlt":"Ladegerät ohne passendes Material im Schritt; Kabel nur als Mangel und Umgebung Boden"}
+ ],
+ "maengel":[
+  {"text":"Manche Kanten sind scharf und nicht entgratet, die Handschuhe sind dünn.","art":"psa","gegenstand":"dünne Handschuhe bei scharfen Blechkanten"},
+  {"text":"Hinten an der Rampe steht ein Ladegerät, das Kabel liegt quer über den Boden.","art":"elektrik","gegenstand":"Kabel des Ladegeräts im Weg"},
+  {"text":"Das Licht im hinteren Teil ist schwach, eine Leuchte flackert.","art":"beleuchtung","gegenstand":"Leuchte im hinteren Lagerteil"},
+  {"text":"Manche Kanten sind scharf und nicht entgratet.","art":"arbeitsmittel_defekt","gegenstand":"nicht entgratete Blechkanten"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Fahrer nimmt die Palette mit dem elektrischen Gabelhubwagen, ein handgeführtes Gerät mit Deichsel, fährt zur Kreissäge und setzt die Last dort ab.","sicher":true},
+  {"schritt":2,"stelle":"Gereinigt wird der Boden einmal pro Woche mit dem Besen.","sicher":true}
+ ]}

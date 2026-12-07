@@ -1,0 +1,117 @@
+{
+ "id": "R040-01",
+ "name": "R040-01",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Industriereiniger, riecht stark nach Lösemittel",
+   "material": "kaltreiniger",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Kompressorstation",
+   "bereich": "Wartung, Nebengebäude",
+   "personen": 1,
+   "umgebung": [
+    "werkstatt",
+    "laerm_umgebung",
+    "sommerwaerme",
+    "boden",
+    "dunkel"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "oel_schmierstoff"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "kaltreiniger"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Er geht einmal ringsum, schaut auf Leckagen an den Verschraubungen, liest die Manometer ab und prüft den Ölstand am Schauglas",
+   "fehlt": "Material für die Sichtprüfung an Kompressor und Druckluftbehälter (Druckanlage im Betrieb) fehlt in den Stammdaten"
+  },
+  {
+   "text": "Das Sicherheitsventil sitzt hinter einem Blech, und man sieht es nur, wenn man das Blech hochklappt",
+   "fehlt": "Prüfen eines Druckbehälters mit Sicherheitsventil als eigener Vorgang oder Material"
+  },
+  {
+   "text": "Den Ölabscheider wechselt man vierteljährlich",
+   "fehlt": "Wartungsarbeit am Ölabscheider (Filter, Abscheider) als Material; als Sonderbetrieb mit Anlage und Öl angelegt, unsicher"
+  },
+  {
+   "text": "Industriereiniger, der stark nach Lösemittel riecht",
+   "fehlt": "Unklar, ob Kaltreiniger oder Lösemittel; Datenblatt nötig"
+  },
+  {
+   "text": "ein Fass mit Altöl direkt neben dem Eingang",
+   "fehlt": "Altöl ist als Stoff mit Datenblatt nicht vorgesehen (Material Öl ist kein Gefahrstoff-Stammdatum)"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Das Sicherheitsventil sitzt hinter einem Blech, und man sieht es nur, wenn man das Blech hochklappt"
+  },
+  {
+   "text": "Der Boden ist an mehreren Stellen mit Öl verschmiert, man sieht alte Schleifspuren",
+   "art": "weg_boden",
+   "gegenstand": "Boden mit Öl verschmiert"
+  },
+  {
+   "text": "Zwei Druckschläuche liegen lose quer über den Boden zum Behälter",
+   "art": "weg_boden",
+   "gegenstand": "Druckschläuche quer über dem Boden"
+  },
+  {
+   "text": "Der Raum hat nur einen kleinen Ventilator in der Wand als Lüftung",
+   "art": "lueftung",
+   "gegenstand": "Lüftung der Kompressorstation"
+  },
+  {
+   "text": "Die Beleuchtung über dem Behälter ist seit Wochen kaputt, man arbeitet mit der Taschenlampe",
+   "art": "beleuchtung",
+   "gegenstand": "Beleuchtung über dem Druckluftbehälter"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Prüfung macht er zu Fuß und mit den Augen",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Den Ölabscheider wechselt man vierteljährlich, dafür steht ein Fass mit Altöl",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Gereinigt wird jede Woche vom Betriebsdienst mit einem Lappen und einem Industriereiniger",
+   "sicher": false
+  }
+ ]
+}

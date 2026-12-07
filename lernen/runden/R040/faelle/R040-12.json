@@ -1,0 +1,29 @@
+{"id":"R040-12","name":"R040-12","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Holzleim","material":"leim","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Werkstatt für Instrumentenbau","bereich":"Instrumentenbau","personen":2,"umgebung":["laerm_umgebung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"saegen","ausfuehrung":"stationaer_handvorschub","material":["schnittholz"]},
+   {"vorgang":"hobeln_fraesen_bohren","ausfuehrung":"durchlaufmaschine","material":["schnittholz","holzstaub"]},
+   {"vorgang":"leimen","ausfuehrung":"von_hand","material":["leim"]},
+   {"vorgang":"schleifen","ausfuehrung":"handmaschine","material":["holzstaub"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage","schneidwerkzeug"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}
+  ]}],
+ "wuensche":[
+  {"text":"Schleifstaub kommt vom Handschleifer","fehlt":"Unklar, ob Handschleifer eine Maschine oder Schleifen von Hand ist; Maschine angenommen"},
+  {"text":"Gereinigt wird am Ende mit Besen und Industriestaubsauger","fehlt":"Industriestaubsauger als Ausführung fehlt, nur Kehren von Hand erfasst"},
+  {"text":"Tischkreissäge mit Schiebeschlitten","fehlt":"Ausführung mit Schiebeschlitten; als stationäre Maschine mit Handvorschub erfasst"}
+ ],
+ "maengel":[
+  {"text":"das Sägeblatt läuft ohne Schutzhaube, weil die Haube beim Schneiden dünner Leisten stört","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Tischkreissäge"},
+  {"text":"die Absauganlage ist seit dem Umbau nicht angeschlossen","art":"lueftung","gegenstand":"Absauganlage am Dickenhobel"},
+  {"text":"Unter der Maschine sammeln sich Späne und Staub in Ecken, die kaum jemand wegfegt","gegenstand":"Späne und Staub unter der Maschine"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Zugeschnitten wird auf einer Tischkreissäge mit Schiebeschlitten","sicher":true},
+  {"schritt":2,"stelle":"Gehobelt wird auf einem Dickenhobel, die Bretter zieht die Maschine selbst ein","sicher":true},
+  {"schritt":3,"stelle":"Zum Verleimen steht Holzleim in Flaschen am Tisch","sicher":true},
+  {"schritt":4,"stelle":"Schleifstaub kommt vom Handschleifer","sicher":false},
+  {"schritt":5,"stelle":"Das Messer am Hobel wechselt der Meister, dafür zieht er vorher den Stecker","sicher":true},
+  {"schritt":6,"stelle":"Gereinigt wird am Ende mit Besen","sicher":true}
+ ]}

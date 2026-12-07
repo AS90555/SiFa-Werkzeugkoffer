@@ -1,0 +1,21 @@
+{"id":"R040-16","name":"R040-16","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Kommissionierung","bereich":"Lager","personen":1,"umgebung":["lager","eng","boden","fahrverkehr","gefaelle","dunkel"],"angaben":{"last_kg":30},
+  "schritte":[
+   {"vorgang":"lagern_regal","ausfuehrung":"von_hand","material":["packgut"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["packgut"]},
+   {"vorgang":"ziehen_schieben","ausfuehrung":"handhubwagen","material":["palette_gestapelt"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Die Arbeit läuft den ganzen Tag mit Zählung pro Auftrag und einem Scanner am Handgelenk","fehlt":"Ob Takt oder Stückzahlvorgabe gilt, steht nicht da; Umgebung Taktarbeit nicht gewählt"},
+  {"text":"einige werden von Hand aus dem Regal gehoben, bis über Schulterhöhe","fehlt":"Keine Angabe zur Zahl der Griffe je Stunde"},
+  {"text":"Stapler mit Fahrern, die man nicht immer sieht","fehlt":"Sichtbeziehung zu Staplern nicht abbildbar außer Fahrverkehr"}],
+ "maengel":[
+  {"text":"an einer Stelle liegt Verpackungsfolie","art":"weg_boden","gegenstand":"Boden im Gang"},
+  {"text":"Der Boden ist nicht ganz eben","art":"weg_boden","gegenstand":"Hallenboden"},
+  {"text":"im hinteren Bereich flackern sie","art":"beleuchtung","gegenstand":"Neonröhren im hinteren Bereich"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Person holt Waren aus den Regalfächern","sicher":true},
+  {"schritt":2,"stelle":"stapelt sie auf die Palette ... schwerste Kartons um dreißig Kilo, von Hand aus dem Regal gehoben","sicher":true},
+  {"schritt":3,"stelle":"einem handgeführten Gabelhubwagen mit Deichsel, ohne Motor ... Palette auf dem Hubwagen","sicher":true},
+  {"schritt":4,"stelle":"den Hubwagen wischt die Person selbst ab","sicher":true}]}

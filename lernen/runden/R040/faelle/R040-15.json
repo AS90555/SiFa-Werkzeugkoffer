@@ -1,0 +1,22 @@
+{"id":"R040-15","name":"R040-15","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Laserschweißen und Entgraten","bereich":"Zahntechnik Metall","personen":1,"umgebung":["blendung","zwangshaltung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["metallwerkstueck","laserstrahlung"]},
+   {"vorgang":"entgraten","ausfuehrung":"von_hand","material":["metallwerkstueck","buerste_draht","schleifstaub"]}]}],
+ "wuensche":[
+  {"text":"in einer kleinen Strahlkabine entgratet","fehlt":"Strahlen in Kabine: Ausführung der Strahlkabine fehlt; Schritt weggelassen"},
+  {"text":"Der Laser ist ein gepulster Festkörperlaser","fehlt":"Material Laserstrahlung ist für Gravier- und Beschriftungsgeräte beschrieben, nicht für Laserschweißen"},
+  {"text":"Gereinigt wird einmal in der Woche von der Leitung selbst","fehlt":"Nicht gesagt, was gereinigt wird und wie; Schritt weggelassen"},
+  {"text":"Die Beleuchtung ist gut, aber der Monitor spiegelt","fehlt":"Bildschirmarbeit wird nicht beschrieben; nur Spiegelung als Umgebung"},
+  {"text":"feiner Metallstaub, der sich auf der Arbeitsfläche absetzt","fehlt":"Metallstaub aus Chrom-Kobalt nicht eigens vorhanden; als Schleifstaub eingetragen"}],
+ "maengel":[
+  {"text":"Beim Schweißen wird die Klappe nicht ganz geschlossen, das geht schneller","art":"schutzeinrichtung","gegenstand":"Klappe des Laserschweißgeräts"},
+  {"text":"Die Absaugung läuft, aber der Schlauch hängt halb hinter dem Gerät","art":"lueftung","gegenstand":"Absaugschlauch"},
+  {"text":"Die Person sitzt auf einem Hocker, die Arbeitsfläche ist niedrig, und sie beugt sich oft vor","art":"einrichtung","gegenstand":"Arbeitsfläche und Hocker"},
+  {"text":"der Monitor spiegelt","art":"einrichtung","gegenstand":"Monitor"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Sie werden von Hand in eine Halterung unter dem Schutzgehäuse gelegt","sicher":true},
+  {"schritt":2,"stelle":"Beim Schweißen ... Gerät hat einen Griff, mit dem man den Strahl auf die Naht führt","sicher":false},
+  {"schritt":3,"stelle":"mit einer Drahtbürste ... entgratet ... feiner Metallstaub","sicher":false}]}

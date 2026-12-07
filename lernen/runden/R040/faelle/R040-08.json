@@ -1,0 +1,29 @@
+{"id":"R040-08","name":"R040-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Inventur im Hochregal für Kleinteile","bereich":"Lagerbereich für Kleinteile, Hochregal","personen":2,"umgebung":["lager","kalt","zeitdruck"],"angaben":{},
+   "schritte":[
+    {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+    {"vorgang":"lagern_regal","ausfuehrung":"von_hand","material":["oel_schmierstoff"]},
+    {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["oel_schmierstoff"]},
+    {"vorgang":"pruefen","ausfuehrung":"von_hand","material":[]}
+   ]}],
+ "wuensche":[
+  {"text":"Die Kästen sind schwer, einige über zehn Kilo, mit Schneidöl verschmiert.","fehlt":"Kein genauer Wert für die Last je Griff; Kasten mit Kleinteilen als Material fehlt, Schneidöl als Öl-Material angenähert"},
+  {"text":"Das Licht im Gang ist ausreichend, aber die oberen Fächer liegen im Schatten.","fehlt":"Teilweise Verschattung der oberen Fächer ist keine ausdrückliche schwache Beleuchtung, daher keine Umgebung dunkel"},
+  {"text":"Eine Lüftung gibt es nicht, es riecht nach Öl.","fehlt":"Geruch nach Öl ohne Aussage zu stickiger Luft, daher keine Umgebung stickig"},
+  {"text":"Rollleiter, die auf Schienen läuft, dazu ein kleiner Trittschemel.","fehlt":"Rollleiter auf Schienen und Trittschemel als getrennte Ausführungen fehlen"},
+  {"text":"Gereinigt wird der Boden einmal im Monat, die Fächer werden nach Bedarf abgestaubt.","fehlt":"Kein Schritt, weil der Ablauf nicht beschrieben wird"},
+  {"text":"Die Leiter wird nur vom Lagerleiter gerüstet.","fehlt":"Kein Schritt, weil nicht beschrieben wird, was gerüstet wird"},
+  {"text":"Eine Person macht die Inventur, eine zweite holt die Kästen.","fehlt":"Aufgabenteilung der zwei Personen lässt sich nicht als eigener Schritt zuordnen"},
+  {"text":"Regalhöhe etwa sechs Meter.","fehlt":"Keine Angabe für Arbeits- oder Regalhöhe in den Angaben"}
+ ],
+ "maengel":[
+  {"text":"Bei Hektik wird die Leiter schon mal ohne Kollegen bestiegen, wenn die Inventur bis Feierabend fertig sein soll.","art":"arbeitsweise","gegenstand":"Leiter ohne zweite Person bestiegen"},
+  {"text":"Eine Lüftung gibt es nicht, es riecht nach Öl.","art":"lueftung","gegenstand":"fehlende Lüftung in der Halle"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Mitarbeiter steigt die Leiter hoch","sicher":true},
+  {"schritt":2,"stelle":"zieht die Kästen mit einer Hand heraus, ... und schiebt zurück.","sicher":true},
+  {"schritt":3,"stelle":"zieht die Kästen mit einer Hand heraus ... Die Kästen sind schwer, einige über zehn Kilo","sicher":true},
+  {"schritt":4,"stelle":"notiert die Stückzahl auf einem Klemmbrett","sicher":false}
+ ]}

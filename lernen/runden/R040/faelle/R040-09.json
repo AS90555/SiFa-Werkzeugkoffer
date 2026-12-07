@@ -1,0 +1,38 @@
+{"id":"R040-09","name":"R040-09","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Kommissionierbereich schwere Sendungen mit Packtisch","bereich":"Kommissionierung und Versand","personen":3,"umgebung":["lager","kalt","dunkel","boden","nasser_boden"],"angaben":{"last_kg":50},
+  "schritte":[
+   {"vorgang":"lagern_regal","ausfuehrung":"mitgaenger_elektro","material":["packgut"]},
+   {"vorgang":"lagern_regal","ausfuehrung":"leiter","material":["packgut"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["packgut","metallwerkstueck"]},
+   {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":["packgut"]},
+   {"vorgang":"verpacken","ausfuehrung":"von_hand","material":["packmittel"]},
+   {"vorgang":"schneiden","ausfuehrung":"messer","material":["packmittel"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["oel_schmierstoff"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["oelige_lappen","oel_schmierstoff"]}
+  ]}],
+ "wuensche":[
+  {"text":"Die unteren Ebenen holt der Hubwagen mit Hubtisch herunter","fehlt":"Antrieb des Hubwagens mit Hubtisch ist nicht genannt; Mitgänger-Hubwagen elektrisch nur nach Wörterbuch angenommen"},
+  {"text":"Gerüstet und gereinigt wird am Ende der Schicht vom Lagerleiter","fehlt":"Rüsten ist nicht beschrieben (was wird an welcher Maschine getan), deshalb kein Sonderbetrieb-Schritt"},
+  {"text":"Handmaschine zum Abschneiden von Umreifungsband, das Schneidrad ist offen","fehlt":"Handwerkzeug zum Bandschneiden mit offenem Schneidrad; Messer nur als nächstliegende Ausführung"},
+  {"text":"Druckluft","fehlt":"Ausführung für Abblasen mit Druckluftpistole von Hand fehlt"},
+  {"text":"Die Kartons wiegen meist zwischen zehn und vierzig Kilo, manche gehen auf Gewichte bis fünfzig Kilo","fehlt":"Griffe je Stunde sind nicht genannt"}
+ ],
+ "maengel":[
+  {"text":"das Schneidrad ist offen und liegt frei","art":"schutzeinrichtung","gegenstand":"Schneidrad der Bandschneider-Handmaschine"},
+  {"text":"zwei Leuchten über dem Regal sind dunkel, eine ist seit Wochen defekt","art":"beleuchtung","gegenstand":"Leuchten über dem Regal"},
+  {"text":"Der Boden an der Rampe ist lose mit Pappe belegt, bei Nässe von der Tür her wird es rutschig","art":"weg_boden","gegenstand":"Boden an der Rampe"},
+  {"text":"Ölreste von den Metallkisten liegen manchmal auf dem Boden","art":"weg_boden","gegenstand":"Boden mit Ölresten"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die unteren Ebenen holt der Hubwagen mit Hubtisch herunter","sicher":false},
+  {"schritt":2,"stelle":"die oberen Ebenen greift man von Hand mit einer Stehleiter","sicher":true},
+  {"schritt":3,"stelle":"Man hebt die Kisten meist von Hand vom Regal auf den Rollwagen","sicher":true},
+  {"schritt":4,"stelle":"schiebt den dann zum Packtisch","sicher":true},
+  {"schritt":5,"stelle":"Verpackt wird mit Stretchfolie von der Rolle","sicher":true},
+  {"schritt":6,"stelle":"Handmaschine zum Abschneiden von Umreifungsband","sicher":false},
+  {"schritt":7,"stelle":"gereinigt ... mit Besen","sicher":true},
+  {"schritt":8,"stelle":"gereinigt ... mit Druckluft","sicher":false},
+  {"schritt":9,"stelle":"gereinigt ... mit Öllappen","sicher":true}
+ ]}

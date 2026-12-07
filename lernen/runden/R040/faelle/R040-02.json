@@ -1,0 +1,138 @@
+{
+ "id": "R040-02",
+ "name": "R040-02",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Auswuchtmaschine",
+   "bereich": "Montagehalle Antriebstechnik",
+   "personen": 2,
+   "umgebung": [
+    "halle",
+    "laerm_umgebung",
+    "kalt",
+    "fremdfirma"
+   ],
+   "angaben": {
+    "last_kg": 40
+   },
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallwerkstueck"
+     ]
+    },
+    {
+     "vorgang": "maschine_bedienen",
+     "ausfuehrung": "halbautomat",
+     "material": [
+      "metallwerkstueck"
+     ]
+    },
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "bleigewicht"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "metallspaene",
+      "bleigewicht"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "metallspaene",
+      "bleigewicht"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "kommt per Hubwagen vom Regal",
+   "fehlt": "Hubwagen nicht näher beschrieben (Hand oder elektrisch); Schritt Transport weggelassen"
+  },
+  {
+   "text": "Kurbelwelle",
+   "fehlt": "Eigenes Material für Welle oder Antriebsteil; als Metallwerkstück angelegt"
+  },
+  {
+   "text": "Zum Reinigen der Kammer nimmt man Druckluft aus einer Pistole",
+   "fehlt": "Ausführung Druckluftpistole; als handgeführte Maschine angelegt"
+  },
+  {
+   "text": "mit dem Staubsauger aufgesaugt, den die Reinigungsfirma bringt",
+   "fehlt": "Vorgang Staubsaugen; als Reinigen von Hand mit handgeführter Maschine angelegt, unsicher"
+  },
+  {
+   "text": "man hört ein tiefes, gleichmäßiges Summen und spürt, wie der Boden leicht vibriert",
+   "fehlt": "Vibration des Bodens als Umgebung; Umgebung Vibration gilt nur für Griffe oder Werkzeug"
+  },
+  {
+   "text": "Zusatzgewichte aus Bleiplatten ... grau und staubig",
+   "fehlt": "Blei und Bleistaub als Gefahrstoff mit Datenblatt nicht vorgesehen; nur als Material Bleigewicht angelegt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Haube hat ein Sichtfenster, das an einer Ecke angerissen ist",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Sichtfenster der Haube"
+  },
+  {
+   "text": "Hinter dem Arbeitsplatz steht ein Regal mit Kurbelwellen, das schief an der Wand lehnt",
+   "art": "last_ungesichert",
+   "gegenstand": "schiefes Regal mit Kurbelwellen"
+  },
+  {
+   "text": "sie sind grau und staubig, und man wischt sich danach kaum die Hände ab",
+   "art": "arbeitsweise",
+   "gegenstand": "Umgang mit Bleiplatten ohne Händereinigung"
+  },
+  {
+   "text": "Zum Reinigen der Kammer nimmt man Druckluft aus einer Pistole, damit die Späne wegfliegen",
+   "art": "arbeitsweise",
+   "gegenstand": "Abblasen der Späne mit Druckluft"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Sie wird von Hand in die Lager gelegt",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "dann schließt man die Haube, die sich mit einem Hebel nach unten senkt. Die Maschine dreht die Welle",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Zusatzgewichte aus Bleiplatten angeschraubt, die man mit einem Akkuschrauber befestigt",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Zum Reinigen der Kammer nimmt man Druckluft aus einer Pistole",
+   "sicher": false
+  },
+  {
+   "schritt": 5,
+   "stelle": "mit dem Staubsauger aufgesaugt",
+   "sicher": false
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{"id":"R040-14","name":"R040-14","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Kehrmaschine Spätschicht","bereich":"Werkstatthalle","personen":1,"umgebung":["halle","boden","eng","laerm_umgebung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"hier fährt gerade der Mitarbeiter mit der Kehrmaschine ... Aufsitzgerät mit Batterie, Kehrwalze, Sauger","fehlt":"Keine Ausführung für ein Aufsitz-Kehrgerät mit Batterie; Schritt Kehren weggelassen"},
+  {"text":"wenn er an einer Ecke wendet, fährt der Fahrer rückwärts","fehlt":"Rückwärtsfahren mit Aufsitzgerät nicht abbildbar"},
+  {"text":"Am Ende der Schicht wird die Kehrmaschine an der Ladestation geladen","fehlt":"Vorgang Batterie laden fehlt; Schritt weggelassen"},
+  {"text":"Den Staub wirbelt die Maschine auf, die Luft ist danach grau","fehlt":"Kein Material für aufgewirbelten Staub aus Kehrbetrieb"},
+  {"text":"Er ist allein unterwegs","fehlt":"Ob außer Ruf- und Sichtweite, nennt das Protokoll nicht; Umgebung Alleinarbeit nicht gewählt"},
+  {"text":"Die Fahrstrecke führt zwischen Drehbänken und Stapeln von Blechtafeln durch","fehlt":"Fahrweg zwischen Maschinen ohne passende Umgebung außer Enge"}],
+ "maengel":[
+  {"text":"Späne, Ölreste und Staub zwischen den Maschinen","art":"weg_boden","gegenstand":"Hallenboden"},
+  {"text":"an einigen Stellen sind die Gänge eng, und Paletten stehen herum","art":"weg_boden","gegenstand":"Fahrgänge"},
+  {"text":"der Rückspiegel ist verschmutzt","art":"arbeitsmittel_defekt","gegenstand":"Rückspiegel der Kehrmaschine"},
+  {"text":"das Kabel liegt dort auf dem Boden","art":"elektrik","gegenstand":"Ladekabel an der Ladestation"},
+  {"text":"Eine Unterweisung gibt es, aber die Unterlagen sind nicht überall gleich aktuell","art":"organisation","gegenstand":"Unterweisungsunterlagen"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Reinigung der Kehrmaschine selbst macht der Fahrer mit Druckluft","sicher":true}]}
