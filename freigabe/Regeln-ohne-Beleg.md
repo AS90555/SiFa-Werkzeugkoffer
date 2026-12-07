@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 06.12.2026. 78 von 178 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 07.12.2026. 85 von 185 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -551,3 +551,52 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Gefährdung:** Quetschen und Scheren an bewegten Teilen
 - **Maßnahmen:** Absenken nur mit Steuerung, die losgelassen werden kann, und mit freier Sicht auf den Gefahrbereich · Gefahrbereich um die Hebebühne kennzeichnen; vor dem Absenken prüfen, dass niemand im Bereich steht, und Helfer zurückschicken · Sicherheitsschuhe tragen
 - **Genannte Quellen:** Betriebssicherheitsverordnung, Betriebsanleitung des Herstellers
+
+## R178 Handschuhe können an bewegten Teilen erfasst werden
+
+- **Gilt, wenn:** (Handschuhe aus Stoff oder Leder, die sich an bewegten Teilen verfangen können) UND Kraftbetriebene Maschine, die bedient wird
+- **Gefährdung:** Einzug von Hand oder Arm
+- **Maßnahmen:** Drehende und bewegte Teile so abschirmen, dass auch eine behandschuhte Hand nicht hineingelangt. · Festlegen und unterweisen, wo Handschuhe an der Maschine getragen werden dürfen und wo sie abzulegen sind. · Falls Handschuhe nötig sind, eng anliegende Handschuhe ohne lose Fäden und Bänder verwenden.
+- **Genannte Quellen:** Betriebssicherheitsverordnung, PSA-Benutzungsverordnung
+
+## R179 Hand an schwebender Last
+
+- **Gilt, wenn:** Kran, Kettenzug, Hebezeug UND (Schwebende Last von Hand oder an der Leitstange führen, Hand nahe an der Last)
+- **Gefährdung:** Quetschen und Scheren an bewegten Teilen
+- **Maßnahmen:** Last mit Führungsstange oder Führungsseil aus sicherem Abstand führen, nicht mit der Hand an der Last · Anweisen, dass die Last erst direkt über dem Absetzort berührt wird, wenn sie ruhig hängt; Verständigung zwischen Kranführer und Helfer festlegen · Schutzhandschuhe und Sicherheitsschuhe tragen
+- **Genannte Quellen:** Betriebssicherheitsverordnung, DGUV Vorschrift 52 Krane
+
+## R180 Grube ohne Verbau oder Böschungssicherung
+
+- **Gilt, wenn:** Grube oder Graben mit Böschung oder Wand ohne Verbau, loses Material am Rand
+- **Gefährdung:** Verschüttung oder Absturz durch nachrutschende Grubenwand oder Böschung
+- **Maßnahmen:** Wand abböschen oder verbauen, Rand von losem Material freihalten · Grube vor Arbeitsbeginn und nach Regen oder Frost durch eine fachkundige Person prüfen lassen; Arbeitsbereich am Rand begrenzen
+- **Genannte Quellen:** Arbeitsschutzgesetz, DGUV Vorschrift 1 Grundsätze der Prävention
+
+## R181 Enger Gang mit Handhubwagen
+
+- **Gilt, wenn:** (Beengte oder verstellte Bewegungsfläche) UND Handhubwagen ohne Antrieb
+- **Gefährdung:** Person wird von Fahrzeug angefahren oder überrollt
+- **Maßnahmen:** Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel · Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht · Sicherheitsschuhe
+- **Genannte Quellen:** ASR A1.8 Verkehrswege, DGUV Vorschrift 68 Flurförderzeuge
+
+## R182 Enger Gang mit Mitgänger-Hubwagen
+
+- **Gilt, wenn:** (Beengte oder verstellte Bewegungsfläche) UND Mitgänger-Flurförderzeug
+- **Gefährdung:** Person wird von Fahrzeug angefahren oder überrollt
+- **Maßnahmen:** Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel · Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht · Sicherheitsschuhe
+- **Genannte Quellen:** ASR A1.8 Verkehrswege, DGUV Vorschrift 68 Flurförderzeuge
+
+## R183 Frei laufendes drehendes Teil
+
+- **Gilt, wenn:** Frei zugängliches, laufendes drehendes Teil: Walze, Bürste, Lüfterflügel
+- **Gefährdung:** Einzug von Hand oder Arm
+- **Maßnahmen:** Drehende Teile verkleiden oder gegen Berühren sichern, Antrieb im Stillstand und bei Eingriffen abschaltbar · Eingriffe, Reinigen und Fremdkörper entfernen nur bei Stillstand und gesichertem Antrieb, Unterweisung · Enganliegende Kleidung, keine losen Handschuhe
+- **Genannte Quellen:** Betriebssicherheitsverordnung
+
+## R184 Hoher Stapel kann kippen
+
+- **Gilt, wenn:** Hoher Stapel auf Palette oder Ladungsträger
+- **Gefährdung:** Stapel, Wagen oder Paket kippt
+- **Maßnahmen:** Stapel auf ebenem, tragfähigem Boden und standsicher aufbauen, gegen Kippen sichern · Stapelhöhe begrenzen und den Bereich neben dem Stapel von Personen und Verkehr freihalten
+- **Genannte Quellen:** Arbeitsschutzgesetz
