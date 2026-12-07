@@ -8206,5 +8206,150 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R181",
+  "name": "Enger Gang mit Handhubwagen",
+  "wenn": {
+   "alle": [
+    "u.eng",
+    "a.handhubwagen"
+   ]
+  },
+  "entsteht": "In engen Gängen und an Ecken werden Personen beim Rangieren angefahren oder zwischen Fahrzeug und Regal eingeklemmt",
+  "gefaehrdung": "g-anfahren",
+  "massnahmen": [
+   {
+    "id": "R181-M1",
+    "art": "T",
+    "text": "Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel"
+   },
+   {
+    "id": "R181-M2",
+    "art": "O",
+    "text": "Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht"
+   },
+   {
+    "id": "R181-M3",
+    "art": "P",
+    "text": "Sicherheitsschuhe"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "asr-a1-8",
+    "stelle": null
+   },
+   {
+    "id": "dguv-v68",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R182",
+  "name": "Enger Gang mit Mitgänger-Hubwagen",
+  "wenn": {
+   "alle": [
+    "u.eng",
+    "a.mitgaenger"
+   ]
+  },
+  "entsteht": "In engen Gängen und an Ecken werden Personen beim Rangieren angefahren oder zwischen Fahrzeug und Regal eingeklemmt",
+  "gefaehrdung": "g-anfahren",
+  "massnahmen": [
+   {
+    "id": "R182-M1",
+    "art": "T",
+    "text": "Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel"
+   },
+   {
+    "id": "R182-M2",
+    "art": "O",
+    "text": "Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht"
+   },
+   {
+    "id": "R182-M3",
+    "art": "P",
+    "text": "Sicherheitsschuhe"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "asr-a1-8",
+    "stelle": null
+   },
+   {
+    "id": "dguv-v68",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R183",
+  "name": "Frei laufendes drehendes Teil",
+  "wenn": "a.drehteil_offen",
+  "entsteht": "Hände oder Kleidung geraten an eine laufende Walze, Bürste oder einen Lüfter und werden erfasst",
+  "gefaehrdung": "g-einzug",
+  "massnahmen": [
+   {
+    "id": "R183-M1",
+    "art": "T",
+    "text": "Drehende Teile verkleiden oder gegen Berühren sichern, Antrieb im Stillstand und bei Eingriffen abschaltbar"
+   },
+   {
+    "id": "R183-M2",
+    "art": "O",
+    "text": "Eingriffe, Reinigen und Fremdkörper entfernen nur bei Stillstand und gesichertem Antrieb, Unterweisung"
+   },
+   {
+    "id": "R183-M3",
+    "art": "P",
+    "text": "Enganliegende Kleidung, keine losen Handschuhe"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R184",
+  "name": "Hoher Stapel kann kippen",
+  "wenn": "m.stapel_hoch",
+  "entsteht": "Ein hoher oder schwerer Stapel kippt und trifft Personen, die daneben arbeiten oder vorbeigehen",
+  "gefaehrdung": "g-stapel-kippt",
+  "massnahmen": [
+   {
+    "id": "R184-M1",
+    "art": "T",
+    "text": "Stapel auf ebenem, tragfähigem Boden und standsicher aufbauen, gegen Kippen sichern"
+   },
+   {
+    "id": "R184-M2",
+    "art": "O",
+    "text": "Stapelhöhe begrenzen und den Bereich neben dem Stapel von Personen und Verkehr freihalten"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

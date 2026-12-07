@@ -88,20 +88,6 @@
   ]
  },
  {
-  "thema": "Kippen eines schweren Stapels beim Schichten",
-  "seit": "R021",
-  "anlass": [
-   {
-    "kennung": "R021-05",
-    "stelle": "ein Stapel wiegt grob eine Tonne"
-   },
-   {
-    "kennung": "R039-08",
-    "stelle": "und legt sie zu Lagen übereinander"
-   }
-  ]
- },
- {
   "thema": "Fehlende Rettungsausrüstung beim Behältereinstieg",
   "seit": "R022",
   "anlass": [
@@ -274,16 +260,6 @@
    {
     "kennung": "R030-07",
     "stelle": "die Decke ist niedrig"
-   }
-  ]
- },
- {
-  "thema": "Erfassen durch laufenden Kühlerventilator am Prüfstand",
-  "seit": "R030",
-  "anlass": [
-   {
-    "kennung": "R030-04",
-    "stelle": "Vor dem Kühler steht ein großer Ventilator"
    }
   ]
  },
@@ -560,6 +536,50 @@
    {
     "kennung": "R039-05",
     "stelle": "Zum Verbinden der Seile liegt Hanf auf einer Ablage"
+   }
+  ]
+ },
+ {
+  "thema": "Verdecktes Sicherheitsventil am Druckluftbehälter",
+  "seit": "R040",
+  "anlass": [
+   {
+    "kennung": "R040-01",
+    "stelle": "Das Sicherheitsventil sitzt hinter einem Blech"
+   }
+  ]
+ },
+ {
+  "thema": "Zeitdruck durch Zählung pro Auftrag",
+  "seit": "R040",
+  "anlass": [
+   {
+    "kennung": "R040-16",
+    "stelle": "mit Zählung pro Auftrag"
+   }
+  ]
+ },
+ {
+  "thema": "Wegrollen oder Kippen einer Maschine auf schrägem Boden",
+  "seit": "R040",
+  "anlass": [
+   {
+    "kennung": "R040-11",
+    "stelle": "Die Maschine steht dabei leicht schräg"
+   }
+  ]
+ },
+ {
+  "thema": "Quetschen von Händen und Füßen beim Ziehen oder Schieben schwerer Last von Hand",
+  "seit": "R040",
+  "anlass": [
+   {
+    "kennung": "R040-07",
+    "stelle": "werden von Hand heruntergezogen"
+   },
+   {
+    "kennung": "R040-10",
+    "stelle": "Kleine Rollen schiebt man zum Tor auch von Hand über den Hallenboden"
    }
   ]
  }

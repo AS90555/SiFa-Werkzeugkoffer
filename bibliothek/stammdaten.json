@@ -1949,6 +1949,14 @@
    "merkmale": [
     "a.heissgeraet"
    ]
+  },
+  {
+   "id": "kehrmaschine_aufsitz",
+   "name": "Aufsitz-Kehrmaschine mit Batterie und Kehrwalze",
+   "merkmale": [
+    "a.batterie",
+    "a.drehteil_offen"
+   ]
   }
  ],
  "umgebung": [

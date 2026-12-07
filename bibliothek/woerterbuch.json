@@ -2832,5 +2832,31 @@
   "umgebung": [
    "baugrube_ungesichert"
   ]
+ },
+ {
+  "worte": [
+   "kehrmaschine",
+   "kehrwalze",
+   "aufsitzgerät"
+  ],
+  "vorgang": "kehren",
+  "ausfuehrung": "kehrmaschine_aufsitz"
+ },
+ {
+  "worte": [
+   "schmal"
+  ],
+  "umgebung": [
+   "eng"
+  ]
+ },
+ {
+  "worte": [
+   "stapelwagen",
+   "hoher stapel"
+  ],
+  "material": [
+   "palette_gestapelt"
+  ]
  }
 ]

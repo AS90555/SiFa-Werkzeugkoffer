@@ -1,6 +1,6 @@
 # Leitstand
 
-Stand nach R039 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
+Stand nach R040 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
 
 ## Als Nächstes fällig
 
@@ -10,24 +10,20 @@ Stand nach R039 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand
 
 Nichts.
 
-## Hinweise
-
-- Stopp-Regel: Die Quote ist von 90 % (R034) auf 85 % (R037) gefallen. Erst die Ursache klären, dann weiter füttern.
-
 ## Kennzahlen
 
 | Größe | Wert |
 | --- | --- |
-| Regeln | 181 |
+| Regeln | 185 |
 | Organisationspflichten | 20 |
 | Gefährdungen | 69 |
-| Stammdaten | 306 |
-| Wörterbuch | 293 |
-| Regeln doppelt belegt | 100 von 181 (55 %) |
+| Stammdaten | 307 |
+| Wörterbuch | 296 |
+| Regeln doppelt belegt | 100 von 185 (54 %) |
 | Regeln nur einfach geprüft | 0 |
 | Pflichten doppelt belegt | 20 von 20 |
 | Von Andre freigegeben | 100 Regeln, 20 Pflichten |
-| Freie Aufträge im Abdeckungsplan | 65 von 455 |
+| Freie Aufträge im Abdeckungsplan | 49 von 455 |
 
 ## Runden
 
@@ -72,6 +68,7 @@ Nichts.
 | R037 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 85 % | 77 von 91 | 46 | 18 | 18 | ja |
 | R038 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 74 % | 40 von 54 | 15 | 17 | 8 | ja |
 | R039 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 95 % | 42 von 44 | 21 | 12 | 4 | ja |
+| R040 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 86 % | 75 von 87 | 46 | 21 | 11 | ja |
 
 ## Beleg-Läufe
 

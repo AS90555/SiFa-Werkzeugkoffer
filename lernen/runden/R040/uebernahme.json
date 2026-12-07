@@ -1,0 +1,26 @@
+{
+ "runde": "R040",
+ "uebernommen": {
+  "merkmale": [
+   "a.drehteil_offen"
+  ],
+  "gefaehrdungen": [],
+  "stammdaten": [
+   "ausfuehrung/kehrmaschine_aufsitz"
+  ],
+  "woerter": [
+   "kehrmaschine, kehrwalze, aufsitzgerät",
+   "schmal",
+   "stapelwagen, hoher stapel"
+  ],
+  "regeln": [
+   "R181 Enger Gang mit Handhubwagen",
+   "R182 Enger Gang mit Mitgänger-Hubwagen",
+   "R183 Frei laufendes drehendes Teil",
+   "R184 Hoher Stapel kann kippen"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 54
+}

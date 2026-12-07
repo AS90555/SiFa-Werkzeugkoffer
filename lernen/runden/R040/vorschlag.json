@@ -1,0 +1,251 @@
+{
+ "runde": "R040",
+ "merkmale": [
+  {
+   "id": "a.drehteil_offen",
+   "name": "Frei zugängliches, laufendes drehendes Teil: Walze, Bürste, Lüfterflügel"
+  }
+ ],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {
+   "typ": "ausfuehrung",
+   "id": "kehrmaschine_aufsitz",
+   "name": "Aufsitz-Kehrmaschine mit Batterie und Kehrwalze",
+   "merkmale": [
+    "a.batterie",
+    "a.drehteil_offen"
+   ],
+   "anlass": [
+    {
+     "kennung": "R040-14",
+     "stelle": "Aufsitzgerät mit Batterie, vorne hat sie eine Kehrwalze"
+    }
+   ]
+  }
+ ],
+ "woerter": [
+  {
+   "worte": [
+    "kehrmaschine",
+    "kehrwalze",
+    "aufsitzgerät"
+   ],
+   "vorgang": "kehren",
+   "ausfuehrung": "kehrmaschine_aufsitz"
+  },
+  {
+   "worte": [
+    "schmal"
+   ],
+   "umgebung": [
+    "eng"
+   ]
+  },
+  {
+   "worte": [
+    "stapelwagen",
+    "hoher stapel"
+   ],
+   "material": [
+    "palette_gestapelt"
+   ]
+  }
+ ],
+ "regeln": [
+  {
+   "name": "Enger Gang mit Handhubwagen",
+   "wenn": {
+    "alle": [
+     "u.eng",
+     "a.handhubwagen"
+    ]
+   },
+   "entsteht": "In engen Gängen und an Ecken werden Personen beim Rangieren angefahren oder zwischen Fahrzeug und Regal eingeklemmt",
+   "gefaehrdung": "g-anfahren",
+   "massnahmen": [
+    {
+     "art": "T",
+     "text": "Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel"
+    },
+    {
+     "art": "O",
+     "text": "Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht"
+    },
+    {
+     "art": "P",
+     "text": "Sicherheitsschuhe"
+    }
+   ],
+   "quellen": [
+    "asr-a1-8",
+    "dguv-v68"
+   ],
+   "anlass": [
+    {
+     "kennung": "R040-06",
+     "stelle": "Die Gänge sind eng, etwa zwei Meter breit"
+    },
+    {
+     "kennung": "R040-16",
+     "stelle": "Die Gänge sind schmal"
+    }
+   ]
+  },
+  {
+   "name": "Enger Gang mit Mitgänger-Hubwagen",
+   "wenn": {
+    "alle": [
+     "u.eng",
+     "a.mitgaenger"
+    ]
+   },
+   "entsteht": "In engen Gängen und an Ecken werden Personen beim Rangieren angefahren oder zwischen Fahrzeug und Regal eingeklemmt",
+   "gefaehrdung": "g-anfahren",
+   "massnahmen": [
+    {
+     "art": "T",
+     "text": "Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel"
+    },
+    {
+     "art": "O",
+     "text": "Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht"
+    },
+    {
+     "art": "P",
+     "text": "Sicherheitsschuhe"
+    }
+   ],
+   "quellen": [
+    "asr-a1-8",
+    "dguv-v68"
+   ],
+   "anlass": [
+    {
+     "kennung": "R040-06",
+     "stelle": "Die Gänge sind eng, etwa zwei Meter breit"
+    },
+    {
+     "kennung": "R040-16",
+     "stelle": "Die Gänge sind schmal"
+    }
+   ]
+  },
+  {
+   "name": "Frei laufendes drehendes Teil",
+   "wenn": "a.drehteil_offen",
+   "entsteht": "Hände oder Kleidung geraten an eine laufende Walze, Bürste oder einen Lüfter und werden erfasst",
+   "gefaehrdung": "g-einzug",
+   "massnahmen": [
+    {
+     "art": "T",
+     "text": "Drehende Teile verkleiden oder gegen Berühren sichern, Antrieb im Stillstand und bei Eingriffen abschaltbar"
+    },
+    {
+     "art": "O",
+     "text": "Eingriffe, Reinigen und Fremdkörper entfernen nur bei Stillstand und gesichertem Antrieb, Unterweisung"
+    },
+    {
+     "art": "P",
+     "text": "Enganliegende Kleidung, keine losen Handschuhe"
+    }
+   ],
+   "quellen": [
+    "betrsichv"
+   ],
+   "anlass": [
+    {
+     "kennung": "R030-04",
+     "stelle": "Vor dem Kühler steht ein großer Ventilator"
+    },
+    {
+     "kennung": "R040-14",
+     "stelle": "die Walze dreht sich laufend"
+    }
+   ]
+  },
+  {
+   "name": "Hoher Stapel kann kippen",
+   "wenn": "m.stapel_hoch",
+   "entsteht": "Ein hoher oder schwerer Stapel kippt und trifft Personen, die daneben arbeiten oder vorbeigehen",
+   "gefaehrdung": "g-stapel-kippt",
+   "massnahmen": [
+    {
+     "art": "T",
+     "text": "Stapel auf ebenem, tragfähigem Boden und standsicher aufbauen, gegen Kippen sichern"
+    },
+    {
+     "art": "O",
+     "text": "Stapelhöhe begrenzen und den Bereich neben dem Stapel von Personen und Verkehr freihalten"
+    }
+   ],
+   "quellen": [
+    "arbschg"
+   ],
+   "anlass": [
+    {
+     "kennung": "R021-05",
+     "stelle": "ein Stapel wiegt grob eine Tonne"
+    },
+    {
+     "kennung": "R039-08",
+     "stelle": "und legt sie zu Lagen übereinander"
+    },
+    {
+     "kennung": "R040-03",
+     "stelle": "und stapelt bis knapp über Schulterhöhe"
+    }
+   ]
+  }
+ ],
+ "nicht_aufgenommen": [
+  {
+   "thema": "Verdecktes Sicherheitsventil am Druckluftbehälter",
+   "grund": "Einzelfall",
+   "anlass": [
+    {
+     "kennung": "R040-01",
+     "stelle": "Das Sicherheitsventil sitzt hinter einem Blech"
+    }
+   ]
+  },
+  {
+   "thema": "Zeitdruck durch Zählung pro Auftrag",
+   "grund": "Einzelfall",
+   "anlass": [
+    {
+     "kennung": "R040-16",
+     "stelle": "mit Zählung pro Auftrag"
+    }
+   ]
+  },
+  {
+   "thema": "Wegrollen oder Kippen einer Maschine auf schrägem Boden",
+   "grund": "Einzelfall",
+   "anlass": [
+    {
+     "kennung": "R040-11",
+     "stelle": "Die Maschine steht dabei leicht schräg"
+    }
+   ]
+  },
+  {
+   "thema": "Quetschen von Händen und Füßen beim Ziehen oder Schieben schwerer Last von Hand",
+   "grund": "Bedingung nicht eindeutig zu fassen; Merkmale der Last schwanken",
+   "anlass": [
+    {
+     "kennung": "R040-07",
+     "stelle": "werden von Hand heruntergezogen"
+    },
+    {
+     "kennung": "R040-10",
+     "stelle": "Kleine Rollen schiebt man zum Tor auch von Hand über den Hallenboden"
+    }
+   ]
+  }
+ ],
+ "erledigt": [
+  "Erfassen durch laufenden Kühlerventilator am Prüfstand",
+  "Kippen eines schweren Stapels beim Schichten"
+ ]
+}
