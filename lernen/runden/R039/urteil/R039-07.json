@@ -1,0 +1,59 @@
+{
+ "id": "R039-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Einzug von Hand oder Arm",
+   "grund": "Spalt an der Umlenkrolle, Umlenkstellen verkleiden."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangel-Eintrag: Schutzhaube am Antrieb abgeschraubt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel-Eintrag: Schmieren an der laufenden Kette."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel-Eintrag: Öl auf dem Boden."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Abblasen mit Druckluft, Saugen statt Abblasen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laute Halle, Gehörschutz-Maßnahmen passen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Dunkel unter der Kette, Beleuchtung herstellen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Reinigung und Schmierung im laufenden Betrieb, Schutzhaube abgeschraubt."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Späne und Brennteile auf dem Förderer, Späne werden aus der Schiene geblasen."
+  }
+ ]
+}

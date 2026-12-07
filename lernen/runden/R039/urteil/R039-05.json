@@ -1,0 +1,42 @@
+{
+ "id": "R039-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kein Eintrag meint Quetschen der Hand an der Leitstange bei schwebender Last."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "grund": "Mangel-Eintrag: alter Rollwagen mit klemmender Rolle."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Anschlagmittel am Kranhaken, Anschlagmittel prüfen und niemand unter der Last."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel-Eintrag: Ölfilm auf glattem Blech an der Winde."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Halle im Winter kalt, Tore offen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Flackernde Leuchtstoffröhre, instand setzen passt."
+  }
+ ],
+ "zusaetzlich": []
+}

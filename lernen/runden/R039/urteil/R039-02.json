@@ -1,0 +1,46 @@
+{
+ "id": "R039-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Körbe von 15 kg von Hand, Hebehilfe und Leitmerkmalmethode passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Dampf aus dem Becken; Handschuhe und Schutzkleidung passen zur Ursache."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Alkalische Lauge, Schutzbrille und Handschuhe passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel-Eintrag zu nassem, fleckigem Boden und quer liegendem Schlauch."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Etikett am Konzentrat ist verblasst."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Schutzbrille liegt auf dem Regal."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "unbegruendet",
+   "grund": "Protokoll nennt keinen Anlass im Sonderbetrieb, Anlage wird abgeschaltet."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "R039-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Einführhilfen und Führen erst bei ruhiger Last passen zum Einweiser, der das Rohr anfasst."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Ungesicherte vier Meter tiefe Grube: Öffnungen umwehren passt zum Absturz; Verschüttung wird nicht gesondert genannt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel-Eintrag zu feuchtem, lehmigem Boden mit losem Material, Maßnahme Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "grund": "Mangel-Eintrag: Einweiser trägt keinen Helm."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Mangel-Eintrag: Gleitmittel offen im Eimer, Behälter geschlossen halten."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "Rohr hängt am Greifer des Baggers und wird über die Grube geschwenkt."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: windig und kalt."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Arbeit im Freien, windig, Boden feucht."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Rohre liegen gestapelt auf der Schotterfläche."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: keine Absicherung der Böschung, Mangel an der Grube."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "R039-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Radlader auf engem Platz, Fahr- und Gehwege trennen und Sicht schaffen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Sprossenleiter an der Dachkante ohne Seil, Mangel-Eintrag Absturzsicherung."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel-Eintrag: Schnee und Eisplatten auf dem Weg zur Dachkante."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Herabrutschender Schnee auf den Fußweg, Bereich darunter absperren passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Minus acht Grad mit Wind, Kleidung gegen Kälte passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schneeschieben von Hand, Tätigkeitswechsel und Belastungsbewertung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Schnee rutscht vom Dach auf den Fußweg bei der Anlieferung."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Arbeit im Freien bei Schnee, Eis, Wind."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Maschinist schmiert die Gelenke des Radladers, Hautkontakt mit Schmierstoff."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "unbegruendet",
+   "grund": "Protokoll nennt keinen Anlass, Rüsten und Schmieren nur am Rande."
+  }
+ ]
+}

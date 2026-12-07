@@ -1,0 +1,138 @@
+{
+ "runde": "R039",
+ "blind": true,
+ "regeln": 179,
+ "quote": 95,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 39,
+  "schritte": 32,
+  "maengel": 32
+ },
+ "faelle": [
+  {
+   "id": "R039-01",
+   "arbeitsplatz": "Einheben von Brunnenrohren mit dem Bagger",
+   "branche": "Metall, Brunnenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R039-02",
+   "arbeitsplatz": "Reinigung und Rüsten an der Entfettungsanlage",
+   "branche": "Metall, Federnfertigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R039-03",
+   "arbeitsplatz": "Rollenlager für Drahtgeflecht und Zuschnitt",
+   "branche": "Metall, Zaunbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R039-04",
+   "arbeitsplatz": "Schleifen und Polieren an der Poliermaschine",
+   "branche": "Metall, Kleineisenwaren",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R039-05",
+   "arbeitsplatz": "Umsetzen von Seiltrommeln in der Halle",
+   "branche": "Metall, Seilerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R039-06",
+   "arbeitsplatz": "Winterbetrieb: Schneeräumen auf Lagerplatz und Dächern",
+   "branche": "Holz, Sägewerk",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R039-07",
+   "arbeitsplatz": "Reinigung und Schmierung von Kettenförderern im Betrieb",
+   "branche": "Metall, Fördertechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R039-08",
+   "arbeitsplatz": "Binden von Bewehrungskörben in der Werkstatt",
+   "branche": "Metall, Bewehrungsbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 24,
+   "verfehlt": 2
+  },
+  "2": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "6": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 5,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 3,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 95,
+  "getroffen": 42,
+  "rueckfrage": 0,
+  "verfehlt": 2,
+  "unbegruendet": 0,
+  "zBerechtigt": 21,
+  "zTypisch": 12,
+  "zUnbegruendet": 4
+ }
+}
