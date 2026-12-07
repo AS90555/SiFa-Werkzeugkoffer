@@ -1038,6 +1038,21 @@
     "m.staub",
     "m.metall"
    ]
+  },
+  {
+   "id": "handschuh_erfassbar",
+   "name": "Stoff- oder Lederhandschuhe an der Maschine",
+   "merkmale": [
+    "m.handschuh_erfassbar"
+   ]
+  },
+  {
+   "id": "drahtende_scharf",
+   "name": "Scharfes, abstehendes Drahtende",
+   "merkmale": [
+    "m.metall",
+    "m.scharfkantig"
+   ]
   }
  ],
  "vorgang": [

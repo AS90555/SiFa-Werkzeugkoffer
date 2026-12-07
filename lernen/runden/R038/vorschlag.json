@@ -1,0 +1,35 @@
+{"runde": "R038",
+ "merkmale": [{"id": "m.handschuh_erfassbar", "name": "Handschuhe aus Stoff oder Leder, die sich an bewegten Teilen verfangen können"}],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "handschuh_erfassbar", "name": "Stoff- oder Lederhandschuhe an der Maschine", "merkmale": ["m.handschuh_erfassbar"],
+   "anlass": [{"kennung": "R038-06", "stelle": "Der Bediener trägt Handschuhe aus Stoff."}]},
+  {"typ": "material", "id": "drahtende_scharf", "name": "Scharfes, abstehendes Drahtende", "merkmale": ["m.metall", "m.scharfkantig"],
+   "anlass": [{"kennung": "R038-08", "stelle": "Das Ende des Drahtes ist scharf und steht ab."}]}
+ ],
+ "woerter": [
+  {"worte": ["stoffhandschuhe", "stoffhandschuh", "lederhandschuhe", "lederhandschuh"], "material": ["handschuh_erfassbar"]},
+  {"worte": ["drahtende", "drahtenden"], "material": ["drahtende_scharf"]},
+  {"worte": ["stahlleiter"], "ausfuehrung": "leiter"},
+  {"worte": ["ziehstein", "ziehsteine", "ziehsteinwechsel"], "vorgang": "sonderbetrieb", "material": ["anlage"]},
+  {"worte": ["strahlanlage", "stahlkorn"], "vorgang": "strahlen", "material": ["strahlmittel"]}
+ ],
+ "regeln": [
+  {"name": "Handschuhe können an bewegten Teilen erfasst werden", "wenn": {"alle": ["m.handschuh_erfassbar", "a.maschine"]},
+   "entsteht": "Handschuhe aus Stoff oder Leder können sich an drehenden oder bewegten Teilen verfangen und die Hand in die Maschine ziehen.",
+   "gefaehrdung": "g-einzug",
+   "massnahmen": [
+    {"art": "T", "text": "Drehende und bewegte Teile so abschirmen, dass auch eine behandschuhte Hand nicht hineingelangt."},
+    {"art": "O", "text": "Festlegen und unterweisen, wo Handschuhe an der Maschine getragen werden dürfen und wo sie abzulegen sind."},
+    {"art": "P", "text": "Falls Handschuhe nötig sind, eng anliegende Handschuhe ohne lose Fäden und Bänder verwenden."}],
+   "quellen": ["betrsichv", "psa-bv"],
+   "anlass": [{"kennung": "R038-06", "stelle": "Der Bediener trägt Handschuhe aus Stoff."}, {"kennung": "R038-08", "stelle": "Der Bediener trägt Arbeitshandschuhe aus Leder, die sich am Draht verhaken können."}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Absturz auf steiler Leiter im Behälter", "zu": "Absturz auf steiler Leiter im Behälter", "grund": "Regel für Leitern besteht; nur Wort ergänzt", "anlass": [{"kennung": "R038-01", "stelle": "die Plattform erreicht man über eine steile Stahlleiter mit Rückenschutz"}]},
+  {"thema": "Schwere Last von Hand heben", "zu": "Schwere Last von Hand heben oder hebeln: Rücken und Schultern überlastet", "grund": "Gewicht unbekannt, Regel besteht", "anlass": [{"kennung": "R038-06", "stelle": "Die Honleisten sind schwer, sie werden von Hand eingesetzt."}]},
+  {"thema": "Fahrzeuge dicht an der Grubenkante", "grund": "Einzelfall", "anlass": [{"kennung": "R038-03", "stelle": "Oben stehen Fahrzeuge der Anlieferung dicht an der Grubenkante."}]},
+  {"thema": "Kraftstoffdämpfe in der Grube", "grund": "Einzelfall", "anlass": [{"kennung": "R038-03", "stelle": "In der Nähe riecht es nach Kraftstoff"}]}
+ ],
+ "erledigt": []
+}

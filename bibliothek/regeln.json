@@ -8090,5 +8090,47 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R178",
+  "name": "Handschuhe können an bewegten Teilen erfasst werden",
+  "wenn": {
+   "alle": [
+    "m.handschuh_erfassbar",
+    "a.maschine"
+   ]
+  },
+  "entsteht": "Handschuhe aus Stoff oder Leder können sich an drehenden oder bewegten Teilen verfangen und die Hand in die Maschine ziehen.",
+  "gefaehrdung": "g-einzug",
+  "massnahmen": [
+   {
+    "id": "R178-M1",
+    "art": "T",
+    "text": "Drehende und bewegte Teile so abschirmen, dass auch eine behandschuhte Hand nicht hineingelangt."
+   },
+   {
+    "id": "R178-M2",
+    "art": "O",
+    "text": "Festlegen und unterweisen, wo Handschuhe an der Maschine getragen werden dürfen und wo sie abzulegen sind."
+   },
+   {
+    "id": "R178-M3",
+    "art": "P",
+    "text": "Falls Handschuhe nötig sind, eng anliegende Handschuhe ohne lose Fäden und Bänder verwenden."
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   },
+   {
+    "id": "psa-bv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

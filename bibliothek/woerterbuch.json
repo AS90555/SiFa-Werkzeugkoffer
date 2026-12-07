@@ -2769,5 +2769,52 @@
   "material": [
    "stein_komposit"
   ]
+ },
+ {
+  "worte": [
+   "stoffhandschuhe",
+   "stoffhandschuh",
+   "lederhandschuhe",
+   "lederhandschuh"
+  ],
+  "material": [
+   "handschuh_erfassbar"
+  ]
+ },
+ {
+  "worte": [
+   "drahtende",
+   "drahtenden"
+  ],
+  "material": [
+   "drahtende_scharf"
+  ]
+ },
+ {
+  "worte": [
+   "stahlleiter"
+  ],
+  "ausfuehrung": "leiter"
+ },
+ {
+  "worte": [
+   "ziehstein",
+   "ziehsteine",
+   "ziehsteinwechsel"
+  ],
+  "vorgang": "sonderbetrieb",
+  "material": [
+   "anlage"
+  ]
+ },
+ {
+  "worte": [
+   "strahlanlage",
+   "stahlkorn"
+  ],
+  "vorgang": "strahlen",
+  "material": [
+   "strahlmittel"
+  ]
  }
 ]

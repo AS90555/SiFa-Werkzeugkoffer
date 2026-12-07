@@ -128,6 +128,10 @@
    {
     "kennung": "R036-07",
     "stelle": "sie ist rutschig, wenn Reinigungswasser darauf steht"
+   },
+   {
+    "kennung": "R038-01",
+    "stelle": "die Plattform erreicht man über eine steile Stahlleiter mit Rückenschutz"
    }
   ]
  },
@@ -470,6 +474,10 @@
    {
     "kennung": "R036-08",
     "stelle": "sie werden mit einem Kran oder zu zweit mit Hebelstangen ins Loch gesetzt"
+   },
+   {
+    "kennung": "R038-06",
+    "stelle": "Die Honleisten sind schwer, sie werden von Hand eingesetzt."
    }
   ]
  },
@@ -534,6 +542,26 @@
    {
     "kennung": "R037-05",
     "stelle": "Dafür steigt man auf eine feste Leiter"
+   }
+  ]
+ },
+ {
+  "thema": "Fahrzeuge dicht an der Grubenkante",
+  "seit": "R038",
+  "anlass": [
+   {
+    "kennung": "R038-03",
+    "stelle": "Oben stehen Fahrzeuge der Anlieferung dicht an der Grubenkante."
+   }
+  ]
+ },
+ {
+  "thema": "Kraftstoffdämpfe in der Grube",
+  "seit": "R038",
+  "anlass": [
+   {
+    "kennung": "R038-03",
+    "stelle": "In der Nähe riecht es nach Kraftstoff"
    }
   ]
  }
