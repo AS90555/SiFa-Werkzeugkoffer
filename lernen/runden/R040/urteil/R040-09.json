@@ -1,0 +1,83 @@
+{
+ "id": "R040-09",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schnitt- und Stichverletzung",
+   "grund": "Offene Klinge, Abdeckung der Klinge als Maßnahme passt zum offenen Schneidrad."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Heben von zehn bis fünfzig Kilo von Hand, Hebehilfe passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Rutschende schwere Metallbox; Sicherung gegen Herabfallen und schwere Teile unten lagern passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Stehleiter am Hochregal, Leitermaßnahmen passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel Rampe mit Pappe und Nässe, Verkehrswege und Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Kalte Halle bei offenem Tor, Heizen und Kleidung passen; die dunklen Leuchten stehen zusätzlich unter Beleuchtung."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Im Protokoll ist kein Lärm genannt."
+  },
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "unbegruendet",
+   "grund": "Nur ein Hubwagen mit Hubtisch und Rollwagen, kein Fahrzeugverkehr beschrieben."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "berechtigt",
+   "grund": "Gereinigt wird mit Öllappen und Druckluft, Ölreste liegen auf dem Boden."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "typisch",
+   "grund": "Reinigung mit Besen und Druckluft wirbelt typischerweise Staub auf."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "berechtigt",
+   "grund": "Die Kisten werden auf dem Rollwagen zum Packtisch geschoben."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Umgang mit Öllappen und Ölresten, Hautkontakt mit Öl ist typisch."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Das Schneidrad ist offen und liegt frei."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Zwei Leuchten über dem Regal sind dunkel, eine seit Wochen defekt."
+  }
+ ]
+}

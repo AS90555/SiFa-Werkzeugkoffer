@@ -1,0 +1,51 @@
+{
+ "id": "R040-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Eingerissene Rundschlinge am Haken, Anschlagmittel vor Gebrauch prüfen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel-Eintrag mit demselben Anlass: Anschläger am Rohr, Fahrer sieht ihn nur über den Spiegel."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verschüttung oder Absturz durch nachrutschende Grubenwand oder Böschung",
+   "grund": "Offener Graben ohne Verbau, Abböschen oder Verbauen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Kaltes Wetter, Kleidung gegen Kälte passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Das Wetter ist kalt und nass, Arbeit im Freien."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "berechtigt",
+   "grund": "Der Anschläger führt das Rohrende von Hand."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "Eine Schlinge ist eingerissen."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Der Boden ist aufgeweicht, nass und schlammig."
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "R040-12",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Sägeblatt ohne Haube, Rückschlag; Schutzhaube und Schiebestock passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einzug von Hand oder Arm",
+   "grund": "Dickenhobel zieht Bretter selbst ein, Einzugsstelle an den Walzen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Fichtenstaub bei nicht angeschlossener Absaugung, Absaugung passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lauter Dickenhobel, Gehörschutzmaßnahmen passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Späne und Staub in Ecken, Reinigungsplan und Zündquellen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Messerwechsel am Hobel mit scharfen Messern."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Maschinen, Unterweisung und Betriebsanweisung sind zu prüfen."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Das Sägeblatt läuft ohne Schutzhaube."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Die Absauganlage ist seit dem Umbau nicht angeschlossen."
+  }
+ ]
+}

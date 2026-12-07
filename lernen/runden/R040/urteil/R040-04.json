@@ -1,0 +1,68 @@
+{
+ "id": "R040-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Überbrückte Lichtschranke an der Presse, Maßnahme nichts überbrücken passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unerwarteter Anlauf im Sonderbetrieb",
+   "grund": "Nachstellen bei ruhender Presse mit Fußschalter am Boden, Abschalten und Sichern passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Getroffen werden von Klammer oder Teil",
+   "grund": "Gespannte Feder wird mit Hebel gelöst, Eintrag nennt genau das mit Spannvorrichtung und Gesichtsschutz."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Wiederholtes Heben der Ventile, Hebehilfe als Maßnahme."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Öl auf Stahlplatten, Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "grund": "Schlauch unter Druck, Schläuche prüfen und Prüfling abschirmen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "urteil": "unbegruendet",
+   "grund": "Nur der Wunsch nach schnellerem Takt, kein Zeitdruck oder Hektik beschrieben."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Exzenterpresse mit Fußschalter, Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Ölfilm an den Federn, den man an den Fingern spürt, und Fetten."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Die Lichtschranke ist mit Klebestreifen überbrückt."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Feder nachstellen bei Fußschalter am Boden."
+  }
+ ]
+}

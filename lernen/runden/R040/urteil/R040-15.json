@@ -1,0 +1,72 @@
+{
+ "id": "R040-15",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Augen- und Hautschaden durch optische Strahlung",
+   "grund": "Laserstrahl bei nicht ganz geschlossener Klappe; Gehäuse mit Verriegelung passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Feiner Metallstaub beim Entgraten, Absaugung passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Mangel: Absaugschlauch hängt halb hinter dem Gerät; Absaugung instand setzen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Augenbeschwerden durch Blendung und Spiegelungen",
+   "grund": "Der Monitor spiegelt, Reflexionen vermeiden passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Vorbeugen über niedrige Arbeitsfläche, Arbeitshöhe gestalten passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Entgraten von Gerüsten mit Graten und Drahtbürste."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Schweißrauch",
+   "urteil": "typisch",
+   "grund": "Laserschweißen von Edelstahl und Chrom-Kobalt erzeugt typischerweise Rauch."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Frisch geschweißte heiße Gerüste werden von Hand gehandhabt."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "unbegruendet",
+   "grund": "Keine Funken oder brennbaren Stoffe im Protokoll."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "unbegruendet",
+   "grund": "Metallstaub setzt sich ab, aber kein Anlass für Explosion genannt."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Teile sind klein und werden von Hand eingelegt, keine bewegte Last."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Die Klappe wird beim Schweißen nicht ganz geschlossen."
+  }
+ ]
+}

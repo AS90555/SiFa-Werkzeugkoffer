@@ -1,0 +1,62 @@
+{
+ "id": "R040-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Lose Druckschläuche am Boden und Stolperstellen werden mit Verkehrswege freihalten und Stolperstellen beseitigen abgedeckt."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Bersten des Druckbehälters bei verdecktem Sicherheitsventil meint nichts in der Liste."
+  },
+  {
+   "nr": 3,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Nur die Rückfrage zu Brand oder Explosion durch entzündbare Stoffe meint die Ölbrandgefahr."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Lösemittelhaltiger Reiniger, Dämpfe und Hautkontakt, Maßnahmen nach Sicherheitsdatenblatt und Hautschutz passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hohe Raumtemperatur durch Kompressorabwärme, Maßnahme Lüftung und Trinkpausen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Wartungstechniker am Kompressor mit Druckspeicher, Ölabscheiderwechsel; Abschalten und Sichern gehört typisch dazu."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "berechtigt",
+   "grund": "Der Kompressor läuft im Dauerbetrieb und brummt ständig."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Reinigen mit Industriereiniger und Lappen, Altöl am Fass."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Reiniger riecht stark nach Lösemittel, nur ein kleiner Ventilator als Lüftung."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Die Beleuchtung über dem Behälter ist seit Wochen kaputt, Arbeit mit der Taschenlampe."
+  }
+ ]
+}

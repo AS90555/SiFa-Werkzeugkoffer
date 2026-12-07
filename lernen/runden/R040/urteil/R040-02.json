@@ -1,0 +1,73 @@
+{
+ "id": "R040-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Haube senkt sich auf die Kammer, Maßnahmen zu freiem Bereich und Schutzeinrichtung passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Heben der 40-kg-Welle, Hebehilfe als Maßnahme passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Eintrag nennt wegfliegende Teile, Saugen statt Abblasen und Schutzbrille, passend zum Ausblasen mit Druckluft."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Schief stehendes Regal mit Kurbelwellen, Mangel-Eintrag mit Sichern und Räumen des Bereichs."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Bleistaub und Handkontakt, Maßnahmen zu Blei, Händewaschen und geschlossener Lagerung passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Dauerhaftes Summen und laute Nachbarmaschine, Lärmmaßnahmen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Akkuschrauber wird nur gelegentlich bei Unwucht benutzt, keine gleichförmige Hochfrequenzarbeit genannt."
+  },
+  {
+   "gefaehrdung": "Unfall durch fehlende Abstimmung mit Fremden",
+   "urteil": "berechtigt",
+   "grund": "Die Reinigungsfirma bringt den Staubsauger und saugt wöchentlich."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Die Halle ist im Winter kalt, das Tor steht oft offen."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Auswuchtmaschine, Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Das Sichtfenster der Haube ist an einer Ecke angerissen."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Man wischt sich nach den staubigen Bleiplatten kaum die Hände ab; Druckluft zum Wegblasen der Späne."
+  }
+ ]
+}

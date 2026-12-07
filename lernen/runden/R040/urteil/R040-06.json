@@ -1,0 +1,57 @@
+{
+ "id": "R040-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Das Angefahrenwerden beim Rangieren in engen Gängen wird von den Maßnahmen der Liste nicht getroffen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stapel, Wagen oder Paket kippt",
+   "grund": "Schwerer Stapel auf Palette, Ladung sichern passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "grund": "Scharfe Kanten bei dünnen Handschuhen, Mangel-Eintrag mit demselben Anlass."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Ladekabel quer über den Boden, Stolperstellen beseitigen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Schwaches, flackerndes Licht, Leuchten instand setzen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "unbegruendet",
+   "grund": "Wahrheit nicht zugeordnet; der Eintrag nennt ein folgendes Gerät, nicht enge Gänge."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "berechtigt",
+   "grund": "Die Hubwagen werden am Ladegerät geladen."
+  },
+  {
+   "gefaehrdung": "Elektrischer Schlag, Störlichtbogen",
+   "urteil": "berechtigt",
+   "grund": "Ladekabel liegt quer über dem Boden und kann überfahren werden."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "unbegruendet",
+   "grund": "Die Blechkanten sind Arbeitsgut, kein beschädigtes Arbeitsmittel."
+  }
+ ]
+}

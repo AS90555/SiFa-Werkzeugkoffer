@@ -1,0 +1,62 @@
+{
+ "id": "R040-10",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Kranlast an der Traverse; Anschlagmittel prüfen und niemand unter der Last passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Klemmen von Händen oder Füßen beim Schieben meint keine Gefährdung der Liste; Ziehen und Schieben ist nur Überlastung."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Stapler zwischen Paletten, Fußgänger mittendrin; Fahr- und Gehwege trennen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Tiefes Bücken beim Lösen der Umreifung, Zwangshaltung passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Konservierungsöl auf den Rollen, Handschuhe und Hautschutzplan passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Die Ölflecken auf dem Boden bleiben stehen."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "berechtigt",
+   "grund": "Kleine Rollen werden von Hand über den Hallenboden geschoben."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Runde Rollen von 150 bis 300 Kilo auf Paletten, Wegrollen ist typisch."
+  },
+  {
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "urteil": "typisch",
+   "grund": "Beim Lösen der Kunststoffbänder können gespannte Bänder zurückschnellen."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Zu Fuß geht man oft mitten zwischen den Rollen."
+  }
+ ]
+}

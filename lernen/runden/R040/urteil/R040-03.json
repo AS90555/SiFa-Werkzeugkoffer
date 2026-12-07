@@ -1,0 +1,79 @@
+{
+ "id": "R040-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Einzug von Hand oder Arm",
+   "grund": "Angetriebener Rollengang mit offener Seite, Verkleidung der Einzugsstellen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kippen eines hohen Stapels meint keine Gefährdung der Liste."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Wiederholtes Heben schwerer Bretter, Hebehilfe passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Rutschige Späne bei Nässe, Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Feiner Holzstaub in der Luft, Abblasen unzulässig und Saugen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laute Hobelmaschine, Lärmschutzmaßnahmen passen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Späne unter den Rollen als brennbare Schicht, Reinigungsplan und Zündquellen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Handverletzung durch Splitter und Kanten",
+   "urteil": "typisch",
+   "grund": "Bretter werden von Hand gegriffen und gestapelt, Splitter sind typisch."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Der Schichtleiter rüstet um und stellt die Hobelmesser neu ein."
+  },
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "berechtigt",
+   "grund": "Ein Gabelstapler wird am Platz gefahren, Stapelwagen stehen im Gang."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Gereinigt wird mit Besen und Druckluft, Staub wird aufgewirbelt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Anlage mit Umrüsten, Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Die Abdeckung am Rollengang fehlt auf einer Seite."
+  }
+ ]
+}

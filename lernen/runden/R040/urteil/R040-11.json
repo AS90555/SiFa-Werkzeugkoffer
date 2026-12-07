@@ -1,0 +1,57 @@
+{
+ "id": "R040-11",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Abgase ziehen bei offenem Rolltor in die Halle; Lüftung instand setzen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lauter Motor, Maßnahmen zu Lärmminderung und Gehörschutz passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "rueckfrage",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Die passende Gefährdung steht nur unter den Rückfragen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heißer Motor beim Ölstand-Prüfen, hitzebeständige Handschuhe passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Wegrollen oder Kippen am Hang steht nirgends in der Liste."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "typisch",
+   "grund": "Unbefestigter Schotterhof mit Ölspur, typisch für Ausrutschen."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Schmieröl und Kühlmittel werden nachgefüllt, Diesel und Öl tropfen."
+  },
+  {
+   "gefaehrdung": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "urteil": "berechtigt",
+   "grund": "Gereinigt wird mit dem Hochdruckreiniger."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "Die Leitungen unter dem Motor sind teils undicht."
+  }
+ ]
+}

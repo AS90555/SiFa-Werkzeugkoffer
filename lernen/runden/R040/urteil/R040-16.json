@@ -1,0 +1,58 @@
+{
+ "id": "R040-16",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Anfahren durch handgeführten Hubwagen in engen Gängen und Klemmen der Füße ist nicht gemeint; die Fahrzeug-Gefährdung passt zu den Staplern."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Stapler an der Rampe, Sicht schaffen und Wege trennen passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Heben über Schulterhöhe, Hebehilfe passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Verpackungsfolie und unebener Boden, Stolperstellen beseitigen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Flackernde Neonröhren, Leuchten instand setzen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Zeitdruck und Stress steht nicht in der Liste."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "urteil": "unbegruendet",
+   "grund": "Handgeführter Hubwagen ohne Motor, kein Kippen beschrieben."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Kartons aus Regalfächern bis über Schulterhöhe, Regale bis zur Decke."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "berechtigt",
+   "grund": "Handgeführter Gabelhubwagen mit Deichsel auf nicht ebenem Boden."
+  }
+ ]
+}

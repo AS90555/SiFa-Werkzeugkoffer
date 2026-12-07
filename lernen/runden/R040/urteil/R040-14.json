@@ -1,0 +1,53 @@
+{
+ "id": "R040-14",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Anfahren von Personen beim Rückwärtsfahren steht nicht in der Liste; der Mangel Rückspiegel meint nur ein allgemeines Arbeitsmittel."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts in der Liste meint die laufende Kehrwalze oder Erfassen durch drehende Teile."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Aufgewirbelter Staub; Saugen statt Abblasen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Dauerlärm durch Maschinen, Gehörschutzmaßnahmen passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Späne und Ölreste am Boden, Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Ladekabel auf dem Boden, beschädigte Betriebsmittel entziehen passt zum Stromschlag."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "Der Rückspiegel ist verschmutzt."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Die Unterlagen der Unterweisung sind nicht überall aktuell."
+  }
+ ]
+}
