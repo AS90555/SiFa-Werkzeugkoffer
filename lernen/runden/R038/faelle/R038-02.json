@@ -1,0 +1,21 @@
+{"id":"R038-02","name":"R038-02","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Säurelösung zum Beizen","material":"beize_saeure","sdb":null,"h":[]},
+  {"id":"s2","name":"Spiritus","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Walzwerk, Beize und Ziehbank","bereich":"Walzen und Ziehen, Silberwarenfertigung","personen":1,"umgebung":["werkstatt","sommerwaerme","laerm_umgebung","taktarbeit"],"angaben":{},
+  "schritte":[
+   {"vorgang":"maschine_bedienen","ausfuehrung":"durchlaufmaschine","material":["blech"]},
+   {"vorgang":"beizen","ausfuehrung":"tauchwanne_offen","material":["blech","beize_saeure"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["loesemittel"]}]}],
+ "wuensche":[
+  {"text":"Walzwerk mit zwei Walzen, Walzenhöhe per Handrad, Antrieb über Motor mit Riemen","fehlt":"Kein Vorgang Walzen und keine Ausführung Walzwerk; als Maschine bedienen mit Durchlaufmaschine (unsicher) abgebildet"},
+  {"text":"Zwischen den Stichen wird das Blech im kleinen Gasofen geglüht, die Flamme brennt hörbar","fehlt":"Keine Ausführung für Glühen im Gasofen; Schritt weggelassen"},
+  {"text":"Für Draht und Profile steht eine Ziehbank mit einer Rolle, die sich schnell dreht","fehlt":"Kein Vorgang Ziehen und keine Ausführung Ziehbank; Schritt weggelassen"},
+  {"text":"Das Walzwerk ist recht laut, man muss sich schon anstrengen, um sich zu verständigen.","fehlt":"Umgebung Lärm am Arbeitsplatz gewählt; kein Pegel genannt"}],
+ "maengel":[
+  {"text":"Die obere Walze hat keine Schutzhaube, und der Riemen läuft offen am Motor vorbei.","art":"schutzeinrichtung","gegenstand":"Schutzhaube der oberen Walze und Riemen"},
+  {"text":"Die Wanne ist nicht abgedeckt, es riecht stechend.","art":"stoff_lagerung","gegenstand":"Beizwanne"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Silberblech, dünne Platten, die in einem Walzwerk mit zwei Walzen auf die gewünschte Dicke gebracht werden","sicher":false},
+  {"schritt":2,"stelle":"Danach wird das Blech in einer Bank mit einer Säurelösung gebeizt. Die Wanne ist nicht abgedeckt","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird mit einem Lappen und Spiritus","sicher":true}]}

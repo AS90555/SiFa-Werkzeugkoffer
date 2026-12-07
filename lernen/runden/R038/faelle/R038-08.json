@@ -1,0 +1,33 @@
+{"id":"R038-08","name":"R038-08","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Reinigungsbenzin","material":"loesemittel","sdb":null,"h":[]},
+           {"id":"s2","name":"Ziehseife (Lauge)","material":"beize_saeure","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Mehrfach-Ziehbank mit acht Scheiben","bereich":"Drahtzieherei","personen":1,
+  "umgebung":["werkstatt","hitze","boden","nasser_boden","fahrverkehr"],"angaben":{},
+  "schritte":[
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["anlage","loesemittel","daempfe_loesemittel","oelige_lappen"]},
+   {"vorgang":"probelauf","ausfuehrung":"vollautomat","material":["anlage"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"vollautomat","material":["federdraht","beize_saeure"]},
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":["federdraht"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["federdraht"]}
+  ]}],
+ "wuensche":[
+  {"text":"Das Ende des Drahtes ist scharf und steht ab.","fehlt":"Material Draht ohne scharfkantiges Merkmal"},
+  {"text":"Die Späne und Drahtreste liegen in einer Kiste neben der Maschine.","fehlt":"Kein Schritt zum Entsorgen der Reste beschrieben"},
+  {"text":"dafür lässt der Bediener die Maschine stehen und schiebt den Hebel auf Null","fehlt":"Keine Angabe zur Sicherung gegen Wiederanlauf; kein Mangel sicher"},
+  {"text":"die Lauge spritzt beim Ziehen auf den Boden","fehlt":"Ziehseife nur als Lauge zugeordnet, genauer Stoff fehlt"},
+  {"text":"Die Drahtspulen werden mit einem Gabelstapler herangefahren","fehlt":"Antrieb des Staplers und wer fährt, unbekannt"}
+ ],
+ "maengel":[
+  {"text":"dort steht eine Pfütze","art":"weg_boden","gegenstand":"Boden an der Ziehmaschine"},
+  {"text":"Die Dämpfe des Lösemittels ziehen durch den Raum, man riecht es deutlich.","art":"lueftung","gegenstand":"Absaugung der Lösemitteldämpfe"},
+  {"text":"Der Bediener trägt Arbeitshandschuhe aus Leder, die sich am Draht verhaken können.","art":"psa","gegenstand":"Lederhandschuhe"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Zum Wechsel werden sie ausgebaut ... setzt neue ein","sicher":true},
+  {"schritt":2,"stelle":"ein Lappen in Reinigungsbenzin getaucht und durch die Bohrung gezogen","sicher":true},
+  {"schritt":3,"stelle":"dann wird die Maschine wieder angelassen","sicher":false},
+  {"schritt":4,"stelle":"sie läuft automatisch, und ein Bediener ist für sie zuständig","sicher":true},
+  {"schritt":5,"stelle":"Die Drahtspulen werden mit einem Gabelstapler herangefahren","sicher":false},
+  {"schritt":6,"stelle":"prüft den Durchmesser mit einer Lehre","sicher":true}
+ ]}

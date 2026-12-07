@@ -1,0 +1,20 @@
+{"id":"R038-03","name":"R038-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Baugrube Rohrverlegung","bereich":"Baustelle Tankstellenerweiterung","personen":3,"umgebung":["aussen","witterung","kalt","bodenoeffnung","nasser_boden","fahrverkehr"],"angaben":{},
+  "schritte":[
+   {"vorgang":"anschlagen","ausfuehrung":"hebezeug","material":["rohr_rundmaterial"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["rohr_rundmaterial"]},
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["rohr_rundmaterial","elektro_betriebsmittel"]}]}],
+ "wuensche":[
+  {"text":"Ein Bagger hebt den Aushub aus","fehlt":"Kein Vorgang Erdarbeiten oder Baggern; Schritt weggelassen"},
+  {"text":"In der Nähe riecht es nach Kraftstoff, denn die alten Leitungen sind noch nicht ganz leer.","fehlt":"Kraftstoffart unbekannt; kein Stoff und kein Material eingetragen"},
+  {"text":"Staub von der Baustelle weht über den Betrieb.","fehlt":"Keine Umgebung Staub von außen; nicht eingetragen"},
+  {"text":"Gerüstet wird der Bagger vom Fahrer selbst, die Abnahme macht der Bauleiter","fehlt":"Kein beschriebener Vorgang beim Rüsten; kein Schritt"}],
+ "maengel":[
+  {"text":"Die Wände sind nicht abgeböscht, an einer Seite steht die Erde fast senkrecht, und einen Verbau sieht man nicht.","art":"arbeitsweise","gegenstand":"Grubenwand ohne Böschung und Verbau"},
+  {"text":"das Kabel liegt quer über den Boden durch Wasser","art":"elektrik","gegenstand":"Schweißkabel im Wasser"},
+  {"text":"Oben stehen Fahrzeuge der Anlieferung dicht an der Grubenkante.","art":"arbeitsweise","gegenstand":"Fahrzeuge an der Grubenkante"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"sie werden mit dem Kran an den Haken gehängt","sicher":true},
+  {"schritt":2,"stelle":"von Hand in die Grube gezogen","sicher":true},
+  {"schritt":3,"stelle":"Die Verbindungen werden mit einem Schweißgerät verschweißt, das Kabel liegt quer über den Boden durch Wasser","sicher":true}]}

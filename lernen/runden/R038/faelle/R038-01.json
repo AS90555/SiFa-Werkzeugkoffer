@@ -1,0 +1,20 @@
+{"id":"R038-01","name":"R038-01","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Entleerstutzen Staubsilo","bereich":"Mahlanlage Holzkohleherstellung","personen":2,"umgebung":["silo","boden","nasser_boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"entleeren","ausfuehrung":"von_hand","material":["holzstaub"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Plattform etwa dreieinhalb Meter hoch, Zugang über eine steile Stahlleiter mit Rückenschutz","fehlt":"Kein passender Vorgang für Arbeiten auf einer Bühne und das Steigen über die Leiter; Schritt weggelassen"},
+  {"text":"Die Mahlanlage läuft im Nebenraum weiter, man hört sie durch die Wand","fehlt":"Kein Hinweis auf laute Umgebung am eigenen Platz; keine Umgebung gewählt"},
+  {"text":"Industriesauger beim Reinigen","fehlt":"Keine Ausführung für Reinigen mit Industriesauger; als Kehren von Hand abgebildet"}],
+ "maengel":[
+  {"text":"Eine Absaugung gibt es am Stutzen, aber der Schlauch hängt halb lose herunter.","art":"lueftung","gegenstand":"Absaugschlauch am Stutzen"},
+  {"text":"Den Big-Bag hängt er mit einer Kette an einen Haken am Gerüst, die Befestigung wirkt etwas provisorisch.","art":"last_ungesichert","gegenstand":"Big-Bag an der Kette"},
+  {"text":"Die Plattform ist an einer Stelle nass, und die Bodenplatten sind teilweise mit Staub bedeckt.","art":"weg_boden","gegenstand":"Plattform"},
+  {"text":"einem Industriesauger, der nicht ganz dicht schließt","art":"arbeitsmittel_defekt","gegenstand":"Industriesauger"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der eine öffnet den Schieber am unteren Stutzen von Hand mit einer Stange, der andere ... hält einen Big-Bag unter den Auslauf. Das Material ist feines, trockenes Holzmehl","sicher":true},
+  {"schritt":2,"stelle":"Wenn das Material hängt, klopft der Kollege mit einem Hammer an die Wand, damit es nachrutscht.","sicher":false},
+  {"schritt":3,"stelle":"gereinigt wird der Bereich von den Mitarbeitenden selbst, meistens am Schichtende mit dem Besen","sicher":true}]}

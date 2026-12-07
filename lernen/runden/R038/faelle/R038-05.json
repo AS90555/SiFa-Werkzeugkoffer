@@ -1,0 +1,36 @@
+{"id":"R038-05","name":"R038-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Brennerwartung am Gas-Brennwertkessel","bereich":"Heizungskeller","personen":1,
+  "umgebung":["eng","dunkel","boden","zwangshaltung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","brenngas","elektro_betriebsmittel"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Monteur arbeitet allein im Raum.","fehlt":"Unklar, ob außer Ruf- und Sichtweite; Umgebung Alleinarbeit nicht gewählt"},
+  {"text":"Der Kessel ist noch warm von der letzten Stunde Betrieb.","fehlt":"Warmer Kessel: keine sichere Zuordnung zu heißem Maschinenteil, Temperatur unbekannt"},
+  {"text":"Druckluft aus einer kleinen Flasche","fehlt":"Kein Material für Druckluftflasche zum Abblasen"},
+  {"text":"Nach der Wartung füllt er den Anlagendruck nach","fehlt":"Kein Vorgang für Anlagendruck nachfüllen"},
+  {"text":"Die neuen Dichtungen liegen lose in einem Karton auf dem Boden.","fehlt":"Kein Schritt; Material Dichtung nur als Profil vorhanden"},
+  {"text":"Die Lüftung hat eine Öffnung unter der Tür, sie ist mit einer Pappe zugestellt.","fehlt":"Umgebung stickig nur bei ausdrücklich stickiger Luft, hier nur Mangel"},
+  {"text":"Ein Gaswarnmelder hängt staubig an der Wand.","fehlt":"Kein Mangel sicher, Zustand des Melders unklar"}
+ ],
+ "maengel":[
+  {"text":"Die Beleuchtung besteht aus einer einzigen Leuchtstoffröhre, die flackert.","art":"beleuchtung","gegenstand":"Leuchtstoffröhre"},
+  {"text":"Auf dem Boden liegen Staub und Ölreste","art":"weg_boden","gegenstand":"Boden"},
+  {"text":"Die Lüftung hat eine Öffnung unter der Tür, sie ist mit einer Pappe zugestellt.","art":"lueftung","gegenstand":"Lüftungsöffnung"},
+  {"text":"Die Schaltkästen für den Brenner und die Pumpen sind offen","art":"elektrik","gegenstand":"Schaltkästen"},
+  {"text":"Kabel liegen lose am Boden.","art":"elektrik","gegenstand":"Kabel"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"zieht er den Gebläsebrenner von Hand vom Kessel ab","sicher":false},
+  {"schritt":2,"stelle":"Die Düse wird mit einem Schlüssel gelöst und ausgetauscht.","sicher":true},
+  {"schritt":3,"stelle":"einen Handbesen aus Kunststoff","sicher":true},
+  {"schritt":4,"stelle":"Druckluft aus einer kleinen Flasche","sicher":true},
+  {"schritt":5,"stelle":"steht der Monteur beim Arbeiten auf einer Trittleiter","sicher":true},
+  {"schritt":6,"stelle":"prüft den Brenner mit einem Messgerät","sicher":true}
+ ]}

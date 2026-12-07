@@ -1,0 +1,22 @@
+{"id":"R038-04","name":"R038-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Montageplätze Rohrspulen","bereich":"Montagehalle Rohrleitungsbau","personen":4,"umgebung":["halle","laerm_umgebung","boden","taktarbeit","zeitdruck"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["rohr_rundmaterial"]},
+   {"vorgang":"umformen","ausfuehrung":"stationaer_handvorschub","material":["rohr_rundmaterial"]},
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["rohr_rundmaterial"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["metallspaene"]}]}],
+ "wuensche":[
+  {"text":"Gestrahlt wird in einer Ecke mit Stahlkorn","fehlt":"Keine Ausführung für die Strahlanlage; Schritt Strahlen weggelassen"},
+  {"text":"Ein Stück wiegt schnell über hundert Kilo","fehlt":"Kein genaues Gewicht; Angabe last_kg nicht eingetragen"},
+  {"text":"Die Halle ist hoch und kühl","fehlt":"Keine Zugluft oder Kälte genannt; keine Umgebung Kälte gewählt"},
+  {"text":"von Hand auf der Rohrbiegemaschine in Form gebracht","fehlt":"Keine Ausführung Rohrbiegemaschine; als stationäre Maschine mit Handvorschub abgebildet (unsicher)"}],
+ "maengel":[
+  {"text":"der andere steht ohne Schutzschirm daneben","art":"psa","gegenstand":"Schutzschirm beim Schweißen"},
+  {"text":"zwei Schweißgeräte mit Schläuchen und Kabeln auf dem Boden","art":"weg_boden","gegenstand":"Schläuche und Kabel am Boden"},
+  {"text":"Der Boden ist mit Schweißperlen und Metallspänen übersät.","art":"weg_boden","gegenstand":"Hallenboden"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Hallenkran hebt sie an","sicher":true},
+  {"schritt":2,"stelle":"dann werden sie von Hand auf der Rohrbiegemaschine in Form gebracht","sicher":false},
+  {"schritt":3,"stelle":"Zum Schweißen stehen zwei Schweißgeräte ... ein Kollege schweißt im Helm","sicher":true},
+  {"schritt":4,"stelle":"gereinigt wird am Ende der Schicht mit dem Besen","sicher":true}]}

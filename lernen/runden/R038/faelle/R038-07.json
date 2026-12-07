@@ -1,0 +1,26 @@
+{"id":"R038-07","name":"R038-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Druckprüfung Rohrleitung mit Druckluft","bereich":"Baustelle Rohrleitungsbau","personen":2,
+  "umgebung":["aussen","laerm_umgebung","nasser_boden","boden","bodenoeffnung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"druckpruefen","ausfuehrung":"hochdruckgeraet","material":["stahlprofil","elektro_betriebsmittel"]},
+   {"vorgang":"verschrauben","ausfuehrung":"von_hand","material":["stahlprofil"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Stopfen wird mit einem Hammer nachgeschlagen, wenn er undicht wirkt.","fehlt":"Kein Vorgang für Nachschlagen eines Stopfens unter Druck"},
+  {"text":"Nach dem Prüfen wird der Druck mit einem Ventil abgelassen, das zischt.","fehlt":"Kein eigener Vorgang für Druck ablassen"},
+  {"text":"Wir sind zu zweit, einer bedient den Kompressor","fehlt":"Kein Material und keine Ausführung für Kompressor mit Druckluft"},
+  {"text":"Die Rohre liegen auf Holzböcken im Graben","fehlt":"Kein sicherer Mangel, Standsicherheit der Böcke nicht beschrieben"}
+ ],
+ "maengel":[
+  {"text":"das Kabel führt quer über den Weg","art":"elektrik","gegenstand":"Kabel des Kompressors"},
+  {"text":"der Graben ist nicht abgestützt","art":"arbeitsweise","gegenstand":"Graben"},
+  {"text":"Der Stopfen wird mit einem Hammer nachgeschlagen, wenn er undicht wirkt.","art":"arbeitsweise","gegenstand":"Stopfen unter Druck"},
+  {"text":"Das Werkzeug liegt verstreut auf dem Boden, Schlüssel und Hammer.","art":"weg_boden","gegenstand":"Werkzeug auf dem Boden"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Heute wird ein verlegter Abschnitt mit Druckluft auf Dichtheit geprüft ... Druck am Regler auf etwa sechs bar","sicher":true},
+  {"schritt":2,"stelle":"Stopfen aus Metall verschlossen, die mit Schrauben festgezogen werden","sicher":true},
+  {"schritt":3,"stelle":"Die Werte am Manometer werden auf einen Zettel notiert","sicher":true}
+ ]}

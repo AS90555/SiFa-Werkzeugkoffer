@@ -1,0 +1,33 @@
+{"id":"R038-06","name":"R038-06","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Honöl","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Senkrechte Honmaschine","bereich":"Fertigungshalle","personen":1,
+  "umgebung":["werkstatt","boden"],"angaben":{"last_kg":40},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["metallwerkstueck"]},
+   {"vorgang":"probelauf","ausfuehrung":"vollautomat","material":["anlage"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"vollautomat","material":["kuehlschmierstoff","nebel_aerosol"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["metallspaene"]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Honleisten sind schwer, sie werden von Hand eingesetzt.","fehlt":"Gewicht der Honleisten unbekannt; kein eigener Handhabungsschritt"},
+  {"text":"Die Lampe über der Maschine ist grau von Öl.","fehlt":"Keine ausdrückliche schwache Beleuchtung; Umgebung dunkel nicht gewählt"},
+  {"text":"Der Bediener trägt Handschuhe aus Stoff.","fehlt":"Nicht klar, ob ungeeignet; Mangel psa nicht sicher"},
+  {"text":"Der Maschinenbediener arbeitet dabei allein.","fehlt":"Unklar, ob außer Ruf- und Sichtweite; Alleinarbeit nicht gewählt"},
+  {"text":"es spritzt etwas aus der Tür","fehlt":"Kein sicherer Mangel, Dichtheit der Tür nicht beschrieben"},
+  {"text":"Das Werkstück, ein Zylinder aus Stahl, wiegt etwa vierzig Kilo und wird mit dem Kran zur Aufnahme gebracht.","fehlt":"Gewicht 40 kg als last_kg eingetragen; gilt für Kran, nicht für Griff von Hand"}
+ ],
+ "maengel":[
+  {"text":"Der Schlüsselschalter steckt beim Rüsten meist im Schloss","art":"schutzeinrichtung","gegenstand":"Schlüsselschalter der Tür"},
+  {"text":"der Boden ist glatt und mit einer Ölschicht überzogen","art":"weg_boden","gegenstand":"Boden an der Honmaschine"},
+  {"text":"Der Ölnebel steht über der Maschine, man riecht ihn deutlich.","art":"lueftung","gegenstand":"Absaugung des Ölnebels"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Er löst das Spannfutter ... stellt den Hub am Bedienfeld ein.","sicher":true},
+  {"schritt":2,"stelle":"tauscht die Honleisten gegen neue aus","sicher":true},
+  {"schritt":3,"stelle":"wird mit dem Kran zur Aufnahme gebracht","sicher":true},
+  {"schritt":4,"stelle":"macht der Bediener einen Probelauf mit geschlossener Tür","sicher":false},
+  {"schritt":5,"stelle":"Während die Maschine läuft, kreist Honöl im Kreislauf","sicher":false},
+  {"schritt":6,"stelle":"werden alle zwei Schichten mit einem Besen entfernt","sicher":true}
+ ]}
