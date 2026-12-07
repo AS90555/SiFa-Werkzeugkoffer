@@ -1,0 +1,64 @@
+{
+ "id": "R038-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Absturz von Plattform oder Leiter kommt in der Systemliste nicht vor; die Rückfrage zu Silos meint Verschüttung und Sauerstoffmangel, nicht diesen Absturz."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel-Eintrag zur nassen Plattform meint dieselbe Gefahr, Maßnahme Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Mangel-Eintrag zur provisorischen Big-Bag-Befestigung, Last sichern passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Holzstaub einatmen, Maßnahme Aufsaugen statt Abblasen passt zum aufgewirbelten Staub."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Brennbare Staubschicht auf den Bodenplatten, Reinigungsplan und Zündquellen passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Muskel- und Gelenkbelastung beim Schieber steht nicht in der Systemliste; die Rückfrage zu gleichförmiger Arbeit meint etwas anderes."
+  },
+  {
+   "nr": 7,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kein Lärmeintrag in der Systemliste."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll beschreibt keine Instandhaltung oder Störungsbeseitigung an der laufenden Anlage."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Eine Absaugung gibt es am Stutzen, aber der Schlauch hängt halb lose herunter.\""
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"einem Industriesauger, der nicht ganz dicht schließt\"."
+  }
+ ]
+}

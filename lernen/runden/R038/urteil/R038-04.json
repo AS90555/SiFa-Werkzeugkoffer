@@ -1,0 +1,84 @@
+{
+ "id": "R038-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Schweißrauch",
+   "grund": "Schweißen an den Montageplätzen, Absaugung und Atemschutz passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Augen- und Hautschaden durch optische Strahlung",
+   "grund": "Umstehender ohne Schutzschirm, Abschirmen und Schutzschild passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Hallenkran, schwebende Last, passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Quetschen oder Einziehen an der Biegemaschine ist in der Systemliste nicht abgedeckt."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kein Eintrag zu Staub vom Strahlen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm beim Strahlen, Gehörschutz passt."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Hoher Takt und Termine, passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Metallspäne, Schweißperlen und Rohrkanten."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Schweißen mit Funken und heißen Teilen."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "typisch",
+   "grund": "Schweißfunken in der Halle."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"zwei Schweißgeräte mit Schläuchen und Kabeln auf dem Boden\", \"Boden ist mit Schweißperlen und Metallspänen übersät\"."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Rohrbiegemaschine, Unterweisung und Betriebsanweisung."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Rohre liegen auf Böcken; Wegrollen oder lose Stapel werden nicht beschrieben."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"der andere steht ohne Schutzschirm daneben\"."
+  }
+ ]
+}

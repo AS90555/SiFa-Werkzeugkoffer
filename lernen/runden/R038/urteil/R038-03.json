@@ -1,0 +1,89 @@
+{
+ "id": "R038-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel-Eintrag nennt die nicht abgeböschte Wand ohne Verbau, Arbeit unterbrechen und sicher festlegen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Kranlast, niemand unter der schwebenden Last, passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Fahrzeuge an der Grubenkante: der einzige passende Eintrag (Arbeitsweise oder Lage) ist schon der Verschüttung zugeordnet und höchstens einer Wahrheit zuzuordnen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Mangel-Eintrag zum Kabel im Wasser, Betriebsmittel der Benutzung entziehen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kraftstoffdämpfe einatmen steht nicht in der Systemliste; Schweißrauch ist eine andere Gefahr."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Brand durch Restkraftstoff beim Schweißen, brennbare Stoffe aus dem Funkenbereich entfernen und Zündquellen passen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "grund": "Kälte, Wind, Nässe im Freien, Schutz gegen Witterung passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Rohre werden \"von Hand in die Grube gezogen\"."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Schweißrauch",
+   "urteil": "typisch",
+   "grund": "Verbindungen werden verschweißt, Rauch gehört typisch dazu."
+  },
+  {
+   "gefaehrdung": "Augen- und Hautschaden durch optische Strahlung",
+   "urteil": "typisch",
+   "grund": "Lichtbogenschweißen an der Grube."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Schweißen an Stahlrohren, Funken und heiße Teile."
+  },
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "typisch",
+   "grund": "Bagger und Anlieferfahrzeuge an der Baugrube."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"es ist kalt und windig\"."
+  },
+  {
+   "gefaehrdung": "Absturz aus der Höhe",
+   "urteil": "typisch",
+   "grund": "Zweieinhalb Meter tiefe Grube mit Zugang über die Kante."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Rohre hängen am Kran; lose gelagerte Rohre oder Stapel werden nicht beschrieben."
+  }
+ ]
+}

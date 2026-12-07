@@ -1,0 +1,73 @@
+{
+ "id": "R038-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Arbeit auf der Trittleiter über Kopf, Leiter nur für kurze Arbeiten und sicheres Arbeitsmittel passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Mangel-Eintrag zu offenen Schaltkästen und losen Kabeln, passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Verbrennung am warmen Kessel steht nicht in der Systemliste."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Gasansammlung mit Zündfunken, Zündquellen fernhalten und Explosionsschutz prüfen passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Aufgewirbelter Staub beim Reinigen, Saugen statt Abblasen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Mangel-Eintrag zur flackernden Leuchte, Beleuchtung instand setzen passt zum schlechten Sehen; das Anstoßen ist damit nur teilweise erfasst."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keinen Lärm."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Brennerwartung am Kessel, Abschalten und Sichern gehört dazu."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Auf dem Boden liegen Staub und Ölreste\", Dichtungen lose auf dem Boden."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Keine Last über Personen, Monteur arbeitet allein."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "urteil": "typisch",
+   "grund": "Arbeit über Kopf im engen Raum mit knapper Deckenhöhe."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Die Lüftung hat eine Öffnung unter der Tür, sie ist mit einer Pappe zugestellt.\""
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "R038-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Verfangen der Stoffhandschuhe an drehenden Teilen ist nicht erfasst; der Kühlschmierstoff-Eintrag nennt Handschuhe nur gegen Hautkontakt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangel-Eintrag zum steckenden Schlüsselschalter, genau derselbe Anlass."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Kranlast am Werkstück, passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kein Eintrag zum Heben schwerer Teile von Hand."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "grund": "Ölnebel, Kapselung und Absaugung passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel-Eintrag zum ölverschmierten Boden, passt."
+  },
+  {
+   "nr": 7,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kein Eintrag zur Beleuchtung."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Rüsten und Probelauf bei steckendem Schlüssel, Tür wird oft geöffnet."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Späne unter dem Tisch, Honleisten wechseln."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Der Ölnebel steht über der Maschine, man riecht ihn deutlich.\""
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Honmaschine, Rüsten allein, Unterweisung gehört dazu."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Probelauf nach dem Rüsten, Vorarbeiter schaut nur vorbei."
+  }
+ ]
+}

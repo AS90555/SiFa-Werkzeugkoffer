@@ -1,0 +1,58 @@
+{
+ "id": "R038-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "grund": "Druckprüfung mit Druckluft, Prüfling abschirmen und Abstand passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Der einzige passende Eintrag (gefährliche Arbeitsweise, Hammer) ist schon dem Graben zugeordnet; der Druck-Eintrag ist schon bei Gefährdung 1."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel-Eintrag zum nicht abgestützten Graben, sichere Arbeitsweise festlegen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Mangel-Eintrag zum Kabel über den Weg, Betriebsmittel prüfen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm des Kompressors, Gehörschutz passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel-Eintrag zum verstreuten Werkzeug, passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "unbegruendet",
+   "grund": "Keine scharfen Kanten im Protokoll."
+  },
+  {
+   "gefaehrdung": "Absturz aus der Höhe",
+   "urteil": "unbegruendet",
+   "grund": "Keine Öffnung im Boden beschrieben."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kompressor, Unterweisung und Betriebsanweisung."
+  }
+ ]
+}

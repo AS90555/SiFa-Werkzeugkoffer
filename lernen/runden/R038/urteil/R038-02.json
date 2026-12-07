@@ -1,0 +1,64 @@
+{
+ "id": "R038-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangel-Eintrag nennt genau die fehlende Schutzhaube der oberen Walze, Maßnahme passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einzug von Hand oder Arm",
+   "grund": "Einzug an der drehenden Rolle der Ziehbank, Maßnahmen Einzugsstelle verdecken und Abstand passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Offene Säurewanne, Abdecken, Säureschutz und Absaugung passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Entzündbare Flüssigkeit (Spiritus) an offener Flamme, Zündquellen fernhalten passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hitze unter dem Dach, Lüftung und Trinkpausen passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm am Walzwerk, Kapselung und Gehörschutz passen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Takt und tägliche Auswertung, Maßnahmen zur psychischen Belastung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Säurelösung und Spiritus als Gefahrstoffe, \"es riecht stechend\"."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebenes Walzwerk und Ziehbank, Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Die Wanne ist nicht abgedeckt, es riecht stechend.\""
+  }
+ ]
+}

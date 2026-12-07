@@ -1,0 +1,150 @@
+{
+ "runde": "R038",
+ "blind": true,
+ "regeln": 178,
+ "quote": 74,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 37,
+  "schritte": 34,
+  "maengel": 27
+ },
+ "faelle": [
+  {
+   "id": "R038-01",
+   "arbeitsplatz": "Entleeren des Staubsilos der Mahlanlage",
+   "branche": "Holz, Holzkohleherstellung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R038-02",
+   "arbeitsplatz": "Walzen und Ziehen von Silberblech",
+   "branche": "Metall, Silberwarenfertigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R038-03",
+   "arbeitsplatz": "Leitungsverlegung in der Baugrube",
+   "branche": "Metall, Tankstellenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R038-04",
+   "arbeitsplatz": "Vorfertigung von Rohrspulen in der Halle",
+   "branche": "Metall, Rohrleitungsbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R038-05",
+   "arbeitsplatz": "Brennerwartung im Heizungskeller",
+   "branche": "Metall, Heizungswartung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R038-06",
+   "arbeitsplatz": "Rüsten einer Honmaschine",
+   "branche": "Metall, Maschinenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R038-07",
+   "arbeitsplatz": "Prüfen der Rohre mit Druckluft vor Ort",
+   "branche": "Metall, Rohrleitungsbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R038-08",
+   "arbeitsplatz": "Reinigung und Wechsel der Ziehsteine",
+   "branche": "Metall, Drahtverarbeitung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 13,
+   "verfehlt": 7
+  },
+  "2": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 6,
+   "verfehlt": 2
+  },
+  "5": {
+   "getroffen": 5,
+   "verfehlt": 0
+  },
+  "6": {
+   "getroffen": 1,
+   "verfehlt": 1
+  },
+  "7": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "8": {
+   "getroffen": 3,
+   "verfehlt": 1
+  },
+  "9": {
+   "getroffen": 0,
+   "verfehlt": 2
+  },
+  "10": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "11": {
+   "getroffen": 3,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 74,
+  "getroffen": 40,
+  "rueckfrage": 0,
+  "verfehlt": 14,
+  "unbegruendet": 0,
+  "zBerechtigt": 15,
+  "zTypisch": 17,
+  "zUnbegruendet": 8
+ }
+}
