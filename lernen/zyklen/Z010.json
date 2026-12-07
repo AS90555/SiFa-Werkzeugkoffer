@@ -18,7 +18,8 @@
  },
  "runden": [
   "R038",
-  "R039"
+  "R039",
+  "R040"
  ],
  "versuche": {
   "R038:sprecher": 1,
@@ -28,9 +29,12 @@
   "R039:sprecher": 1,
   "R039:uebersetzer": 1,
   "R039:schiedsrichter": 1,
-  "R039:lueckenschliesser": 1
+  "R039:lueckenschliesser": 1,
+  "R040:sprecher": 1
  },
- "hinweise": [],
+ "hinweise": [
+  "Vor Runde 3: Nur noch 32 freie Arbeitsplätze im Vorrat. Für den nächsten Zyklus braucht es 32; Vorrat auffüllen."
+ ],
  "belegquoteZuBeginn": 56,
  "fertig": false
 }
