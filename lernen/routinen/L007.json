@@ -1,0 +1,17 @@
+{
+ "id": "L007",
+ "begonnen": "2026-12-08",
+ "schritt": "bericht",
+ "notizen": [
+  "Beleg-Stau: 85 Regeln ohne Beleg (Grenze 80). Gelernt wird erst wieder, wenn Beleg-Läufe aufgeholt haben.",
+  "Regelwerkstexte holen ging nicht: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+  "Beleg-Lauf ausgelassen: Die Regelwerkstexte fehlen in dieser Umgebung (/home/claude/regelwerk-text)."
+ ],
+ "vorrat": null,
+ "zyklus": null,
+ "beleglauf": null,
+ "fertig": true,
+ "freigabe": null,
+ "nachricht": "Werkzeugkoffer L007: ACHTUNG: Belege ausgefallen, Regelwerkstexte fehlten. Beleg-Stau: 85 Regeln ohne Beleg (Grenze 80). Kein Lernzyklus. 100/185 Regeln belegt.",
+ "beendet": "2026-12-08"
+}
