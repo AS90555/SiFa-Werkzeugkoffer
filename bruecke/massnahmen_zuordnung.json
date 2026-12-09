@@ -1,0 +1,1633 @@
+{
+ "stand": "2026-12-09",
+ "status": "vorschlag",
+ "hinweis": "Zuordnung der Maßnahmentexte aus Blatt 06 der GBU-Excel zum Maßnahmenkatalog der Bibliothek. Schlüssel ist ein Fingerabdruck des Textes (ohne Namen), damit kein betrieblicher Text im Repository steht. Vorschlag von Claude, Bestätigung durch Andre in Blatt 25 der Importdatei offen.",
+ "zuordnung": {
+  "27e461099def": {
+   "nr": [],
+   "sicherheit": "nur Merker CTS-Karte"
+  },
+  "f6a43dc723d8": {
+   "nr": [
+    "R82-M1",
+    "R103-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "475719a5de4d": {
+   "nr": [
+    "R54-M2",
+    "R120-M2",
+    "R96-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "d162041989f0": {
+   "nr": [
+    "R12-M2",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "982ec24b760a": {
+   "nr": [
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "64bb3a28b9d8": {
+   "nr": [
+    "R11-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "6f53c24d8dbe": {
+   "nr": [
+    "R16-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "e9c83ee35a74": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "630f9386e440": {
+   "nr": [
+    "R11-M1",
+    "R86-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "e373c19ffc42": {
+   "nr": [
+    "R85-M1",
+    "R18-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "2a110c8b666f": {
+   "nr": [
+    "R124-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "0e7a541abdd5": {
+   "nr": [
+    "R54-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "2fbb781d1763": {
+   "nr": [
+    "R21-M1",
+    "R13-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "0640c2917c7c": {
+   "nr": [
+    "R09-M1",
+    "R86-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "b6086cfc0490": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "76ebe5e813a0": {
+   "nr": [
+    "R11-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "9132ff99d159": {
+   "nr": [
+    "R82-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "e2f4b18229e0": {
+   "nr": [
+    "R103-M1",
+    "R108-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "1ea491e2310a": {
+   "nr": [
+    "R07-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "7e3b48b324fc": {
+   "nr": [
+    "R16-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "469419874b9c": {
+   "nr": [
+    "R16-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "3e64fe54db89": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "da264bd2533d": {
+   "nr": [
+    "R82-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "b9dc1ebf9dba": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "0c07e8b2c015": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "03d4dbdc5394": {
+   "nr": [
+    "R11-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "bf5cb2f48543": {
+   "nr": [
+    "R133-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "6d7d221ca4ed": {
+   "nr": [
+    "R09-M1",
+    "R86-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "fe8bac8833e1": {
+   "nr": [
+    "R18-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "9dfbda859156": {
+   "nr": [
+    "R92-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "d19bb5cc5f6a": {
+   "nr": [
+    "R21-M1",
+    "R74-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "0b420cb65e2d": {
+   "nr": [
+    "R09-M1",
+    "R84-M2",
+    "R86-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "064e9c048b2c": {
+   "nr": [
+    "R86-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "11281ad4a734": {
+   "nr": [
+    "R82-M1",
+    "R103-M1",
+    "R76-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "b3fd5f74bd74": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "0341ede0b2cb": {
+   "nr": [
+    "R08-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "1c4d29d1f2fa": {
+   "nr": [
+    "R82-M1",
+    "R117-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "27b779d884b3": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "f389d1e8c1a9": {
+   "nr": [
+    "R42-M1",
+    "R74-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "646df82bcf84": {
+   "nr": [
+    "R56-M1",
+    "R21-M3"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "6a93cbae07b6": {
+   "nr": [
+    "R82-M1",
+    "R14-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "012a806d375d": {
+   "nr": [
+    "R14-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "bb420280048b": {
+   "nr": [
+    "R11-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "2ba8a2e08f4c": {
+   "nr": [
+    "R133-M2",
+    "R12-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "4646eabb3a19": {
+   "nr": [
+    "R12-M3"
+   ],
+   "sicherheit": "sicher"
+  },
+  "cd8e26b7ad60": {
+   "nr": [
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "0e86471f26b0": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "cdee79958074": {
+   "nr": [
+    "R42-M1",
+    "R74-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "b21e749ba04c": {
+   "nr": [
+    "R56-M1",
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "31ddf24d0099": {
+   "nr": [
+    "R82-M1",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "ae075500ff1e": {
+   "nr": [
+    "R11-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "d2e6d12d4128": {
+   "nr": [
+    "R133-M2",
+    "R12-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "8d771d3afc35": {
+   "nr": [
+    "R133-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "a81ab77933cf": {
+   "nr": [
+    "R12-M3"
+   ],
+   "sicherheit": "sicher"
+  },
+  "4b9369ec3932": {
+   "nr": [
+    "R42-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "90ef8aeb9e24": {
+   "nr": [
+    "R12-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "64500549987a": {
+   "nr": [
+    "R133-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "2c0bfa2e7dd2": {
+   "nr": [
+    "R112-M1",
+    "R12-M3"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "e2f71d5baae3": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "8610bb7ce361": {
+   "nr": [
+    "R84-M2",
+    "R96-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "814cf57cac70": {
+   "nr": [
+    "R86-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "0c13c9e79b8f": {
+   "nr": [
+    "R74-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "76ee558b496a": {
+   "nr": [
+    "R120-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "9e3c005e4626": {
+   "nr": [
+    "R77-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "e652f7ca3e9d": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "20ac7e3a9fde": {
+   "nr": [
+    "R81-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "7201d7a12a2c": {
+   "nr": [
+    "R09-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "5301031a6f5c": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "3392adee2307": {
+   "nr": [
+    "R12-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "98a934c2c547": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "371faa7c9141": {
+   "nr": [
+    "R117-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "9c7e392a0456": {
+   "nr": [
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "a1ca3f40e4fd": {
+   "nr": [
+    "R86-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "6e4150dc7cc6": {
+   "nr": [
+    "R77-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "0f8f8d9c8621": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "4e1f4f8e3fb5": {
+   "nr": [
+    "R22-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "52bb2ed12f71": {
+   "nr": [
+    "R77-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "f7e9eac3db1e": {
+   "nr": [
+    "R09-M1",
+    "R86-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "8fd950faac55": {
+   "nr": [
+    "R54-M2",
+    "R95-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "3fac218d3d6a": {
+   "nr": [
+    "R16-M1",
+    "R21-M3"
+   ],
+   "sicherheit": "sicher"
+  },
+  "10fbb058c653": {
+   "nr": [
+    "R74-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "5f2d39425fc5": {
+   "nr": [
+    "R09-M1",
+    "R84-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "40ec00069abe": {
+   "nr": [
+    "R86-M2",
+    "R11-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "4c2e53045809": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "b049bc7a1ef8": {
+   "nr": [
+    "R72-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "47170760b9f1": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "74eaa8fb079a": {
+   "nr": [
+    "R04-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "5ad2f2c37c54": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "2192865dd4f1": {
+   "nr": [
+    "R107-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "996f1cb93133": {
+   "nr": [
+    "R76-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "7b945530f35a": {
+   "nr": [
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "49b200148f76": {
+   "nr": [
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "fe275cbc3994": {
+   "nr": [
+    "R07-M2",
+    "R07-M3"
+   ],
+   "sicherheit": "sicher"
+  },
+  "0e8ffb30ff0c": {
+   "nr": [
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "77f462913f57": {
+   "nr": [
+    "R64-M2",
+    "R76-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "bca80d95e866": {
+   "nr": [
+    "R40-M2",
+    "R01-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "0b0961ce052e": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "35a5592c54c3": {
+   "nr": [
+    "R82-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "6d04c1ef0a6c": {
+   "nr": [
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "a45334da0d1c": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "7268a1b61447": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "b4cc3832319e": {
+   "nr": [
+    "R12-M3"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "c1fb9e379544": {
+   "nr": [
+    "R08-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "84a976b02dd3": {
+   "nr": [
+    "R08-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "ccb01e389a33": {
+   "nr": [
+    "R42-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "699672243dae": {
+   "nr": [
+    "R94-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "fce711818aec": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "98a68785a176": {
+   "nr": [
+    "R54-M2",
+    "R120-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "80fff7414407": {
+   "nr": [
+    "R54-M2",
+    "R120-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "288d58952c6d": {
+   "nr": [
+    "R54-M2",
+    "R120-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "2719215f087d": {
+   "nr": [
+    "R12-M2",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "784c6d01693d": {
+   "nr": [
+    "R133-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "223fccd2d920": {
+   "nr": [
+    "R78-M2",
+    "R112-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "852709860c12": {
+   "nr": [
+    "R82-M1",
+    "R117-M2",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "5d07e2536e38": {
+   "nr": [
+    "R42-M1",
+    "R82-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "1d54f67ac385": {
+   "nr": [
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "fbcca727d37c": {
+   "nr": [
+    "R82-M1",
+    "R14-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "791719bbef2f": {
+   "nr": [
+    "R96-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "0dc705d0ba04": {
+   "nr": [
+    "R96-M1",
+    "R54-M2",
+    "R50-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "4464d72ed4ad": {
+   "nr": [
+    "R22-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "a5d53365b493": {
+   "nr": [
+    "R88-M1",
+    "R18-M2",
+    "R96-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "6181799c7106": {
+   "nr": [
+    "R11-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "5b31c0e2cef0": {
+   "nr": [
+    "R72-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "78b80fdc7e94": {
+   "nr": [
+    "R117-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "a71b0c59c00f": {
+   "nr": [
+    "R12-M1",
+    "R133-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "cc7aa0bd2ee7": {
+   "nr": [
+    "R78-M1",
+    "R12-M3"
+   ],
+   "sicherheit": "sicher"
+  },
+  "968aed046d5c": {
+   "nr": [
+    "R82-M1",
+    "R103-M1",
+    "R76-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "dc0b94eb01ed": {
+   "nr": [
+    "R103-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "c86c87debc69": {
+   "nr": [
+    "R54-M2",
+    "R120-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "d9e948c14a8a": {
+   "nr": [
+    "R54-M2",
+    "R95-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "465acb9d1279": {
+   "nr": [
+    "R120-M2",
+    "R89-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "5149cbf8ea97": {
+   "nr": [
+    "R79-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "d065875d68e6": {
+   "nr": [
+    "R79-M1",
+    "R79-M3"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "0bf4bc115bcf": {
+   "nr": [
+    "R42-M1",
+    "R82-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "b3e23e6dc653": {
+   "nr": [
+    "R42-M2",
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "a3e0a803ebef": {
+   "nr": [
+    "R82-M1",
+    "R117-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "0ff1626d1c19": {
+   "nr": [
+    "R96-M1",
+    "R54-M2",
+    "R120-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "e367928d10eb": {
+   "nr": [
+    "R22-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "5b987a34165c": {
+   "nr": [
+    "R88-M1",
+    "R18-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "bbd23a34ac3f": {
+   "nr": [
+    "R11-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "44b697f03560": {
+   "nr": [
+    "R72-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "e1f98fa8e97f": {
+   "nr": [
+    "R12-M2",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "7fee3b9b8817": {
+   "nr": [
+    "R12-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "5a50cd2941d4": {
+   "nr": [
+    "R78-M1",
+    "R12-M3"
+   ],
+   "sicherheit": "sicher"
+  },
+  "69759bea3fae": {
+   "nr": [
+    "R82-M1",
+    "R76-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "f50dde166d1c": {
+   "nr": [
+    "R103-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "ce343b12d8f3": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "e9523d283a09": {
+   "nr": [
+    "R67-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "acd880e84d53": {
+   "nr": [
+    "R16-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "cb884af21f01": {
+   "nr": [
+    "R113-M2",
+    "R113-M1",
+    "R13-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "fe9d2a0b2243": {
+   "nr": [
+    "R54-M2",
+    "R13-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "234d9016882c": {
+   "nr": [
+    "R54-M2",
+    "R95-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "54cd8979bdeb": {
+   "nr": [
+    "R120-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "07924b101ee5": {
+   "nr": [
+    "R89-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "786b7ca5970c": {
+   "nr": [
+    "R82-M1",
+    "R14-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "e37abeb4ca72": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "fc2b117c6eec": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "a7adc391c9c1": {
+   "nr": [
+    "R82-M1",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "4ebadf0cb18f": {
+   "nr": [
+    "R133-M2",
+    "R14-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "3a0816a29961": {
+   "nr": [
+    "R120-M2",
+    "R96-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "c4c1c590f304": {
+   "nr": [
+    "R12-M2",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "2bb9e62b49a1": {
+   "nr": [
+    "R12-M3"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "5cbab5036b6d": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "d2f4826cc616": {
+   "nr": [
+    "R16-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "413f361c9dbb": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "b7c0bb00130e": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "193a039a2201": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "439713d94276": {
+   "nr": [
+    "R33-M1",
+    "R82-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "ff0fa7d975ae": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "104e36af0df0": {
+   "nr": [
+    "R111-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "46b587b47f92": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "d2240ab0ef02": {
+   "nr": [
+    "R106-M1",
+    "R76-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "93ce2ef7e782": {
+   "nr": [
+    "R82-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "9a133e49aee2": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "2599383030d8": {
+   "nr": [
+    "R82-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "83ce6260f1ce": {
+   "nr": [
+    "R106-M1",
+    "R76-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "c3a10aafcc13": {
+   "nr": [
+    "R82-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "58f513c81b52": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "f1ae4aff0ee3": {
+   "nr": [
+    "R42-M1",
+    "R74-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "6bda88961aca": {
+   "nr": [
+    "R56-M1",
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "5954dcff96ca": {
+   "nr": [
+    "R82-M1",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "c7edb9fd9ae2": {
+   "nr": [
+    "R07-M3",
+    "R14-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "0c8c2ffc9723": {
+   "nr": [
+    "R12-M2",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "808a010a4ba8": {
+   "nr": [
+    "R133-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "676bf811da46": {
+   "nr": [
+    "R26-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "242b1238be46": {
+   "nr": [
+    "R42-M1",
+    "R120-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "a6fb8a313615": {
+   "nr": [
+    "R82-M1",
+    "R103-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "34eaef07cb19": {
+   "nr": [
+    "R12-M2",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "6c1ca62c789a": {
+   "nr": [
+    "R08-M1",
+    "R82-M1",
+    "R103-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "bc68c749c181": {
+   "nr": [
+    "R76-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "55e3844057e8": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "41eeb20d037e": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "07540346ba50": {
+   "nr": [
+    "R133-M2",
+    "R12-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "6df497a80cac": {
+   "nr": [
+    "R12-M2",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "31be6ab6425d": {
+   "nr": [
+    "R64-M2",
+    "R76-M3"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "7e044a035695": {
+   "nr": [
+    "R90-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "833310eeb029": {
+   "nr": [
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "a5e4c3dffd5d": {
+   "nr": [
+    "R56-M1",
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "10d84dd4a109": {
+   "nr": [
+    "R14-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "8efa3a525e48": {
+   "nr": [
+    "R11-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "6eedeee6e350": {
+   "nr": [
+    "R12-M2",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "35daab92cb97": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "1e66ed0c5774": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "f55707007160": {
+   "nr": [
+    "R72-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "aa17519776ae": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "4b62cebba06b": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "6d5be09cec76": {
+   "nr": [
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "466fda7a6f2c": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "76fa8d178335": {
+   "nr": [
+    "R69-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "b5e2e8c0eb62": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "b41a63c835ab": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "61cc60692cde": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "cbb4943869de": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "aea0d9c0f495": {
+   "nr": [
+    "R69-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "3aa6dff9e156": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "2507cd988dbd": {
+   "nr": [
+    "R12-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "3a4a62a3a870": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "01872c79a9ff": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "2ffdd7a2f848": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "3d6092ea30de": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "91cdef7812ae": {
+   "nr": [
+    "R67-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "4a4a69c9dca1": {
+   "nr": [
+    "R04-M3"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "11ee04e58a7c": {
+   "nr": [
+    "R106-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "bfce6a698f5d": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "4b9503f706e7": {
+   "nr": [
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "b961b9b1364e": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "f83b44801494": {
+   "nr": [
+    "R88-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "154b03362f55": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "6698b417b3a4": {
+   "nr": [
+    "R90-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "d6959e203efa": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "7abbfc1cd45e": {
+   "nr": [
+    "R99-M1",
+    "R42-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "d6c720f0deef": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "d26bfe8e9102": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "efe62d1cef0a": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "90a7dda933de": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "4e01de62bf54": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "289a3eb9b18a": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "83c9b158ea21": {
+   "nr": [
+    "R45-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "3f285d219687": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "72a3e40c68ab": {
+   "nr": [
+    "R113-M1",
+    "R74-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "06b0c4e78895": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "fb9e7c209df6": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "4b8178fe9035": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "14514d568fa8": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "f11651c2e9db": {
+   "nr": [
+    "R67-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "a0660053f6f6": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "96f656fe6562": {
+   "nr": [
+    "R16-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "afa7e18e13d0": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "af0d8c131340": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "4f7fd5bd569c": {
+   "nr": [
+    "R76-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "9d8fc95e9b8e": {
+   "nr": [
+    "R96-M2",
+    "R09-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "754316846f32": {
+   "nr": [
+    "R96-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "9924a9e6233b": {
+   "nr": [
+    "R96-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "c73634da74e0": {
+   "nr": [
+    "R12-M2",
+    "R133-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "fe6153f11e5d": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "2aff0b9c48e4": {
+   "nr": [
+    "R95-M2"
+   ],
+   "sicherheit": "sicher"
+  },
+  "844fb544d8d8": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "3a94777d5e59": {
+   "nr": [
+    "R90-M1",
+    "R106-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "f50981adcead": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "1ecc8d7211ff": {
+   "nr": [
+    "R69-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "6b8b953a0bf4": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "a3828ac52d41": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "74c8660a5267": {
+   "nr": [
+    "R129-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "b02a5201e04f": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "3a7a024429a1": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "54695b60e9e6": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "a4d51b5c9a54": {
+   "nr": [
+    "R11-M1"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "617e17f18780": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "fad55aec6e74": {
+   "nr": [
+    "R65-M2",
+    "R65-M1",
+    "R65-M3"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "a1dccd92520c": {
+   "nr": [
+    "R120-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "57f1ad372958": {
+   "nr": [
+    "R86-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "83f256117226": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "c4df63b1227d": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "1c9bd84d9503": {
+   "nr": [
+    "R42-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "6a2e06fc0959": {
+   "nr": [
+    "R42-M1",
+    "R120-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "e59330dec381": {
+   "nr": [],
+   "sicherheit": "kein Treffer"
+  },
+  "e32b15351184": {
+   "nr": [
+    "R42-M1"
+   ],
+   "sicherheit": "sicher"
+  },
+  "73b82f4dd209": {
+   "nr": [
+    "R07-M1",
+    "R40-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "5771167402d3": {
+   "nr": [
+    "R92-M2"
+   ],
+   "sicherheit": "unsicher"
+  },
+  "5caa53794d7a": {
+   "nr": [
+    "R56-M1",
+    "R56-M2",
+    "R13-M1"
+   ],
+   "sicherheit": "sicher"
+  }
+ }
+}

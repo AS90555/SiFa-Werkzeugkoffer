@@ -5,7 +5,7 @@ Die GBU-Excel bleibt die Oberfläche im Werk. Die Bibliothek ist das Gehirn dahi
 ## Kreislauf
 
 1. **Excel → Paket:** `python3 bruecke/excel_paket.py <GBU_Fundamentstruktur.xlsx> bruecke/pakete/fensterwerk-excel.json`
-   Quelle ist die anonymisierte Fassung der Excel (Musterwerk, Namen als N. N.). Übernommen werden Arbeitsplatz-Kennung und -Bezeichnung, Teilbereich, Lärmwert, Ablauf, Tätigkeiten, Arbeitsmittel mit Werkzeugen, Gefahrstoffe und die bisherige Beurteilung (ja/nein je G-Nummer mit Feststellung). Nicht übernommen: Führungskräfte, Verantwortliche, Termine, das Blatt mit Mitarbeiternamen. Namenskürzel in Texten werden durch „[Name]“ ersetzt.
+   Quelle ist die aktuelle Arbeits-Excel (seit 09.12.2026, Andre: im Fensterwerk wird mit der nicht anonymisierten Fassung gearbeitet). Die Excel selbst kommt nie ins Repository; das Paket ersetzt Namenskürzel durch „[Name]“ und Firmennamen durch „[Firma]“. Übernommen werden Arbeitsplatz-Kennung und -Bezeichnung, Teilbereich, Lärmwert, Ablauf, Tätigkeiten, Arbeitsmittel mit Werkzeugen, Gefahrstoffe und die bisherige Beurteilung (ja/nein je G-Nummer mit Feststellung). Nicht übernommen: Führungskräfte, Verantwortliche, Termine, das Blatt mit Mitarbeiternamen. Namenskürzel in Texten werden durch „[Name]“ ersetzt.
 2. **Paket → Fall → Auswertung:** `node bruecke/lauf.js`
    Übersetzt jeden Arbeitsplatz über `zuordnung.json` in einen Fall, rechnet ohne KI und schreibt den Abgleich (`ausgabe/bruecke/abgleich.md`) und die Vorschläge (`ausgabe/bruecke/vorschlaege.json`).
 3. **Vorschläge → Excel:** `python3 bruecke/vorschlaege_xlsx.py <GBU_Fundamentstruktur.xlsx> <Importdatei.xlsx>`
@@ -34,3 +34,12 @@ Die Bibliothek führt das Fachwissen, das System erzeugt die GBU-Excel je Branch
 4. **Prüfen:** `python3 bruecke/pruefen.py <Muster-Vorlage.xlsx> <Ziel.xlsx>` – jede Datenzeile trägt die Formeln der Vorlage, Auswahllisten und bedingte Formate sind vollständig und reichen bis ans Tabellenende.
 
 Bewertung: Schwere je Gefährdung und Wahrscheinlichkeit aus der Häufigkeit stehen in `bibliothek/bewertung.json` (Entwurf, geeicht an 22 Bewertungen der Fachkraft: Risikoklasse in 19 Fällen gleich). Bestätigt wird im Audit anhand der Arbeitsplatzkarte.
+
+## Maßnahmen mit amtlicher Quelle (seit 09.12.2026)
+
+`python3 bruecke/quellen_import.py <GBU_Fundamentstruktur.xlsx> <Importdatei.xlsx>` (vorher `node bruecke/lauf.js`)
+
+- **24_Maßnahmenkatalog:** nur Regeln mit geprüftem Beleg und Andres Freigabe; je Maßnahme Dokument und Fundstelle. Maßnahmen mit `fundstelle: keine` heißen „fachliche Empfehlung, ohne amtliche Fundstelle“.
+- **25_Maßnahmen_Zuordnung:** jeder verschiedene Maßnahmentext aus Blatt 06 einmal, mit bis zu drei Katalogmaßnahmen; die Quelle rechnet sich per Formel aus dem Katalog. Die Zuordnung steht in `massnahmen_zuordnung.json`, Schlüssel ist ein Fingerabdruck des bereinigten Textes, damit kein betrieblicher Text im Repository steht. Neue Texte bekommen einen Wortvergleich als Vorschlag.
+- **26_Zeilen_06:** je GM-Zeile der Merker „auf CTS-Karte“ und, wo nur der Merker steht, konkrete Maßnahmen der Bibliothek für diesen Arbeitsplatz.
+- In der Excel nennt die Spalte „Regel / Quelle“ immer das amtliche Dokument, nie eine Regelnummer des Systems (Andre, 09.12.2026).

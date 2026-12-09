@@ -124,8 +124,8 @@
   },
   {
    "nr": 4,
-   "name": "A1.1.040 Holz einstapeln",
-   "kennung": "A1.1.040",
+   "name": "A2.1.040 Holz einstapeln",
+   "kennung": "A2.1.040",
    "bereich": "Zuschnitt, Holzlager",
    "umgebung": [
     "halle",
@@ -180,6 +180,13 @@
     },
     {
      "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [
       "schneidwerkzeug"
      ],
      "vorgang": "werkzeug_wechseln",
@@ -226,10 +233,32 @@
     },
     {
      "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
       "anlage"
      ],
      "vorgang": "sonderbetrieb",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -255,10 +284,40 @@
     },
     {
      "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
       "anlage"
      ],
      "vorgang": "sonderbetrieb",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030",
+      "gs-0027"
+     ]
     }
    ]
   },
@@ -284,10 +343,32 @@
     },
     {
      "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
       "anlage"
      ],
      "vorgang": "sonderbetrieb",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -313,10 +394,40 @@
     },
     {
      "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
       "anlage"
      ],
      "vorgang": "sonderbetrieb",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030",
+      "gs-0027"
+     ]
     }
    ]
   },
@@ -336,6 +447,38 @@
      ],
      "vorgang": "werkzeug_wechseln",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030",
+      "gs-0027",
+      "gs-0003"
+     ]
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0031"
+     ]
     }
    ]
   },
@@ -366,7 +509,59 @@
      "vorgang": "spachteln",
      "ausfuehrung": "von_hand",
      "stoffe": [
-      "gs-0018"
+      "gs-0018",
+      "gs-0036"
+     ]
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
      ]
     }
    ]
@@ -396,7 +591,61 @@
       "spachtel"
      ],
      "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0036"
+     ]
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -425,7 +674,61 @@
       "spachtel"
      ],
      "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0036"
+     ]
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -454,7 +757,61 @@
       "spachtel"
      ],
      "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0036"
+     ]
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -483,7 +840,61 @@
       "spachtel"
      ],
      "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0036"
+     ]
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -512,12 +923,142 @@
       "spachtel"
      ],
      "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0036"
+     ]
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
   {
    "nr": 17,
+   "name": "A2.2.130 Schulungsarbeitsplatz",
+   "kennung": "A2.2.130",
+   "bereich": "Hauptprofilierung",
+   "umgebung": [
+    "halle",
+    "laerm_umgebung"
+   ],
+   "angaben": {
+    "laerm_db": 90
+   },
+   "schritte": [
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "spachtel"
+     ],
+     "vorgang": "spachteln",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0036"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 18,
    "name": "A2.2.140 Aufgabe Schleifstrecke",
    "kennung": "A2.2.140",
    "bereich": "Hauptprofilierung",
@@ -545,15 +1086,45 @@
     },
     {
      "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
       "anlage"
      ],
      "vorgang": "sonderbetrieb",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030",
+      "gs-0027"
+     ]
     }
    ]
   },
   {
-   "nr": 18,
+   "nr": 19,
    "name": "A2.2.150 Imprägnierung",
    "kennung": "A2.2.150",
    "bereich": "Hauptprofilierung",
@@ -574,15 +1145,37 @@
     },
     {
      "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
       "anlage"
      ],
      "vorgang": "sonderbetrieb",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
   {
-   "nr": 19,
+   "nr": 20,
    "name": "A2.2.160 IR Trocknung",
    "kennung": "A2.2.160",
    "bereich": "Hauptprofilierung",
@@ -603,38 +1196,14 @@
     },
     {
      "material": [
-      "anlage"
-     ],
-     "vorgang": "sonderbetrieb",
-     "ausfuehrung": "von_hand"
-    }
-   ]
-  },
-  {
-   "nr": 20,
-   "name": "A2.2.170 Fladder",
-   "kennung": "A2.2.170",
-   "bereich": "Hauptprofilierung",
-   "umgebung": [
-    "halle",
-    "laerm_umgebung"
-   ],
-   "angaben": {
-    "laerm_db": 85
-   },
-   "schritte": [
-    {
-     "material": [
       "rahmen"
      ],
-     "vorgang": "schleifen",
-     "ausfuehrung": "handmaschine"
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
     },
     {
-     "material": [
-      "spachtel"
-     ],
-     "vorgang": "spachteln",
+     "material": [],
+     "vorgang": "abblasen",
      "ausfuehrung": "von_hand"
     },
     {
@@ -643,6 +1212,16 @@
      ],
      "vorgang": "sonderbetrieb",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -708,10 +1287,44 @@
     },
     {
      "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
       "anlage"
      ],
      "vorgang": "sonderbetrieb",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -1607,7 +2220,7 @@
    "nr": 56,
    "name": "A2.6.010 Glaspuffer",
    "kennung": "A2.6.010",
-   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "bereich": "Flügelmontage/ Verglasung GESP wa",
    "umgebung": [
     "halle"
    ],
@@ -1633,6 +2246,33 @@
      ],
      "vorgang": "heben",
      "ausfuehrung": "hebezeug"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -1640,7 +2280,7 @@
    "nr": 57,
    "name": "A2.6.020 Dichtungseinzug",
    "kennung": "A2.6.020",
-   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "bereich": "Flügelmontage/ Verglasung GESP wa",
    "umgebung": [
     "halle"
    ],
@@ -1662,12 +2302,30 @@
     },
     {
      "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
       "spruehdose"
      ],
      "vorgang": "spruehen",
      "ausfuehrung": "von_hand",
      "stoffe": [
-      "gs-0004"
+      "gs-0004",
+      "gs-0031"
      ]
     },
     {
@@ -1679,6 +2337,16 @@
      "stoffe": [
       "gs-0001"
      ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -1686,7 +2354,7 @@
    "nr": 58,
    "name": "A2.6.030 Flügelanschlag",
    "kennung": "A2.6.030",
-   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "bereich": "Flügelmontage/ Verglasung GESP wa",
    "umgebung": [
     "halle"
    ],
@@ -1705,6 +2373,50 @@
      ],
      "vorgang": "handhaben",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0031"
+     ]
     }
    ]
   },
@@ -1712,7 +2424,7 @@
    "nr": 59,
    "name": "A2.6.040 Beschlagssondermontage - Brandschutz - inaktiver Hochzeit Holz AP",
    "kennung": "A2.6.040",
-   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "bereich": "Flügelmontage/ Verglasung GESP wa",
    "umgebung": [
     "halle"
    ],
@@ -1738,7 +2450,7 @@
    "nr": 60,
    "name": "A2.6.050 Primern",
    "kennung": "A2.6.050",
-   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "bereich": "Flügelmontage/ Verglasung GESP wa",
    "umgebung": [
     "halle"
    ],
@@ -1755,6 +2467,16 @@
      "material": [],
      "vorgang": "hoehenarbeit",
      "ausfuehrung": "leiter"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
     }
    ]
   },
@@ -1762,7 +2484,7 @@
    "nr": 61,
    "name": "A2.6.060 Flügelclips",
    "kennung": "A2.6.060",
-   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "bereich": "Flügelmontage/ Verglasung GESP wa",
    "umgebung": [
     "halle"
    ],
@@ -1781,6 +2503,41 @@
      ],
      "vorgang": "handhaben",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0031"
+     ]
     }
    ]
   },
@@ -1788,7 +2545,7 @@
    "nr": 62,
    "name": "A2.6.070 KBA",
    "kennung": "A2.6.070",
-   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "bereich": "Flügelmontage/ Verglasung GESP wa",
    "umgebung": [
     "halle"
    ],
@@ -1807,6 +2564,41 @@
      ],
      "vorgang": "handhaben",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0031"
+     ]
     }
    ]
   },
@@ -1814,7 +2606,7 @@
    "nr": 63,
    "name": "A2.6.080 Glasrandreinigung",
    "kennung": "A2.6.080",
-   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "bereich": "Flügelmontage/ Verglasung GESP wa",
    "umgebung": [
     "halle"
    ],
@@ -1826,6 +2618,22 @@
      ],
      "vorgang": "reinigen_hand",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0025",
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -1833,7 +2641,7 @@
    "nr": 64,
    "name": "A2.6.090 Klebeanlage",
    "kennung": "A2.6.090",
-   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "bereich": "Flügelmontage/ Verglasung GESP wa",
    "umgebung": [
     "halle"
    ],
@@ -1845,6 +2653,37 @@
      ],
      "vorgang": "reinigen_hand",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "kleber_2k"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0022",
+      "gs-0023"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -1852,7 +2691,7 @@
    "nr": 65,
    "name": "A2.6.100 Glasklötze, Kontrolle Verkleben, Montage Alu",
    "kennung": "A2.6.100",
-   "bereich": "Flügelmontage / Verglasung GESP wa",
+   "bereich": "Flügelmontage/ Verglasung GESP wa",
    "umgebung": [
     "halle"
    ],
@@ -1869,6 +2708,59 @@
      "material": [],
      "vorgang": "hoehenarbeit",
      "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "kleber_2k"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0022",
+      "gs-0023"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0027",
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -2069,6 +2961,52 @@
      ],
      "vorgang": "senken",
      "ausfuehrung": "hubsenkstation"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0031"
+     ]
     }
    ]
   },
@@ -2095,6 +3033,64 @@
      ],
      "vorgang": "handhaben",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "senken",
+     "ausfuehrung": "hubsenkstation"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "kleber_1k"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0028"
+     ]
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
     }
    ]
   },
@@ -2126,6 +3122,64 @@
      "material": [],
      "vorgang": "hoehenarbeit",
      "ausfuehrung": "hubarbeitsbuehne"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "senken",
+     "ausfuehrung": "hubsenkstation"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "kleber_1k"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0028"
+     ]
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
     }
    ]
   },
@@ -2157,6 +3211,48 @@
      "material": [],
      "vorgang": "hoehenarbeit",
      "ausfuehrung": "leiter"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "hubarbeitsbuehne"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -2183,6 +3279,48 @@
      ],
      "vorgang": "handhaben",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "hubarbeitsbuehne"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -2219,6 +3357,50 @@
      "material": [],
      "vorgang": "hoehenarbeit",
      "ausfuehrung": "hubarbeitsbuehne"
+    },
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -2250,6 +3432,55 @@
      "material": [],
      "vorgang": "hoehenarbeit",
      "ausfuehrung": "leiter"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "hubarbeitsbuehne"
+    },
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -2297,6 +3528,51 @@
      ],
      "vorgang": "heben",
      "ausfuehrung": "hebezeug"
+    },
+    {
+     "material": [],
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "hubarbeitsbuehne"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "kleber_1k"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0028"
+     ]
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
     }
    ]
   },
@@ -2326,12 +3602,64 @@
     },
     {
      "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
       "spruehdose"
      ],
      "vorgang": "spruehen",
      "ausfuehrung": "von_hand",
      "stoffe": [
       "gs-0004"
+     ]
+    },
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0002"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0003",
+      "gs-0030"
      ]
     }
    ]
@@ -2359,6 +3687,75 @@
      ],
      "vorgang": "handhaben",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0002"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0003",
+      "gs-0030"
+     ]
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0004"
+     ]
     }
    ]
   },
@@ -2392,6 +3789,41 @@
      ],
      "vorgang": "heben",
      "ausfuehrung": "hebezeug"
+    },
+    {
+     "material": [
+      "wagen_gefuellt"
+     ],
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0025",
+      "gs-0027"
+     ]
     }
    ]
   },
@@ -2411,6 +3843,37 @@
      ],
      "vorgang": "eintreiben",
      "ausfuehrung": "druckluft_klammergeraet"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0004"
+     ]
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0027",
+      "gs-0025"
+     ]
     }
    ]
   },
@@ -2773,6 +4236,77 @@
      ],
      "vorgang": "heben",
      "ausfuehrung": "hebezeug"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer"
+    },
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030"
+     ]
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
+    },
+    {
+     "material": [
+      "kleber_1k"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0028"
+     ]
+    },
+    {
+     "material": [
+      "lack"
+     ],
+     "vorgang": "lackieren",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0002"
+     ]
     }
    ]
   },
@@ -2844,6 +4378,78 @@
      ],
      "vorgang": "handhaben",
      "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "rahmen"
+     ],
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug"
+    },
+    {
+     "material": [],
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer"
+    },
+    {
+     "material": [
+      "beschlag"
+     ],
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine"
+    },
+    {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "anlage"
+     ],
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand"
+    },
+    {
+     "material": [
+      "loesemittel"
+     ],
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0030",
+      "gs-0027"
+     ]
+    },
+    {
+     "material": [
+      "spruehdose"
+     ],
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0004"
+     ]
+    },
+    {
+     "material": [
+      "kleber_1k"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0028"
+     ]
+    },
+    {
+     "material": [
+      "sekundenkleber"
+     ],
+     "vorgang": "kleben",
+     "ausfuehrung": "von_hand",
+     "stoffe": [
+      "gs-0001"
+     ]
     }
    ]
   },
@@ -3267,6 +4873,11 @@
      "ausfuehrung": "stationaer_handvorschub"
     },
     {
+     "material": [],
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand"
+    },
+    {
      "material": [
       "anlage"
      ],
@@ -3542,7 +5153,7 @@
    "nr": 114,
    "name": "A2.14.010 Anschlag",
    "kennung": "A2.14.010",
-   "bereich": "Sonderbau, Haustür, PSK",
+   "bereich": "Sonderbau, Haustüren, PSK",
    "umgebung": [
     "halle"
    ],
@@ -3568,7 +5179,7 @@
    "nr": 115,
    "name": "A2.14.020 Hochzeit",
    "kennung": "A2.14.020",
-   "bereich": "Sonderbau, Haustür, PSK",
+   "bereich": "Sonderbau, Haustüren, PSK",
    "umgebung": [
     "halle"
    ],
@@ -3594,7 +5205,7 @@
    "nr": 116,
    "name": "A2.14.030 Beschlagsmontage",
    "kennung": "A2.14.030",
-   "bereich": "Sonderbau, Haustür, PSK",
+   "bereich": "Sonderbau, Haustüren, PSK",
    "umgebung": [
     "halle"
    ],
@@ -3625,7 +5236,7 @@
    "nr": 117,
    "name": "A2.14.040 Verglasung",
    "kennung": "A2.14.040",
-   "bereich": "Sonderbau, Haustür, PSK",
+   "bereich": "Sonderbau, Haustüren, PSK",
    "umgebung": [
     "halle"
    ],
@@ -3658,7 +5269,7 @@
    "nr": 118,
    "name": "A2.14.050 Versiegeln",
    "kennung": "A2.14.050",
-   "bereich": "Sonderbau, Haustür, PSK",
+   "bereich": "Sonderbau, Haustüren, PSK",
    "umgebung": [
     "halle"
    ],
@@ -3689,7 +5300,7 @@
    "nr": 119,
    "name": "A2.14.060 Endkontrolle",
    "kennung": "A2.14.060",
-   "bereich": "Sonderbau, Haustür, PSK",
+   "bereich": "Sonderbau, Haustüren, PSK",
    "umgebung": [
     "halle"
    ],
@@ -4927,8 +6538,54 @@
    "h": []
   },
   {
+   "id": "gs-0030",
+   "name": "Reiniger (Sammelbegriff)",
+   "material": "loesemittel",
+   "h": []
+  },
+  {
+   "id": "gs-0027",
+   "name": "Brennspiritus",
+   "material": "loesemittel",
+   "h": []
+  },
+  {
+   "id": "gs-0031",
+   "name": "Spraydosen (Sammelbegriff)",
+   "material": "spruehdose",
+   "h": []
+  },
+  {
+   "id": "gs-0003",
+   "name": "Korrektur-Anlöser",
+   "material": "loesemittel",
+   "h": [
+    "H225",
+    "H304",
+    "H319",
+    "H336",
+    "H411"
+   ],
+   "sdb": {
+    "version": "laut Excel unbekannt",
+    "datum": "2021-07-27"
+   }
+  },
+  {
    "id": "gs-0018",
    "name": "Förch 2K-Füllspachtel",
+   "material": "spachtel",
+   "h": []
+  },
+  {
+   "id": "gs-0001",
+   "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
+   "material": "sekundenkleber",
+   "h": []
+  },
+  {
+   "id": "gs-0036",
+   "name": "Füllspachtel (Sammelbegriff)",
    "material": "spachtel",
    "h": []
   },
@@ -4967,37 +6624,9 @@
    }
   },
   {
-   "id": "gs-0001",
-   "name": "COSMOPLAST 515 / COSMO CA-500.130, Cyanacrylat-Sekundenklebstoff",
-   "material": "sekundenkleber",
-   "h": []
-  },
-  {
-   "id": "gs-0002",
-   "name": "Lack/Farbe für Ausbesserung",
-   "material": "lack",
-   "h": []
-  },
-  {
-   "id": "gs-0003",
-   "name": "Korrektur-Anlöser",
+   "id": "gs-0025",
+   "name": "Sika Cleaner P",
    "material": "loesemittel",
-   "h": [
-    "H225",
-    "H304",
-    "H319",
-    "H336",
-    "H411"
-   ],
-   "sdb": {
-    "version": "laut Excel unbekannt",
-    "datum": "2021-07-27"
-   }
-  },
-  {
-   "id": "gs-0005",
-   "name": "Acrylspachtel",
-   "material": "spachtel",
    "h": []
   },
   {
@@ -5013,15 +6642,21 @@
    "h": []
   },
   {
-   "id": "gs-0025",
-   "name": "Sika Cleaner P",
-   "material": "loesemittel",
+   "id": "gs-0002",
+   "name": "Lack/Farbe für Ausbesserung",
+   "material": "lack",
    "h": []
   },
   {
-   "id": "gs-0027",
-   "name": "Brennspiritus",
-   "material": "loesemittel",
+   "id": "gs-0005",
+   "name": "Acrylspachtel",
+   "material": "spachtel",
+   "h": []
+  },
+  {
+   "id": "gs-0028",
+   "name": "Montagekleber (Sammelbegriff)",
+   "material": "kleber_1k",
    "h": []
   },
   {
