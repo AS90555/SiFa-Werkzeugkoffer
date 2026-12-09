@@ -5,7 +5,7 @@ Aufruf:  python3 bruecke/excel_paket.py <GBU_Fundamentstruktur.xlsx> bruecke/pak
 
 Übernommen wird nur, was die Bibliothek braucht: Arbeitsplatz-Kennung und -Bezeichnung,
 Teilbereich, Lärmwert, Ablauf, Tätigkeiten, Arbeitsmittel, Gefahrstoffe und die bisherige
-Beurteilung (relevant ja/nein je G-Nummer). Nicht übernommen werden Führungskräfte,
+Beurteilung (relevant ja/nein je G-Nummer, mit Feststellung, Maßnahmentexten und W/S). Nicht übernommen werden Führungskräfte,
 Verantwortliche, Termine und alles aus dem Blatt mit Mitarbeiternamen.
 Die Excel selbst kommt nie ins Repository.
 """
@@ -14,13 +14,14 @@ import openpyxl
 
 warnings.filterwarnings('ignore')
 NAMEN = re.compile(r'\b[A-ZÄÖÜ]\.\s?[A-ZÄÖÜ][a-zäöüß]+')  # Kürzel wie "R. Müller"
+FIRMEN = re.compile(r'ego[\s-]?kiefer\w*|dovista|wertbau|\blwf\b', re.I)  # Firmen der Gruppe und Kunden
 
 
 def sauber(t):
     if t is None:
         return None
     t = str(t).strip()
-    return NAMEN.sub('[Name]', t) or None
+    return FIRMEN.sub('[Firma]', NAMEN.sub('[Name]', t)) or None
 
 
 def tabelle(wb, blatt):
@@ -90,6 +91,14 @@ def main(quelle, ziel):
             continue
         b = {'gm': r['GM-ID'], 'g': r['Gefährdungs-ID'], 'relevant': r['Relevant'],
              'feststellung': sauber(r.get('Feststellung vor Ort'))}
+        # Lernstoff für Maßnahmen und Bewertung (seit 09.12.2026): Texte ohne Namen, keine Verantwortlichen, keine Termine
+        for feld, spalte in (('vorhanden', 'Vorhandene Maßnahmen'), ('zusaetzlich', 'Zusätzliche Maßnahme'), ('top', 'TOP'),
+                             ('status', 'Maßnahmenstatus')):
+            if r.get(spalte) not in (None, ''):
+                b[feld] = sauber(r.get(spalte))
+        for feld, spalte in (('w', 'W IST (1–4)'), ('s', 'S IST (1–4)'), ('w_nach', 'W nach (1–4)'), ('s_nach', 'S nach (1–4)')):
+            if isinstance(r.get(spalte), (int, float)):
+                b[feld] = r.get(spalte)
         if r['Arbeitsplatz-ID'] == 'werksweit':
             werksweit.append(b)
         elif r['Arbeitsplatz-ID'] in plaetze:
