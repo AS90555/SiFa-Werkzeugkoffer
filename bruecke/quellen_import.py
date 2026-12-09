@@ -176,23 +176,28 @@ def main(original, ziel):
     z = wb.create_sheet('25_Maßnahmen_Zuordnung')
     z.append(['Text', 'Spalte in 06', 'Zeilen', 'G-Nummern', 'Sicherheit', 'Nr1', 'Nr2', 'Nr3', 'Vorgeschlagene Maßnahmen', 'Quelle', 'Prüfung'])
     stat = {}
-    zuord = lies(os.path.join(HIER, 'massnahmen_zuordnung.json'))['zuordnung']
+    zdatei = lies(os.path.join(HIER, 'massnahmen_zuordnung.json'))
+    zuord = zdatei['zuordnung']
+    best = zdatei.get('bestaetigt')
+    pruef_fest = f"bestätigt {best['datum'][8:10]}.{best['datum'][5:7]}." if best else 'offen'
     for t, e in sorted(texte.items(), key=lambda x: -x[1]['n']):
         fest = zuord.get(fingerabdruck(t))
         if fest:
             ms, sich = [nach_nr[x] for x in fest['nr'] if x in nach_nr], fest['sicherheit']
+            pruef = pruef_fest
         else:
             ms, sich = vorschlag(t, e['g'], kat)
             sich = f'{sich} (Wortvergleich)'
+            pruef = 'offen'
         stat[sich] = stat.get(sich, 0) + 1
         nr = [m['nr'] for m in ms] + [None] * (3 - len(ms))
         z.append([t, ', '.join(sorted(e['spalten'])), e['n'], ', '.join(sorted(g for g in e['g'] if g)), sich, *nr,
-                  '\n'.join(f"{m['art']}: {m['text']}" for m in ms) or None, None, 'offen'])
+                  '\n'.join(f"{m['art']}: {m['text']}" for m in ms) or None, None, pruef])
     n = z.max_row
     for r in range(2, n + 1):
         teile_f = ','.join(f'IFERROR(INDEX(\'24_Maßnahmenkatalog\'!$J:$J,MATCH({c}{r},\'24_Maßnahmenkatalog\'!$A:$A,0)),"")' for c in 'FGH')
         z.cell(row=r, column=10, value=f'=_xlfn.TEXTJOIN("; ",TRUE,{teile_f})')
-    dv = DataValidation(type='list', formula1='"offen,bestätigt,geändert,ohne Fundstelle,Erfahrung,streichen"', allow_blank=True)
+    dv = DataValidation(type='list', formula1='"offen,bestätigt,bestätigt 09.12.,geändert,ohne Fundstelle,Erfahrung,streichen"', allow_blank=True)
     z.add_data_validation(dv); dv.add(f'K2:K{n}')
     tabelle(z, 'tbl_MassZuordnung', [60, 16, 8, 16, 14, 9, 9, 9, 55, 60, 14], umbruch=(1, 9, 10))
 
@@ -232,6 +237,8 @@ def main(original, ziel):
         (f'24_Maßnahmenkatalog: {len(kat)} Maßnahmen je G-Nummer mit Art (S, T, O, P), Dokument und Fundstelle.', F),
         (f'25_Maßnahmen_Zuordnung: jeder verschiedene Maßnahmentext aus Blatt 06 einmal ({len(texte)} Texte), mit Vorschlag aus dem Katalog: '
          + ', '.join(f'{v} {k}' for k, v in sorted(stat.items(), key=lambda x: -x[1])) + '.', F),
+        ((f"Die Zuordnung hat {best['von']} am {best['datum'][8:10]}.{best['datum'][5:7]}.{best['datum'][:4]} nach Stichprobe bestätigt (Spalte Prüfung). "
+          'Neue Texte mit Wortvergleich bleiben „offen“.') if best else 'Die Zuordnung ist noch nicht bestätigt.', F),
         ('„kein Treffer“ heißt: Im geprüften Katalog steht noch keine passende Maßnahme. Das ist Lernstoff für die Bibliothek, kein Fehler im Text.', F),
         (f'26_Zeilen_06: {merker} Zeilen mit dem Merker „auf CTS-Karte“. Bei {nur_merker} Zeilen steht nur der Merker; '
          f'für {mit_vorschlag} davon schlägt die Bibliothek konkrete Maßnahmen für diesen Arbeitsplatz vor.', F),

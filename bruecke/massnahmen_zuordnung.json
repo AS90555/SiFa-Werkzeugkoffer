@@ -1,7 +1,7 @@
 {
  "stand": "2026-12-09",
- "status": "vorschlag",
- "hinweis": "Zuordnung der Maßnahmentexte aus Blatt 06 der GBU-Excel zum Maßnahmenkatalog der Bibliothek. Schlüssel ist ein Fingerabdruck des Textes (ohne Namen), damit kein betrieblicher Text im Repository steht. Vorschlag von Claude, Bestätigung durch Andre in Blatt 25 der Importdatei offen.",
+ "status": "bestaetigt",
+ "hinweis": "Zuordnung der Maßnahmentexte aus Blatt 06 der GBU-Excel zum Maßnahmenkatalog der Bibliothek. Schlüssel ist ein Fingerabdruck des Textes (ohne Namen), damit kein betrieblicher Text im Repository steht. Vorschlag von Claude, von Andre am 09.12.2026 nach Stichprobe bestätigt.",
  "zuordnung": {
   "27e461099def": {
    "nr": [],
@@ -1629,5 +1629,10 @@
    ],
    "sicherheit": "sicher"
   }
+ },
+ "bestaetigt": {
+  "von": "Andre",
+  "datum": "2026-12-09",
+  "art": "Stichprobe in Blatt 25, keine Fehler gefunden; alle Zuordnungen als geprüft gewertet"
  }
 }
