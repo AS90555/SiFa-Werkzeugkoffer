@@ -1,0 +1,202 @@
+{
+ "lauf": "B009",
+ "paket": "P1",
+ "pruefer": "A",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R166",
+   "fingerabdruck": "e9332b36f075d53c",
+   "name": "Materialfluss mit Wagen und sperrigen Teilen in der Halle",
+   "gilt_wenn": "Halle mit Arbeitsplätzen und Fußgängern UND (Wagen mit stehendem Langgut, hoher Schwerpunkt oder Sperriges Teil oder Gebündeltes, schweres Paket)",
+   "entsteht": "Abgestellte Wagen, Gestelle, Teile und Reste liegen in Lauf- und Verkehrswegen",
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R166-M1",
+     "text": "Verkehrswege freihalten, Abstellflächen für Wagen und Gestelle festlegen und kennzeichnen"
+    },
+    {
+     "id": "R166-M2",
+     "text": "Behälter für Reste und Abschnitte am Arbeitsplatz bereitstellen"
+    },
+    {
+     "id": "R166-M3",
+     "text": "Ordnung am Arbeitsplatz bei Begehungen prüfen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbstaettv",
+     "titel": "Arbeitsstättenverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbStaettV.txt"
+     ],
+     "behauptete_stelle": "§ 4 Abs. 4"
+    },
+    {
+     "id": "asr-a1-8",
+     "titel": "ASR A1.8 Verkehrswege",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "ASR/ASR-A1-8.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R150",
+   "fingerabdruck": "61a02fb8fc66e77f",
+   "name": "Glühende Asche entzündet brennbares Material",
+   "gilt_wenn": "Glimmende oder glühende Reste: Asche mit Glutnestern",
+   "entsteht": "Glutnester in der Asche können Späne, Staub und andere brennbare Stoffe in der Umgebung entzünden",
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R150-M1",
+     "text": "Asche nur in nicht brennbare, geschlossene Behälter füllen"
+    },
+    {
+     "id": "R150-M2",
+     "text": "Asche vor dem Abtransport auskühlen lassen und Behälter nicht neben brennbaren Stoffen abstellen"
+    },
+    {
+     "id": "R150-M3",
+     "text": "Hitzebeständige Handschuhe und Schutzkleidung beim Umgang mit Asche tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ],
+     "behauptete_stelle": null
+    },
+    {
+     "id": "asr-a2-2",
+     "titel": "ASR A2.2 Maßnahmen gegen Brände",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "ASR/ASR-A2-2.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R162",
+   "fingerabdruck": "92ad7a469dc221a9",
+   "name": "Blei an Auswuchtgewichten",
+   "gilt_wenn": "Blei oder bleihaltiger Werkstoff: Hautkontakt, Abrieb und Staub beim Anfassen und Abkratzen",
+   "entsteht": "Blei wird offen gelagert, von Hand angefasst und abgekratzt: Aufnahme über Haut, Mund und Staub",
+   "gefaehrdung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R162-M1",
+     "text": "Bleigewichte in geschlossenen, beschrifteten Behältern aufbewahren, nicht offen liegen lassen"
+    },
+    {
+     "id": "R162-M2",
+     "text": "Gefährdungsbeurteilung für den Umgang mit Blei erstellen und Beschäftigte unterweisen; vor Pausen und Arbeitsende Hände waschen, nicht am Arbeitsplatz essen"
+    },
+    {
+     "id": "R162-M3",
+     "text": "Handschuhe tragen, Abrieb und Staub nicht einatmen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R153",
+   "fingerabdruck": "7e5ff7c1435af6b3",
+   "name": "Fahrt im öffentlichen Straßenverkehr",
+   "gilt_wenn": "Fahrt auf öffentlicher Straße im Verkehr",
+   "entsteht": "Bei der Fahrt auf öffentlicher Straße kann es zu einem Unfall mit anderen Verkehrsteilnehmern kommen",
+   "gefaehrdung": "Verkehrsunfall im öffentlichen Straßenverkehr bei der Fahrt",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R153-M1",
+     "text": "Nur geeignete Personen mit gültiger Fahrerlaubnis fahren lassen"
+    },
+    {
+     "id": "R153-M2",
+     "text": "Vor der Fahrt auf öffentlicher Straße Bremsen und Lenkung auf dem Betriebsgelände prüfen und Ladung sichern"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ],
+     "behauptete_stelle": null
+    },
+    {
+     "id": "dguv-v1",
+     "titel": "DGUV Vorschrift 1 Grundsätze der Prävention",
+     "stufe": "pflicht",
+     "textdateien": [
+      "DGUV/DGUV-Vorschrift-1_Grundsaetze-der-Praevention.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R170",
+   "fingerabdruck": "1a05a1a74722a613",
+   "name": "Eintönige Arbeit",
+   "gilt_wenn": "Eintönige, gleichförmige Arbeit über die ganze Schicht",
+   "entsteht": "Lange, gleichförmige Arbeit ohne Abwechslung belastet auf Dauer die Aufmerksamkeit und die psychische Gesundheit",
+   "gefaehrdung": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R170-M1",
+     "text": "Tätigkeiten im Wechsel einsetzen, soweit der Arbeitsablauf es zulässt"
+    },
+    {
+     "id": "R170-M2",
+     "text": "Psychische Belastung in der Gefährdungsbeurteilung erfassen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  }
+ ]
+}

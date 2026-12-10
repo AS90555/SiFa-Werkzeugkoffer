@@ -1,0 +1,201 @@
+{
+ "lauf": "B009",
+ "paket": "P8",
+ "pruefer": "A",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R149",
+   "fingerabdruck": "6a827b24bccf9173",
+   "name": "Zurückschnellende Umreifungsbänder beim Lösen",
+   "gilt_wenn": "Spannband oder Umreifung lösen, Bänder unter Spannung",
+   "entsteht": "Gespannte Stahl- oder Kunststoffbänder schnellen beim Durchtrennen zurück und treffen Hände, Arme oder Gesicht",
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R149-M1",
+     "text": "Geeignetes Werkzeug mit Abstand zur Schnittstelle verwenden, Bänder gegen Zurückschnellen sichern"
+    },
+    {
+     "id": "R149-M2",
+     "text": "Arbeitsanweisung: seitlich stehen, Bänder nacheinander lösen, Bereich freihalten"
+    },
+    {
+     "id": "R149-M3",
+     "text": "Schutzhandschuhe, Schutzbrille und Gesichtsschutz tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R152",
+   "fingerabdruck": "1d7796b4c548ed57",
+   "name": "Beschädigter Akku: Elektrolyt und Dämpfe",
+   "gilt_wenn": "Beschädigter, verbeulter oder warmer Akku, offene Batteriezelle",
+   "entsteht": "Aus offenen oder beschädigten Zellen können Elektrolyt und Dämpfe austreten und Haut, Augen und Atemwege reizen",
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R152-M1",
+     "text": "Offene oder beschädigte Akkus in dichten Auffangbehältern lagern"
+    },
+    {
+     "id": "R152-M2",
+     "text": "Beschädigte Akkus nur in gelüfteten Bereichen öffnen und handhaben"
+    },
+    {
+     "id": "R152-M3",
+     "text": "Schutzhandschuhe und Schutzbrille beim Umgang mit beschädigten Akkus tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ],
+     "behauptete_stelle": null
+    },
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R145",
+   "fingerabdruck": "31fffe5c3605a1e3",
+   "name": "Ionisierende Strahlung bei der Röntgenprüfung",
+   "gilt_wenn": "Quelle ionisierender Strahlung: Röntgenanlage im Prüfbetrieb, Strahlenbereich",
+   "entsteht": "Wer bei laufender oder nicht gesicherter Anlage in den Strahlenbereich gelangt oder die Tür öffnet, kann unzulässig bestrahlt werden",
+   "gefaehrdung": "Strahlenschaden durch ionisierende Strahlung im Strahlenbereich",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R145-M1",
+     "text": "Strahlenbereich abschirmen und die Tür so verriegeln, dass die Anlage beim Öffnen abschaltet und bei offener Tür nicht einschaltbar ist"
+    },
+    {
+     "id": "R145-M2",
+     "text": "Warnlampe am Eingang funktionsfähig halten und im Kabineninneren eine Möglichkeit zum Öffnen und Abschalten vorsehen"
+    },
+    {
+     "id": "R145-M3",
+     "text": "Schlüssel des Schalters abziehen und verwahren, Zutritt zum Strahlenbereich regeln, bei Störungen nur bei ausgeschalteter Anlage nachsehen"
+    },
+    {
+     "id": "R145-M4",
+     "text": "Personendosimeter ordnungsgemäß tragen und aufbewahren"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R168",
+   "fingerabdruck": "75aef67fb0d14053",
+   "name": "Heißes Handgerät auf brennbarer Unterlage",
+   "gilt_wenn": "Heißes Handgerät, das zwischendurch abgelegt wird, zum Beispiel Heißklebepistole",
+   "entsteht": "Das heiße Gerät wird ohne Halter auf Holz oder Papier abgelegt und kann die Unterlage entzünden",
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R168-M1",
+     "text": "Halter oder nicht brennbare Ablage für das heiße Gerät bereitstellen"
+    },
+    {
+     "id": "R168-M2",
+     "text": "Gerät nur im Halter ablegen und nach der Arbeit ausstecken"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R178",
+   "fingerabdruck": "658cedc98d8cbcd5",
+   "name": "Handschuhe können an bewegten Teilen erfasst werden",
+   "gilt_wenn": "(Handschuhe aus Stoff oder Leder, die sich an bewegten Teilen verfangen können) UND Kraftbetriebene Maschine, die bedient wird",
+   "entsteht": "Handschuhe aus Stoff oder Leder können sich an drehenden oder bewegten Teilen verfangen und die Hand in die Maschine ziehen.",
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R178-M1",
+     "text": "Drehende und bewegte Teile so abschirmen, dass auch eine behandschuhte Hand nicht hineingelangt."
+    },
+    {
+     "id": "R178-M2",
+     "text": "Festlegen und unterweisen, wo Handschuhe an der Maschine getragen werden dürfen und wo sie abzulegen sind."
+    },
+    {
+     "id": "R178-M3",
+     "text": "Falls Handschuhe nötig sind, eng anliegende Handschuhe ohne lose Fäden und Bänder verwenden."
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ],
+     "behauptete_stelle": null
+    },
+    {
+     "id": "psa-bv",
+     "titel": "PSA-Benutzungsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/PSA-BV.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  }
+ ]
+}
