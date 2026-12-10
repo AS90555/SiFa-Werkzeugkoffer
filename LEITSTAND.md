@@ -1,6 +1,6 @@
 # Leitstand
 
-Stand nach R040 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
+Stand nach R040 und Beleg-Lauf B009. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
 
 ## Als Nächstes fällig
 
@@ -8,7 +8,7 @@ Stand nach R040 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand
 
 ## Wartet auf Andre
 
-Nichts.
+- **Freigabe-Paket F010:** 15 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F010.md`.
 
 ## Kennzahlen
 
@@ -19,7 +19,7 @@ Nichts.
 | Gefährdungen | 69 |
 | Stammdaten | 307 |
 | Wörterbuch | 296 |
-| Regeln doppelt belegt | 100 von 185 (54 %) |
+| Regeln doppelt belegt | 115 von 185 (62 %) |
 | Regeln nur einfach geprüft | 0 |
 | Pflichten doppelt belegt | 20 von 20 |
 | Von Andre freigegeben | 100 Regeln, 20 Pflichten |
@@ -82,3 +82,4 @@ Nichts.
 | B006 | 40 | 25 | 15 | 0 | 0 | übernommen |
 | B007 | 40 | 22 | 17 | 0 | 0 | übernommen |
 | B008 | 7 | 1 | 6 | 0 | 0 | übernommen |
+| B009 | 40 | 15 | 25 | 0 | 0 | übernommen |

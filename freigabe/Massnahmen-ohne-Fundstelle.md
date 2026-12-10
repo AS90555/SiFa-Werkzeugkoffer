@@ -1,6 +1,6 @@
 # Maßnahmen ohne Fundstelle
 
-Stand 09.12.2026. 61 Maßnahmen. Beide Prüfer haben sie im Regelwerk gesucht und keine wörtliche Fundstelle gefunden. Die Regel selbst ist belegt; diese Maßnahmen stehen im Bericht als „fachliche Empfehlung, ohne Fundstelle“. Sie können trotzdem richtig sein. Je Zeile entscheidest du:
+Stand 10.12.2026. 85 Maßnahmen. Beide Prüfer haben sie im Regelwerk gesucht und keine wörtliche Fundstelle gefunden. Die Regel selbst ist belegt; diese Maßnahmen stehen im Bericht als „fachliche Empfehlung, ohne Fundstelle“. Sie können trotzdem richtig sein. Je Zeile entscheidest du:
 
 - **Erfahrung:** Die Maßnahme bleibt und wird als Empfehlung der Fachkraft gekennzeichnet.
 - **Streichen:** Die Maßnahme entfällt.
@@ -71,3 +71,27 @@ Antwort im Gespräch, zum Beispiel: „alle Erfahrung außer R14-M2 streichen“
 | R138-M2 | Gießpfanne mit flüssigem Metall am Kran | Transportweg der Pfanne freihalten und für Personen sperren, Kran nur durch unterwiesene Kranführer bedienen | B007 |
 | R138-M3 | Gießpfanne mit flüssigem Metall am Kran | Hitzeschutzkleidung und Gesichtsschutz | B007 |
 | R143-M2 | Schwere Einzellast auch am Hebezeug von Hand geführt | Schwere Last mit mehreren Personen bewegen, Ablauf vorher abstimmen und in Heben und Tragen unterweisen | B007 |
+| R146-M1 | Dichtstoff und Kleber: Dämpfe und Hautkontakt | Für Frischluft oder Lüftung beim Verarbeiten sorgen, besonders in geschlossenen Räumen | B009 |
+| R146-M3 | Dichtstoff und Kleber: Dämpfe und Hautkontakt | Geeignete Schutzhandschuhe und Schutzbrille tragen | B009 |
+| R154-M1 | Offene Tauchwanne: Hautkontakt und Dämpfe | Wanne außerhalb der Benutzung abdecken, Ansetzen und Nachfüllen so einrichten, dass nichts spritzt | B009 |
+| R154-M2 | Offene Tauchwanne: Hautkontakt und Dämpfe | Betriebsanweisung nach Sicherheitsdatenblatt und Unterweisung zum Ansetzen und Nachfüllen | B009 |
+| R155-M2 | Nachlauf nach dem Abschalten | Nachlaufzeit ermitteln, an der Maschine kennzeichnen und in der Betriebsanweisung nennen; erst nach sicherem Stillstand eingreifen | B009 |
+| R159-M1 | Schleifen mit Handmaschine: Hand am laufenden Schleifmittel | Schleifmaschine mit Schalter einsetzen, der beim Loslassen abschaltet, und mit möglichst weit abgedecktem Schleifmittel | B009 |
+| R159-M2 | Schleifen mit Handmaschine: Hand am laufenden Schleifmittel | Werkstück sicher auflegen und festlegen, damit es beim Schleifen nicht nachgreift oder wegrutscht | B009 |
+| R159-M3 | Schleifen mit Handmaschine: Hand am laufenden Schleifmittel | Arbeitsplatz so einrichten, dass die Maschine ohne Einklemmen der Hand zwischen Werkstück, Wand und Kante geführt werden kann | B009 |
+| R160-M3 | Gebinde mit Flüssigkeit ohne Auffangwanne | Ausgelaufenen Stoff sofort mit geeignetem Bindemittel aufnehmen und Beschäftigte dazu unterweisen | B009 |
+| R163-M2 | Bremsbelagstaub | Staub feucht oder mit geeignetem Sauger aufnehmen, nicht kehren; Arbeitsbereich abgrenzen | B009 |
+| R167-M1 | Aufsprühen aus der Sprühdose von Hand | Schutzbrille, bei starkem Sprühnebel Korbbrille | B009 |
+| R167-M3 | Aufsprühen aus der Sprühdose von Hand | Nur in Richtung Werkstück sprühen, nie gegen Personen; nur Tagesbedarf am Platz | B009 |
+| R170-M1 | Eintönige Arbeit | Tätigkeiten im Wechsel einsetzen, soweit der Arbeitsablauf es zulässt | B009 |
+| R171-M2 | Schmorstelle oder beschädigte Leitung: Brand | Schadhafte Betriebsmittel kennzeichnen und sperren, bis sie instand gesetzt sind; Brandgeruch und Schäden sofort melden | B009 |
+| R171-M3 | Schmorstelle oder beschädigte Leitung: Brand | Elektrische Anlagen und Betriebsmittel regelmäßig durch eine Elektrofachkraft prüfen lassen | B009 |
+| R172-M2 | Säge am Durchgang: Vorbeigehende im Gefahrenbereich | Arbeitsplatz so legen, dass kein Verkehrsweg durch den Gefahrenbereich führt, und Gang freihalten | B009 |
+| R176-M2 | Wasserstoff aus Blockbatterien | Bei Störungen die Ladung abschalten statt unter Last zu messen; Zündquellen fernhalten, Pole und Messleitungen gegen Kurzschluss sichern; Betriebsanweisung | B009 |
+| R176-M3 | Wasserstoff aus Blockbatterien | Isoliertes Werkzeug und Schutzbrille bei Arbeiten an den Polen | B009 |
+| R177-M2 | Quetschen neben absenkender Hebebühne | Gefahrbereich um die Hebebühne kennzeichnen; vor dem Absenken prüfen, dass niemand im Bereich steht, und Helfer zurückschicken | B009 |
+| R177-M3 | Quetschen neben absenkender Hebebühne | Sicherheitsschuhe tragen | B009 |
+| R181-M2 | Enger Gang mit Handhubwagen | Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht | B009 |
+| R181-M3 | Enger Gang mit Handhubwagen | Sicherheitsschuhe | B009 |
+| R182-M2 | Enger Gang mit Mitgänger-Hubwagen | Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht | B009 |
+| R182-M3 | Enger Gang mit Mitgänger-Hubwagen | Sicherheitsschuhe | B009 |

@@ -1,14 +1,17 @@
 {
  "id": "L010",
  "begonnen": "2026-12-10",
- "schritt": "freigabe",
+ "schritt": "bericht",
  "notizen": [
   "Beleg-Stau: 85 Regeln ohne Beleg (Grenze 80). Gelernt wird erst wieder, wenn Beleg-Läufe aufgeholt haben."
  ],
  "vorrat": null,
  "zyklus": null,
  "beleglauf": "B009",
- "fertig": false,
+ "fertig": true,
  "belegVersuche": 1,
- "belegErgebnis": "| neue Quelle | 0 | belegt, aber aus einem Dokument, das noch nicht im Quellenverzeichnis steht | | veraltet oder Bericht fehlt | 0 | seit der Paketbildung geändert oder nicht bearbeitet | In die Bibliothek übernommen."
+ "belegErgebnis": "| neue Quelle | 0 | belegt, aber aus einem Dokument, das noch nicht im Quellenverzeichnis steht | | veraltet oder Bericht fehlt | 0 | seit der Paketbildung geändert oder nicht bearbeitet | In die Bibliothek übernommen.",
+ "freigabe": "F010",
+ "nachricht": "Werkzeugkoffer L010: Beleg-Stau: 85 Regeln ohne Beleg (Grenze 80). Kein Lernzyklus. 115/185 Regeln belegt. 15 Einträge warten auf deine Freigabe.",
+ "beendet": "2026-12-10"
 }
