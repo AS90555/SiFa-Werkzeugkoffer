@@ -1,12 +1,14 @@
 {
  "id": "L010",
  "begonnen": "2026-12-10",
- "schritt": "belege",
+ "schritt": "freigabe",
  "notizen": [
   "Beleg-Stau: 85 Regeln ohne Beleg (Grenze 80). Gelernt wird erst wieder, wenn Beleg-Läufe aufgeholt haben."
  ],
  "vorrat": null,
  "zyklus": null,
  "beleglauf": "B009",
- "fertig": false
+ "fertig": false,
+ "belegVersuche": 1,
+ "belegErgebnis": "| neue Quelle | 0 | belegt, aber aus einem Dokument, das noch nicht im Quellenverzeichnis steht | | veraltet oder Bericht fehlt | 0 | seit der Paketbildung geändert oder nicht bearbeitet | In die Bibliothek übernommen."
 }

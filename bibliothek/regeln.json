@@ -6965,32 +6965,48 @@
    {
     "id": "R146-M1",
     "art": "T",
-    "text": "Für Frischluft oder Lüftung beim Verarbeiten sorgen, besonders in geschlossenen Räumen"
+    "text": "Für Frischluft oder Lüftung beim Verarbeiten sorgen, besonders in geschlossenen Räumen",
+    "fundstelle": "keine"
    },
    {
     "id": "R146-M2",
     "art": "O",
-    "text": "Sicherheitsdatenblatt beachten und Beschäftigte zum Stoff unterweisen"
+    "text": "Sicherheitsdatenblatt beachten und Beschäftigte zum Stoff unterweisen",
+    "beleg": {
+     "quelle": "gefstoffv",
+     "stelle": "§ 14 Abs. 2 Satz 1"
+    }
    },
    {
     "id": "R146-M3",
     "art": "P",
-    "text": "Geeignete Schutzhandschuhe und Schutzbrille tragen"
+    "text": "Geeignete Schutzhandschuhe und Schutzbrille tragen",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
     "id": "gefstoffv",
-    "stelle": null
+    "stelle": "§ 14 Abs. 2 Satz 1"
    },
    {
     "id": "sdb",
-    "stelle": null
+    "stelle": "Verweis auf das Dokument am Arbeitsplatz"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "b593c601c2e081c8",
+   "ohneFundstelle": [
+    "R146-M1",
+    "R146-M3"
+   ]
+  }
  },
  {
   "id": "R147",
@@ -7243,32 +7259,44 @@
    {
     "id": "R154-M1",
     "art": "T",
-    "text": "Wanne außerhalb der Benutzung abdecken, Ansetzen und Nachfüllen so einrichten, dass nichts spritzt"
+    "text": "Wanne außerhalb der Benutzung abdecken, Ansetzen und Nachfüllen so einrichten, dass nichts spritzt",
+    "fundstelle": "keine"
    },
    {
     "id": "R154-M2",
     "art": "O",
-    "text": "Betriebsanweisung nach Sicherheitsdatenblatt und Unterweisung zum Ansetzen und Nachfüllen"
+    "text": "Betriebsanweisung nach Sicherheitsdatenblatt und Unterweisung zum Ansetzen und Nachfüllen",
+    "fundstelle": "keine"
    },
    {
     "id": "R154-M3",
     "art": "P",
-    "text": "Schutzhandschuhe und Augenschutz, die zum Stoff passen"
+    "text": "Schutzhandschuhe und Augenschutz, die zum Stoff passen",
+    "beleg": {
+     "quelle": "gefstoffv",
+     "stelle": "§ 9 Abs. 4"
+    }
    }
   ],
   "quellen": [
    {
     "id": "gefstoffv",
-    "stelle": null
-   },
-   {
-    "id": "trgs-401",
-    "stelle": null
+    "stelle": "§ 9 Abs. 4; § 8 Abs. 4"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "83d385883c3767c3",
+   "ohneFundstelle": [
+    "R154-M1",
+    "R154-M2"
+   ]
+  }
  },
  {
   "id": "R155",
@@ -7280,27 +7308,37 @@
    {
     "id": "R155-M1",
     "art": "T",
-    "text": "Zuhaltung oder Verriegelung, die Klappen und Abdeckungen erst nach Stillstand freigibt"
+    "text": "Zuhaltung oder Verriegelung, die Klappen und Abdeckungen erst nach Stillstand freigibt",
+    "beleg": {
+     "quelle": "trbs-2111",
+     "stelle": "Abschnitt 5.2.1.2.1 Abs. 2"
+    }
    },
    {
     "id": "R155-M2",
     "art": "O",
-    "text": "Nachlaufzeit ermitteln, an der Maschine kennzeichnen und in der Betriebsanweisung nennen; erst nach sicherem Stillstand eingreifen"
+    "text": "Nachlaufzeit ermitteln, an der Maschine kennzeichnen und in der Betriebsanweisung nennen; erst nach sicherem Stillstand eingreifen",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
-    "id": "betrsichv",
-    "stelle": null
-   },
-   {
     "id": "trbs-2111",
-    "stelle": null
+    "stelle": "Abschnitt 5.2.1.2.1 Abs. 2; Abschnitt 5.2.1.2.1 Abs. 2 zweiter Spiegelstrich"
    }
   ],
-  "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "verbindlichkeit": "vermutungswirkung",
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "1466ed98befab995",
+   "ohneFundstelle": [
+    "R155-M2"
+   ]
+  }
  },
  {
   "id": "R156",
@@ -7423,37 +7461,51 @@
    {
     "id": "R159-M1",
     "art": "T",
-    "text": "Schleifmaschine mit Schalter einsetzen, der beim Loslassen abschaltet, und mit möglichst weit abgedecktem Schleifmittel"
+    "text": "Schleifmaschine mit Schalter einsetzen, der beim Loslassen abschaltet, und mit möglichst weit abgedecktem Schleifmittel",
+    "fundstelle": "keine"
    },
    {
     "id": "R159-M2",
     "art": "T",
-    "text": "Werkstück sicher auflegen und festlegen, damit es beim Schleifen nicht nachgreift oder wegrutscht"
+    "text": "Werkstück sicher auflegen und festlegen, damit es beim Schleifen nicht nachgreift oder wegrutscht",
+    "fundstelle": "keine"
    },
    {
     "id": "R159-M3",
     "art": "O",
-    "text": "Arbeitsplatz so einrichten, dass die Maschine ohne Einklemmen der Hand zwischen Werkstück, Wand und Kante geführt werden kann"
+    "text": "Arbeitsplatz so einrichten, dass die Maschine ohne Einklemmen der Hand zwischen Werkstück, Wand und Kante geführt werden kann",
+    "fundstelle": "keine"
    },
    {
     "id": "R159-M4",
     "art": "O",
-    "text": "Beschäftigte zum sicheren Führen der Maschine unterweisen"
+    "text": "Beschäftigte zum sicheren Führen der Maschine unterweisen",
+    "beleg": {
+     "quelle": "betrsichv",
+     "stelle": "§ 12 Abs. 1 Satz 2"
+    }
    }
   ],
   "quellen": [
    {
     "id": "betrsichv",
-    "stelle": null
-   },
-   {
-    "id": "arbschg",
-    "stelle": null
+    "stelle": "§ 12 Abs. 1 Satz 2"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "5c485650980a22b6",
+   "ohneFundstelle": [
+    "R159-M1",
+    "R159-M2",
+    "R159-M3"
+   ]
+  }
  },
  {
   "id": "R160",
@@ -7465,32 +7517,46 @@
    {
     "id": "R160-M1",
     "art": "T",
-    "text": "Gebinde mit flüssigen Gefahrstoffen auf geeignete Auffangwannen stellen"
+    "text": "Gebinde mit flüssigen Gefahrstoffen auf geeignete Auffangwannen stellen",
+    "beleg": {
+     "quelle": "trgs-510",
+     "stelle": "Abschnitt 4.2 Abs. 13 Satz 2"
+    }
    },
    {
     "id": "R160-M2",
     "art": "O",
-    "text": "Stoffe, die miteinander reagieren können, getrennt lagern"
+    "text": "Stoffe, die miteinander reagieren können, getrennt lagern",
+    "beleg": {
+     "quelle": "trgs-510",
+     "stelle": "Abschnitt 4.2 Abs. 13 Satz 3"
+    }
    },
    {
     "id": "R160-M3",
     "art": "O",
-    "text": "Ausgelaufenen Stoff sofort mit geeignetem Bindemittel aufnehmen und Beschäftigte dazu unterweisen"
+    "text": "Ausgelaufenen Stoff sofort mit geeignetem Bindemittel aufnehmen und Beschäftigte dazu unterweisen",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
-    "id": "gefstoffv",
-    "stelle": null
-   },
-   {
     "id": "trgs-510",
-    "stelle": null
+    "stelle": "Abschnitt 4.2 Abs. 13 Satz 2; Abschnitt 4.2 Abs. 13 Satz 3"
    }
   ],
-  "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "verbindlichkeit": "vermutungswirkung",
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "f854cab63db142a6",
+   "ohneFundstelle": [
+    "R160-M3"
+   ]
+  }
  },
  {
   "id": "R161",
@@ -7572,28 +7638,46 @@
    {
     "id": "R163-M1",
     "art": "T",
-    "text": "Staub an der Entstehungsstelle absaugen, nicht trocken ausblasen"
+    "text": "Staub an der Entstehungsstelle absaugen, nicht trocken ausblasen",
+    "beleg": {
+     "quelle": "gefstoffv",
+     "stelle": "Anhang I Nr. 2.3 Abs. 5 Satz 1"
+    }
    },
    {
     "id": "R163-M2",
     "art": "O",
-    "text": "Staub feucht oder mit geeignetem Sauger aufnehmen, nicht kehren; Arbeitsbereich abgrenzen"
+    "text": "Staub feucht oder mit geeignetem Sauger aufnehmen, nicht kehren; Arbeitsbereich abgrenzen",
+    "fundstelle": "keine"
    },
    {
     "id": "R163-M3",
     "art": "P",
-    "text": "Atemschutz nach Gefährdungsbeurteilung tragen"
+    "text": "Atemschutz nach Gefährdungsbeurteilung tragen",
+    "beleg": {
+     "quelle": "gefstoffv",
+     "stelle": "Anhang I Nr. 2.3 Abs. 8 Sätze 2-3"
+    }
    }
   ],
   "quellen": [
    {
     "id": "gefstoffv",
-    "stelle": null
+    "stelle": "Anhang I Nr. 2.3 Abs. 5 Satz 1; Anhang I Nr. 2.3 Abs. 8 Sätze 2-3; Anhang I Nr. 2.3 Abs. 8 Sätze 2 und 3"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "09ef84cf0f0d276d",
+   "ohneFundstelle": [
+    "R163-M2"
+   ]
+  }
  },
  {
   "id": "R164",
@@ -7725,37 +7809,49 @@
    {
     "id": "R167-M1",
     "art": "P",
-    "text": "Schutzbrille, bei starkem Sprühnebel Korbbrille"
+    "text": "Schutzbrille, bei starkem Sprühnebel Korbbrille",
+    "fundstelle": "keine"
    },
    {
     "id": "R167-M2",
     "art": "P",
-    "text": "Schutzhandschuhe nach Abschnitt 8 des Sicherheitsdatenblatts"
+    "text": "Schutzhandschuhe nach Abschnitt 8 des Sicherheitsdatenblatts",
+    "beleg": {
+     "quelle": "trgs-401",
+     "stelle": "Abschnitt 5.5.1 Abs. 2 Satz 1"
+    }
    },
    {
     "id": "R167-M3",
     "art": "O",
-    "text": "Nur in Richtung Werkstück sprühen, nie gegen Personen; nur Tagesbedarf am Platz"
+    "text": "Nur in Richtung Werkstück sprühen, nie gegen Personen; nur Tagesbedarf am Platz",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
-    "id": "gefstoffv",
-    "stelle": "§ 7"
-   },
-   {
     "id": "trgs-401",
-    "stelle": null
+    "stelle": "Abschnitt 5.5.1 Abs. 2 Satz 1; Abschnitt 5.5.2 Abs. 3 Nr. 2"
    },
    {
     "id": "sdb",
     "stelle": "Abschnitt 8"
    }
   ],
-  "verbindlichkeit": "pflicht",
-  "beleg": "offen",
+  "verbindlichkeit": "vermutungswirkung",
+  "beleg": "geprueft",
   "freigabe": "entwurf",
-  "herkunft": "Abgleich mit der GBU-Excel des Fensterwerks am 05.12.2026: Haut- und Augenkontakt mit Silikonspray an zwei Plätzen relevant, von der Bibliothek nicht gefunden"
+  "herkunft": "Abgleich mit der GBU-Excel des Fensterwerks am 05.12.2026: Haut- und Augenkontakt mit Silikonspray an zwei Plätzen relevant, von der Bibliothek nicht gefunden",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "1e33f6a46fed9e9c",
+   "ohneFundstelle": [
+    "R167-M1",
+    "R167-M3"
+   ]
+  }
  },
  {
   "id": "R168",
@@ -7828,23 +7924,37 @@
    {
     "id": "R170-M1",
     "art": "O",
-    "text": "Tätigkeiten im Wechsel einsetzen, soweit der Arbeitsablauf es zulässt"
+    "text": "Tätigkeiten im Wechsel einsetzen, soweit der Arbeitsablauf es zulässt",
+    "fundstelle": "keine"
    },
    {
     "id": "R170-M2",
     "art": "O",
-    "text": "Psychische Belastung in der Gefährdungsbeurteilung erfassen"
+    "text": "Psychische Belastung in der Gefährdungsbeurteilung erfassen",
+    "beleg": {
+     "quelle": "arbschg",
+     "stelle": "§ 5 Abs. 3 Nr. 6"
+    }
    }
   ],
   "quellen": [
    {
     "id": "arbschg",
-    "stelle": null
+    "stelle": "§ 5 Abs. 3 Nr. 6; § 5 Abs. 3 Nr. 5 und 6"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "1a05a1a74722a613",
+   "ohneFundstelle": [
+    "R170-M1"
+   ]
+  }
  },
  {
   "id": "R171",
@@ -7856,32 +7966,48 @@
    {
     "id": "R171-M1",
     "art": "T",
-    "text": "Betroffenes Betriebsmittel oder betroffenen Schrank außer Betrieb nehmen und von einer Elektrofachkraft instand setzen lassen"
+    "text": "Betroffenes Betriebsmittel oder betroffenen Schrank außer Betrieb nehmen und von einer Elektrofachkraft instand setzen lassen",
+    "beleg": {
+     "quelle": "dguv-v3",
+     "stelle": "§ 3 Abs. 1 Satz 1"
+    }
    },
    {
     "id": "R171-M2",
     "art": "O",
-    "text": "Schadhafte Betriebsmittel kennzeichnen und sperren, bis sie instand gesetzt sind; Brandgeruch und Schäden sofort melden"
+    "text": "Schadhafte Betriebsmittel kennzeichnen und sperren, bis sie instand gesetzt sind; Brandgeruch und Schäden sofort melden",
+    "fundstelle": "keine"
    },
    {
     "id": "R171-M3",
     "art": "O",
-    "text": "Elektrische Anlagen und Betriebsmittel regelmäßig durch eine Elektrofachkraft prüfen lassen"
+    "text": "Elektrische Anlagen und Betriebsmittel regelmäßig durch eine Elektrofachkraft prüfen lassen",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
-    "id": "betrsichv",
-    "stelle": null
+    "id": "dguv-v3",
+    "stelle": "§ 3 Abs. 1 Satz 1"
    },
    {
-    "id": "dguv-v3",
-    "stelle": null
+    "id": "betrsichv",
+    "stelle": "§ 5 Abs. 2"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "7005509e8063b89a",
+   "ohneFundstelle": [
+    "R171-M2",
+    "R171-M3"
+   ]
+  }
  },
  {
   "id": "R172",
@@ -7898,27 +8024,37 @@
    {
     "id": "R172-M1",
     "art": "T",
-    "text": "Gefahrenbereich der Säge gegen den Durchgang abtrennen, zum Beispiel durch Schutzwand oder Absperrung"
+    "text": "Gefahrenbereich der Säge gegen den Durchgang abtrennen, zum Beispiel durch Schutzwand oder Absperrung",
+    "beleg": {
+     "quelle": "betrsichv",
+     "stelle": "§ 9 Abs. 1 Satz 2 Nr. 8"
+    }
    },
    {
     "id": "R172-M2",
     "art": "O",
-    "text": "Arbeitsplatz so legen, dass kein Verkehrsweg durch den Gefahrenbereich führt, und Gang freihalten"
+    "text": "Arbeitsplatz so legen, dass kein Verkehrsweg durch den Gefahrenbereich führt, und Gang freihalten",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
     "id": "betrsichv",
-    "stelle": null
-   },
-   {
-    "id": "asr-a1-8",
-    "stelle": null
+    "stelle": "§ 9 Abs. 1 Satz 2 Nr. 8; § 9 Abs. 1 Nr. 8"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "e5690098678085a3",
+   "ohneFundstelle": [
+    "R172-M2"
+   ]
+  }
  },
  {
   "id": "R173",
@@ -7958,27 +8094,37 @@
    {
     "id": "R174-M1",
     "art": "T",
-    "text": "Behälter vor dem Einstieg wirksam lüften und die Gasphase messen"
+    "text": "Behälter vor dem Einstieg wirksam lüften und die Gasphase messen",
+    "beleg": {
+     "quelle": "dguv-r113-004",
+     "stelle": "Abschnitt 4.3.3.1"
+    }
    },
    {
     "id": "R174-M2",
     "art": "O",
-    "text": "Zündquellen im Behälter ausschließen und den Einstieg nur mit Freigabe und Sicherungsposten erlauben"
+    "text": "Zündquellen im Behälter ausschließen und den Einstieg nur mit Freigabe und Sicherungsposten erlauben",
+    "beleg": {
+     "quelle": "dguv-r113-004",
+     "stelle": "Abschnitt 4.5.2.1"
+    }
    }
   ],
   "quellen": [
    {
-    "id": "gefstoffv",
-    "stelle": null
-   },
-   {
     "id": "dguv-r113-004",
-    "stelle": null
+    "stelle": "Abschnitt 4.3.3.1; Abschnitt 4.5.2.1"
    }
   ],
-  "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "verbindlichkeit": "empfehlung",
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "ccbbe14e7e1b73f3"
+  }
  },
  {
   "id": "R175",
@@ -8027,32 +8173,48 @@
    {
     "id": "R176-M1",
     "art": "T",
-    "text": "Raum wirksam lüften oder absaugen, damit sich kein Wasserstoff sammelt"
+    "text": "Raum wirksam lüften oder absaugen, damit sich kein Wasserstoff sammelt",
+    "beleg": {
+     "quelle": "gefstoffv",
+     "stelle": "§ 7 Abs. 4 Satz 3 Nr. 2"
+    }
    },
    {
     "id": "R176-M2",
     "art": "O",
-    "text": "Bei Störungen die Ladung abschalten statt unter Last zu messen; Zündquellen fernhalten, Pole und Messleitungen gegen Kurzschluss sichern; Betriebsanweisung"
+    "text": "Bei Störungen die Ladung abschalten statt unter Last zu messen; Zündquellen fernhalten, Pole und Messleitungen gegen Kurzschluss sichern; Betriebsanweisung",
+    "fundstelle": "keine"
    },
    {
     "id": "R176-M3",
     "art": "P",
-    "text": "Isoliertes Werkzeug und Schutzbrille bei Arbeiten an den Polen"
+    "text": "Isoliertes Werkzeug und Schutzbrille bei Arbeiten an den Polen",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
     "id": "gefstoffv",
-    "stelle": null
+    "stelle": "§ 7 Abs. 4 Satz 3 Nr. 2; § 7 Abs. 4 Nr. 2"
    },
    {
     "id": "hersteller",
-    "stelle": null
+    "stelle": "Verweis auf das Dokument am Arbeitsplatz"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "bb2aee5a4fcf77aa",
+   "ohneFundstelle": [
+    "R176-M2",
+    "R176-M3"
+   ]
+  }
  },
  {
   "id": "R177",
@@ -8064,32 +8226,48 @@
    {
     "id": "R177-M1",
     "art": "T",
-    "text": "Absenken nur mit Steuerung, die losgelassen werden kann, und mit freier Sicht auf den Gefahrbereich"
+    "text": "Absenken nur mit Steuerung, die losgelassen werden kann, und mit freier Sicht auf den Gefahrbereich",
+    "beleg": {
+     "quelle": "betrsichv",
+     "stelle": "Anhang 1 Nr. 2.3 (Absatz nach Buchstabe b)"
+    }
    },
    {
     "id": "R177-M2",
     "art": "O",
-    "text": "Gefahrbereich um die Hebebühne kennzeichnen; vor dem Absenken prüfen, dass niemand im Bereich steht, und Helfer zurückschicken"
+    "text": "Gefahrbereich um die Hebebühne kennzeichnen; vor dem Absenken prüfen, dass niemand im Bereich steht, und Helfer zurückschicken",
+    "fundstelle": "keine"
    },
    {
     "id": "R177-M3",
     "art": "P",
-    "text": "Sicherheitsschuhe tragen"
+    "text": "Sicherheitsschuhe tragen",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
     "id": "betrsichv",
-    "stelle": null
+    "stelle": "Anhang 1 Nr. 2.3 (Absatz nach Buchstabe b); Anhang 1 Nr. 2.2 (Heben von Lasten), Absatz zu Befehlseinrichtungen"
    },
    {
     "id": "hersteller",
-    "stelle": null
+    "stelle": "Verweis auf das Dokument am Arbeitsplatz"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "f3de264e47c2541d",
+   "ohneFundstelle": [
+    "R177-M2",
+    "R177-M3"
+   ]
+  }
  },
  {
   "id": "R178",
@@ -8222,32 +8400,44 @@
    {
     "id": "R181-M1",
     "art": "T",
-    "text": "Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel"
+    "text": "Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel",
+    "beleg": {
+     "quelle": "asr-a1-8",
+     "stelle": "Abschnitt 5 Abs. 3"
+    }
    },
    {
     "id": "R181-M2",
     "art": "O",
-    "text": "Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht"
+    "text": "Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht",
+    "fundstelle": "keine"
    },
    {
     "id": "R181-M3",
     "art": "P",
-    "text": "Sicherheitsschuhe"
+    "text": "Sicherheitsschuhe",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
     "id": "asr-a1-8",
-    "stelle": null
-   },
-   {
-    "id": "dguv-v68",
-    "stelle": null
+    "stelle": "Abschnitt 5 Abs. 3; Abschnitt 4.3 Abs. 3"
    }
   ],
-  "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "verbindlichkeit": "vermutungswirkung",
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "844c709fa0a96ba2",
+   "ohneFundstelle": [
+    "R181-M2",
+    "R181-M3"
+   ]
+  }
  },
  {
   "id": "R182",
@@ -8264,32 +8454,44 @@
    {
     "id": "R182-M1",
     "art": "T",
-    "text": "Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel"
+    "text": "Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel",
+    "beleg": {
+     "quelle": "asr-a1-8",
+     "stelle": "Nummer 5 Abs. 3"
+    }
    },
    {
     "id": "R182-M2",
     "art": "O",
-    "text": "Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht"
+    "text": "Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht",
+    "fundstelle": "keine"
    },
    {
     "id": "R182-M3",
     "art": "P",
-    "text": "Sicherheitsschuhe"
+    "text": "Sicherheitsschuhe",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
     "id": "asr-a1-8",
-    "stelle": null
-   },
-   {
-    "id": "dguv-v68",
-    "stelle": null
+    "stelle": "Nummer 5 Abs. 3; Abschnitt 5 Abs. 7"
    }
   ],
-  "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "verbindlichkeit": "vermutungswirkung",
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B009",
+   "datum": "2026-12-10",
+   "pruefungen": 2,
+   "fingerabdruck": "966773bd7f1fc6e0",
+   "ohneFundstelle": [
+    "R182-M2",
+    "R182-M3"
+   ]
+  }
  },
  {
   "id": "R183",
