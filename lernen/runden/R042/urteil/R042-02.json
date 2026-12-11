@@ -1,0 +1,83 @@
+{
+ "id": "R042-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Leiter am Ofen; Maßnahmen zu Leiter und sicherem Arbeitsmittel passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Offener Schaltschrank beim Nachmessen; Schaltschränke geschlossen halten und spannungsfrei arbeiten passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Eintrag nennt Lackreste; Schutzausrüstung nach Datenblatt passt, wenn auch ohne Absaugung."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Gas am geknickten Schlauch mit Zündquelle; Zündquellen fernhalten passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Warme Brennerkammer; hitzebeständige Handschuhe passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laute Halle; Gehörschutz und Lärmminderung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Wartung am ausgeschalteten Ofen, Nachlauf sitzt noch im Gehäuse."
+  },
+  {
+   "gefaehrdung": "Unfall durch fehlende Abstimmung mit Fremden",
+   "urteil": "berechtigt",
+   "grund": "Arbeit beim Kunden in der Halle."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Kabelrest auf dem Boden, Kiste auf dem Hallenboden, eng neben dem Ofen."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Es ist niemand unter der Leiter genannt, das Protokoll gibt dafür nichts her."
+  },
+  {
+   "gefaehrdung": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "urteil": "berechtigt",
+   "grund": "Der Techniker arbeitet heute allein."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebener Ofen und Akkuschrauber: Unterweisung und Betriebsanweisung."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "berechtigt",
+   "grund": "Der Nachlauf sitzt noch im Gehäuse, Klappe wird geöffnet."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "Der Schlauch ist an einer Stelle geknickt."
+  }
+ ]
+}
