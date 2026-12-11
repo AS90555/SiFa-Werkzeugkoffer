@@ -60,6 +60,10 @@
    {
     "kennung": "R020-07",
     "stelle": "Das Batteriepaket kommt auf einem Gabelhubwagen herein"
+   },
+   {
+    "kennung": "R043-10",
+    "stelle": "Die Böcke werden mit dem Hubwagen umgestellt"
    }
   ]
  },
@@ -200,16 +204,6 @@
    {
     "kennung": "R027-07",
     "stelle": "der Mann muss sich mit dem ganzen Körper dagegenstemmen"
-   }
-  ]
- },
- {
-  "thema": "Notaus sitzt seitlich und wird im Störfall nicht genutzt",
-  "seit": "R028",
-  "anlass": [
-   {
-    "kennung": "R028-01",
-    "stelle": "dorthin greife man im Eifer selten"
    }
   ]
  },
@@ -412,6 +406,10 @@
    {
     "kennung": "R038-06",
     "stelle": "Die Honleisten sind schwer, sie werden von Hand eingesetzt."
+   },
+   {
+    "kennung": "R043-08",
+    "stelle": "Die Rohre werden dann von Hand gelagert"
    }
   ]
  },
@@ -540,16 +538,6 @@
   ]
  },
  {
-  "thema": "Brand durch brennbare Feststoffe am Boden in der Nähe eines warmen Trockners",
-  "seit": "R041",
-  "anlass": [
-   {
-    "kennung": "R041-03",
-    "stelle": "auf dem Boden liegen Folienreste und Kunststoffstreifen"
-   }
-  ]
- },
- {
   "thema": "Windlast auf große Tafeln im Hubsteigerkorb",
   "seit": "R042",
   "anlass": [
@@ -576,6 +564,66 @@
    {
     "kennung": "R042-08",
     "stelle": "An den Kellerwänden sind schwarze Flecken"
+   }
+  ]
+ },
+ {
+  "thema": "Rückschlag eines gerissenen oder abgerutschten gespannten Drahtes",
+  "seit": "R043",
+  "anlass": [
+   {
+    "kennung": "R043-09",
+    "stelle": "bis der Draht straff ist"
+   }
+  ]
+ },
+ {
+  "thema": "Lückenhafte Informationsweitergabe bei knapper Schichtübergabe",
+  "seit": "R043",
+  "anlass": [
+   {
+    "kennung": "R043-11",
+    "stelle": "Zum Schichtwechsel ist eine Übergabe von fünf Minuten vorgesehen"
+   }
+  ]
+ },
+ {
+  "thema": "Stromschlag durch Handmaschine im leitfähigen engen Behälter",
+  "seit": "R043",
+  "anlass": [
+   {
+    "kennung": "R043-13",
+    "stelle": "Die Dichtflächen müssen mit einer elektrischen Flex gereinigt werden"
+   }
+  ]
+ },
+ {
+  "thema": "Keime und Schädlinge durch offenen Abfall im Aufenthaltsraum",
+  "seit": "R043",
+  "anlass": [
+   {
+    "kennung": "R043-02",
+    "stelle": "Der Mülleimer steht offen neben dem Tisch"
+   }
+  ]
+ },
+ {
+  "thema": "Quetschen beim Anschlagen durch wechselnde, nicht eingewiesene Anschläger",
+  "seit": "R043",
+  "anlass": [
+   {
+    "kennung": "R043-08",
+    "stelle": "die Anschläger sind beim Kran nicht immer dieselben Leute"
+   }
+  ]
+ },
+ {
+  "thema": "Aufgewirbelter Staub beim Fegen von Regalböden",
+  "seit": "R043",
+  "anlass": [
+   {
+    "kennung": "R043-03",
+    "stelle": "Staub liegt auf den Regalböden"
    }
   ]
  }

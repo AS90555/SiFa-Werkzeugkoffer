@@ -8622,5 +8622,74 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R187",
+  "name": "Not-Aus nicht in Reichweite des Bedienplatzes",
+  "wenn": "u.notaus_fern",
+  "entsteht": "Wer im Störfall eingreifen muss, erreicht den Not-Aus nicht schnell genug oder greift im Eifer nicht dorthin, die Gefahr läuft weiter",
+  "gefaehrdung": "g-schutz-unwirksam",
+  "massnahmen": [
+   {
+    "id": "R187-M1",
+    "art": "T",
+    "text": "Not-Aus-Befehlsgerät am Bedienplatz und an jeder Stelle anbringen, von der aus eingegriffen wird, gut sichtbar und ohne Umweg erreichbar"
+   },
+   {
+    "id": "R187-M2",
+    "art": "O",
+    "text": "Wirksamkeit des Not-Aus regelmäßig prüfen und das Verhalten im Störfall unterweisen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   },
+   {
+    "id": "dguv-r100-500",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R188",
+  "name": "Brennbares an oder unter einer Wärmequelle",
+  "wenn": "u.brennbar_an_waerme",
+  "entsteht": "Nasse Kleidung, Folienreste oder andere brennbare Feststoffe liegen oder hängen so nah an einer Wärmequelle, dass sie sich erhitzen und entzünden können",
+  "gefaehrdung": "g-brand-ex-stoff",
+  "massnahmen": [
+   {
+    "id": "R188-M1",
+    "art": "T",
+    "text": "Trockenplatz für Kleidung getrennt und mit Abstand zu Heizgeräten einrichten"
+   },
+   {
+    "id": "R188-M2",
+    "art": "O",
+    "text": "Nichts Brennbares über, unter oder dicht neben Heizgeräten und warmen Anlagen aufhängen oder ablegen, Abfälle und Reste im Umfeld regelmäßig entfernen"
+   },
+   {
+    "id": "R188-M3",
+    "art": "O",
+    "text": "Abstände und Hinweise aus der Betriebsanleitung des Heizgeräts beachten"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "asr-a2-2",
+    "stelle": null
+   },
+   {
+    "id": "hersteller",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "vermutungswirkung",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

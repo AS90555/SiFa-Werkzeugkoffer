@@ -1078,6 +1078,13 @@
    "merkmale": [
     "m.staub"
    ]
+  },
+  {
+   "id": "heissdraht",
+   "name": "Heißdraht am Handschweißgerät für Folie",
+   "merkmale": [
+    "m.heiss"
+   ]
   }
  ],
  "vorgang": [
@@ -2318,6 +2325,20 @@
    "name": "Passanten oder Kinder am nicht abgesperrten Arbeitsbereich",
    "merkmale": [
     "u.passanten_offen"
+   ]
+  },
+  {
+   "id": "notaus_fern",
+   "name": "Not-Aus nicht in Reichweite des Bedienplatzes",
+   "merkmale": [
+    "u.notaus_fern"
+   ]
+  },
+  {
+   "id": "brennbares_an_waermequelle",
+   "name": "Brennbares an oder unter einer Wärmequelle",
+   "merkmale": [
+    "u.brennbar_an_waerme"
    ]
   }
  ]

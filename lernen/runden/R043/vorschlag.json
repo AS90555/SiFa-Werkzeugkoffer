@@ -1,0 +1,70 @@
+{
+ "runde": "R043",
+ "merkmale": [
+  {"id": "u.notaus_fern", "name": "Not-Aus-Taster nicht am Bedienplatz, sondern seitlich oder an anderer Stelle: im Störfall nicht in Reichweite"},
+  {"id": "u.brennbar_an_waerme", "name": "Brennbare Feststoffe (nasse Kleidung, Folienreste) direkt an oder unter einer Wärmequelle: Heizlüfter, Trockner"}
+ ],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "umgebung", "id": "notaus_fern", "name": "Not-Aus nicht in Reichweite des Bedienplatzes", "merkmale": ["u.notaus_fern"],
+   "anlass": [{"kennung": "R043-15", "stelle": "eine Not-Aus-Taste gibt es nur an der Pumpe"}]},
+  {"typ": "umgebung", "id": "brennbares_an_waermequelle", "name": "Brennbares an oder unter einer Wärmequelle", "merkmale": ["u.brennbar_an_waerme"],
+   "anlass": [{"kennung": "R043-02", "stelle": "direkt darunter hängen Arbeitshosen und Jacken zum Trocknen"}]},
+  {"typ": "material", "id": "heissdraht", "name": "Heißdraht am Handschweißgerät für Folie", "merkmale": ["m.heiss"],
+   "anlass": [{"kennung": "R043-05", "stelle": "Zum Verschweißen der Folie steht ein Handschweißgerät mit Heißdraht am Tisch"}]}
+ ],
+ "woerter": [
+  {"worte": ["notaus-taster", "not-aus-taste", "notaus-taste"], "umgebung": ["notaus_fern"]},
+  {"worte": ["arbeitshosen", "nasse kleidung"], "umgebung": ["brennbares_an_waermequelle"]},
+  {"worte": ["heißdraht"], "material": ["heissdraht"]},
+  {"worte": ["läuft quer"], "umgebung": ["boden"]}
+ ],
+ "regeln": [
+  {"name": "Not-Aus nicht in Reichweite des Bedienplatzes", "wenn": "u.notaus_fern",
+   "entsteht": "Wer im Störfall eingreifen muss, erreicht den Not-Aus nicht schnell genug oder greift im Eifer nicht dorthin, die Gefahr läuft weiter",
+   "gefaehrdung": "g-schutz-unwirksam",
+   "massnahmen": [
+    {"art": "T", "text": "Not-Aus-Befehlsgerät am Bedienplatz und an jeder Stelle anbringen, von der aus eingegriffen wird, gut sichtbar und ohne Umweg erreichbar"},
+    {"art": "O", "text": "Wirksamkeit des Not-Aus regelmäßig prüfen und das Verhalten im Störfall unterweisen"}
+   ],
+   "quellen": ["betrsichv", "dguv-r100-500"],
+   "anlass": [
+    {"kennung": "R028-01", "stelle": "dorthin greife man im Eifer selten"},
+    {"kennung": "R043-15", "stelle": "eine Not-Aus-Taste gibt es nur an der Pumpe"}
+   ]},
+  {"name": "Brennbares an oder unter einer Wärmequelle", "wenn": "u.brennbar_an_waerme",
+   "entsteht": "Nasse Kleidung, Folienreste oder andere brennbare Feststoffe liegen oder hängen so nah an einer Wärmequelle, dass sie sich erhitzen und entzünden können",
+   "gefaehrdung": "g-brand-ex-stoff",
+   "massnahmen": [
+    {"art": "T", "text": "Trockenplatz für Kleidung getrennt und mit Abstand zu Heizgeräten einrichten"},
+    {"art": "O", "text": "Nichts Brennbares über, unter oder dicht neben Heizgeräten und warmen Anlagen aufhängen oder ablegen, Abfälle und Reste im Umfeld regelmäßig entfernen"},
+    {"art": "O", "text": "Abstände und Hinweise aus der Betriebsanleitung des Heizgeräts beachten"}
+   ],
+   "quellen": ["asr-a2-2", "hersteller"],
+   "anlass": [
+    {"kennung": "R041-03", "stelle": "auf dem Boden liegen Folienreste und Kunststoffstreifen"},
+    {"kennung": "R043-02", "stelle": "direkt darunter hängen Arbeitshosen und Jacken zum Trocknen"}
+   ]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Schwere Last von Hand lagern: Regel besteht, Gewicht der einzelnen Rohre nicht genannt", "zu": "Schwere Last von Hand heben oder hebeln: Rücken und Schultern überlastet", "grund": "Regel zur schweren Last von Hand besteht schon; es fehlt nur die Angabe zum Gewicht, nichts geraten",
+   "anlass": [{"kennung": "R043-08", "stelle": "Die Rohre werden dann von Hand gelagert"}]},
+  {"thema": "Hubwagen ohne Angabe zum Antrieb beim Umstellen von Böcken", "zu": "Gabelhubwagen ohne Angabe zum Antrieb", "grund": "Antrieb nicht genannt, bleibt offen; keine Regel möglich",
+   "anlass": [{"kennung": "R043-10", "stelle": "Die Böcke werden mit dem Hubwagen umgestellt"}]},
+  {"thema": "Rückschlag eines gerissenen oder abgerutschten gespannten Drahtes", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R043-09", "stelle": "bis der Draht straff ist"}]},
+  {"thema": "Lückenhafte Informationsweitergabe bei knapper Schichtübergabe", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R043-11", "stelle": "Zum Schichtwechsel ist eine Übergabe von fünf Minuten vorgesehen"}]},
+  {"thema": "Stromschlag durch Handmaschine im leitfähigen engen Behälter", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R043-13", "stelle": "Die Dichtflächen müssen mit einer elektrischen Flex gereinigt werden"}]},
+  {"thema": "Keime und Schädlinge durch offenen Abfall im Aufenthaltsraum", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R043-02", "stelle": "Der Mülleimer steht offen neben dem Tisch"}]},
+  {"thema": "Quetschen beim Anschlagen durch wechselnde, nicht eingewiesene Anschläger", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R043-08", "stelle": "die Anschläger sind beim Kran nicht immer dieselben Leute"}]},
+  {"thema": "Aufgewirbelter Staub beim Fegen von Regalböden", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R043-03", "stelle": "Staub liegt auf den Regalböden"}]},
+  {"thema": "Hitze und Kälte im Aufenthaltscontainer", "grund": "Einzelfall; Regeln zu Hitze und Kälte bestehen, es fehlt nur die Tätigkeit",
+   "anlass": [{"kennung": "R043-02", "stelle": "Im Container ist es im Sommer heiß und stickig, im Winter kalt."}]}
+ ],
+ "erledigt": ["Brand durch brennbare Feststoffe am Boden in der Nähe eines warmen Trockners", "Notaus sitzt seitlich und wird im Störfall nicht genutzt"]
+}
