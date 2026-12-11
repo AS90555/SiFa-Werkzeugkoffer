@@ -1071,6 +1071,13 @@
     "m.langgut",
     "m.schwer"
    ]
+  },
+  {
+   "id": "getreidestaub",
+   "name": "Getreidestaub, Getreideschrot, feiner Futtermittelstaub",
+   "merkmale": [
+    "m.staub"
+   ]
   }
  ],
  "vorgang": [
@@ -1667,6 +1674,13 @@
    "name": "Richten oder Nachbiegen von Hand mit Hammer oder Hebel",
    "merkmale": [
     "v.richten_hand"
+   ]
+  },
+  {
+   "id": "auftragen_hand",
+   "name": "Stoff von Hand auftragen: Ölen, Streichen, Farbe auftragen",
+   "merkmale": [
+    "v.stoff_auftragen"
    ]
   }
  ],
@@ -2297,6 +2311,13 @@
    "name": "Baugrube oder Graben, Böschung nicht abgesichert",
    "merkmale": [
     "u.grubenwand"
+   ]
+  },
+  {
+   "id": "passanten_offen",
+   "name": "Passanten oder Kinder am nicht abgesperrten Arbeitsbereich",
+   "merkmale": [
+    "u.passanten_offen"
    ]
   }
  ]

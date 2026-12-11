@@ -132,6 +132,10 @@
    {
     "kennung": "R024-04",
     "stelle": "Chemikalien stehen in Kanistern am Waschbecken"
+   },
+   {
+    "kennung": "R042-03",
+    "stelle": "Umgefüllt wird mit einem Schöpfbecher, es spritzt manchmal"
    }
   ]
  },
@@ -334,16 +338,6 @@
   ]
  },
  {
-  "thema": "Hautkontakt mit Farbe beim Auftragen von Hand",
-  "seit": "R034",
-  "anlass": [
-   {
-    "kennung": "R034-06",
-    "stelle": "trägt die Tusche, eine rote Farbe, mit der Hand auf die Auflage auf"
-   }
-  ]
- },
- {
   "thema": "Streusalz in Augen und auf der Haut",
   "seit": "R034",
   "anlass": [
@@ -438,20 +432,6 @@
    {
     "kennung": "R036-04",
     "stelle": "Es ist ziemlich kühl an der Tür, aber an der Presse eher warm"
-   }
-  ]
- },
- {
-  "thema": "Passanten und Kinder im nicht abgesperrten Arbeitsbereich",
-  "seit": "R036",
-  "anlass": [
-   {
-    "kennung": "R018-08",
-    "stelle": "Der Platz ist nicht abgesperrt, Passanten gehen am Zaun entlang"
-   },
-   {
-    "kennung": "R036-08",
-    "stelle": "nach Schulschluss sind hier oft Kinder unterwegs"
    }
   ]
  },
@@ -566,6 +546,36 @@
    {
     "kennung": "R041-03",
     "stelle": "auf dem Boden liegen Folienreste und Kunststoffstreifen"
+   }
+  ]
+ },
+ {
+  "thema": "Windlast auf große Tafeln im Hubsteigerkorb",
+  "seit": "R042",
+  "anlass": [
+   {
+    "kennung": "R042-07",
+    "stelle": "Der Wind ist böig, die Tafeln wirken wie Segel"
+   }
+  ]
+ },
+ {
+  "thema": "Funken auf brennbaren Holzbauteilen",
+  "seit": "R042",
+  "anlass": [
+   {
+    "kennung": "R042-08",
+    "stelle": "Die Funken fliegen gegen die Holzbalken der Decke"
+   }
+  ]
+ },
+ {
+  "thema": "Schimmel an Kellerwänden",
+  "seit": "R042",
+  "anlass": [
+   {
+    "kennung": "R042-08",
+    "stelle": "An den Kellerwänden sind schwarze Flecken"
    }
   ]
  }

@@ -2904,5 +2904,99 @@
   "umgebung": [
    "zwangshaltung"
   ]
+ },
+ {
+  "worte": [
+   "hubsteiger"
+  ],
+  "vorgang": "hoehenarbeit",
+  "ausfuehrung": "hubarbeitsbuehne"
+ },
+ {
+  "worte": [
+   "lötstation",
+   "lötkolben"
+  ],
+  "vorgang": "loeten_brennschneiden"
+ },
+ {
+  "worte": [
+   "getreidestaub",
+   "getreideschrot",
+   "futtermittelstaub"
+  ],
+  "material": [
+   "getreidestaub"
+  ]
+ },
+ {
+  "worte": [
+   "leuchtbuchstaben",
+   "leuchtbuchstabe"
+  ],
+  "material": [
+   "schild_alu"
+  ]
+ },
+ {
+  "worte": [
+   "glasreiniger"
+  ],
+  "material": [
+   "glasreiniger"
+  ]
+ },
+ {
+  "worte": [
+   "dielen",
+   "terrassendielen"
+  ],
+  "material": [
+   "schnittholz"
+  ]
+ },
+ {
+  "worte": [
+   "förderschnecke",
+   "schneckenförderer"
+  ],
+  "ausfuehrung": "stetigfoerderer"
+ },
+ {
+  "worte": [
+   "schlagschrauber"
+  ],
+  "vorgang": "verschrauben",
+  "ausfuehrung": "handmaschine"
+ },
+ {
+  "worte": [
+   "handkreissäge"
+  ],
+  "vorgang": "saegen",
+  "ausfuehrung": "handmaschine"
+ },
+ {
+  "worte": [
+   "isopropanol"
+  ],
+  "material": [
+   "loesemittel"
+  ]
+ },
+ {
+  "worte": [
+   "einölen",
+   "nachölen"
+  ],
+  "vorgang": "auftragen_hand"
+ },
+ {
+  "worte": [
+   "passanten"
+  ],
+  "umgebung": [
+   "passanten_offen"
+  ]
  }
 ]
