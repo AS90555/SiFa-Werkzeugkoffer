@@ -1,0 +1,194 @@
+{
+ "lauf": "B010",
+ "paket": "P1",
+ "pruefer": "B",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R185",
+   "fingerabdruck": "bbcc383866d3602a",
+   "name": "Richten von Hand mit Hammer oder Hebel",
+   "gilt_wenn": "Richten oder Nachbiegen von Hand mit Hammer oder Hebel: Hand kann abrutschen oder zwischen Werkstück und Platte geraten",
+   "entsteht": "Beim Nachschlagen oder Nachbiegen gibt das Werkstück nach, die Hand rutscht ab oder gerät zwischen Hebel, Werkstück und Platte",
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R185-M1",
+     "text": "Werkstück fest aufspannen und Richthilfen mit Griff oder Anschlag verwenden, damit die Hand nicht zwischen Hebel und Werkstück liegt"
+    },
+    {
+     "id": "R185-M2",
+     "text": "Erst nachbiegen oder nachschlagen, wenn das Werkstück sicher gespannt ist; Handhabung unterweisen"
+    },
+    {
+     "id": "R185-M3",
+     "text": "Geeignete Schutzhandschuhe und Sicherheitsschuhe tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    },
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R183",
+   "fingerabdruck": "e32dd2aee1b6e4e7",
+   "name": "Frei laufendes drehendes Teil",
+   "gilt_wenn": "Frei zugängliches, laufendes drehendes Teil: Walze, Bürste, Lüfterflügel",
+   "entsteht": "Hände oder Kleidung geraten an eine laufende Walze, Bürste oder einen Lüfter und werden erfasst",
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R183-M1",
+     "text": "Drehende Teile verkleiden oder gegen Berühren sichern, Antrieb im Stillstand und bei Eingriffen abschaltbar"
+    },
+    {
+     "id": "R183-M2",
+     "text": "Eingriffe, Reinigen und Fremdkörper entfernen nur bei Stillstand und gesichertem Antrieb, Unterweisung"
+    },
+    {
+     "id": "R183-M3",
+     "text": "Enganliegende Kleidung, keine losen Handschuhe"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R186",
+   "fingerabdruck": "aef2af372c7f771e",
+   "name": "Passanten und Kinder am nicht abgesperrten Arbeitsbereich",
+   "gilt_wenn": "Passanten oder Kinder gehen am nicht abgesperrten Arbeitsbereich vorbei",
+   "entsteht": "Dritte laufen am Arbeitsbereich vorbei, ohne dass der Gefahrenbereich abgesperrt ist; herabfallende Teile, Werkzeug, Kabel oder Fahrzeuge können sie treffen",
+   "gefaehrdung": "Passanten oder Kinder werden im nicht abgesperrten Arbeitsbereich getroffen oder gefährdet",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R186-M1",
+     "text": "Arbeitsbereich und Bereich unter der Arbeitsstelle mit Absperrung oder Schutzzaun sichern"
+    },
+    {
+     "id": "R186-M2",
+     "text": "Gefahrenbereich kennzeichnen, bei Bedarf Posten einsetzen, Wege für Passanten und Kinder umleiten"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    },
+    {
+     "id": "dguv-v1",
+     "titel": "DGUV Vorschrift 1 Grundsätze der Prävention",
+     "stufe": "pflicht",
+     "textdateien": [
+      "DGUV/DGUV-Vorschrift-1_Grundsaetze-der-Praevention.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R187",
+   "fingerabdruck": "686e2e7bbdaa090e",
+   "name": "Not-Aus nicht in Reichweite des Bedienplatzes",
+   "gilt_wenn": "Not-Aus-Taster nicht am Bedienplatz, sondern seitlich oder an anderer Stelle: im Störfall nicht in Reichweite",
+   "entsteht": "Wer im Störfall eingreifen muss, erreicht den Not-Aus nicht schnell genug oder greift im Eifer nicht dorthin, die Gefahr läuft weiter",
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R187-M1",
+     "text": "Not-Aus-Befehlsgerät am Bedienplatz und an jeder Stelle anbringen, von der aus eingegriffen wird, gut sichtbar und ohne Umweg erreichbar"
+    },
+    {
+     "id": "R187-M2",
+     "text": "Wirksamkeit des Not-Aus regelmäßig prüfen und das Verhalten im Störfall unterweisen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    },
+    {
+     "id": "dguv-r100-500",
+     "titel": "DGUV Regel 100-500 Betreiben von Arbeitsmitteln",
+     "stufe": "empfehlung",
+     "textdateien": [
+      "DGUV/DGUV-Regel-100-500_Betreiben-von-Arbeitsmitteln.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R188",
+   "fingerabdruck": "dfa424eb9651b08d",
+   "name": "Brennbares an oder unter einer Wärmequelle",
+   "gilt_wenn": "Brennbare Feststoffe (nasse Kleidung, Folienreste) direkt an oder unter einer Wärmequelle: Heizlüfter, Trockner",
+   "entsteht": "Nasse Kleidung, Folienreste oder andere brennbare Feststoffe liegen oder hängen so nah an einer Wärmequelle, dass sie sich erhitzen und entzünden können",
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "verbindlichkeit": "vermutungswirkung",
+   "aussagen": [
+    {
+     "id": "R188-M1",
+     "text": "Trockenplatz für Kleidung getrennt und mit Abstand zu Heizgeräten einrichten"
+    },
+    {
+     "id": "R188-M2",
+     "text": "Nichts Brennbares über, unter oder dicht neben Heizgeräten und warmen Anlagen aufhängen oder ablegen, Abfälle und Reste im Umfeld regelmäßig entfernen"
+    },
+    {
+     "id": "R188-M3",
+     "text": "Abstände und Hinweise aus der Betriebsanleitung des Heizgeräts beachten"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "asr-a2-2",
+     "titel": "ASR A2.2 Maßnahmen gegen Brände",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "ASR/ASR-A2-2.txt"
+     ]
+    }
+   ]
+  }
+ ]
+}
