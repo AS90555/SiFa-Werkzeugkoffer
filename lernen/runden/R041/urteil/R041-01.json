@@ -1,0 +1,78 @@
+{
+ "id": "R041-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Gerüst ohne Geländer und frei stehende Leiter, Absturzsicherung und Leiterregeln passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Wasser am Boden und rutschige Stiefel, Verunreinigungen beseitigen und rutschhemmendes Schuhwerk passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Schnittgefahr an den scharfkantigen Lamellen steht in keinem Eintrag der Systemliste."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Beschädigtes Kabel am nassen Boden, Maßnahmen zu Leitungen und Nässe passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Alkalischer Reiniger auf Haut und Augen, Schutzbrille und Handschuhe passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "unbegruendet",
+   "system": null,
+   "grund": "Das Protokoll nennt nur mehrere Kilo Gewicht, keine Handhabung über Kopf; eine Überlastung lässt sich daraus nicht ableiten."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die Hallenluft ist kühl, vom Tor zieht es."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "unbegruendet",
+   "grund": "Alkalischer Reiniger ist nicht entzündbar, das Protokoll nennt keine brennbaren Stoffe."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine Person unter dem Arbeitsbereich und kein fallendes Teil."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Beim Sprühen riecht es deutlich."
+  },
+  {
+   "gefaehrdung": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Hochdruckreiniger, der Wasser versprüht."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Kanister mit alkalischer Flüssigkeit, der Deckel steht offen."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Handschuhe sieht man nur teilweise."
+  }
+ ]
+}
