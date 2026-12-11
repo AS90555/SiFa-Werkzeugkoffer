@@ -8553,5 +8553,42 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R185",
+  "name": "Richten von Hand mit Hammer oder Hebel",
+  "wenn": "v.richten_hand",
+  "entsteht": "Beim Nachschlagen oder Nachbiegen gibt das Werkstück nach, die Hand rutscht ab oder gerät zwischen Hebel, Werkstück und Platte",
+  "gefaehrdung": "g-quetschen",
+  "massnahmen": [
+   {
+    "id": "R185-M1",
+    "art": "T",
+    "text": "Werkstück fest aufspannen und Richthilfen mit Griff oder Anschlag verwenden, damit die Hand nicht zwischen Hebel und Werkstück liegt"
+   },
+   {
+    "id": "R185-M2",
+    "art": "O",
+    "text": "Erst nachbiegen oder nachschlagen, wenn das Werkstück sicher gespannt ist; Handhabung unterweisen"
+   },
+   {
+    "id": "R185-M3",
+    "art": "P",
+    "text": "Geeignete Schutzhandschuhe und Sicherheitsschuhe tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   },
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

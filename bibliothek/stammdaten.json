@@ -1053,6 +1053,24 @@
     "m.metall",
     "m.scharfkantig"
    ]
+  },
+  {
+   "id": "lamellenregister",
+   "name": "Lamellenregister aus Aluminium, Verdampfer mit scharfkantigen Lamellen",
+   "merkmale": [
+    "m.alu",
+    "m.metall",
+    "m.scharfkantig"
+   ]
+  },
+  {
+   "id": "holzmast",
+   "name": "Holzmast, lang und schwer",
+   "merkmale": [
+    "m.holz",
+    "m.langgut",
+    "m.schwer"
+   ]
   }
  ],
  "vorgang": [
@@ -1642,6 +1660,13 @@
    "merkmale": [
     "v.heben",
     "v.last_fuehren_hand"
+   ]
+  },
+  {
+   "id": "richten_hand",
+   "name": "Richten oder Nachbiegen von Hand mit Hammer oder Hebel",
+   "merkmale": [
+    "v.richten_hand"
    ]
   }
  ],

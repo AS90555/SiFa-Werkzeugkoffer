@@ -2858,5 +2858,51 @@
   "material": [
    "palette_gestapelt"
   ]
+ },
+ {
+  "worte": [
+   "lamellenregister",
+   "verdampfer",
+   "lamellen"
+  ],
+  "material": [
+   "lamellenregister"
+  ]
+ },
+ {
+  "worte": [
+   "holzmast",
+   "holzmasten",
+   "masten"
+  ],
+  "material": [
+   "holzmast"
+  ]
+ },
+ {
+  "worte": [
+   "einweiser"
+  ],
+  "vorgang": "last_hand_fuehren",
+  "ausfuehrung": "bagger_heben"
+ },
+ {
+  "worte": [
+   "richtplatte",
+   "nachbiegen",
+   "nachgebogen",
+   "nachschlagen"
+  ],
+  "vorgang": "richten_hand",
+  "ausfuehrung": "von_hand"
+ },
+ {
+  "worte": [
+   "gebeugt",
+   "vorgebeugt"
+  ],
+  "umgebung": [
+   "zwangshaltung"
+  ]
  }
 ]
