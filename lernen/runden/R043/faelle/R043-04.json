@@ -1,0 +1,27 @@
+{"id":"R043-04","name":"R043-04","betrieb":{},"angaben":{"einstieg":true},
+ "stoffe":[],
+ "stationen":[
+  {"nr":1,"name":"Pumpensumpf in der Werkstatt einbauen","bereich":"Werkstatt","personen":3,"umgebung":["bodenoeffnung","nasser_boden","stickig","laerm_umgebung"],"angaben":{"einstieg":true},
+   "schritte":[
+    {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["prozessrauch"]},
+    {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":[]},
+    {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Der Schlamm riecht stark, faulig","fehlt":"Art des Schlamms und Gas nicht genannt; Material Schlamm ohne Zuordnung"},
+  {"text":"Der Einstieg erfolgt über eine Steigleiter","fehlt":"Einsteigen ist kein Vorgang"},
+  {"text":"einer steht oben als Posten","fehlt":"Kein Vorgang für Sicherungsposten"},
+  {"text":"Zum Schleifen nimmt man eine Flex","fehlt":"Material beim Schleifen nicht genannt; Stahlblech nicht zuordenbar ohne Angabe"},
+  {"text":"Die Männer schweißen Konsolen für die Pumpenschiene","fehlt":"Material Stahlblech/Konsole nicht eindeutig, daher ohne Material"}],
+ "maengel":[
+  {"text":"eine Steigleiter, die oben am Rand mit einem Haken eingehängt ist, ohne Sicherung","art":"absturzsicherung","gegenstand":"Steigleiter"},
+  {"text":"das Kabel führt die Leiter herunter durch das Wasser","art":"elektrik","gegenstand":"Kabel des Schweißgeräts"},
+  {"text":"Gelüftet wird nicht, es gibt nur die Öffnung oben, und eine Lüftungsklappe ist verschlossen","art":"lueftung","gegenstand":"Lüftung des Schachts"},
+  {"text":"Ein Gebläse steht oben, ist aber schon lange aus","art":"lueftung","gegenstand":"Gebläse"},
+  {"text":"eine Baulampe an einem Kabel, das über den Rand hängt","art":"elektrik","gegenstand":"Baulampe und Kabel"},
+  {"text":"die Männer tragen keinen Gehörschutz","art":"psa","gegenstand":"Gehörschutz"},
+  {"text":"Reste bleiben liegen","art":"weg_boden","gegenstand":"Schlammreste im Schacht"},
+  {"text":"Die Leiter und das Gerät kontrolliert niemand vor dem Einstieg","art":"organisation","gegenstand":"Prüfung von Leiter und Gerät"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Männer schweißen Konsolen für die Pumpenschiene","sicher":true},
+  {"schritt":2,"stelle":"Zum Schleifen nimmt man eine Flex","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird der Schacht nach Abschluss mit dem Wasserschlauch","sicher":true}]}

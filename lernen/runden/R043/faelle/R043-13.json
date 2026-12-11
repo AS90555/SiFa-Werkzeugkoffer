@@ -1,0 +1,24 @@
+{"id":"R043-13","name":"R043-13","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Lösemittel aus der Kanne","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Einbau im Reaktorbehälter","bereich":"Montagebühne","personen":3,
+  "umgebung":["silo","enger_durchstieg","stickig","hitze","dunkel","funkenflug"],
+  "angaben":{"einstieg":true},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["stahlprofil"]},
+   {"vorgang":"verschrauben","ausfuehrung":"von_hand","material":["stahlprofil"]},
+   {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":["stahlbehaelter"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["loesemittel"]}]}],
+ "wuensche":[
+  {"text":"mit einer Kranhaken-Hebebühne vom Hallenboden hochgezogen","fehlt":"Genaue Ausführung für eine Hebebühne am Kranhaken; als Kran/Hebezeug gewertet"},
+  {"text":"Einbauten, also Rohrstutzen und Halterungen","fehlt":"Eigenes Material für Einbauteile aus Edelstahl; als Stahlprofil/Rohr gewertet"},
+  {"text":"ein dritter steht oben am Mannloch und reicht die Teile herunter","fehlt":"Vorgang für Reichen von Teilen durch eine Öffnung"}],
+ "maengel":[
+  {"text":"Die Leiter nach oben ist aus Stahl, und ein Stück wackelt.","art":"absturzsicherung","gegenstand":"Leiter am Behälter"},
+  {"text":"weil die Lüftung noch nicht angeschlossen ist","art":"lueftung","gegenstand":"Lüftung im Behälter"},
+  {"text":"eine feste Lampe fehlt","art":"beleuchtung","gegenstand":"Beleuchtung im Behälter"},
+  {"text":"der Boden ist glatt","art":"weg_boden","gegenstand":"Boden im Behälter"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Einbauten ... werden mit einer Kranhaken-Hebebühne vom Hallenboden hochgezogen","sicher":false},
+  {"schritt":2,"stelle":"von Hand mit Schraubenschlüsseln angeschraubt","sicher":true},
+  {"schritt":3,"stelle":"Die Dichtflächen müssen mit einer elektrischen Flex gereinigt werden","sicher":true},
+  {"schritt":4,"stelle":"mit einem Lösemittel aus einer Kanne, das wird mit einem Lappen aufgetragen","sicher":true}]}

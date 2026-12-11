@@ -1,0 +1,32 @@
+{"id":"R043-09","name":"R043-09","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Drahtzaun fertigen auf der Freifläche","bereich":"Freifläche hinter der Werkstatt mit Vordach","personen":2,"umgebung":["aussen","boden"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["federdraht"]},
+   {"vorgang":"schneiden","ausfuehrung":"schneidzange","material":["federdraht"]},
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["federdraht"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["federdraht"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["drahtende_scharf"]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Pfosten werden von Hand mit einem Fäustel eingeschlagen, den ganzen Tag.","fehlt":"Vorgang für Pfosten einschlagen mit Hammer (eintreiben gilt nur für Krampen); Material Pfosten (Holzpfosten, Stahlpfosten)"},
+  {"text":"Zum Spannen hängt man einen Spanner am Pfosten ein und zieht mit der Kurbel oder dem Hebel, bis der Draht straff ist.","fehlt":"Vorgang und Ausführung für Draht spannen mit Spanner, Kurbel oder Hebel (Draht unter Zug)"},
+  {"text":"Man zieht eine Länge ab, legt sie auf einen Holzbock","fehlt":"Material Holzbock, Gestell; Vorgang Draht von der Rolle abziehen"},
+  {"text":"Die Rolle wechselt man selten, dann heben zwei Leute sie mit Hebeln aufs Gestell.","fehlt":"Hebel als Ausführung beim Heben von Hand mit zwei Personen; Gewicht der Rolle nicht genannt"},
+  {"text":"Drahtreste landen in einer offenen Kiste, die oft überquillt.","fehlt":"Material Abfallkiste mit scharfen Drahtresten"},
+  {"text":"Der Boden ist Schotter, bei Nässe wird er glitschig.","fehlt":"Umgebung Schotterboden, nur bei Nässe glitschig (hier als verschmutzter oder unebener Boden gewählt)"},
+  {"text":"Zwei Leute arbeiten hier, meistens einer allein, der zweite hilft bei Bedarf.","fehlt":"Genaue Personenzahl; Alleinarbeit außer Ruf- und Sichtweite ist nicht gesagt"}
+ ],
+ "maengel":[
+  {"text":"Die Drahtenden stehen teilweise frei heraus, manche sind schon scharf.","art":"arbeitsweise","gegenstand":"frei abstehende scharfe Drahtenden"},
+  {"text":"Handschuhe liegen auf dem Bock, werden aber nicht immer getragen.","art":"psa","gegenstand":"Schutzhandschuhe"},
+  {"text":"Drahtreste landen in einer offenen Kiste, die oft überquillt.","art":"arbeitsweise","gegenstand":"überquellende Kiste mit Drahtresten"},
+  {"text":"Der Erste-Hilfe-Kasten hängt im Büro am anderen Ende des Hofs.","art":"notfall","gegenstand":"Erste-Hilfe-Kasten weit entfernt"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Draht kommt von einer großen Rolle ... Man zieht eine Länge ab, legt sie auf einen Holzbock","sicher":true},
+  {"schritt":2,"stelle":"schneidet sie mit einem Seitenschneider oder einer Drahtschere auf Maß","sicher":true},
+  {"schritt":3,"stelle":"hängt man einen Spanner am Pfosten ein","sicher":false},
+  {"schritt":4,"stelle":"heben zwei Leute sie mit Hebeln aufs Gestell","sicher":false},
+  {"schritt":5,"stelle":"Am Ende wird mit dem Besen aufgeräumt, Drahtreste ...","sicher":false}
+ ]}
