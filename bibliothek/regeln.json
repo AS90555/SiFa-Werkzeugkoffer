@@ -8503,28 +8503,44 @@
    {
     "id": "R183-M1",
     "art": "T",
-    "text": "Drehende Teile verkleiden oder gegen Berühren sichern, Antrieb im Stillstand und bei Eingriffen abschaltbar"
+    "text": "Drehende Teile verkleiden oder gegen Berühren sichern, Antrieb im Stillstand und bei Eingriffen abschaltbar",
+    "beleg": {
+     "quelle": "betrsichv",
+     "stelle": "§ 9 Abs. 1 Satz 2 Nr. 8"
+    }
    },
    {
     "id": "R183-M2",
     "art": "O",
-    "text": "Eingriffe, Reinigen und Fremdkörper entfernen nur bei Stillstand und gesichertem Antrieb, Unterweisung"
+    "text": "Eingriffe, Reinigen und Fremdkörper entfernen nur bei Stillstand und gesichertem Antrieb, Unterweisung",
+    "fundstelle": "keine"
    },
    {
     "id": "R183-M3",
     "art": "P",
-    "text": "Enganliegende Kleidung, keine losen Handschuhe"
+    "text": "Enganliegende Kleidung, keine losen Handschuhe",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
     "id": "betrsichv",
-    "stelle": null
+    "stelle": "§ 9 Abs. 1 Satz 2 Nr. 8; § 9 Abs. 1 Nr. 8"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B010",
+   "datum": "2026-12-11",
+   "pruefungen": 2,
+   "fingerabdruck": "e32dd2aee1b6e4e7",
+   "ohneFundstelle": [
+    "R183-M2",
+    "R183-M3"
+   ]
+  }
  },
  {
   "id": "R184",
