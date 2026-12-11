@@ -1,0 +1,148 @@
+{
+ "id": "R042-07",
+ "name": "R042-07",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Glasreiniger",
+   "material": "glasreiniger",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Montage Leuchtbuchstaben an Fassade",
+   "bereich": "Hauptstraße, Gehweg, Hubsteiger",
+   "personen": 3,
+   "umgebung": [
+    "aussen",
+    "betriebsfremde",
+    "witterung"
+   ],
+   "angaben": {
+    "last_kg": 20
+   },
+   "schritte": [
+    {
+     "vorgang": "bohren_stein",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "elektro_betriebsmittel"
+     ]
+    },
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "aluprofil"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "aluprofil"
+     ]
+    },
+    {
+     "vorgang": "elektroarbeiten",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "elektrische_anlage"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "glasreiniger"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Ein Hubsteiger steht auf dem Gehweg, der Korb ragt über die Fahrbahn. Zwei Monteure sind oben im Korb",
+   "fehlt": "Arbeit im Hubsteigerkorb mit Absturzgefahr: Hubarbeitsbühne als Fahrzeug-Hubsteiger nicht eindeutig, Schritt Höhenarbeit nicht angelegt"
+  },
+  {
+   "text": "Die Buchstaben sind Aluminium-Profile, jeder etwa einen Meter hoch, Acrylglas vorne und LED-Modulen",
+   "fehlt": "Material Leuchtbuchstabe mit Acrylglas und LED, Aluprofil nur als Näherung"
+  },
+  {
+   "text": "Gereinigt wird am Schluss mit Glasreiniger",
+   "fehlt": "Glasreiniger für Scheiben fehlt, vorhanden ist nur Reiniger für den Randverbund"
+  },
+  {
+   "text": "Die Buchstaben werden von unten hochgereicht",
+   "fehlt": "Hochreichen in den Korb: kein passender Vorgang, Zahl der Griffe nicht genannt"
+  },
+  {
+   "text": "Den Hubsteiger stellt jeden Morgen der Monteur auf, der ihn fährt",
+   "fehlt": "Kein Ablauf beschrieben, daher kein Schritt"
+  },
+  {
+   "text": "Der Wind ist böig, die Tafeln wirken wie Segel",
+   "fehlt": "Windlast beim Montieren großer Teile"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Kabel liegen quer über den Bürgersteig, nicht abgeklebt",
+   "art": "elektrik",
+   "gegenstand": "Kabel der Bohrmaschine auf dem Gehweg"
+  },
+  {
+   "text": "das Geländer ist niedrig",
+   "art": "absturzsicherung",
+   "gegenstand": "Geländer im Hubsteigerkorb"
+  },
+  {
+   "text": "Ein Auffanggurt hängt am Haken, wird aber nicht eingehängt",
+   "art": "psa",
+   "gegenstand": "Auffanggurt"
+  },
+  {
+   "text": "Passanten gehen am Gehweg vorbei, eine Absperrung gibt es nicht",
+   "art": "organisation",
+   "gegenstand": "Absperrung des Arbeitsbereichs"
+  },
+  {
+   "text": "der Kasten steht ungeschützt am Mast",
+   "art": "elektrik",
+   "gegenstand": "Schaltkasten am Mast"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Befestigt wird mit Dübeln und Schrauben, die Bohrmaschine läuft mit Kabel über den Gehweg",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "und dann angeschraubt",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "jeder etwa einen Meter hoch und gut zwanzig Kilo schwer",
+   "sicher": false
+  },
+  {
+   "schritt": 4,
+   "stelle": "Die Netzteile werden im Schaltkasten angeschlossen",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Gereinigt wird am Schluss mit Glasreiniger",
+   "sicher": false
+  }
+ ]
+}

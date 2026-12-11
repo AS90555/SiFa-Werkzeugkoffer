@@ -1,0 +1,109 @@
+{
+ "id": "R042-05",
+ "name": "R042-05",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Wartung Schneckenförderer",
+   "bereich": "Halle, Förderer unter der Decke",
+   "personen": 2,
+   "umgebung": [
+    "sommerwaerme",
+    "kalt",
+    "zwangshaltung"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "oel_schmierstoff"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Der Geselle steht auf einer Leiter am Einfüllstutzen und arbeitet den ganzen Vormittag mit erhobenen Armen",
+   "fehlt": "Leiterarbeit am Förderer: Schritt Höhenarbeit mit Leiter nicht angelegt, weil das Protokoll keine Absturzhöhe nennt"
+  },
+  {
+   "text": "Material ist Weizen und Gerste, und überall liegt feiner Staub auf den Trägern",
+   "fehlt": "Material Getreide und Getreidestaub (brennbarer Staub, Staubablagerung)"
+  },
+  {
+   "text": "Der Meister rüstet die Maschine um, wenn ein anderes Getreide läuft",
+   "fehlt": "Kein Arbeitsablauf beschrieben, daher kein Schritt"
+  },
+  {
+   "text": "Der Helfer hält die Leiter und reicht Werkzeug hoch",
+   "fehlt": "Leiter halten und Werkzeug hochreichen: kein passender Vorgang"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "die Schutzhaube fehlt auf der ganzen Einfüllseite",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzhaube Einfüllseite Schneckenförderer"
+  },
+  {
+   "text": "die Kette hängt durch und klappert",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Antriebskette"
+  },
+  {
+   "text": "während der Förderer stillsteht, aber nicht gesichert ist",
+   "art": "arbeitsweise",
+   "gegenstand": "Förderer bei Wartung nicht gegen Anlaufen gesichert"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Gearbeitet wird von Hand, mit Schraubenschlüsseln, einem Akkuschrauber und einem Druckluft-Schlagschrauber",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Die Lager werden mit Fett aus einer Tube nachgeschmiert",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Gereinigt wird der Trog mit Druckluft",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "und einem Besen",
+   "sicher": true
+  }
+ ]
+}
