@@ -1,6 +1,6 @@
 # Leitstand
 
-Stand nach R040 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
+Stand nach R043 und Beleg-Lauf B010. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
 
 ## Als Nächstes fällig
 
@@ -8,22 +8,23 @@ Stand nach R040 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand
 
 ## Wartet auf Andre
 
-Nichts.
+- **Freigabe-Paket F010:** 15 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F010.md`.
+- **Freigabe-Paket F011:** 1 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F011.md`.
 
 ## Kennzahlen
 
 | Größe | Wert |
 | --- | --- |
-| Regeln | 185 |
+| Regeln | 189 |
 | Organisationspflichten | 20 |
-| Gefährdungen | 69 |
-| Stammdaten | 307 |
-| Wörterbuch | 296 |
-| Regeln doppelt belegt | 100 von 185 (54 %) |
+| Gefährdungen | 70 |
+| Stammdaten | 316 |
+| Wörterbuch | 317 |
+| Regeln doppelt belegt | 116 von 189 (61 %) |
 | Regeln nur einfach geprüft | 0 |
 | Pflichten doppelt belegt | 20 von 20 |
 | Von Andre freigegeben | 100 Regeln, 20 Pflichten |
-| Freie Aufträge im Abdeckungsplan | 49 von 455 |
+| Freie Aufträge im Abdeckungsplan | 65 von 503 |
 
 ## Runden
 
@@ -69,6 +70,9 @@ Nichts.
 | R038 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 74 % | 40 von 54 | 15 | 17 | 8 | ja |
 | R039 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 95 % | 42 von 44 | 21 | 12 | 4 | ja |
 | R040 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 86 % | 75 von 87 | 46 | 21 | 11 | ja |
+| R041 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 87 % | 39 von 45 | 30 | 14 | 8 | ja |
+| R042 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 82 % | 37 von 45 | 30 | 21 | 9 | ja |
+| R043 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 87 % | 81 von 93 | 52 | 26 | 13 | ja |
 
 ## Beleg-Läufe
 
@@ -82,3 +86,5 @@ Nichts.
 | B006 | 40 | 25 | 15 | 0 | 0 | übernommen |
 | B007 | 40 | 22 | 17 | 0 | 0 | übernommen |
 | B008 | 7 | 1 | 6 | 0 | 0 | übernommen |
+| B009 | 40 | 15 | 25 | 0 | 0 | übernommen |
+| B010 | 5 | 1 | 4 | 0 | 0 | übernommen |

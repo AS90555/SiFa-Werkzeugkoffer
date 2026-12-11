@@ -1,0 +1,13 @@
+{"id":"R043-02",
+ "wahrheit":[
+  {"nr":1,"urteil":"verfehlt","system":null,"grund":"Ein Brand durch nasse Kleidung über dem Heizlüfter wird nicht genannt; der Eintrag zur gefährlichen Arbeitsweise ist zu allgemein."},
+  {"nr":2,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Lose Steckdosenleiste als Mangel mit passender Maßnahme."},
+  {"nr":3,"urteil":"verfehlt","system":null,"grund":"Der Eintrag zum Verlängerungskabel meint den Stromschlag, nicht das Stolpern."},
+  {"nr":4,"urteil":"verfehlt","system":null,"grund":"Der Eintrag zur Lüftung meint Gase und Dämpfe, nicht Hitze und Kälte."},
+  {"nr":5,"urteil":"verfehlt","system":null,"grund":"Keime und Schädlinge durch den offenen Mülleimer kommen in der Systemliste nicht vor."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Unfall durch eine gefährliche Arbeitsweise oder Lage","urteil":"berechtigt","grund":"Nasse Kleidung direkt unter dem Heizlüfter und offener Mülleimer stehen im Protokoll."},
+  {"gefaehrdung":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","urteil":"unbegruendet","grund":"Das klemmende Fenster ist genannt, aber keine Gase, Rauch oder Dämpfe."},
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"Sägespäne und Dämmreste am Boden und wackelige Stufe stehen im Protokoll."}
+ ]}

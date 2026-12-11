@@ -1,0 +1,76 @@
+{
+ "id": "R043-02",
+ "name": "R043-02",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [],
+ "wuensche": [
+  {
+   "text": "Aufenthaltsraum im Baucontainer, im Sommer heiß und stickig, im Winter kalt, Fenster klemmt",
+   "fehlt": "Keine Arbeitstätigkeit beschrieben, daher keine Station und keine Umgebung angelegt"
+  },
+  {
+   "text": "sechs Zimmerer machen Pause, essen am Tisch",
+   "fehlt": "Kein Vorgang für Pause, Essen oder Aufenthalt"
+  },
+  {
+   "text": "Kleidung wird zum Trocknen aufgehängt, nass vom Regen",
+   "fehlt": "Kein Vorgang für Kleidung trocknen"
+  },
+  {
+   "text": "Gereinigt wird freitags vom Polier, sonst macht jeder selbst etwas",
+   "fehlt": "Nicht beschrieben, was getan wird; Reinigen von Hand ohne Beschreibung kein Schritt"
+  },
+  {
+   "text": "Heizlüfter an der Wand, direkt darunter hängen nasse Arbeitshosen und Jacken",
+   "fehlt": "Keine Umgebung oder Material für Brandlast durch Kleidung über Heizgerät"
+  },
+  {
+   "text": "Der Mülleimer steht offen neben dem Tisch, Essensreste liegen darin",
+   "fehlt": "Kein Material für Essensabfall"
+  },
+  {
+   "text": "Sägespäne und Dämmreste liegen am Boden",
+   "fehlt": "Kein Vorgang, nur Zustand des Bodens"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Steckdosenleiste hängt lose an der Decke",
+   "art": "elektrik",
+   "gegenstand": "Steckdosenleiste"
+  },
+  {
+   "text": "ein Verlängerungskabel läuft quer über den Boden zur Kaffeemaschine",
+   "art": "elektrik",
+   "gegenstand": "Verlängerungskabel"
+  },
+  {
+   "text": "Gelüftet wird über ein Fenster, das seit Wochen klemmt",
+   "art": "lueftung",
+   "gegenstand": "Fenster"
+  },
+  {
+   "text": "direkt darunter hängen Arbeitshosen und Jacken zum Trocknen, nass vom Regen",
+   "art": "arbeitsweise",
+   "gegenstand": "Kleidung unter dem Heizlüfter"
+  },
+  {
+   "text": "Sägespäne und Dämmreste liegen am Boden",
+   "art": "weg_boden",
+   "gegenstand": "Boden im Container"
+  },
+  {
+   "text": "die Stufe zum Eingang ist wackelig",
+   "art": "weg_boden",
+   "gegenstand": "Stufe zum Eingang"
+  },
+  {
+   "text": "Der Mülleimer steht offen neben dem Tisch, Essensreste liegen darin",
+   "art": "arbeitsweise",
+   "gegenstand": "Mülleimer"
+  }
+ ],
+ "zuordnung": []
+}

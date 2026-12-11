@@ -2858,5 +2858,180 @@
   "material": [
    "palette_gestapelt"
   ]
+ },
+ {
+  "worte": [
+   "lamellenregister",
+   "verdampfer",
+   "lamellen"
+  ],
+  "material": [
+   "lamellenregister"
+  ]
+ },
+ {
+  "worte": [
+   "holzmast",
+   "holzmasten",
+   "masten"
+  ],
+  "material": [
+   "holzmast"
+  ]
+ },
+ {
+  "worte": [
+   "einweiser"
+  ],
+  "vorgang": "last_hand_fuehren",
+  "ausfuehrung": "bagger_heben"
+ },
+ {
+  "worte": [
+   "richtplatte",
+   "nachbiegen",
+   "nachgebogen",
+   "nachschlagen"
+  ],
+  "vorgang": "richten_hand",
+  "ausfuehrung": "von_hand"
+ },
+ {
+  "worte": [
+   "gebeugt",
+   "vorgebeugt"
+  ],
+  "umgebung": [
+   "zwangshaltung"
+  ]
+ },
+ {
+  "worte": [
+   "hubsteiger"
+  ],
+  "vorgang": "hoehenarbeit",
+  "ausfuehrung": "hubarbeitsbuehne"
+ },
+ {
+  "worte": [
+   "lötstation",
+   "lötkolben"
+  ],
+  "vorgang": "loeten_brennschneiden"
+ },
+ {
+  "worte": [
+   "getreidestaub",
+   "getreideschrot",
+   "futtermittelstaub"
+  ],
+  "material": [
+   "getreidestaub"
+  ]
+ },
+ {
+  "worte": [
+   "leuchtbuchstaben",
+   "leuchtbuchstabe"
+  ],
+  "material": [
+   "schild_alu"
+  ]
+ },
+ {
+  "worte": [
+   "glasreiniger"
+  ],
+  "material": [
+   "glasreiniger"
+  ]
+ },
+ {
+  "worte": [
+   "dielen",
+   "terrassendielen"
+  ],
+  "material": [
+   "schnittholz"
+  ]
+ },
+ {
+  "worte": [
+   "förderschnecke",
+   "schneckenförderer"
+  ],
+  "ausfuehrung": "stetigfoerderer"
+ },
+ {
+  "worte": [
+   "schlagschrauber"
+  ],
+  "vorgang": "verschrauben",
+  "ausfuehrung": "handmaschine"
+ },
+ {
+  "worte": [
+   "handkreissäge"
+  ],
+  "vorgang": "saegen",
+  "ausfuehrung": "handmaschine"
+ },
+ {
+  "worte": [
+   "isopropanol"
+  ],
+  "material": [
+   "loesemittel"
+  ]
+ },
+ {
+  "worte": [
+   "einölen",
+   "nachölen"
+  ],
+  "vorgang": "auftragen_hand"
+ },
+ {
+  "worte": [
+   "passanten"
+  ],
+  "umgebung": [
+   "passanten_offen"
+  ]
+ },
+ {
+  "worte": [
+   "notaus-taster",
+   "not-aus-taste",
+   "notaus-taste"
+  ],
+  "umgebung": [
+   "notaus_fern"
+  ]
+ },
+ {
+  "worte": [
+   "arbeitshosen",
+   "nasse kleidung"
+  ],
+  "umgebung": [
+   "brennbares_an_waermequelle"
+  ]
+ },
+ {
+  "worte": [
+   "heißdraht"
+  ],
+  "material": [
+   "heissdraht"
+  ]
+ },
+ {
+  "worte": [
+   "läuft quer"
+  ],
+  "umgebung": [
+   "boden"
+  ]
  }
 ]

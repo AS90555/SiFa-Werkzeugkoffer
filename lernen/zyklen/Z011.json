@@ -1,0 +1,43 @@
+{
+ "id": "Z011",
+ "begonnen": "2026-12-11",
+ "plan": [
+  "lern",
+  "lern",
+  "pruef"
+ ],
+ "modelle": {
+  "hinweis": "Welches Modell welche Rolle übernimmt. Immer das kleinste, das die Eichprobe besteht (docs/05_Lernkreislauf.md). haiku ist das kleinste, sonnet das mittlere.",
+  "sprecher": "haiku",
+  "uebersetzer": "sonnet",
+  "schiedsrichter": "sonnet",
+  "lueckenschliesser": "sonnet",
+  "stichprobe": "sonnet",
+  "vorratsplaner": "sonnet",
+  "belegpruefer": "sonnet"
+ },
+ "runden": [
+  "R041",
+  "R042",
+  "R043"
+ ],
+ "versuche": {
+  "R041:sprecher": 1,
+  "R041:uebersetzer": 1,
+  "R041:schiedsrichter": 1,
+  "R041:lueckenschliesser": 1,
+  "R042:sprecher": 1,
+  "R042:uebersetzer": 1,
+  "R042:schiedsrichter": 1,
+  "R042:lueckenschliesser": 1,
+  "R043:sprecher": 1,
+  "R043:uebersetzer": 1,
+  "R043:schiedsrichter": 1,
+  "R043:stichprobe": 1,
+  "R043:lueckenschliesser": 1
+ },
+ "hinweise": [],
+ "belegquoteZuBeginn": 62,
+ "fertig": true,
+ "beendet": "2026-12-11"
+}

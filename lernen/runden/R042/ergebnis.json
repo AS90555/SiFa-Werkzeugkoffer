@@ -1,0 +1,154 @@
+{
+ "runde": "R042",
+ "blind": true,
+ "regeln": 186,
+ "quote": 82,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 40,
+  "schritte": 36,
+  "maengel": 33
+ },
+ "faelle": [
+  {
+   "id": "R042-01",
+   "arbeitsplatz": "Handmontage im Sitzen, Feinarbeit",
+   "branche": "Metall, Kleingerätebau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R042-02",
+   "arbeitsplatz": "Wartung von Umluftöfen bei Kunden",
+   "branche": "Metall, Trockenofenservice",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R042-03",
+   "arbeitsplatz": "Entwickler und Fixierer im Nebenraum",
+   "branche": "Metall, Druckformenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R042-04",
+   "arbeitsplatz": "Nachrüsten der Fördertechnik im Silo",
+   "branche": "Metall, Futtermittelanlagenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R042-05",
+   "arbeitsplatz": "Wartung am Schneckenförderer",
+   "branche": "Metall, Mühlenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R042-06",
+   "arbeitsplatz": "Zuschnitt und Verlegen von Dielen beim Kunden",
+   "branche": "Holz, Terrassenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R042-07",
+   "arbeitsplatz": "Montage von Leuchtbuchstaben vom Hubsteiger an der Straße",
+   "branche": "Metall, Werbetechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R042-08",
+   "arbeitsplatz": "Rohrmontage im Altbaukeller",
+   "branche": "Metall, Sanitärinstallation",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 10,
+   "verfehlt": 1
+  },
+  "2": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 8,
+   "verfehlt": 3
+  },
+  "4": {
+   "getroffen": 0,
+   "verfehlt": 1
+  },
+  "5": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "6": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 5,
+   "verfehlt": 1
+  },
+  "9": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "10": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "11": {
+   "getroffen": 0,
+   "verfehlt": 1
+  }
+ },
+ "schiedsrichter": {
+  "quote": 82,
+  "getroffen": 37,
+  "rueckfrage": 4,
+  "verfehlt": 4,
+  "unbegruendet": 0,
+  "zBerechtigt": 30,
+  "zTypisch": 21,
+  "zUnbegruendet": 9
+ }
+}

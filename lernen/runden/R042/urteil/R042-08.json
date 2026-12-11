@@ -1,0 +1,93 @@
+{
+ "id": "R042-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Kabel und Schläuche am Boden; Verkehrswege freihalten passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Schweißrauch",
+   "grund": "Schweißrauch unter der Decke; Absaugung und Atemschutz passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "rueckfrage",
+   "system": "Infektion oder Allergie durch Keime, zum Beispiel im Kühlschmierstoff",
+   "grund": "Schimmel ist ein Keim; das System fragt nur nach."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Funken auf Holzbalken; Brennbares aus dem Funkenbereich, Feuerlöscher, Erlaubnis passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Bohrhammer; Gehörschutz und Lärmminderung passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Eine einzige Lampe; Beleuchtung instand setzen passt (Lüftungsteil siehe Zusatzfunde)."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Presszange und Gewindeschneider, aber keine Dauerbelastung beschrieben."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Rohrschneider und Stahlrohre."
+  },
+  {
+   "gefaehrdung": "Augen- und Hautschaden durch optische Strahlung",
+   "urteil": "typisch",
+   "grund": "Der Schweißer arbeitet mit Schweißgerät und Brenner."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Schweißen mit Funkenflug."
+  },
+  {
+   "gefaehrdung": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "urteil": "berechtigt",
+   "grund": "Beim Gewindeschneiden läuft Schneidöl aus einer Flasche."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Lüftung gibt es keine, Rauch bleibt hängen."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "berechtigt",
+   "grund": "Keine Lüftung, es riecht muffig."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Bohrhammer, Presszange, Schweißgerät."
+  },
+  {
+   "gefaehrdung": "Im Brandfall sind Fluchtweg oder Löschmittel nicht erreichbar",
+   "urteil": "berechtigt",
+   "grund": "Feuerlöscher hängt zwei Treppen weiter oben."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Die Funken fliegen gegen die Holzbalken der Decke."
+  }
+ ]
+}

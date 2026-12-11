@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 09.12.2026. 85 von 185 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 11.12.2026. 73 von 189 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -328,13 +328,6 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Maßnahmen:** Strahlenbereich abschirmen und die Tür so verriegeln, dass die Anlage beim Öffnen abschaltet und bei offener Tür nicht einschaltbar ist · Warnlampe am Eingang funktionsfähig halten und im Kabineninneren eine Möglichkeit zum Öffnen und Abschalten vorsehen · Schlüssel des Schalters abziehen und verwahren, Zutritt zum Strahlenbereich regeln, bei Störungen nur bei ausgeschalteter Anlage nachsehen · Personendosimeter ordnungsgemäß tragen und aufbewahren
 - **Genannte Quellen:** Betriebsanleitung des Herstellers, Arbeitsschutzgesetz
 
-## R146 Dichtstoff und Kleber: Dämpfe und Hautkontakt
-
-- **Gilt, wenn:** Dichtstoff oder Kleber aus Kartusche oder Kessel mit Geruch: Dämpfe und Hautkontakt
-- **Gefährdung:** Verätzung, Reizung oder Verkleben von Haut und Augen
-- **Maßnahmen:** Für Frischluft oder Lüftung beim Verarbeiten sorgen, besonders in geschlossenen Räumen · Sicherheitsdatenblatt beachten und Beschäftigte zum Stoff unterweisen · Geeignete Schutzhandschuhe und Schutzbrille tragen
-- **Genannte Quellen:** Gefahrstoffverordnung, Sicherheitsdatenblatt des Stoffs
-
 ## R147 Öffnen eines Druckbehälters unter Restdruck
 
 - **Gilt, wenn:** Druckbehälter mit Tür oder Deckel, Kessel, Autoklav
@@ -384,20 +377,6 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Maßnahmen:** Nur geeignete Personen mit gültiger Fahrerlaubnis fahren lassen · Vor der Fahrt auf öffentlicher Straße Bremsen und Lenkung auf dem Betriebsgelände prüfen und Ladung sichern
 - **Genannte Quellen:** Arbeitsschutzgesetz, DGUV Vorschrift 1 Grundsätze der Prävention
 
-## R154 Offene Tauchwanne: Hautkontakt und Dämpfe
-
-- **Gilt, wenn:** Offene Tauchwanne oder offenes Tauchbecken mit Stoff: Hautkontakt und Dämpfe beim Eintauchen, Ansetzen und Nachfüllen
-- **Gefährdung:** Verätzung, Reizung oder Verkleben von Haut und Augen
-- **Maßnahmen:** Wanne außerhalb der Benutzung abdecken, Ansetzen und Nachfüllen so einrichten, dass nichts spritzt · Betriebsanweisung nach Sicherheitsdatenblatt und Unterweisung zum Ansetzen und Nachfüllen · Schutzhandschuhe und Augenschutz, die zum Stoff passen
-- **Genannte Quellen:** Gefahrstoffverordnung, TRGS 401 Gefährdung durch Hautkontakt
-
-## R155 Nachlauf nach dem Abschalten
-
-- **Gilt, wenn:** Antrieb oder Werkzeug läuft nach dem Abschalten noch nach
-- **Gefährdung:** Kontakt mit laufendem Werkzeug
-- **Maßnahmen:** Zuhaltung oder Verriegelung, die Klappen und Abdeckungen erst nach Stillstand freigibt · Nachlaufzeit ermitteln, an der Maschine kennzeichnen und in der Betriebsanweisung nennen; erst nach sicherem Stillstand eingreifen
-- **Genannte Quellen:** Betriebssicherheitsverordnung, TRBS 2111 Mechanische Gefährdungen
-
 ## R156 Zündquelle im Bereich entzündbarer Dämpfe
 
 - **Gilt, wenn:** Mögliche Zündquelle im Bereich von Dämpfen, Gasen oder Stäuben: Handy, Glühlampe, Heizlüfter
@@ -419,20 +398,6 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Maßnahmen:** Auflage mit Anschlag oder Ablaufsicherung, Hebehilfe oder Rollenbock für schwere Teile · Schwere Teile zu zweit oder mit Hebehilfe legen, Füße aus dem Fallbereich halten · Sicherheitsschuhe tragen
 - **Genannte Quellen:** Betriebssicherheitsverordnung, DGUV Vorschrift 1 Grundsätze der Prävention
 
-## R159 Schleifen mit Handmaschine: Hand am laufenden Schleifmittel
-
-- **Gilt, wenn:** Schleifen UND Handgeführte Maschine
-- **Gefährdung:** Kontakt mit laufendem Werkzeug
-- **Maßnahmen:** Schleifmaschine mit Schalter einsetzen, der beim Loslassen abschaltet, und mit möglichst weit abgedecktem Schleifmittel · Werkstück sicher auflegen und festlegen, damit es beim Schleifen nicht nachgreift oder wegrutscht · Arbeitsplatz so einrichten, dass die Maschine ohne Einklemmen der Hand zwischen Werkstück, Wand und Kante geführt werden kann · Beschäftigte zum sicheren Führen der Maschine unterweisen
-- **Genannte Quellen:** Betriebssicherheitsverordnung, Arbeitsschutzgesetz
-
-## R160 Gebinde mit Flüssigkeit ohne Auffangwanne
-
-- **Gilt, wenn:** Flüssiger Gefahrstoff in Gebinden ohne Auffangwanne gelagert
-- **Gefährdung:** Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe
-- **Maßnahmen:** Gebinde mit flüssigen Gefahrstoffen auf geeignete Auffangwannen stellen · Stoffe, die miteinander reagieren können, getrennt lagern · Ausgelaufenen Stoff sofort mit geeignetem Bindemittel aufnehmen und Beschäftigte dazu unterweisen
-- **Genannte Quellen:** Gefahrstoffverordnung, TRGS 510 Lagerung von Gefahrstoffen in ortsbeweglichen Behältern
-
 ## R161 Wegfliegende Späne und Splitter
 
 - **Gilt, wenn:** Vorgang, bei dem Späne, Splitter oder Grate wegfliegen können
@@ -445,13 +410,6 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Gilt, wenn:** Blei oder bleihaltiger Werkstoff: Hautkontakt, Abrieb und Staub beim Anfassen und Abkratzen
 - **Gefährdung:** Gesundheitsschaden durch Gefahrstoff nach Einstufung
 - **Maßnahmen:** Bleigewichte in geschlossenen, beschrifteten Behältern aufbewahren, nicht offen liegen lassen · Gefährdungsbeurteilung für den Umgang mit Blei erstellen und Beschäftigte unterweisen; vor Pausen und Arbeitsende Hände waschen, nicht am Arbeitsplatz essen · Handschuhe tragen, Abrieb und Staub nicht einatmen
-- **Genannte Quellen:** Gefahrstoffverordnung
-
-## R163 Bremsbelagstaub
-
-- **Gilt, wenn:** Bremsbelagstaub, der beim Schleifen oder Ausblasen in der Luft liegt
-- **Gefährdung:** Atemwegserkrankung durch Staub
-- **Maßnahmen:** Staub an der Entstehungsstelle absaugen, nicht trocken ausblasen · Staub feucht oder mit geeignetem Sauger aufnehmen, nicht kehren; Arbeitsbereich abgrenzen · Atemschutz nach Gefährdungsbeurteilung tragen
 - **Genannte Quellen:** Gefahrstoffverordnung
 
 ## R164 Feder unter Spannung
@@ -475,13 +433,6 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Maßnahmen:** Verkehrswege freihalten, Abstellflächen für Wagen und Gestelle festlegen und kennzeichnen · Behälter für Reste und Abschnitte am Arbeitsplatz bereitstellen · Ordnung am Arbeitsplatz bei Begehungen prüfen
 - **Genannte Quellen:** Arbeitsstättenverordnung, ASR A1.8 Verkehrswege
 
-## R167 Aufsprühen aus der Sprühdose von Hand
-
-- **Gilt, wenn:** Sprühdose, Aerosol UND Stoff wird aufgetragen
-- **Gefährdung:** Verätzung, Reizung oder Verkleben von Haut und Augen
-- **Maßnahmen:** Schutzbrille, bei starkem Sprühnebel Korbbrille · Schutzhandschuhe nach Abschnitt 8 des Sicherheitsdatenblatts · Nur in Richtung Werkstück sprühen, nie gegen Personen; nur Tagesbedarf am Platz
-- **Genannte Quellen:** Gefahrstoffverordnung, TRGS 401 Gefährdung durch Hautkontakt, Sicherheitsdatenblatt des Stoffs
-
 ## R168 Heißes Handgerät auf brennbarer Unterlage
 
 - **Gilt, wenn:** Heißes Handgerät, das zwischendurch abgelegt wird, zum Beispiel Heißklebepistole
@@ -496,27 +447,6 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Maßnahmen:** Leitungen und Geräte vom nassen Boden fernhalten, Schutzeinrichtung gegen Fehlerstrom verwenden · Leitungen und Stecker vor Gebrauch auf Schäden prüfen
 - **Genannte Quellen:** Betriebssicherheitsverordnung
 
-## R170 Eintönige Arbeit
-
-- **Gilt, wenn:** Eintönige, gleichförmige Arbeit über die ganze Schicht
-- **Gefährdung:** Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge
-- **Maßnahmen:** Tätigkeiten im Wechsel einsetzen, soweit der Arbeitsablauf es zulässt · Psychische Belastung in der Gefährdungsbeurteilung erfassen
-- **Genannte Quellen:** Arbeitsschutzgesetz
-
-## R171 Schmorstelle oder beschädigte Leitung: Brand
-
-- **Gilt, wenn:** Beschädigte oder überhitzte elektrische Leitung, Schmorstelle, Brandgeruch am Schrank
-- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
-- **Maßnahmen:** Betroffenes Betriebsmittel oder betroffenen Schrank außer Betrieb nehmen und von einer Elektrofachkraft instand setzen lassen · Schadhafte Betriebsmittel kennzeichnen und sperren, bis sie instand gesetzt sind; Brandgeruch und Schäden sofort melden · Elektrische Anlagen und Betriebsmittel regelmäßig durch eine Elektrofachkraft prüfen lassen
-- **Genannte Quellen:** Betriebssicherheitsverordnung, DGUV Vorschrift 3 Elektrische Anlagen und Betriebsmittel
-
-## R172 Säge am Durchgang: Vorbeigehende im Gefahrenbereich
-
-- **Gilt, wenn:** Sägen UND Maschine mit offenem Werkzeug direkt am Durchgang, Vorbeigehende in Reichweite
-- **Gefährdung:** Kontakt mit laufendem Werkzeug
-- **Maßnahmen:** Gefahrenbereich der Säge gegen den Durchgang abtrennen, zum Beispiel durch Schutzwand oder Absperrung · Arbeitsplatz so legen, dass kein Verkehrsweg durch den Gefahrenbereich führt, und Gang freihalten
-- **Genannte Quellen:** Betriebssicherheitsverordnung, ASR A1.8 Verkehrswege
-
 ## R173 Nachtdienst allein: Störung ohne Hilfe unter Druck
 
 - **Gilt, wenn:** Nachtdienst mit nur einer Person an der Anlage, Störungen allein beheben
@@ -524,33 +454,12 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Maßnahmen:** Störungsbeseitigung für den Nachtdienst festlegen, wer was allein tun darf und wann Hilfe gerufen wird · Erreichbare Hilfe für den Nachtdienst benennen und die Beschäftigten unterweisen
 - **Genannte Quellen:** Arbeitsschutzgesetz
 
-## R174 Gärgut im Behälter: Restgase und Zündquellen
-
-- **Gilt, wenn:** Gärgut oder Gärrest im Behälter: Restgase wie Methan und Schwefelwasserstoff
-- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
-- **Maßnahmen:** Behälter vor dem Einstieg wirksam lüften und die Gasphase messen · Zündquellen im Behälter ausschließen und den Einstieg nur mit Freigabe und Sicherungsposten erlauben
-- **Genannte Quellen:** Gefahrstoffverordnung, DGUV Regel 113-004 Behälter, Silos und enge Räume
-
 ## R175 Laserstrahlung im Gerät
 
 - **Gilt, wenn:** Laserstrahlung im Gerät: unsichtbarer Strahl, Gefahr für Augen und Haut bei geöffnetem Gehäuse
 - **Gefährdung:** Augen- und Hautschaden durch optische Strahlung
 - **Maßnahmen:** Gehäuse und Tür mit Verriegelung, die den Laser beim Öffnen sicher abschaltet · Reinigen der Optik, Rüsten und Einstellen nur bei ausgeschaltetem Laser; Betriebsanweisung und Unterweisung, nur beauftragte Personen · Laserschutzbrille passend zum Gerät, wenn bei offenem Gehäuse gearbeitet werden muss
 - **Genannte Quellen:** Arbeitsschutzverordnung zu künstlicher optischer Strahlung, Betriebsanleitung des Herstellers
-
-## R176 Wasserstoff aus Blockbatterien
-
-- **Gilt, wenn:** Blockbatterie oder Bleibatterie mit Säure: gibt beim Laden Wasserstoff ab
-- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
-- **Maßnahmen:** Raum wirksam lüften oder absaugen, damit sich kein Wasserstoff sammelt · Bei Störungen die Ladung abschalten statt unter Last zu messen; Zündquellen fernhalten, Pole und Messleitungen gegen Kurzschluss sichern; Betriebsanweisung · Isoliertes Werkzeug und Schutzbrille bei Arbeiten an den Polen
-- **Genannte Quellen:** Gefahrstoffverordnung, Betriebsanleitung des Herstellers
-
-## R177 Quetschen neben absenkender Hebebühne
-
-- **Gilt, wenn:** Person steht neben einer Hebebühne, die abgesenkt oder bewegt wird
-- **Gefährdung:** Quetschen und Scheren an bewegten Teilen
-- **Maßnahmen:** Absenken nur mit Steuerung, die losgelassen werden kann, und mit freier Sicht auf den Gefahrbereich · Gefahrbereich um die Hebebühne kennzeichnen; vor dem Absenken prüfen, dass niemand im Bereich steht, und Helfer zurückschicken · Sicherheitsschuhe tragen
-- **Genannte Quellen:** Betriebssicherheitsverordnung, Betriebsanleitung des Herstellers
 
 ## R178 Handschuhe können an bewegten Teilen erfasst werden
 
@@ -573,30 +482,37 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Maßnahmen:** Wand abböschen oder verbauen, Rand von losem Material freihalten · Grube vor Arbeitsbeginn und nach Regen oder Frost durch eine fachkundige Person prüfen lassen; Arbeitsbereich am Rand begrenzen
 - **Genannte Quellen:** Arbeitsschutzgesetz, DGUV Vorschrift 1 Grundsätze der Prävention
 
-## R181 Enger Gang mit Handhubwagen
-
-- **Gilt, wenn:** (Beengte oder verstellte Bewegungsfläche) UND Handhubwagen ohne Antrieb
-- **Gefährdung:** Person wird von Fahrzeug angefahren oder überrollt
-- **Maßnahmen:** Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel · Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht · Sicherheitsschuhe
-- **Genannte Quellen:** ASR A1.8 Verkehrswege, DGUV Vorschrift 68 Flurförderzeuge
-
-## R182 Enger Gang mit Mitgänger-Hubwagen
-
-- **Gilt, wenn:** (Beengte oder verstellte Bewegungsfläche) UND Mitgänger-Flurförderzeug
-- **Gefährdung:** Person wird von Fahrzeug angefahren oder überrollt
-- **Maßnahmen:** Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel · Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht · Sicherheitsschuhe
-- **Genannte Quellen:** ASR A1.8 Verkehrswege, DGUV Vorschrift 68 Flurförderzeuge
-
-## R183 Frei laufendes drehendes Teil
-
-- **Gilt, wenn:** Frei zugängliches, laufendes drehendes Teil: Walze, Bürste, Lüfterflügel
-- **Gefährdung:** Einzug von Hand oder Arm
-- **Maßnahmen:** Drehende Teile verkleiden oder gegen Berühren sichern, Antrieb im Stillstand und bei Eingriffen abschaltbar · Eingriffe, Reinigen und Fremdkörper entfernen nur bei Stillstand und gesichertem Antrieb, Unterweisung · Enganliegende Kleidung, keine losen Handschuhe
-- **Genannte Quellen:** Betriebssicherheitsverordnung
-
 ## R184 Hoher Stapel kann kippen
 
 - **Gilt, wenn:** Hoher Stapel auf Palette oder Ladungsträger
 - **Gefährdung:** Stapel, Wagen oder Paket kippt
 - **Maßnahmen:** Stapel auf ebenem, tragfähigem Boden und standsicher aufbauen, gegen Kippen sichern · Stapelhöhe begrenzen und den Bereich neben dem Stapel von Personen und Verkehr freihalten
 - **Genannte Quellen:** Arbeitsschutzgesetz
+
+## R185 Richten von Hand mit Hammer oder Hebel
+
+- **Gilt, wenn:** Richten oder Nachbiegen von Hand mit Hammer oder Hebel: Hand kann abrutschen oder zwischen Werkstück und Platte geraten
+- **Gefährdung:** Quetschen und Scheren an bewegten Teilen
+- **Maßnahmen:** Werkstück fest aufspannen und Richthilfen mit Griff oder Anschlag verwenden, damit die Hand nicht zwischen Hebel und Werkstück liegt · Erst nachbiegen oder nachschlagen, wenn das Werkstück sicher gespannt ist; Handhabung unterweisen · Geeignete Schutzhandschuhe und Sicherheitsschuhe tragen
+- **Genannte Quellen:** Betriebssicherheitsverordnung, Arbeitsschutzgesetz
+
+## R186 Passanten und Kinder am nicht abgesperrten Arbeitsbereich
+
+- **Gilt, wenn:** Passanten oder Kinder gehen am nicht abgesperrten Arbeitsbereich vorbei
+- **Gefährdung:** Passanten oder Kinder werden im nicht abgesperrten Arbeitsbereich getroffen oder gefährdet
+- **Maßnahmen:** Arbeitsbereich und Bereich unter der Arbeitsstelle mit Absperrung oder Schutzzaun sichern · Gefahrenbereich kennzeichnen, bei Bedarf Posten einsetzen, Wege für Passanten und Kinder umleiten
+- **Genannte Quellen:** Arbeitsschutzgesetz, DGUV Vorschrift 1 Grundsätze der Prävention
+
+## R187 Not-Aus nicht in Reichweite des Bedienplatzes
+
+- **Gilt, wenn:** Not-Aus-Taster nicht am Bedienplatz, sondern seitlich oder an anderer Stelle: im Störfall nicht in Reichweite
+- **Gefährdung:** Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist
+- **Maßnahmen:** Not-Aus-Befehlsgerät am Bedienplatz und an jeder Stelle anbringen, von der aus eingegriffen wird, gut sichtbar und ohne Umweg erreichbar · Wirksamkeit des Not-Aus regelmäßig prüfen und das Verhalten im Störfall unterweisen
+- **Genannte Quellen:** Betriebssicherheitsverordnung, DGUV Regel 100-500 Betreiben von Arbeitsmitteln
+
+## R188 Brennbares an oder unter einer Wärmequelle
+
+- **Gilt, wenn:** Brennbare Feststoffe (nasse Kleidung, Folienreste) direkt an oder unter einer Wärmequelle: Heizlüfter, Trockner
+- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
+- **Maßnahmen:** Trockenplatz für Kleidung getrennt und mit Abstand zu Heizgeräten einrichten · Nichts Brennbares über, unter oder dicht neben Heizgeräten und warmen Anlagen aufhängen oder ablegen, Abfälle und Reste im Umfeld regelmäßig entfernen · Abstände und Hinweise aus der Betriebsanleitung des Heizgeräts beachten
+- **Genannte Quellen:** ASR A2.2 Maßnahmen gegen Brände, Betriebsanleitung des Herstellers

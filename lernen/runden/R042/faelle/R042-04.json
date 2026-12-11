@@ -1,0 +1,27 @@
+{"id":"R042-04","name":"R042-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Nachrüsten der Förderschnecke im Silo","bereich":"Silo einer Futtermittelanlage, Nachrüsten der Fördertechnik","personen":2,"umgebung":["silo","eng","zwangshaltung","laerm_umgebung","dunkel","funkenflug","fluchtweg_verstellt"],"angaben":{"einstieg":true},
+  "schritte":[
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":[]},
+   {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":["stahlprofil"]},
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":[]},
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Im Innern liegt überall feiner Staub aus Getreideschrot","fehlt":"Material für Getreide- oder Futtermittelstaub fehlt"},
+  {"text":"eine neue Förderschnecke ... nachgerüstet","fehlt":"Material Förderschnecke und Bauteile fehlt"},
+  {"text":"Die Anlage hat der Betreiber vorher abgeschaltet, aber die Förderschnecken oben laufen noch im Nachlauf.","fehlt":"Kein eigener Schritt, da kein Arbeitsvorgang an der Anlage beschrieben"},
+  {"text":"Geschweißt wird direkt im Silo","fehlt":"Material Schweißrauch nicht genannt, daher weggelassen"},
+  {"text":"Gereinigt wird der Silo selten, mit Druckluft von der Bühne aus.","fehlt":"Material Staub fehlt"}],
+ "maengel":[
+  {"text":"durch die Einstiegsluke kommt man über eine Steigleiter ohne Rückenschutz","art":"absturzsicherung","gegenstand":"Steigleiter"},
+  {"text":"Die Beleuchtung ist eine Lampe, die an einem Kabel über die Leiter gehängt wird, eine Stirnlampe trägt keiner.","art":"beleuchtung","gegenstand":"Beleuchtung im Silo"},
+  {"text":"Der Zugang zur Leiter ist an einer Stelle von einem Stapel Big Bags verstellt.","art":"rettung_verstellt","gegenstand":"Zugang zur Leiter"},
+  {"text":"die Förderschnecken oben laufen noch im Nachlauf","art":"arbeitsweise","gegenstand":"Förderschnecken im Nachlauf"},
+  {"text":"die Funken fallen auf den Staub am Boden","art":"arbeitsweise","gegenstand":"Schweißfunken auf Staub"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Monteure arbeiten mit einem Akkuschrauber","sicher":false},
+  {"schritt":2,"stelle":"einem Winkelschleifer zum Ablängen des Rohrs","sicher":true},
+  {"schritt":3,"stelle":"einem Schweißgerät, das am Silo eingehängt ist. Geschweißt wird direkt im Silo","sicher":true},
+  {"schritt":4,"stelle":"einer steht oben auf der Bühne am Einstieg ... Silo ist etwa zwölf Meter hoch ... Steigleiter","sicher":false},
+  {"schritt":5,"stelle":"mit Druckluft von der Bühne aus","sicher":true}]}

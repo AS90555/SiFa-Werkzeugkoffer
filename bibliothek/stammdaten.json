@@ -1053,6 +1053,38 @@
     "m.metall",
     "m.scharfkantig"
    ]
+  },
+  {
+   "id": "lamellenregister",
+   "name": "Lamellenregister aus Aluminium, Verdampfer mit scharfkantigen Lamellen",
+   "merkmale": [
+    "m.alu",
+    "m.metall",
+    "m.scharfkantig"
+   ]
+  },
+  {
+   "id": "holzmast",
+   "name": "Holzmast, lang und schwer",
+   "merkmale": [
+    "m.holz",
+    "m.langgut",
+    "m.schwer"
+   ]
+  },
+  {
+   "id": "getreidestaub",
+   "name": "Getreidestaub, Getreideschrot, feiner Futtermittelstaub",
+   "merkmale": [
+    "m.staub"
+   ]
+  },
+  {
+   "id": "heissdraht",
+   "name": "Heißdraht am Handschweißgerät für Folie",
+   "merkmale": [
+    "m.heiss"
+   ]
   }
  ],
  "vorgang": [
@@ -1642,6 +1674,20 @@
    "merkmale": [
     "v.heben",
     "v.last_fuehren_hand"
+   ]
+  },
+  {
+   "id": "richten_hand",
+   "name": "Richten oder Nachbiegen von Hand mit Hammer oder Hebel",
+   "merkmale": [
+    "v.richten_hand"
+   ]
+  },
+  {
+   "id": "auftragen_hand",
+   "name": "Stoff von Hand auftragen: Ölen, Streichen, Farbe auftragen",
+   "merkmale": [
+    "v.stoff_auftragen"
    ]
   }
  ],
@@ -2272,6 +2318,27 @@
    "name": "Baugrube oder Graben, Böschung nicht abgesichert",
    "merkmale": [
     "u.grubenwand"
+   ]
+  },
+  {
+   "id": "passanten_offen",
+   "name": "Passanten oder Kinder am nicht abgesperrten Arbeitsbereich",
+   "merkmale": [
+    "u.passanten_offen"
+   ]
+  },
+  {
+   "id": "notaus_fern",
+   "name": "Not-Aus nicht in Reichweite des Bedienplatzes",
+   "merkmale": [
+    "u.notaus_fern"
+   ]
+  },
+  {
+   "id": "brennbares_an_waermequelle",
+   "name": "Brennbares an oder unter einer Wärmequelle",
+   "merkmale": [
+    "u.brennbar_an_waerme"
    ]
   }
  ]

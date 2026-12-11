@@ -1,0 +1,19 @@
+{"id":"R043-05","name":"R043-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Versand und Verpacken von Fensterelementen","bereich":"Versand","personen":2,"umgebung":["halle","kalt","eng","boden"],"angaben":{"last_kg":80},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["fensterelement","daempfe_loesemittel"]},
+   {"vorgang":"verpacken","ausfuehrung":"von_hand","material":["packmittel"]},
+   {"vorgang":"band_loesen","ausfuehrung":"messer","material":["packmittel"]},
+   {"vorgang":"lagern_gestapelt","ausfuehrung":"gabelstapler","material":["transportkiste"]}]}],
+ "wuensche":[
+  {"text":"Zum Verschweißen der Folie steht ein Handschweißgerät mit Heißdraht am Tisch.","fehlt":"Ausführung Handschweißgerät mit Heißdraht (Heißgerät zum Folienschweißen); Schritt weggelassen"},
+  {"text":"Die Elemente sind aus Kunststoff und Holz, teilweise zu zweit gehoben.","fehlt":"Material Kunststoff-Holz-Fensterelement ohne Beschichtung; Heben zu zweit nicht abbildbar"}],
+ "maengel":[
+  {"text":"Die Folienrollen liegen auf dem Boden.","art":"weg_boden","gegenstand":"Folienrollen am Boden"},
+  {"text":"ein Staplerfahrer ist dafür nicht immer da, dann lädt der Packer selbst","gegenstand":"Staplerfahrt durch den Packer"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Kollegen heben sie von Hand auf den Packtisch, bis zu achtzig Kilogramm; es riecht nach Lösungsmittel","sicher":true},
+  {"schritt":2,"stelle":"Ecken mit Kantenschutz aus Pappe versehen und das Element in Folie gewickelt","sicher":true},
+  {"schritt":3,"stelle":"Zum Abschneiden der Umreifungsbänder nimmt man einen Bandschneider mit scharfer Klinge","sicher":false},
+  {"schritt":4,"stelle":"Die Kisten werden mit einem Gabelstapler im Freilager gestapelt","sicher":false}]}

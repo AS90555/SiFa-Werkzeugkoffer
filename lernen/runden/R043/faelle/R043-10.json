@@ -1,0 +1,28 @@
+{"id":"R043-10","name":"R043-10","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Schüsse zusammensetzen auf Holzböcken","bereich":"Montagehalle Silobau","personen":2,"umgebung":["halle","laerm_umgebung","eng","boden","funkenflug","zwangshaltung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["blech"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["blech"]},
+   {"vorgang":"entgraten","ausfuehrung":"handmaschine","material":["blech"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["metallspaene"]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Böcke werden mit dem Hubwagen umgestellt.","fehlt":"Hubwagen ohne Angabe, ob mit oder ohne Antrieb; Material Holzbock"},
+  {"text":"Eine Leitung läuft quer über den Boden. Eine Verlängerung für den Schleifer hängt an der Wand und liegt auf dem Boden.","fehlt":"Material Druckluftleitung auf dem Boden (nur Kabel und Verlängerung vorhanden)"},
+  {"text":"Ein Schuss ist ein rundes Blechteil, aus Blechen gebördelt","fehlt":"Material gebördeltes Rundblech, Schuss"},
+  {"text":"Zwei Leute arbeiten hier, dazu ein Kranführer am Brückenkran.","fehlt":"Kranführer als eigene Person oder Rolle; Zusammenarbeit von Kranführer und Anschläger"}
+ ],
+ "maengel":[
+  {"text":"Dabei steht man oft direkt darunter, weil der Platz zwischen den Böcken eng ist.","art":"arbeitsweise","gegenstand":"Aufenthalt unter der angehobenen Last"},
+  {"text":"Eine Leitung läuft quer über den Boden.","art":"weg_boden","gegenstand":"Druckluftleitung quer über dem Boden"},
+  {"text":"Eine Verlängerung für den Schleifer hängt an der Wand und liegt auf dem Boden.","art":"elektrik","gegenstand":"Verlängerungskabel des Winkelschleifers auf dem Boden"},
+  {"text":"dabei fliegen Funken über den Boden, auf dem noch Ölreste liegen","art":"stoff_lagerung","gegenstand":"Ölreste am Boden im Funkenflug"},
+  {"text":"Die Schutzbrille liegt am Platz, wird aber oft nicht getragen.","art":"psa","gegenstand":"Schutzbrille"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Kran hebt die Bleche an einer Kette an und setzt sie auf die Böcke.","sicher":true},
+  {"schritt":2,"stelle":"Die Schrauben werden mit einem Druckluftschrauber eingedreht","sicher":true},
+  {"schritt":3,"stelle":"An den Kanten sitzen Grate, die mit einem Winkelschleifer gebrochen werden","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird am Ende mit dem Besen, Späne und Bohrreste bleiben in den Ecken.","sicher":true}
+ ]}

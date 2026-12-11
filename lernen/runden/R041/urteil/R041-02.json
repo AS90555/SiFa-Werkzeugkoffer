@@ -1,0 +1,103 @@
+{
+ "id": "R041-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Offene Abzweigdose an der Wand, Maßnahme Verteiler geschlossen halten und Betriebsmittel instand setzen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangeleintrag zum fehlenden Berührungsschutz am heißen Ofen, gleicher Anlass, Maßnahme passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Ofen über achtzig Kilo, Hebehilfe passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Arbeit auf Leiter oder Trittleiter, Leiterregeln passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Holzreste und Späne neben dem heißen Ofen, Reinigungsplan und Zündquellen vermeiden passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Sägen ohne Absaugung, Absaugung an der Entstehungsstelle passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine laute Maschine, nur Akkubohrer und Handsäge."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "typisch",
+   "grund": "Akkubohrmaschine und Säge gehören zur Tätigkeit."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Oberfläche des Ofens wird beim Probeheizen sehr heiß."
+  },
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "unbegruendet",
+   "grund": "Der Hubwagen wird nur herangefahren, das Protokoll nennt keine Gefahr durch Fahrverkehr."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Holzreste und Späne liegen am Boden direkt neben dem Ofen."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Der schwere Ofen wird zu zweit an die Wand gehoben und abgesetzt."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: in der Kabine wird es über achtzig Grad, der Monteur steht oft noch darin."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine fallende Last oder Person darunter."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "urteil": "typisch",
+   "grund": "Arbeiten über Kopf an der Ofenbefestigung sind typisch eine Zwangshaltung."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Bohrmaschine, Unterweisung und Bedienung gehören geprüft."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "typisch",
+   "grund": "Der Ofen wird mit einem Hubwagen herangefahren."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Beim Sägen staubt das Holz stark, eine Absaugung gibt es nicht."
+  }
+ ]
+}

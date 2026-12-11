@@ -1,0 +1,19 @@
+{"id":"R043-16","name":"R043-16","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Randanpassung am Kesselboden","bereich":"Kesselbauhalle","personen":2,
+  "umgebung":["laerm_umgebung","kalt","eng","zwangshaltung"],
+  "angaben":{},
+  "schritte":[
+   {"vorgang":"richten_hand","ausfuehrung":"von_hand","material":["stahlbehaelter"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["metallspaene"]}]}],
+ "wuensche":[
+  {"text":"Ein Helfer hält den Boden mit beiden Händen an der Kante, während geschlagen wird.","fehlt":"Vorgang für Halten eines Werkstücks während des Schlagens"},
+  {"text":"Kesselboden aus Stahl, Durchmesser etwa eineinhalb Meter, Wandstärke mehrere Zentimeter","fehlt":"Eigenes Material für Kesselboden; als großer Stahlbehälter gewertet"}],
+ "maengel":[
+  {"text":"Der Hammer hat einen Holzstiel, der an einer Stelle gesplittert ist.","art":"arbeitsmittel_defekt","gegenstand":"Vorschlaghammer"},
+  {"text":"Der Boden steht nur auf zwei Böcken, und einer wackelt.","art":"last_ungesichert","gegenstand":"Kesselboden auf Böcken"},
+  {"text":"Ein Helfer hält den Boden mit beiden Händen an der Kante, während geschlagen wird.","art":"arbeitsweise","gegenstand":"Halten des Werkstücks beim Schlagen"},
+  {"text":"Am Ende wird mit Druckluft gereinigt, dabei fliegen die Späne durch die Gegend.","art":"arbeitsweise","gegenstand":"Abblasen mit Druckluft"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"passt den Rand an, indem er mit einem schweren Vorschlaghammer von Hand darauf schlägt","sicher":false},
+  {"schritt":2,"stelle":"Am Ende wird mit Druckluft gereinigt, dabei fliegen die Späne durch die Gegend.","sicher":true}]}

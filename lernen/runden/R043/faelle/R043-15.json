@@ -1,0 +1,24 @@
+{"id":"R043-15","name":"R043-15","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Druckprüfstand für Hydraulikzylinder","bereich":"Prüfstand","personen":2,
+  "umgebung":["laerm_umgebung","durchgang_maschine"],
+  "angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["metallwerkstueck"]},
+   {"vorgang":"verschrauben","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"druckpruefen","ausfuehrung":"hochdruckgeraet","material":["oel_schmierstoff"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Nach dem Test wird der Prüfling drucklos gemacht, indem man das Ventil öffnet","fehlt":"Eigener Vorgang für Druckentlastung; unter Druckprüfung gefasst"}],
+ "maengel":[
+  {"text":"Der Schlauch ist an einer Stelle geknickt und tropft leicht.","art":"arbeitsmittel_defekt","gegenstand":"Hydraulikschlauch"},
+  {"text":"Das Sichtfenster ist zerkratzt, man sieht schlecht hinein.","art":"schutzeinrichtung","gegenstand":"Sichtfenster der Schutzwand"},
+  {"text":"stellt sich der zweite Prüfer vor das Fenster, weil er den Zeiger ablesen will","art":"arbeitsweise","gegenstand":"Standort des zweiten Prüfers"},
+  {"text":"einen Taster am Rahmen, den man im Vorbeigehen auslösen kann","art":"schutzeinrichtung","gegenstand":"Taster am Prüfstand"},
+  {"text":"eine Not-Aus-Taste gibt es nur an der Pumpe","art":"schutzeinrichtung","gegenstand":"Not-Aus am Prüfstand"},
+  {"text":"Der Druck hält manchmal noch eine Weile.","art":"arbeitsweise","gegenstand":"Druckentlastung nach dem Test"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Zylinder wird von einem Hallenkran in den Prüfstand gehoben","sicher":true},
+  {"schritt":2,"stelle":"mit vier Schrauben festgespannt","sicher":true},
+  {"schritt":3,"stelle":"mit Öl unter sehr hohem Druck beaufschlagt, bis etwa vierhundert bar","sicher":true},
+  {"schritt":4,"stelle":"gereinigt wird der Stand mit einem Lappen am Ende der Schicht","sicher":false}]}

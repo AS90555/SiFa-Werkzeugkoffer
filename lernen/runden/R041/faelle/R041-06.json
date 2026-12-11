@@ -1,0 +1,25 @@
+{"id":"R041-06","name":"R041-06","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Beize (Lösemittel)","material":"loesemittel","sdb":null,"h":[]},
+           {"id":"s2","name":"Lack","material":"lack","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Beizen und Polieren","bereich":"Beizen und Polieren","personen":2,
+  "umgebung":["werkstatt"],"angaben":{"hartholz":true},
+  "schritte":[
+   {"vorgang":"spruehen","ausfuehrung":"handmaschine","material":["massivholzteil","loesemittel","daempfe_loesemittel"],"stoffe":["s1"]},
+   {"vorgang":"schleifen_hand","ausfuehrung":"von_hand","material":["massivholzteil"]},
+   {"vorgang":"polieren","ausfuehrung":"handmaschine","material":["massivholzteil","lack"],"stoffe":["s2"]}]}],
+ "wuensche":[
+  {"text":"Die Beize ist ein Lösemittel, sie riecht stark","fehlt":"Keine eigene Holzbeize auf Lösemittelbasis; Material Lösemittel ist nur das nächste, Beize/Säure passt nicht"},
+  {"text":"Gebeizt wird in einer Spritzkabine mit einer Handspritzpistole","fehlt":"Vorgang Beizen meint chemisches Beizen; Spritzen von Beize als Aufsprühen angelegt; Ausführung Spritzpistole fehlt"},
+  {"text":"mit einem Tuch abgerieben","fehlt":"Abreiben mit Tuch nicht klar zuzuordnen (Stoff am Tuch nicht genannt); kein eigener Schritt"},
+  {"text":"drückt damit den Lack und die Wachsschicht ein","fehlt":"Wachs hat kein Material; Exzenterschleifer mit Polierpad als Polieren angelegt"},
+  {"text":"Die Polierlappen legt man am Ende in einen Metalleimer am Boden","fehlt":"Entsorgen/Sammeln der Lappen ohne passenden Vorgang; Material ölige Lappen nicht ausdrücklich ölig genannt"},
+  {"text":"Gerüstet werden die Pistolen und Maschinen von der Schreinerin, gereinigt wird am Ende des Tages von beiden","fehlt":"Nicht beschrieben, was beim Rüsten und Reinigen getan wird; deshalb kein Schritt"},
+  {"text":"Stunde um Stunde","fehlt":"Keine Zahl und kein Takt genannt, deshalb gleichfoermig nicht gesetzt"}],
+ "maengel":[
+  {"text":"Die Absaugung der Kabine ist älter, der Filter hat schwarze Ränder, und die Tür zum Hof steht meist offen","art":"lueftung","gegenstand":"Absaugung der Spritzkabine"},
+  {"text":"Metalleimer am Boden, der mit Deckel nicht schließt","art":"stoff_lagerung","gegenstand":"Eimer für Polierlappen"},
+  {"text":"Die Beizen stehen ungeordnet in einem Regal neben der Kabine","art":"stoff_lagerung","gegenstand":"Beizen im Regal neben der Spritzkabine"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Gebeizt wird in einer Spritzkabine mit einer Handspritzpistole ... Die Beize ist ein Lösemittel, sie riecht stark","sicher":false},
+  {"schritt":2,"stelle":"wird der Sarg auf einem Bock von Hand nachgeschliffen","sicher":true},
+  {"schritt":3,"stelle":"Am Polierstand läuft ein Exzenterschleifer mit Polierpad, der Geselle drückt damit den Lack und die Wachsschicht ein","sicher":true}]}

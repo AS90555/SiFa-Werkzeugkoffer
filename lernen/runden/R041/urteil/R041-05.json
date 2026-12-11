@@ -1,0 +1,53 @@
+{
+ "id": "R041-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Die Einträge zu Last meinen herabfallende oder lose liegende Last, nicht das Treffen oder Quetschen des Einweisers neben dem schwenkenden Mast; keine Maßnahme passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Offene Grube ohne Absperrung, Öffnungen umwehren passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Mast an der Kette, Anschlagmittel prüfen und niemand unter der Last passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "grund": "Mangeleintrag zum fehlenden Helm des Vorarbeiters, gleicher Anlass."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Lehmiger, rutschiger Boden, Eintrag zum Boden nach Regen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Schieben des schweren Masts von Hand mit der Stange: kein Eintrag zu Muskel-Skelett-Belastung in der Systemliste."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine lose liegenden oder gestapelten Stämme."
+  },
+  {
+   "gefaehrdung": "Verschüttung oder Absturz durch nachrutschende Grubenwand oder Böschung",
+   "urteil": "typisch",
+   "grund": "Baugrube mit lehmigem Boden nach Regen, Standsicherheit des Randes gehört geprüft."
+  }
+ ]
+}
