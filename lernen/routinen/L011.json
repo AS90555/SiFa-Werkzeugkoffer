@@ -1,7 +1,7 @@
 {
  "id": "L011",
  "begonnen": "2026-12-11",
- "schritt": "freigabe",
+ "schritt": "bericht",
  "notizen": [],
  "vorrat": {
   "neu": 48,
@@ -9,8 +9,11 @@
  },
  "zyklus": "Z011",
  "beleglauf": "B010",
- "fertig": false,
+ "fertig": true,
  "versuche": 1,
  "belegVersuche": 1,
- "belegErgebnis": "| neue Quelle | 0 | belegt, aber aus einem Dokument, das noch nicht im Quellenverzeichnis steht | | veraltet oder Bericht fehlt | 0 | seit der Paketbildung geändert oder nicht bearbeitet | In die Bibliothek übernommen."
+ "belegErgebnis": "| neue Quelle | 0 | belegt, aber aus einem Dokument, das noch nicht im Quellenverzeichnis steht | | veraltet oder Bericht fehlt | 0 | seit der Paketbildung geändert oder nicht bearbeitet | In die Bibliothek übernommen.",
+ "freigabe": "F011",
+ "nachricht": "Werkzeugkoffer L011: Prüfrunde 87 %. 4 neue Regeln, 9 Stammdaten. 116/189 Regeln belegt. 16 Einträge warten auf deine Freigabe.",
+ "beendet": "2026-12-11"
 }

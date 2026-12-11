@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 10.12.2026. 70 von 185 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 11.12.2026. 73 von 189 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -482,16 +482,37 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Maßnahmen:** Wand abböschen oder verbauen, Rand von losem Material freihalten · Grube vor Arbeitsbeginn und nach Regen oder Frost durch eine fachkundige Person prüfen lassen; Arbeitsbereich am Rand begrenzen
 - **Genannte Quellen:** Arbeitsschutzgesetz, DGUV Vorschrift 1 Grundsätze der Prävention
 
-## R183 Frei laufendes drehendes Teil
-
-- **Gilt, wenn:** Frei zugängliches, laufendes drehendes Teil: Walze, Bürste, Lüfterflügel
-- **Gefährdung:** Einzug von Hand oder Arm
-- **Maßnahmen:** Drehende Teile verkleiden oder gegen Berühren sichern, Antrieb im Stillstand und bei Eingriffen abschaltbar · Eingriffe, Reinigen und Fremdkörper entfernen nur bei Stillstand und gesichertem Antrieb, Unterweisung · Enganliegende Kleidung, keine losen Handschuhe
-- **Genannte Quellen:** Betriebssicherheitsverordnung
-
 ## R184 Hoher Stapel kann kippen
 
 - **Gilt, wenn:** Hoher Stapel auf Palette oder Ladungsträger
 - **Gefährdung:** Stapel, Wagen oder Paket kippt
 - **Maßnahmen:** Stapel auf ebenem, tragfähigem Boden und standsicher aufbauen, gegen Kippen sichern · Stapelhöhe begrenzen und den Bereich neben dem Stapel von Personen und Verkehr freihalten
 - **Genannte Quellen:** Arbeitsschutzgesetz
+
+## R185 Richten von Hand mit Hammer oder Hebel
+
+- **Gilt, wenn:** Richten oder Nachbiegen von Hand mit Hammer oder Hebel: Hand kann abrutschen oder zwischen Werkstück und Platte geraten
+- **Gefährdung:** Quetschen und Scheren an bewegten Teilen
+- **Maßnahmen:** Werkstück fest aufspannen und Richthilfen mit Griff oder Anschlag verwenden, damit die Hand nicht zwischen Hebel und Werkstück liegt · Erst nachbiegen oder nachschlagen, wenn das Werkstück sicher gespannt ist; Handhabung unterweisen · Geeignete Schutzhandschuhe und Sicherheitsschuhe tragen
+- **Genannte Quellen:** Betriebssicherheitsverordnung, Arbeitsschutzgesetz
+
+## R186 Passanten und Kinder am nicht abgesperrten Arbeitsbereich
+
+- **Gilt, wenn:** Passanten oder Kinder gehen am nicht abgesperrten Arbeitsbereich vorbei
+- **Gefährdung:** Passanten oder Kinder werden im nicht abgesperrten Arbeitsbereich getroffen oder gefährdet
+- **Maßnahmen:** Arbeitsbereich und Bereich unter der Arbeitsstelle mit Absperrung oder Schutzzaun sichern · Gefahrenbereich kennzeichnen, bei Bedarf Posten einsetzen, Wege für Passanten und Kinder umleiten
+- **Genannte Quellen:** Arbeitsschutzgesetz, DGUV Vorschrift 1 Grundsätze der Prävention
+
+## R187 Not-Aus nicht in Reichweite des Bedienplatzes
+
+- **Gilt, wenn:** Not-Aus-Taster nicht am Bedienplatz, sondern seitlich oder an anderer Stelle: im Störfall nicht in Reichweite
+- **Gefährdung:** Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist
+- **Maßnahmen:** Not-Aus-Befehlsgerät am Bedienplatz und an jeder Stelle anbringen, von der aus eingegriffen wird, gut sichtbar und ohne Umweg erreichbar · Wirksamkeit des Not-Aus regelmäßig prüfen und das Verhalten im Störfall unterweisen
+- **Genannte Quellen:** Betriebssicherheitsverordnung, DGUV Regel 100-500 Betreiben von Arbeitsmitteln
+
+## R188 Brennbares an oder unter einer Wärmequelle
+
+- **Gilt, wenn:** Brennbare Feststoffe (nasse Kleidung, Folienreste) direkt an oder unter einer Wärmequelle: Heizlüfter, Trockner
+- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
+- **Maßnahmen:** Trockenplatz für Kleidung getrennt und mit Abstand zu Heizgeräten einrichten · Nichts Brennbares über, unter oder dicht neben Heizgeräten und warmen Anlagen aufhängen oder ablegen, Abfälle und Reste im Umfeld regelmäßig entfernen · Abstände und Hinweise aus der Betriebsanleitung des Heizgeräts beachten
+- **Genannte Quellen:** ASR A2.2 Maßnahmen gegen Brände, Betriebsanleitung des Herstellers

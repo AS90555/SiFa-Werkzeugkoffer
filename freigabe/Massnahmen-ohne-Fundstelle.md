@@ -1,6 +1,6 @@
 # Maßnahmen ohne Fundstelle
 
-Stand 10.12.2026. 85 Maßnahmen. Beide Prüfer haben sie im Regelwerk gesucht und keine wörtliche Fundstelle gefunden. Die Regel selbst ist belegt; diese Maßnahmen stehen im Bericht als „fachliche Empfehlung, ohne Fundstelle“. Sie können trotzdem richtig sein. Je Zeile entscheidest du:
+Stand 11.12.2026. 87 Maßnahmen. Beide Prüfer haben sie im Regelwerk gesucht und keine wörtliche Fundstelle gefunden. Die Regel selbst ist belegt; diese Maßnahmen stehen im Bericht als „fachliche Empfehlung, ohne Fundstelle“. Sie können trotzdem richtig sein. Je Zeile entscheidest du:
 
 - **Erfahrung:** Die Maßnahme bleibt und wird als Empfehlung der Fachkraft gekennzeichnet.
 - **Streichen:** Die Maßnahme entfällt.
@@ -95,3 +95,5 @@ Antwort im Gespräch, zum Beispiel: „alle Erfahrung außer R14-M2 streichen“
 | R181-M3 | Enger Gang mit Handhubwagen | Sicherheitsschuhe | B009 |
 | R182-M2 | Enger Gang mit Mitgänger-Hubwagen | Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht | B009 |
 | R182-M3 | Enger Gang mit Mitgänger-Hubwagen | Sicherheitsschuhe | B009 |
+| R183-M2 | Frei laufendes drehendes Teil | Eingriffe, Reinigen und Fremdkörper entfernen nur bei Stillstand und gesichertem Antrieb, Unterweisung | B010 |
+| R183-M3 | Frei laufendes drehendes Teil | Enganliegende Kleidung, keine losen Handschuhe | B010 |
