@@ -1,0 +1,19 @@
+{"id":"R043-04",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Absturz aus der Höhe","grund":"Mangel vor Ort zur nicht gesicherten Steigleiter, Absturzsicherung als Maßnahme."},
+  {"nr":2,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Mangel vor Ort: Kabel führt durch das Wasser."},
+  {"nr":3,"urteil":"getroffen","system":"Atemwegserkrankung durch Schweißrauch","grund":"Schweißrauch hängt im Schacht; Absaugung und Atemschutz passen."},
+  {"nr":4,"urteil":"getroffen","system":"Brand oder Explosion durch entzündbare Stoffe oder Gase","grund":"Funken beim Schweißen, Maßnahme brennbare Stoffe aus dem Funkenbereich entfernen."},
+  {"nr":5,"urteil":"getroffen","system":"Gehörschaden durch Lärm","grund":"Laute Flex ohne Gehörschutz; Gehörschutzmaßnahmen passen."},
+  {"nr":6,"urteil":"getroffen","system":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","grund":"Mangel vor Ort zur fehlenden Lüftung im Schacht; Lüftung instand setzen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Kontakt mit laufendem Werkzeug","urteil":"typisch","grund":"Schleifen mit der Flex."},
+  {"gefaehrdung":"Augen- und Hautschaden durch optische Strahlung","urteil":"typisch","grund":"Schweißen von Konsolen im Schacht."},
+  {"gefaehrdung":"Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf","urteil":"typisch","grund":"Schweißen erzeugt Funken und heiße Teile."},
+  {"gefaehrdung":"Belastung durch verbrauchte oder stickige Luft","urteil":"berechtigt","grund":"Gelüftet wird nicht, nur die Öffnung oben, Lüftungsklappe verschlossen."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"Schweißgerät und Flex sind kraftbetriebene Geräte."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"„die Männer tragen keinen Gehörschutz“."},
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"Schlamm und Wasser im Schacht, Reste bleiben nach der Reinigung liegen."},
+  {"gefaehrdung":"Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung","urteil":"berechtigt","grund":"„Die Leiter und das Gerät kontrolliert niemand vor dem Einstieg“."}
+ ]}

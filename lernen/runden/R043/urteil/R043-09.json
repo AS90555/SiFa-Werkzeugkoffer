@@ -1,0 +1,57 @@
+{
+ "id": "R043-09",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schnitt- und Stichverletzung",
+   "grund": "Scharfe Drahtenden, Schnittschutz und Kanten passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Hände zwischen Last und festem Teil beim Heben der Rolle, Maßnahmen zu Einführhilfen und Verständigung passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Rückschlag eines gerissenen gespannten Drahtes wird nirgends genannt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "grund": "Ganztägiges Einschlagen mit dem Fäustel ist gleichförmige Hand-Arm-Belastung; Bewertung und Wechsel passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Glitschiger nasser Schotter, rutschhemmende Maßnahmen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "Die Rolle wird mit Hebeln zu zweit aufs Gestell gehoben."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Scharfe, frei stehende Drahtenden und überquellende Kiste mit Drahtresten."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Handschuhe liegen auf dem Bock, werden aber nicht immer getragen."
+  },
+  {
+   "gefaehrdung": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "urteil": "berechtigt",
+   "grund": "Meistens arbeitet einer allein, Erste-Hilfe-Kasten im Büro am anderen Ende des Hofs."
+  }
+ ]
+}
