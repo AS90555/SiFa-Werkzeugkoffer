@@ -1,0 +1,164 @@
+{
+ "id": "R041-02",
+ "name": "R041-02",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Einbau von Saunaöfen in fertige Kabinen",
+   "bereich": "Saunakabine vor Ort",
+   "personen": 2,
+   "umgebung": [
+    "hitze",
+    "zwangshaltung",
+    "boden"
+   ],
+   "angaben": {
+    "hartholz": false,
+    "last_kg": 80
+   },
+   "schritte": [
+    {
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen",
+     "material": [
+      "schweres_geraet"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "schweres_geraet"
+     ]
+    },
+    {
+     "vorgang": "hobeln_fraesen_bohren",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "restholz",
+      "holzstaub"
+     ]
+    },
+    {
+     "vorgang": "saegen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "restholz",
+      "holzstaub"
+     ]
+    },
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "beschlag"
+     ]
+    },
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter",
+     "material": []
+    },
+    {
+     "vorgang": "probelauf",
+     "ausfuehrung": "vollautomat",
+     "material": [
+      "beheizte_flaeche"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "holzstaub"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Der Ofen bekommt eine feste Stromleitung, die aus einer Abzweigdose kommt",
+   "fehlt": "Unklar, wer den Anschluss herstellt; deshalb kein Schritt Arbeiten an elektrischen Anlagen angelegt"
+  },
+  {
+   "text": "Der Ofen wiegt je nach Typ über achtzig Kilo",
+   "fehlt": "Genaues Gewicht; 80 kg als Untergrenze eingetragen, Griffe je Stunde fehlen"
+  },
+  {
+   "text": "Der Ofen wird vor der Übergabe kurz angeheizt, dabei steht der Monteur oft noch in der Kabine",
+   "fehlt": "Ausführung für das Probeheizen eines Ofens ohne Bedienung durch den Monteur; vollautomat nur als Näherung"
+  },
+  {
+   "text": "Das Steuergerät liegt auf dem Boden der Kabine",
+   "fehlt": "Material für Steuergerät oder Elektro-Bauteil des Ofens"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "eine Abzweigdose, die offen an der Wand hängt",
+   "art": "elektrik",
+   "gegenstand": "Abzweigdose"
+  },
+  {
+   "text": "Holzreste und Späne liegen am Boden, direkt neben dem Ofen",
+   "art": "weg_boden",
+   "gegenstand": "Kabinenboden neben dem Ofen"
+  },
+  {
+   "text": "Beim Sägen staubt das Holz stark, eine Absaugung gibt es nicht",
+   "art": "lueftung",
+   "gegenstand": "Absaugung beim Sägen"
+  },
+  {
+   "text": "Ein Berührungsschutz ist nicht vorhanden, die Oberfläche des Ofens wird beim Probeheizen sehr heiß",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Berührungsschutz am Saunaofen"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "er wird mit einem Hubwagen herangefahren",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "dann zu zweit an die Wand gehoben",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "dazu bohrt man mit einer Akkubohrmaschine",
+   "sicher": false
+  },
+  {
+   "schritt": 4,
+   "stelle": "kürzt den Holzrahmen mit einer Handsäge",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Befestigt wird mit Dübeln und Winkeln; einer schraubt",
+   "sicher": false
+  },
+  {
+   "schritt": 6,
+   "stelle": "Gearbeitet wird meist auf einer Leiter oder einer Trittleiter",
+   "sicher": true
+  },
+  {
+   "schritt": 7,
+   "stelle": "Der Ofen wird vor der Übergabe kurz angeheizt",
+   "sicher": false
+  },
+  {
+   "schritt": 8,
+   "stelle": "die Späne fegt man mit einem Besen zusammen",
+   "sicher": true
+  }
+ ]
+}

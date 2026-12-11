@@ -1,0 +1,20 @@
+{"id":"R041-08","name":"R041-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Hartlöten und Richten","bereich":"Hartlöten und Richten","personen":1,
+  "umgebung":["werkstatt","zwangshaltung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"loeten_brennschneiden","ausfuehrung":"schweissgeraet","material":["stahlprofil","druckgasflasche","prozessrauch","heisses_werkstueck"]},
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":["stahlprofil"]}]}],
+ "wuensche":[
+  {"text":"mit Flussmittel in Pastenform bestrichen und mit Silberlot verbunden","fehlt":"Kein Vorgang zum Auftragen von Flussmittel und kein Material für Flussmittel oder Silberlot; deshalb kein eigener Schritt und kein Stoff"},
+  {"text":"Handbrenner, der an eine Gasflasche auf einem Rollwagen angeschlossen ist","fehlt":"Art des Brenngases nicht genannt; Ausführung Handbrenner als Brenner von Hand geführt gewählt"},
+  {"text":"Gerüstet werden Brenner und Platte vom Rahmenbauer, gereinigt wird der Lötplatz einmal die Woche","fehlt":"Nicht beschrieben, was beim Rüsten und Reinigen getan wird; deshalb kein Schritt"},
+  {"text":"Das geht den ganzen Tag, immer wieder im Stehen über den Rahmen gebeugt","fehlt":"Keine Zahl und kein Takt genannt, deshalb gleichfoermig nicht gesetzt"},
+  {"text":"zeitweise der Lehrling","fehlt":"Alter des Lehrlings nicht genannt, Angabe Jugendliche offen"}],
+ "maengel":[
+  {"text":"Der Lötplatz hat keine Absaugung, der Rauch vom Flussmittel zieht im Raum, das Fenster ist meist zu","art":"lueftung","gegenstand":"Absaugung am Lötplatz"},
+  {"text":"eine Flasche steht direkt neben dem Lötplatz","art":"stoff_lagerung","gegenstand":"Gasflasche neben dem Lötplatz"},
+  {"text":"eine Schutzbrille hängt am Haken, wird aber nicht getragen","art":"psa","gegenstand":"Schutzbrille beim Löten"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Gelötet wird mit einem Handbrenner ... Die Flamme liegt etwa acht Sekunden auf der Muffe, dann wird der Rahmen auf einen Metallrost zum Abkühlen gelegt","sicher":true},
+  {"schritt":2,"stelle":"Zum Richten wird der Rahmen auf eine Richtplatte gespannt und mit einem Gummihammer und einem Hebel nachgebogen","sicher":true}]}

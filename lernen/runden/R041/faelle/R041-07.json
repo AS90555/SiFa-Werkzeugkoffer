@@ -1,0 +1,26 @@
+{"id":"R041-07","name":"R041-07","betrieb":{},"angaben":{"last_kg":15,"griffe_tag":1000,"gleichfoermig":true},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Sackabfüllanlage","bereich":"Sackabfüllanlage","personen":1,
+  "umgebung":["halle","laerm_umgebung","fahrverkehr","eng","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"maschine_bedienen","ausfuehrung":"vollautomat","material":[]},
+   {"vorgang":"foerdern","ausfuehrung":"stetigfoerderer","material":["packgut"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["packgut"]},
+   {"vorgang":"lagern_gestapelt","ausfuehrung":"von_hand","material":["palette_gestapelt"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Die Anlage wiegt jeden Sack ... das Pellet läuft automatisch hinein","fehlt":"Kein Material für Holzpellets als Schüttgut; Schritt ohne Material"},
+  {"text":"Umgerüstet wird die Anlage vom Bediener selbst, wenn die Sackgröße wechselt","fehlt":"Nicht beschrieben, was beim Umrüsten getan wird; deshalb kein Schritt"},
+  {"text":"am Abend wird er mit einer Druckluftpistole von den Gehäusen geblasen","fehlt":"Pelletstaub als Holzstaub angelegt; Ausführung Druckluftpistole fehlt, von Hand gewählt"},
+  {"text":"Fünfzehn Kilo pro Sack, eine Schicht etwa tausend Säcke","fehlt":"Griffe je Stunde nicht genannt; nur Vorgänge je Tag eingetragen"}],
+ "maengel":[
+  {"text":"Der Schaltkasten neben der Waage steht offen","art":"elektrik","gegenstand":"Schaltkasten neben der Waage"},
+  {"text":"ein Kabel liegt quer über den Gang","art":"elektrik","gegenstand":"Kabel quer über den Gang"},
+  {"text":"Die Stapelfläche ist knapp, Paletten stehen im Weg","art":"weg_boden","gegenstand":"Paletten im Weg"},
+  {"text":"Auf dem Boden liegt feiner Pelletstaub","art":"weg_boden","gegenstand":"Boden mit Pelletstaub"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Anlage wiegt jeden Sack ... das Pellet läuft automatisch hinein, bis das Gewicht stimmt","sicher":true},
+  {"schritt":2,"stelle":"legt ihn auf eine Rollenbahn, wo er über einen Nähkopf verschlossen wird","sicher":true},
+  {"schritt":3,"stelle":"Die fertigen Säcke werden anschließend von Hand auf Paletten gestapelt","sicher":true},
+  {"schritt":4,"stelle":"je fünfzig Stück, bis der Stapler kommt","sicher":false},
+  {"schritt":5,"stelle":"am Abend wird er mit einer Druckluftpistole von den Gehäusen geblasen","sicher":true}]}

@@ -1,0 +1,133 @@
+{
+ "id": "R041-01",
+ "name": "R041-01",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "alkalischer Reiniger (Flüssigkeit im Kanister)",
+   "material": "beize_saeure",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Reinigung der Verdampfer an Klimageräten",
+   "bereich": "Werkhalle, Klimageräte unter der Hallendecke",
+   "personen": 2,
+   "umgebung": [
+    "halle",
+    "nasser_boden",
+    "boden",
+    "kalt"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "hochdruckreiniger",
+     "material": [
+      "beize_saeure",
+      "nebel_aerosol",
+      "leitung_beschaedigt"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "beize_saeure"
+     ]
+    },
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter",
+     "material": []
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Verdampfer sind Lamellenregister aus Aluminium, mehrere Kilo schwer, Lamellen scharfkantig eingedrückt",
+   "fehlt": "Material Lamellenregister aus Aluminium, scharfkantig (aluprofil passt nur ungefähr); Gewicht nur als „mehrere Kilo“, keine Zahl"
+  },
+  {
+   "text": "Man steht auf einem Gerüst oder auf einer Leiter",
+   "fehlt": "Ausführung Gerüst oder Arbeitsgerüst fehlt, nur Leiter vorhanden"
+  },
+  {
+   "text": "Der Reiniger läuft an einer Steckdose am Hallenrand, das Kabel liegt quer über den Hallenboden",
+   "fehlt": "Vorgang oder Hinweis für den Anschluss und die Leitungsführung am Hochdruckreiniger; das Kabel ist als Material leitung_beschaedigt gesetzt"
+  },
+  {
+   "text": "Der Reiniger versprüht Wasser mit Reinigungsmittel, beim Sprühen riecht es deutlich",
+   "fehlt": "Material für Sprühnebel von Reiniger mit Geruch; nebel_aerosol nur als Näherung gesetzt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "das Kabel liegt quer über den Hallenboden, an einer Stelle ist die Ummantelung eingerissen",
+   "art": "elektrik",
+   "gegenstand": "Anschlusskabel des Hochdruckreinigers"
+  },
+  {
+   "text": "Der Deckel steht offen (Kanister mit alkalischer Flüssigkeit)",
+   "art": "stoff_lagerung",
+   "gegenstand": "Kanister mit alkalischem Reiniger"
+  },
+  {
+   "text": "Beim Sprühen stehen die Monteure oft im Nassen, die Stiefel sind rutschig, Wasser sammelt sich am Boden",
+   "art": "weg_boden",
+   "gegenstand": "nasser Boden"
+  },
+  {
+   "text": "Am Gerüst fehlt an einer Seite das Geländer",
+   "art": "absturzsicherung",
+   "gegenstand": "Gerüst"
+  },
+  {
+   "text": "die Leiter steht frei auf dem Hallenboden",
+   "art": "absturzsicherung",
+   "gegenstand": "Leiter"
+  },
+  {
+   "text": "Handschuhe sieht man nur teilweise",
+   "art": "psa",
+   "gegenstand": "Handschuhe beim Umgang mit alkalischem Reiniger"
+  },
+  {
+   "text": "Die Lamellen sind zum Teil scharfkantig eingedrückt"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Hochdruckreiniger, der Wasser mit Reinigungsmittel versprüht",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Gereinigt wird mit einer Bürste",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Man steht dafür auf einem Gerüst oder auf einer Leiter, die Geräte sitzen teilweise unter der Hallendecke",
+   "sicher": false
+  },
+  {
+   "schritt": 4,
+   "stelle": "Wasser am Boden nimmt man mit einem Schrubber auf",
+   "sicher": false
+  }
+ ]
+}
