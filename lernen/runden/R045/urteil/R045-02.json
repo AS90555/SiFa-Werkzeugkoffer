@@ -1,0 +1,57 @@
+{
+ "id": "R045-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Kanister ohne Etikett, Kennzeichnen als Maßnahme passt zur Ursache."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heißer Ofen, Hitzeschutz passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Trittleiter für obere Etagen, Leitermaßnahmen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Offener Schaltkasten mit Wasser, Mangel gleicher Anlass."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "grund": "Poröse Dichtung an Gasleitung, Instandsetzen passt zur Ursache."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Mehl und Staub sowie Wasser auf dem Boden."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Luft warm und feucht, Arbeit am warmen Ofen."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "berechtigt",
+   "grund": "Gasleitung mit poröser Dichtung, Brenner von Hand eingestellt."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Reinigung am noch warmen Ofen und Trittleiter auf nassem Boden."
+  }
+ ]
+}
