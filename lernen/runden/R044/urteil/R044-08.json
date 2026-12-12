@@ -1,0 +1,84 @@
+{
+ "id": "R044-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Kabel am Boden, steile Treppe; Stolperstellen beseitigen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Provisorische Verteilung; beschädigte Betriebsmittel entziehen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "rueckfrage",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Steht nur unter den Rückfragen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Flamme neben Dämmwolle; Brennbares entfernen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Löten mit Gasbrenner; hitzebeständige Handschuhe passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Der Treppensturz meint Stolpern, nicht Überlastung durch Tragen; nichts zu Heben."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Enger Zeitplan, Ärger beim Kunden; Arbeitsabläufe gestalten passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Bohrhammer in kleinem Raum."
+  },
+  {
+   "gefaehrdung": "Umfallende Druckgasflasche, abgerissenes Ventil",
+   "urteil": "berechtigt",
+   "grund": "Kältemittel wird aus einer Flasche nachgefüllt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Bohrhammer ist kraftbetrieben."
+  },
+  {
+   "gefaehrdung": "Ersticken durch Gase, die den Sauerstoff verdrängen",
+   "urteil": "typisch",
+   "grund": "Kältemittel im kleinen Kellerraum."
+  },
+  {
+   "gefaehrdung": "Lungenerkrankung durch mineralischen Staub mit Quarzanteil",
+   "urteil": "berechtigt",
+   "grund": "Bohren in die Betonwand, Staub rieselt."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Dämmwolle, Fasern und Kältemittel in Hautnähe."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Flämmen direkt neben der Dämmwolle."
+  }
+ ]
+}

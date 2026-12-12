@@ -1,0 +1,67 @@
+{
+ "id": "R044-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Offene Abdeckung beim Prüfen unter Spannung; Schränke geschlossen halten passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Mangel Anschluss am Prüfstand liegt auf dem Boden; beschädigte Betriebsmittel entziehen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lötrauch ohne Absaugung; Absaugung passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "grund": "Mehrere hundert Schrauben von Hand; Leitmerkmalmethode und Wechsel passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Flackerndes Licht; Beleuchtung instand setzen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Kein Lärm im Protokoll."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Abisolieren mit Zange gehört dazu."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "berechtigt",
+   "grund": "Lötkolben wird benutzt."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "unbegruendet",
+   "grund": "Löten mit Kolben erzeugt keinen Funkenflug im Protokoll."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Halle kühl, Tür offen, es zieht."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Reinigen mit Druckluft."
+  }
+ ]
+}

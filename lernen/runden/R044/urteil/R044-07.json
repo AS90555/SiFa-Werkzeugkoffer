@@ -1,0 +1,52 @@
+{
+ "id": "R044-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heißes Abgasrohr; hitzebeständige Handschuhe passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts meint Absturz von der Gerüstbühne."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts meint Einatmen von Ruß und Staub."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Brand am Gasschlauch ist nicht erfasst; der Eintrag zum Gasschlauch meint Stolpern."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hitze in der Halle; Abschirmung, Lüftung, Trinkpausen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Gasschlauch quer über den Boden, Ölreste, Werkzeugkisten."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "berechtigt",
+   "grund": "Es ist stickig."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Arbeit am noch nicht abgekühlten Ofen."
+  }
+ ]
+}
