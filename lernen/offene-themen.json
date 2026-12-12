@@ -410,6 +410,10 @@
    {
     "kennung": "R043-08",
     "stelle": "Die Rohre werden dann von Hand gelagert"
+   },
+   {
+    "kennung": "R044-08",
+    "stelle": "die wir über die Kellertreppe mit einer Sackkarre hereingeholt haben"
    }
   ]
  },
@@ -618,12 +622,22 @@
   ]
  },
  {
-  "thema": "Aufgewirbelter Staub beim Fegen von Regalböden",
-  "seit": "R043",
+  "thema": "Einklemmen durch rollende und nachgeschobene Stämme an der Zuführkette",
+  "seit": "R044",
   "anlass": [
    {
-    "kennung": "R043-03",
-    "stelle": "Staub liegt auf den Regalböden"
+    "kennung": "R044-06",
+    "stelle": "Die Rundhölzer rollen auf einer Kette heran"
+   }
+  ]
+ },
+ {
+  "thema": "Brand am Gasschlauch, der über Boden neben Ölresten liegt",
+  "seit": "R044",
+  "anlass": [
+   {
+    "kennung": "R044-07",
+    "stelle": "Der Gasschlauch führt quer über den Boden"
    }
   ]
  }

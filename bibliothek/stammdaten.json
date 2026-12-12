@@ -1085,6 +1085,13 @@
    "merkmale": [
     "m.heiss"
    ]
+  },
+  {
+   "id": "russ_ablagerung",
+   "name": "Ruß und Ablagerungen aus Abgasanlagen",
+   "merkmale": [
+    "m.staub_ablagerung"
+   ]
   }
  ],
  "vorgang": [
@@ -1688,6 +1695,13 @@
    "name": "Stoff von Hand auftragen: Ölen, Streichen, Farbe auftragen",
    "merkmale": [
     "v.stoff_auftragen"
+   ]
+  },
+  {
+   "id": "buehnenarbeit",
+   "name": "Arbeiten auf Bühne, Gerüst oder Podest mit offener Kante",
+   "merkmale": [
+    "v.hoehe"
    ]
   }
  ],

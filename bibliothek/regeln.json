@@ -8707,5 +8707,38 @@
   "verbindlichkeit": "vermutungswirkung",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R189",
+  "name": "Aufwirbelnde Staubablagerungen und Ruß",
+  "wenn": "m.staub_ablagerung",
+  "entsteht": "Beim Abkratzen, Fegen oder Abklopfen von Ablagerungen rieselt feiner Staub herunter und wird eingeatmet",
+  "gefaehrdung": "g-staub",
+  "massnahmen": [
+   {
+    "id": "R189-M1",
+    "art": "T",
+    "text": "Ablagerungen absaugen oder feucht entfernen statt trocken abkratzen oder abkehren"
+   },
+   {
+    "id": "R189-M2",
+    "art": "O",
+    "text": "Arbeitsverfahren festlegen, Dauer der Staubentwicklung begrenzen, Zugang für Unbeteiligte beschränken"
+   },
+   {
+    "id": "R189-M3",
+    "art": "P",
+    "text": "Atemschutz, wenn Staub nicht vermieden werden kann"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

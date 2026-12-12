@@ -1,0 +1,34 @@
+{"runde": "R044",
+ "merkmale": [{"id": "m.staub_ablagerung", "name": "Staubende Ablagerungen oder Ruß, die beim Abkratzen oder Fegen aufwirbeln"}],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "vorgang", "id": "buehnenarbeit", "name": "Arbeiten auf Bühne, Gerüst oder Podest mit offener Kante", "merkmale": ["v.hoehe"],
+   "anlass": [{"kennung": "R044-05", "stelle": "Die Bühne liegt rund acht Meter über dem Hallenboden"}, {"kennung": "R044-07", "stelle": "Der Kollege steht auf einer Arbeitsbühne aus Gerüst direkt neben dem Ofen"}]},
+  {"typ": "material", "id": "russ_ablagerung", "name": "Ruß und Ablagerungen aus Abgasanlagen", "merkmale": ["m.staub_ablagerung"],
+   "anlass": [{"kennung": "R044-07", "stelle": "Ablagerungen am Rohr und Ruß am Flansch"}]}
+ ],
+ "woerter": [
+  {"worte": ["gerüstbühne", "kranbahnbühne", "kranbahn", "gitterrost"], "vorgang": "buehnenarbeit"},
+  {"worte": ["ablagerungen", "rußablagerungen"], "material": ["russ_ablagerung"]},
+  {"worte": ["wärmepumpe", "wärmepumpen"], "material": ["schweres_geraet"]}
+ ],
+ "regeln": [
+  {"name": "Aufwirbelnde Staubablagerungen und Ruß", "wenn": "m.staub_ablagerung",
+   "entsteht": "Beim Abkratzen, Fegen oder Abklopfen von Ablagerungen rieselt feiner Staub herunter und wird eingeatmet",
+   "gefaehrdung": "g-staub",
+   "massnahmen": [
+    {"art": "T", "text": "Ablagerungen absaugen oder feucht entfernen statt trocken abkratzen oder abkehren"},
+    {"art": "O", "text": "Arbeitsverfahren festlegen, Dauer der Staubentwicklung begrenzen, Zugang für Unbeteiligte beschränken"},
+    {"art": "P", "text": "Atemschutz, wenn Staub nicht vermieden werden kann"}],
+   "quellen": ["gefstoffv"],
+   "anlass": [{"kennung": "R044-07", "stelle": "Der Kollege kratzt den Flansch mit einem Spachtel ab, der Staub rieselt herunter."}, {"kennung": "R043-03", "stelle": "Staub liegt auf den Regalböden"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Einklemmen durch rollende und nachgeschobene Stämme an der Zuführkette", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R044-06", "stelle": "Die Rundhölzer rollen auf einer Kette heran"}]},
+  {"thema": "Brand am Gasschlauch, der über Boden neben Ölresten liegt", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R044-07", "stelle": "Der Gasschlauch führt quer über den Boden"}]},
+  {"thema": "Schwere Last von Hand heben oder hebeln: Rücken und Schultern überlastet", "zu": "Schwere Last von Hand heben oder hebeln: Rücken und Schultern überlastet", "grund": "Regel R133 und R143 bestehen; Fehlschlag liegt an der Zuordnung der Wärmepumpe (Wörterbuch)",
+   "anlass": [{"kennung": "R044-08", "stelle": "die wir über die Kellertreppe mit einer Sackkarre hereingeholt haben"}]}
+ ],
+ "erledigt": ["Aufgewirbelter Staub beim Fegen von Regalböden"]}

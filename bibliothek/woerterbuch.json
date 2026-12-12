@@ -3033,5 +3033,32 @@
   "umgebung": [
    "boden"
   ]
+ },
+ {
+  "worte": [
+   "gerüstbühne",
+   "kranbahnbühne",
+   "kranbahn",
+   "gitterrost"
+  ],
+  "vorgang": "buehnenarbeit"
+ },
+ {
+  "worte": [
+   "ablagerungen",
+   "rußablagerungen"
+  ],
+  "material": [
+   "russ_ablagerung"
+  ]
+ },
+ {
+  "worte": [
+   "wärmepumpe",
+   "wärmepumpen"
+  ],
+  "material": [
+   "schweres_geraet"
+  ]
  }
 ]
