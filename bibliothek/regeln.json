@@ -8740,5 +8740,42 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R190",
+  "name": "Quetschen von Händen und Füßen beim Ziehen und Schieben schwerer Last von Hand",
+  "wenn": "v.ziehen_schieben",
+  "entsteht": "Hände und Füße geraten beim Schieben oder Ziehen schwerer Last zwischen Last und Hindernis oder unter Rollen und Räder",
+  "gefaehrdung": "g-quetschen",
+  "massnahmen": [
+   {
+    "id": "R190-M1",
+    "art": "T",
+    "text": "Fahrwege eben, frei und ausreichend breit halten, damit Hände und Füße nicht zwischen Last und Hindernis geraten"
+   },
+   {
+    "id": "R190-M2",
+    "art": "O",
+    "text": "Beschäftigte unterweisen: Hände an den Griffen halten, Füße außerhalb der Fahrspur, Last nur ziehen oder schieben, solange der Weg einsehbar ist"
+   },
+   {
+    "id": "R190-M3",
+    "art": "P",
+    "text": "Sicherheitsschuhe mit Zehenschutz und geeignete Handschuhe tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "lasthandhabv",
+    "stelle": null
+   },
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

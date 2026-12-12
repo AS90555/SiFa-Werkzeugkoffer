@@ -1092,6 +1092,28 @@
    "merkmale": [
     "m.staub_ablagerung"
    ]
+  },
+  {
+   "id": "dachbahnrolle",
+   "name": "Schwere Dachbahnrolle, Bitumenbahn",
+   "merkmale": [
+    "m.sperrig"
+   ]
+  },
+  {
+   "id": "restschuettgut",
+   "name": "Restschüttgut und Ablagerungen im Silo",
+   "merkmale": [
+    "m.staub",
+    "m.staub_ablagerung"
+   ]
+  },
+  {
+   "id": "heisse_platte",
+   "name": "Heiße Platte frisch aus der Presse",
+   "merkmale": [
+    "m.heiss"
+   ]
   }
  ],
  "vorgang": [

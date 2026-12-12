@@ -74,16 +74,10 @@
    {
     "kennung": "R022-11",
     "stelle": "Es gibt keine Rettungsausrüstung"
-   }
-  ]
- },
- {
-  "thema": "Aufwirbelndes feines Restpulver im Silo",
-  "seit": "R022",
-  "anlass": [
+   },
    {
-    "kennung": "R022-11",
-    "stelle": "ein weißes, feines Pulver"
+    "kennung": "R045-06",
+    "stelle": "der Korb dafür ist nicht im Einsatz"
    }
   ]
  },
@@ -528,20 +522,6 @@
   ]
  },
  {
-  "thema": "Quetschen von Händen und Füßen beim Ziehen oder Schieben schwerer Last von Hand",
-  "seit": "R040",
-  "anlass": [
-   {
-    "kennung": "R040-07",
-    "stelle": "werden von Hand heruntergezogen"
-   },
-   {
-    "kennung": "R040-10",
-    "stelle": "Kleine Rollen schiebt man zum Tor auch von Hand über den Hallenboden"
-   }
-  ]
- },
- {
   "thema": "Windlast auf große Tafeln im Hubsteigerkorb",
   "seit": "R042",
   "anlass": [
@@ -638,6 +618,16 @@
    {
     "kennung": "R044-07",
     "stelle": "Der Gasschlauch führt quer über den Boden"
+   }
+  ]
+ },
+ {
+  "thema": "Einzelfall: Heizlüfter an Steckdosenleiste auf dem Boden",
+  "seit": "R045",
+  "anlass": [
+   {
+    "kennung": "R045-01",
+    "stelle": "Neben dem Tor steht ein Heizlüfter an einer Steckdosenleiste"
    }
   ]
  }
