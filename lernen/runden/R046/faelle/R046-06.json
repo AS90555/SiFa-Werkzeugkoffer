@@ -1,0 +1,85 @@
+{
+ "id": "R046-06",
+ "name": "R046-06",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Inspektion Druckkessel (Wasseraufbereitung)",
+   "bereich": "Wasseraufbereitung",
+   "personen": 2,
+   "umgebung": [
+    "silo",
+    "enger_durchstieg",
+    "zwangshaltung",
+    "nasser_boden"
+   ],
+   "angaben": {
+    "einstieg": true
+   },
+   "schritte": [
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "daempfe_loesemittel",
+      "elektro_betriebsmittel"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "dafür steigt man über eine fest montierte Steigleiter etwa zwei Meter hinunter",
+   "fehlt": "Vorgang Einsteigen in einen Behälter über Leiter (hoehenarbeit meint nur Arbeiten über Kopf)"
+  },
+  {
+   "text": "Die Wanddicke wird mit einem Ultraschallgerät an mehreren Punkten gemessen",
+   "fehlt": "Ausführung Messgerät; als Prüfen von Hand eingetragen"
+  },
+  {
+   "text": "Der Inspektor arbeitet allein ... ein Kollege steht oben am Mannloch und hält Kontakt über Zuruf",
+   "fehlt": "Umgebung Einzelperson im Behälter mit Posten am Mannloch (alleinarbeit meint außer Ruf- und Sichtweite)"
+  },
+  {
+   "text": "eine Leitung führt noch Restwasser in den Boden",
+   "fehlt": "Material Restwasser, Leitung abgesperrt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Ein Lüfter steht oben am Mannloch, er läuft nur, wenn jemand daran denkt",
+   "art": "lueftung",
+   "gegenstand": "Lüfter am Mannloch"
+  },
+  {
+   "text": "Das Kabel der Lampe läuft über Restwasserpfützen",
+   "art": "elektrik",
+   "gegenstand": "Kabel der Akkulampe"
+  },
+  {
+   "text": "die Leiter ist rutschig, weil Beschichtungsreste daran kleben",
+   "gegenstand": "Steigleiter"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "ein Mannloch oben am Kessel geöffnet; der Kollege schraubt das Mannloch zu",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Wanddicke wird mit einem Ultraschallgerät gemessen; Inspektion, Kessel riecht nach Lösemittel, Kabel der Lampe",
+   "sicher": false
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "R046-07",
+ "name": "R046-07",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Kühlschmierstoff und Öl in den Filterkassetten",
+   "material": "kuehlschmierstoff",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Absaugung mit Nebelabscheider, Wartung",
+   "bereich": "Dreherei und Fräserei",
+   "personen": 2,
+   "umgebung": [
+    "laerm_umgebung",
+    "zeitdruck",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "nachlauf_antrieb",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "buehnenarbeit",
+     "ausfuehrung": "leiter",
+     "material": []
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "kuehlschmierstoff"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Kassetten wiegen über zwanzig Kilo",
+   "fehlt": "genaues Gewicht je Griff und Griffe je Stunde nicht genannt, daher keine Angabe eingetragen"
+  },
+  {
+   "text": "Die Schläuche zu den Maschinen werden mit Druckluft ausgeblasen, dabei fliegt Staub durch die Halle",
+   "fehlt": "Material Staub aus Absaugschläuchen (Art unklar)"
+  },
+  {
+   "text": "Gereinigt wird das Gerät vom Bediener der Maschine am Ende der Schicht.",
+   "fehlt": "Beschreibung, was beim Reinigen getan wird (kein Schritt)"
+  },
+  {
+   "text": "Die Wanne am Boden für den Öl-Abfluss ist halb voll und riecht stark.",
+   "fehlt": "Material Ölwanne, Umfang unklar"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Der Ventilator hat einen offenen Riementrieb",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Riementrieb am Ventilator"
+  },
+  {
+   "text": "der Keilriemen ist abgenutzt und quietscht",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Keilriemen des Ventilators"
+  },
+  {
+   "text": "Beim Herausziehen tropft die Brühe auf die Bühne und auf die Leiter.",
+   "art": "weg_boden",
+   "gegenstand": "Bühne und Leiter"
+  },
+  {
+   "text": "Die Schläuche zu den Maschinen werden mit Druckluft ausgeblasen, dabei fliegt Staub durch die Halle.",
+   "art": "arbeitsweise",
+   "gegenstand": "Abblasen mit Druckluft"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Wartung; Anlage ausgeschaltet, der große Ventilator läuft noch ein paar Sekunden nach",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "über eine Stahlleiter und eine kleine Bühne hinaufsteigt",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Kassetten ... mit Öl und Kühlschmierstoff getränkt, man zieht sie nach oben heraus und stellt sie auf den Bühnenboden",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Schläuche ... mit Druckluft ausgeblasen",
+   "sicher": true
+  }
+ ]
+}

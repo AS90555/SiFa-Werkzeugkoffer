@@ -1,0 +1,152 @@
+{
+ "id": "R046-13",
+ "name": "R046-13",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Schaum zum Ausfüllen der Hohlräume (Gebinde mit Warnsymbolen)",
+   "material": "kleber_1k",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Zwischensparrendämmung",
+   "bereich": "Dachgeschoss, Umbau eines Altbaus",
+   "personen": 2,
+   "umgebung": [
+    "eng",
+    "zwangshaltung",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "einsetzen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "plattenware"
+     ]
+    },
+    {
+     "vorgang": "spruehen",
+     "ausfuehrung": "leiter",
+     "material": [
+      "kleber_1k",
+      "daempfe_loesemittel"
+     ]
+    },
+    {
+     "vorgang": "saegen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "plattenware",
+      "holzstaub",
+      "elektro_betriebsmittel"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "kleber_1k"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Zuerst eine Holzfaserplatte eingepasst",
+   "fehlt": "Material Holzfaser-Dämmplatte; plattenware nur als Näherung"
+  },
+  {
+   "text": "Der andere bedient den Druckbehälter",
+   "fehlt": "Schritt oder Ausführung für das Bedienen eines Druckgebindes mit Schlauch; nicht als eigener Schritt angelegt"
+  },
+  {
+   "text": "Der Schaum kommt aus zwei Gebinden; Aufkleber mit Warnsymbolen",
+   "fehlt": "Art des Schaums nicht genannt (Polyurethan?); als Einkomponenten-Material angesetzt, Datenblatt unbekannt"
+  },
+  {
+   "text": "Am Ende wird mit Lappen gewischt, Schaumreste werden trocken abgezogen",
+   "fehlt": "Material für Schaumreste und Putzlappen; Näherung kleber_1k"
+  },
+  {
+   "text": "Es ist warm unter dem Dach",
+   "fehlt": "Keine Umgebung für bloße Wärme ohne Hitze oder Sommer; nicht gewählt"
+  },
+  {
+   "text": "Ein Gerüst gibt es nicht, an der Dachkante ist nur eine Holzlatte als Absperrung angenagelt",
+   "fehlt": "Vorgang Arbeiten in der Höhe an der Dachkante ohne Gerüst; nur als Mangel erfasst"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Ein Gerüst gibt es nicht, an der Dachkante ist nur eine Holzlatte als Absperrung angenagelt",
+   "art": "absturzsicherung",
+   "gegenstand": "Absperrung an der Dachkante"
+  },
+  {
+   "text": "Die Leiter steht schräg auf den Dielen",
+   "art": "absturzsicherung",
+   "gegenstand": "Leiter"
+  },
+  {
+   "text": "Eine Absaugung gibt es nicht",
+   "art": "lueftung",
+   "gegenstand": "Absaugung an der Handkreissäge"
+  },
+  {
+   "text": "Die Säge hängt am Verlängerungskabel, das quer über die Dielen läuft",
+   "art": "elektrik",
+   "gegenstand": "Verlängerungskabel"
+  },
+  {
+   "text": "Der Boden ist mit Holzresten und Schnittabfall übersät",
+   "art": "weg_boden",
+   "gegenstand": "Boden"
+  },
+  {
+   "text": "Die Dose hat einen Aufkleber mit Warnsymbolen, die liegt aber im Transporter",
+   "art": "organisation",
+   "gegenstand": "Kennzeichnung und Datenblatt des Schaums"
+  },
+  {
+   "text": "Die Lampe hängt an einem Kabel vom Sparren",
+   "art": "elektrik",
+   "gegenstand": "Lampe"
+  },
+  {
+   "text": "es riecht stark nach dem Schaum",
+   "art": "lueftung",
+   "gegenstand": "Lüftung im Dachraum"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "zuerst eine Holzfaserplatte eingepasst",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "sprüht von der Leiter aus",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Die Platten werden mit einer Handkreissäge zugeschnitten",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Am Ende wird mit Lappen gewischt",
+   "sicher": false
+  }
+ ]
+}

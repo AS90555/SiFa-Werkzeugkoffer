@@ -1,0 +1,131 @@
+{
+ "id": "R046-05",
+ "name": "R046-05",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Kabelverseilmaschine (Rotorverseilmaschine), Wartung",
+   "bereich": "Kabelfertigung",
+   "personen": 2,
+   "umgebung": [
+    "dunkel",
+    "nasser_boden",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "nachlauf_antrieb",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "positionieren_hand",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler",
+     "material": []
+    },
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": []
+    },
+    {
+     "vorgang": "auftragen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "oel_schmierstoff"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Spulen kommen mit dem Stapler an den Spulenbock und werden von Hand auf die Abspulgestelle gesetzt",
+   "fehlt": "Material Kabelspule, Garnspule (Gewicht unbekannt)"
+  },
+  {
+   "text": "Die Verseilköpfe sind sehr schwer, ein Kopf wiegt mehrere Zentner, und wird mit einem Hallenkran angehoben",
+   "fehlt": "Material schweres Maschinenteil über 100 kg (nur schweres_geraet sperrig oder getriebe_schwer, passt nicht sicher); Gewichtsangabe nur ungefähr"
+  },
+  {
+   "text": "dafür muss man sich nah an den Spulenbock stellen",
+   "fehlt": "Umgebung Enge an der Maschine, Quetschstelle zu drehenden Teilen"
+  },
+  {
+   "text": "Gereinigt wird am Ende der Schicht mit Druckluft und Lappen",
+   "fehlt": "Material Staub und Abrieb beim Abblasen unklar"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Schutzgitter am Rotor sind teilweise mit Kabelbindern befestigt, weil die Schrauben fehlen.",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzgitter am Rotor"
+  },
+  {
+   "text": "Geschmiert wird mit Fett aus Kartuschen, das Abtropfen landet auf dem Boden, wo man darauf ausrutscht.",
+   "art": "weg_boden",
+   "gegenstand": "Boden mit Fett"
+  },
+  {
+   "text": "Die Beleuchtung über der Maschine ist schwach",
+   "art": "beleuchtung",
+   "gegenstand": "Beleuchtung über der Maschine"
+  },
+  {
+   "text": "der Hallenboden ist im Bereich des Schaltschranks etwas nass vom Kühlwasser",
+   "art": "weg_boden",
+   "gegenstand": "Hallenboden am Schaltschrank"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "zum Rüsten schaltet man am Hauptschalter ab, aber der Rotorkorb hat noch eine Schwungmasse und dreht nach; Lager und Führungsrollen nachstellen",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "von Hand auf die Abspulgestelle gesetzt",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Die Spulen kommen mit dem Stapler an den Spulenbock",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "mit einem Hallenkran angehoben",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Geschmiert wird mit Fett aus Kartuschen",
+   "sicher": true
+  },
+  {
+   "schritt": 6,
+   "stelle": "Gereinigt wird am Ende der Schicht mit Druckluft und Lappen",
+   "sicher": true
+  }
+ ]
+}

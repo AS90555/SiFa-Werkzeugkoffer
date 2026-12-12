@@ -1,0 +1,34 @@
+{"id":"R046-01","name":"R046-01","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kühlschmierstoff","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Bearbeitungszentrum mit Spänelogistik","bereich":"Metallbearbeitung","personen":2,"umgebung":["dunkel","boden","gefaelle"],"angaben":{},
+  "schritte":[
+   {"vorgang":"zerspanen_metall","ausfuehrung":"vollautomat","material":["metallwerkstueck","metallspaene","kuehlschmierstoff"]},
+   {"vorgang":"foerdern","ausfuehrung":"stetigfoerderer","material":["metallspaene"]},
+   {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":["metallspaene"]},
+   {"vorgang":"entleeren","ausfuehrung":"hebezeug","material":["metallspaene"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["metallspaene","nebel_aerosol"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Behälter wird über eine Kette gekippt","fehlt":"Vorgang oder Ausführung für das Kippen eines Containers über eine Kette (von Hand oder mit Antrieb unklar)"},
+  {"text":"Zwischendurch wird mit Druckluft nachgeblasen","fehlt":"Ausführung für Abblasen mit Druckluftpistole"},
+  {"text":"Wagen von Hand etwa zehn Meter über einen leicht ansteigenden Hallenboden","fehlt":"Ausführung für Schieben eines Rollwagens ohne Hubwagen; Last des gefüllten Containers nicht genannt"}
+ ],
+ "maengel":[
+  {"text":"der Deckel ist aber nicht gesichert und hängt schief","art":"schutzeinrichtung","gegenstand":"Deckel des Spänecontainers"},
+  {"text":"Beim Leeren steht man mit dem Kopf unter der Kippkante","art":"arbeitsweise","gegenstand":"Stehen unter der Kippkante beim Leeren"},
+  {"text":"Das Öl vom Kühlschmierstoff hat sich an den Stahlstufen zu einer rutschigen Schicht gesetzt","art":"weg_boden","gegenstand":"Stahlstufen"},
+  {"text":"sie liegen verstreut auf dem Boden, wo der Wagen entlang rollt","art":"weg_boden","gegenstand":"Boden am Fahrweg des Rollwagens"},
+  {"text":"ein Leuchtmittel ist ausgefallen","art":"beleuchtung","gegenstand":"Beleuchtung über dem Platz"},
+  {"text":"Am Eingang hängt ein Kasten mit Schutzhandschuhen, getragen werden sie aber nicht","art":"psa","gegenstand":"Schutzhandschuhe"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Das Bearbeitungszentrum ist vollverkleidet und arbeitet mit Kühlschmierstoff","sicher":true},
+  {"schritt":2,"stelle":"die Späne fallen in eine Förderschnecke","sicher":true},
+  {"schritt":3,"stelle":"schiebt der Kollege den Wagen von Hand etwa zehn Meter weit","sicher":true},
+  {"schritt":4,"stelle":"Der Behälter wird über eine Kette gekippt","sicher":false},
+  {"schritt":5,"stelle":"Zwischendurch wird mit Druckluft nachgeblasen, dabei fliegen Späne und Ölnebel","sicher":true},
+  {"schritt":6,"stelle":"Der Bediener rüstet die Werkzeuge selbst","sicher":true},
+  {"schritt":7,"stelle":"die Förderschnecke reinigt die Instandhaltung einmal im Monat","sicher":true}
+ ]}

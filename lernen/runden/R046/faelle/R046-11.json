@@ -1,0 +1,19 @@
+{"id":"R046-11","name":"R046-11","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Heizraum mit Holzkessel","bereich":"Heizraum des Brennstoffhandels","personen":1,"umgebung":["eng","laerm_umgebung","boden","treppe"],"angaben":{},
+  "schritte":[
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["anlage","heisses_maschinenteil","holzstaub"]},
+   {"vorgang":"entleeren","ausfuehrung":"von_hand","material":["asche_glut","holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Im Silo sieht man an einer Stelle dunkel verfärbtes Material, es riecht leicht nach Rauch.","fehlt":"Unklar, ob Schimmel, Glut oder Schwelbrand; kein Material sicher zuordenbar."},
+  {"text":"Gereinigt wird der Heizraum einmal im Monat, der Betreuer macht das selbst.","fehlt":"Nicht beschrieben, wie gereinigt wird; kein Schritt angelegt."},
+  {"text":"Zu der Bühne über dem Silo führt eine steile Stiege ohne Geländer.","fehlt":"Nicht beschrieben, ob auf der Bühne gearbeitet wird; kein Schritt angelegt."},
+  {"text":"Wir begleiten den Anlagenbetreuer bei seiner Wochenkontrolle, sonst ist er allein im Heizraum.","fehlt":"Alleinarbeit außer Ruf- und Sichtweite nicht ausdrücklich genannt."}],
+ "maengel":[
+  {"text":"Die Abdeckung der Förderschnecke ist für die Kontrolle abgeschraubt und liegt daneben.","art":"schutzeinrichtung","gegenstand":"Blechabdeckung der Förderschnecke"},
+  {"text":"Zu der Bühne über dem Silo führt eine steile Stiege ohne Geländer.","art":"absturzsicherung","gegenstand":"Stiege zur Bühne über dem Silo"},
+  {"text":"Auf dem Boden und auf den Rohren liegt feiner Holzstaub.","art":"weg_boden","gegenstand":"Boden und Rohre im Heizraum"},
+  {"text":"Die Tür zum Silo steht halb offen.","gegenstand":"Silotür"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Wochenkontrolle; Abdeckung der Förderschnecke abgeschraubt; Rohr zum Kamin sehr heiß","sicher":true},
+  {"schritt":2,"stelle":"Die Aschebox wird von Hand gezogen und in einen Metallbehälter geleert, dabei steigt Staub auf","sicher":false}]}

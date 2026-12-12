@@ -1,0 +1,19 @@
+{"id":"R046-10","name":"R046-10","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Holzleim","material":"leim","sdb":null,"h":[]},{"id":"s2","name":"Lack","material":"lack","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Lager für Beschläge und Kleinteile","bereich":"Lager Beschläge, Nebenraum der Fertigung","personen":1,"umgebung":["lager","dunkel","boden","zwangshaltung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"lagern_regal","ausfuehrung":"von_hand","material":["packgut"]},
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":["packgut"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["packgut"]}]}],
+ "wuensche":[
+  {"text":"Blechschrank mit Holzleim-Kanistern und zwei Gebinden Lack am Ende der Reihe","fehlt":"Kein Schritt, die Stoffe werden nur gelagert; Gewicht der Kartons ist nicht genannt."},
+  {"text":"Geputzt wird einmal die Woche mit dem Besen.","fehlt":"Kein Schritt angelegt, Reinigung wird nicht dem Arbeitsplatz zugeordnet beschrieben (Häufigkeit nur wöchentlich)."}],
+ "maengel":[
+  {"text":"Die Leiter ist eine Stehleiter auf Rollen, ein Geländer hat sie nicht, und die Rollen sind nicht gebremst.","art":"absturzsicherung","gegenstand":"Stehleiter auf Rollen"},
+  {"text":"der Deckel von einem Eimer ist nicht ganz zu","art":"stoff_lagerung","gegenstand":"Lackeimer im Blechschrank"},
+  {"text":"eine Neonröhre an der Decke, die flackert, der hintere Teil des Raumes ist dunkel","art":"beleuchtung","gegenstand":"Deckenbeleuchtung"},
+  {"text":"Der Boden ist mit Holzspänen übersät","art":"weg_boden","gegenstand":"Boden im Lager"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"die Kartons ... aus dem Wareneingang einsortiert und für die Montage bereitstellt","sicher":true},
+  {"schritt":2,"stelle":"die oberen Fächer sind nur mit einer Leiter zu erreichen","sicher":true},
+  {"schritt":3,"stelle":"über Kopf herausgezogen und dann auf dem Arm abgelegt","sicher":true}]}
