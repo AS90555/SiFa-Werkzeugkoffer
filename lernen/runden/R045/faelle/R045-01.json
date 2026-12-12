@@ -1,0 +1,129 @@
+{
+ "id": "R045-01",
+ "name": "R045-01",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Lager für Dachbahnen und Dämmstoffe",
+   "bereich": "Lager",
+   "personen": 2,
+   "umgebung": [
+    "lager",
+    "boden",
+    "dunkel"
+   ],
+   "angaben": {
+    "last_kg": 30
+   },
+   "schritte": [
+    {
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "handhubwagen",
+     "material": [
+      "palette_gestapelt"
+     ]
+    },
+    {
+     "vorgang": "lagern_regal",
+     "ausfuehrung": "leiter",
+     "material": [
+      "palette_gestapelt"
+     ]
+    },
+    {
+     "vorgang": "schneiden",
+     "ausfuehrung": "messer",
+     "material": [
+      "mineralwolle"
+     ]
+    },
+    {
+     "vorgang": "bewegen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "packgut"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Dachbahnen kommen als schwere Rollen, pro Rolle etwa dreißig Kilo, auf Europaletten",
+   "fehlt": "Material für schwere Bitumen-Dachbahnrolle (nur Rohr- und Rundmaterial oder Coils vorhanden); Palette als Ersatz gewählt"
+  },
+  {
+   "text": "Die Bitumenbahnen riechen stark, weil das Lager nur über ein Rolltor gelüftet wird",
+   "fehlt": "Dämpfe und Geruch von Bitumen als Material; Umgebung für Lager, das nur über ein Tor gelüftet wird, ohne dass es stickig oder warm genannt ist"
+  },
+  {
+   "text": "Neben dem Tor steht ein Heizlüfter an einer Steckdosenleiste, die auf dem Boden liegt",
+   "fehlt": "Kein Schritt dazu; Betriebsmittel am Boden nur als Mangel erfasst"
+  },
+  {
+   "text": "Dämmplatten aus Mineralwolle und Hartschaum in Paketen; Hartschaum",
+   "fehlt": "Material für Hartschaum-Dämmplatten"
+  },
+  {
+   "text": "es wird nur kommissioniert und auf den Lieferwagen verladen",
+   "fehlt": "Kommissionieren und Verladen ohne genauere Beschreibung der Ausführung; Last je Griff und Griffe je Stunde nicht genannt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Beleuchtung hängt hoch unter dem Dach, und ein Teil der Lampen ist ausgefallen.",
+   "art": "beleuchtung",
+   "gegenstand": "Hallenbeleuchtung"
+  },
+  {
+   "text": "Auf dem Boden liegen Folienreste, und ein Paket ist aufgeplatzt.",
+   "art": "weg_boden",
+   "gegenstand": "Boden im Lager"
+  },
+  {
+   "text": "Steckdosenleiste, die auf dem Boden liegt",
+   "art": "elektrik",
+   "gegenstand": "Steckdosenleiste am Heizlüfter"
+  },
+  {
+   "text": "das Lager nur über ein Rolltor gelüftet wird",
+   "art": "lueftung",
+   "gegenstand": "Lager mit Bitumenbahnen"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Rollen holt man mit einem Hubwagen vom Boden",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "oben aufs Regal greift man mit einer Leiter",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Die Mineralwolle schneidet man mit einem Cuttermesser zu",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "es wird nur kommissioniert und auf den Lieferwagen verladen",
+   "sicher": false
+  },
+  {
+   "schritt": 5,
+   "stelle": "Gereinigt wird einmal im Monat mit dem Besen",
+   "sicher": true
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{"id":"R045-05","name":"R045-05","betrieb":{},"angaben":{},"stoffe":[],
+ "stationen":[{"nr":1,"name":"Werkstattlager","bereich":"Werkstattlager","personen":2,"umgebung":["lager","laerm_umgebung","dunkel","stickig","eng","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"lagern_regal","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"lagern_gestapelt","ausfuehrung":"von_hand","material":["palette_gestapelt"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"ziehen_schieben","ausfuehrung":"handhubwagen","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["oel_schmierstoff","oelige_lappen"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Werkzeuge (Schlagschrauber, Winkelschleifer) aus Regalen holen, Klemmen, Seile, Isolatoren aus Gitterboxen ziehen","fehlt":"Material für Werkzeuge, Klemmen, Seile, Isolatoren"},
+  {"text":"schwere Kisten werden von Hand angehoben","fehlt":"Material für schwere Kisten, Gewicht nicht genannt"},
+  {"text":"Stahltrommeln mit Seilresten an der Stirnseite","fehlt":"Material Stahltrommel mit Seilresten"},
+  {"text":"am Nachmittag meistens nur eine Person","fehlt":"Alleinarbeit nur ausdrücklich bei Ruf- und Sichtweite, hier nicht genannt"},
+  {"text":"Zum Rüsten wird viel gerufen","fehlt":"Kein beschriebener Rüstvorgang, nur Verständigung"}],
+ "maengel":[
+  {"text":"die Kabel liegen teilweise einfach auf dem Boden","art":"elektrik","gegenstand":"Kabel von Schlagschrauber und Winkelschleifer"},
+  {"text":"Die Paletten stehen zum Teil auf dem Gang, weil der Platz nicht reicht","art":"weg_boden","gegenstand":"Gang"},
+  {"text":"eine davon ist angerostet und hat einen Riss im Deckel","art":"arbeitsmittel_defekt","gegenstand":"Stahltrommel"},
+  {"text":"Die Beleuchtung ist eine Leuchtstoffröhre, die flackert","art":"beleuchtung","gegenstand":"Leuchtstoffröhre"},
+  {"text":"die Lüftung ist ein Schiebedeckel im Dach, der seit Wochen klemmt","art":"lueftung","gegenstand":"Schiebedeckel im Dach"},
+  {"text":"Lappen, die danach in einen offenen Eimer wandern","art":"stoff_lagerung","gegenstand":"ölige Lappen"},
+  {"text":"Ein Feuerlöscher hängt am Eingang, seine Prüfplakette ist abgelaufen","art":"organisation","gegenstand":"Feuerlöscher"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"dann holt man die Werkzeuge aus den Regalen","sicher":false},
+  {"schritt":2,"stelle":"Das Material wird aus Gitterboxen gezogen und auf Paletten gestapelt","sicher":true},
+  {"schritt":3,"stelle":"schwere Kisten werden von Hand angehoben","sicher":true},
+  {"schritt":4,"stelle":"mit einem Hubwagen verschoben","sicher":true},
+  {"schritt":5,"stelle":"Fett und Öl von den Gitterboxen werden mit Lappen abgewischt","sicher":true},
+  {"schritt":6,"stelle":"dann fegt jemand den Boden","sicher":true}]}

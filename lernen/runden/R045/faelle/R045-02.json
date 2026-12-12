@@ -1,0 +1,106 @@
+{
+ "id": "R045-02",
+ "name": "R045-02",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Etagenbackofen in der Backstube",
+   "bereich": "Backstube",
+   "personen": 2,
+   "umgebung": [
+    "hitze",
+    "nasser_boden",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "beheizte_flaeche"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "leiter",
+     "material": [
+      "beheizte_flaeche"
+     ]
+    },
+    {
+     "vorgang": "maschine_bedienen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "brenngas"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Der Reiniger ist eine helle Flüssigkeit aus einem Kanister, auf dem Etikett steht nichts mehr",
+   "fehlt": "Stoff unbekannt, daher kein Stoffeintrag möglich (Material nicht bestimmbar); Datenblatt fehlt"
+  },
+  {
+   "text": "die Luft ist warm und feucht vom Dampf",
+   "fehlt": "Dampf wird nicht als Material gesetzt, weil unklar ist, ob heißer Dampf bei der Arbeit auftritt"
+  },
+  {
+   "text": "Die Wartung der Brennerklappe macht später der Techniker, wenn der Ofen abgekühlt ist.",
+   "fehlt": "Wartung nicht beschrieben, daher kein Schritt"
+  },
+  {
+   "text": "Mehl und Staub liegen auf dem Boden",
+   "fehlt": "Mehlstaub als Material (nur Getreidestaub in den Stammdaten, nicht ausdrücklich genannt)"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Der Reiniger ... aus einem Kanister, auf dem Etikett steht nichts mehr, das ist abgegangen.",
+   "art": "stoff_lagerung",
+   "gegenstand": "Kanister mit Reiniger"
+  },
+  {
+   "text": "gereinigt wird er während der Pause, wenn er noch warm ist. Außen fühlt er sich noch knapp achtzig Grad an.",
+   "art": "arbeitsweise",
+   "gegenstand": "Reinigung am warmen Ofen"
+  },
+  {
+   "text": "Trittleiter, die auf dem nassen Boden steht",
+   "art": "arbeitsweise",
+   "gegenstand": "Trittleiter"
+  },
+  {
+   "text": "Die Gasleitung läuft offen an der Wand entlang, und eine Dichtung sieht porös aus.",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Gasleitung und Dichtung"
+  },
+  {
+   "text": "Schaltkasten, dessen Deckel offen steht, und davor liegt Wasser auf dem Boden",
+   "art": "elektrik",
+   "gegenstand": "Schaltkasten neben dem Ofen"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "gereinigt wird er ... Damit besprüht man die Bleche mit einer Handsprühflasche und schrubbt mit einer Bürste nach",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Die oberen Etagen erreicht man nur von einer Trittleiter",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Der Brenner wird am Gasregler von Hand eingestellt.",
+   "sicher": false
+  }
+ ]
+}

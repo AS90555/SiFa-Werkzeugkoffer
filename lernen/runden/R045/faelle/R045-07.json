@@ -1,0 +1,23 @@
+{"id":"R045-07","name":"R045-07","betrieb":{},"angaben":{},"stoffe":[],
+ "stationen":[{"nr":1,"name":"Kühlwender und Besäumung hinter der Presse","bereich":"Spanplattenwerk","personen":2,"umgebung":["bodenoeffnung","boden","laerm_umgebung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","holzstaub"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["holzstaub"]},
+   {"vorgang":"saegen","ausfuehrung":"stationaer_handvorschub","material":["plattenware","holzstaub"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["plattenware"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Die Platten kommen heiß aus der Presse und werden nur weitergeschoben","fehlt":"Material heiße Platte; Schritt Weiterschieben am Kühlwender nicht beschrieben, wer was tut"},
+  {"text":"Grube unter dem Wender wird nur zweimal im Jahr geleert","fehlt":"Schritt Grube leeren nicht beschrieben"}],
+ "maengel":[
+  {"text":"Die Reinigung des Wenders wird bei laufender Anlage gemacht","art":"arbeitsweise","gegenstand":"Reinigung am laufenden Kühlwender"},
+  {"text":"Die Späne fallen unter den Wender und sammeln sich in einer Grube, die Abdeckung dafür fehlt","art":"absturzsicherung","gegenstand":"Abdeckung der Grube"},
+  {"text":"Der Holzstaub liegt auf dem Boden und in der Luft","art":"weg_boden","gegenstand":"Boden"},
+  {"text":"die Kreissäge hat keine Schutzhaube","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Kreissäge"},
+  {"text":"Die Absaugung an der Besäge ist verstopft","art":"lueftung","gegenstand":"Absaugung an der Besäge"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Reinigung des Wenders wird bei laufender Anlage gemacht","sicher":true},
+  {"schritt":2,"stelle":"steht der Helfer mit dem Druckluftschlauch direkt an den Rollen und bläst die Späne vom Rand","sicher":true},
+  {"schritt":3,"stelle":"die Platte wird an der Besäge auf Breite geschnitten","sicher":false},
+  {"schritt":4,"stelle":"Die Platten werden von Hand auf den Stapel gelegt","sicher":true},
+  {"schritt":5,"stelle":"Nach der Schicht wird der Boden mit Besen gefegt","sicher":true}]}
