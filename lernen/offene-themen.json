@@ -82,28 +82,6 @@
   ]
  },
  {
-  "thema": "Absturz auf steiler Leiter im Behälter",
-  "seit": "R022",
-  "anlass": [
-   {
-    "kennung": "R022-11",
-    "stelle": "Innen geht es über eine steile Leiter zwei Stockwerke nach unten"
-   },
-   {
-    "kennung": "R026-06",
-    "stelle": "steigt eine Person mit einer Leiter in den Tank"
-   },
-   {
-    "kennung": "R036-07",
-    "stelle": "sie ist rutschig, wenn Reinigungswasser darauf steht"
-   },
-   {
-    "kennung": "R038-01",
-    "stelle": "die Plattform erreicht man über eine steile Stahlleiter mit Rückenschutz"
-   }
-  ]
- },
- {
   "thema": "Handkurbel und Schlammkübel überlasten Schultern und Rücken",
   "seit": "R023",
   "anlass": [
@@ -408,6 +386,10 @@
    {
     "kennung": "R044-08",
     "stelle": "die wir über die Kellertreppe mit einer Sackkarre hereingeholt haben"
+   },
+   {
+    "kennung": "R046-05",
+    "stelle": "werden von Hand auf die Abspulgestelle gesetzt"
    }
   ]
  },
@@ -628,6 +610,56 @@
    {
     "kennung": "R045-01",
     "stelle": "Neben dem Tor steht ein Heizlüfter an einer Steckdosenleiste"
+   }
+  ]
+ },
+ {
+  "thema": "Brand durch Fettablagerung im Abluftkanal",
+  "seit": "R046",
+  "anlass": [
+   {
+    "kennung": "R046-04",
+    "stelle": "Das Fett, das sich in den Kanälen abgesetzt hat, ist dick und schwarz"
+   }
+  ]
+ },
+ {
+  "thema": "Brand durch Lack und Holzleim im Blechschrank",
+  "seit": "R046",
+  "anlass": [
+   {
+    "kennung": "R046-10",
+    "stelle": "ein Blechschrank mit Holzleim-Kanistern und zwei Gebinden Lack"
+   }
+  ]
+ },
+ {
+  "thema": "Schwelbrand von Hackgut im Silo",
+  "seit": "R046",
+  "anlass": [
+   {
+    "kennung": "R046-11",
+    "stelle": "dunkel verfärbtes Material, es riecht leicht nach Rauch"
+   }
+  ]
+ },
+ {
+  "thema": "Stromschlag durch nassen Boden am Schaltschrank",
+  "seit": "R046",
+  "anlass": [
+   {
+    "kennung": "R046-05",
+    "stelle": "der Hallenboden ist im Bereich des Schaltschranks etwas nass vom Kühlwasser"
+   }
+  ]
+ },
+ {
+  "thema": "Wärme unter dem Dach ohne Hitzeangabe",
+  "seit": "R046",
+  "anlass": [
+   {
+    "kennung": "R046-13",
+    "stelle": "ansonsten ist es warm unter dem Dach"
    }
   ]
  }

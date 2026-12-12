@@ -8777,5 +8777,84 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R191",
+  "name": "Eis und Glätte im Freien",
+  "wenn": "u.eis",
+  "entsteht": "Eis auf Dach, Stufen oder Hof macht den Untergrund glatt, man rutscht aus und stürzt",
+  "gefaehrdung": "g-sturz",
+  "massnahmen": [
+   {
+    "id": "R191-M1",
+    "art": "T",
+    "text": "Eis beseitigen und abstumpfen, bevor gearbeitet oder gegangen wird"
+   },
+   {
+    "id": "R191-M2",
+    "art": "O",
+    "text": "Bei Eis auf Dach oder Stufen die Arbeit verschieben oder zusätzlich gegen Absturz sichern"
+   },
+   {
+    "id": "R191-M3",
+    "art": "P",
+    "text": "Rutschhemmendes Schuhwerk tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbstaettv",
+    "stelle": null
+   },
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R192",
+  "name": "Steile oder rutschige Leiter beim Einstieg in einen Behälter",
+  "wenn": {
+   "alle": [
+    "u.silo",
+    "a.leiter"
+   ]
+  },
+  "entsteht": "Auf der Leiter in den Behälter rutscht man ab, oder die Leiter ist steil; man stürzt im Behälter nach unten",
+  "gefaehrdung": "g-absturz",
+  "massnahmen": [
+   {
+    "id": "R192-M1",
+    "art": "T",
+    "text": "Leiter reinigen, auf Rutschfestigkeit und festen Sitz prüfen, Rückenschutz oder Steigschutz nutzen"
+   },
+   {
+    "id": "R192-M2",
+    "art": "O",
+    "text": "Beim Auf- und Abstieg drei Haltepunkte, nichts in der Hand tragen, Einstieg nur mit Sicherungsposten"
+   },
+   {
+    "id": "R192-M3",
+    "art": "P",
+    "text": "Rutschfestes Schuhwerk und, wo nötig, Auffanggurt tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   },
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

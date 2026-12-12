@@ -1,0 +1,27 @@
+{"runde": "R046",
+ "merkmale": [{"id": "u.eis", "name": "Eis oder Glätte auf Dach, Stufen oder Hof im Freien"}],
+ "gefaehrdungen": [],
+ "stammdaten": [{"typ": "umgebung", "id": "eis", "name": "Eis oder Glätte im Freien", "merkmale": ["u.eis"],
+   "anlass": [{"kennung": "R046-04", "stelle": "Das Dach ist im Winter eisig"}, {"kennung": "R046-14", "stelle": "auf den Stufen zur Mulde liegt Eis"}]}],
+ "woerter": [{"worte": ["glatteis", "eisglätte", "eisig"], "umgebung": ["eis"]}],
+ "regeln": [
+  {"name": "Eis und Glätte im Freien", "wenn": "u.eis", "entsteht": "Eis auf Dach, Stufen oder Hof macht den Untergrund glatt, man rutscht aus und stürzt",
+   "gefaehrdung": "g-sturz",
+   "massnahmen": [{"art": "T", "text": "Eis beseitigen und abstumpfen, bevor gearbeitet oder gegangen wird"}, {"art": "O", "text": "Bei Eis auf Dach oder Stufen die Arbeit verschieben oder zusätzlich gegen Absturz sichern"}, {"art": "P", "text": "Rutschhemmendes Schuhwerk tragen"}],
+   "quellen": ["arbstaettv", "arbschg"],
+   "anlass": [{"kennung": "R046-04", "stelle": "Das Dach ist im Winter eisig"}, {"kennung": "R046-14", "stelle": "auf den Stufen zur Mulde liegt Eis"}]},
+  {"name": "Steile oder rutschige Leiter beim Einstieg in einen Behälter", "wenn": {"alle": ["u.silo", "a.leiter"]}, "entsteht": "Auf der Leiter in den Behälter rutscht man ab, oder die Leiter ist steil; man stürzt im Behälter nach unten",
+   "gefaehrdung": "g-absturz",
+   "massnahmen": [{"art": "T", "text": "Leiter reinigen, auf Rutschfestigkeit und festen Sitz prüfen, Rückenschutz oder Steigschutz nutzen"}, {"art": "O", "text": "Beim Auf- und Abstieg drei Haltepunkte, nichts in der Hand tragen, Einstieg nur mit Sicherungsposten"}, {"art": "P", "text": "Rutschfestes Schuhwerk und, wo nötig, Auffanggurt tragen"}],
+   "quellen": ["betrsichv", "arbschg"],
+   "anlass": [{"kennung": "R022-11", "stelle": "Innen geht es über eine steile Leiter zwei Stockwerke nach unten"}, {"kennung": "R046-06", "stelle": "die Leiter ist rutschig, weil Beschichtungsreste daran kleben"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Brand durch Fettablagerung im Abluftkanal", "grund": "Einzelfall", "anlass": [{"kennung": "R046-04", "stelle": "Das Fett, das sich in den Kanälen abgesetzt hat, ist dick und schwarz"}]},
+  {"thema": "Brand durch Lack und Holzleim im Blechschrank", "grund": "Einzelfall", "anlass": [{"kennung": "R046-10", "stelle": "ein Blechschrank mit Holzleim-Kanistern und zwei Gebinden Lack"}]},
+  {"thema": "Schwelbrand von Hackgut im Silo", "grund": "Einzelfall", "anlass": [{"kennung": "R046-11", "stelle": "dunkel verfärbtes Material, es riecht leicht nach Rauch"}]},
+  {"thema": "Stromschlag durch nassen Boden am Schaltschrank", "grund": "Einzelfall", "anlass": [{"kennung": "R046-05", "stelle": "der Hallenboden ist im Bereich des Schaltschranks etwas nass vom Kühlwasser"}]},
+  {"thema": "Schwere Spulen von Hand auf die Abspulgestelle setzen", "zu": "Schwere Last von Hand heben oder hebeln: Rücken und Schultern überlastet", "grund": "Gewicht der Spulen nicht genannt, Regel dazu besteht bereits", "anlass": [{"kennung": "R046-05", "stelle": "werden von Hand auf die Abspulgestelle gesetzt"}]},
+  {"thema": "Wärme unter dem Dach ohne Hitzeangabe", "grund": "Einzelfall", "anlass": [{"kennung": "R046-13", "stelle": "ansonsten ist es warm unter dem Dach"}]}
+ ],
+ "erledigt": ["Absturz auf steiler Leiter im Behälter"]}
