@@ -1,0 +1,41 @@
+{"id":"R044-01","name":"R044-01","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Spiritus (Reste im Holz)","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[
+  {"nr":1,"name":"Frässtation Spundlöcher","bereich":"Fassbinderei, Spundlöcher fräsen","personen":2,"umgebung":["boden","stickig"],"angaben":{},
+   "schritte":[
+    {"vorgang":"fraesen","ausfuehrung":"stationaer_handvorschub","material":["holzstaub"]},
+    {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":[]},
+    {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage","holzstaub"]},
+    {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","schneidwerkzeug"]},
+    {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}
+   ]},
+  {"nr":2,"name":"Ausbrennstation","bereich":"Fassbinderei, Fässer ausbrennen","personen":1,"umgebung":["stickig"],"angaben":{"last_kg":20},
+   "schritte":[
+    {"vorgang":"loeten_brennschneiden","ausfuehrung":"schweissgeraet","material":["brenngas","druckgasflasche","loesemittel"]},
+    {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]}
+   ]}
+ ],
+ "wuensche":[
+  {"text":"Zum Ausbrennen wird das Fass über einer offenen Flamme gedreht, Gasbrenner","fehlt":"Vorgang Fass ausbrennen oder toasten über offener Flamme; als Flämmen mit Brenner von Hand angenähert"},
+  {"text":"die andere legt die Dauben und Fässer ein; Fass etwa zweihundert Liter","fehlt":"Material Fass oder Dauben aus Holz (Fassholz, Fass als Werkstück)"},
+  {"text":"Reste von Wein und Spiritus bleiben im Holz","fehlt":"Material Holz mit Lösemittelresten im Fass; Brand- und Verpuffungsgefahr beim Ausbrennen"},
+  {"text":"Den Brenner wechselt man selbst, wenn er leer ist","fehlt":"Vorgang Gasflasche oder Brenner wechseln; Angabe nicht klar, daher kein Schritt"},
+  {"text":"Der Brenner wird mit einer Handzündung angezündet","fehlt":"Ausführung Brenner mit Handzündung; Zündquelle in der Umgebung nicht passend vorhanden"},
+  {"text":"Den Fräser wechselt der Vorarbeiter","fehlt":"Angabe, wer den Fräser wechselt (Befugnis, Unterweisung)"}
+ ],
+ "maengel":[
+  {"text":"Die Schutzhaube ist aufgeklappt, weil sie beim Einlegen im Weg ist.","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Standbohrmaschine mit Fräskopf"},
+  {"text":"Die Späne fliegen und liegen überall am Boden","art":"weg_boden","gegenstand":"Boden an der Frässtation"},
+  {"text":"Holzstaub hängt in der Luft. Die Halle ist nicht gelüftet, nur ein Tor steht offen.","art":"lueftung","gegenstand":"Lüftung und Absaugung der Halle"},
+  {"text":"eine Gasflasche steht direkt daneben am Hallenboden","art":"stoff_lagerung","gegenstand":"Gasflasche neben dem Brenner"},
+  {"text":"Zum Reinigen der Fräse wird mit Druckluft ausgeblasen, der Staub geht durch die Halle.","art":"arbeitsweise","gegenstand":"Reinigen mit Druckluft"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Eine Person fräst ... Standbohrmaschine mit Fräskopf ... Handvorschub","sicher":true},
+  {"schritt":2,"stelle":"die andere legt die Dauben und Fässer ein","sicher":false},
+  {"schritt":3,"stelle":"Zum Reinigen der Fräse wird mit Druckluft ausgeblasen","sicher":true},
+  {"schritt":4,"stelle":"Den Fräser wechselt der Vorarbeiter","sicher":true},
+  {"schritt":5,"stelle":"Am Wochenende wird der Boden mit dem Besen zusammengekehrt","sicher":true},
+  {"schritt":6,"stelle":"Zum Ausbrennen wird das Fass über einer offenen Flamme gedreht, Gasbrenner","sicher":false},
+  {"schritt":7,"stelle":"das wird von Hand auf den Bock gehoben (gut zwanzig Kilo)","sicher":true}
+ ]}

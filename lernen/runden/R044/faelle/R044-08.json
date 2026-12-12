@@ -1,0 +1,24 @@
+{"id":"R044-08","name":"R044-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Montage Luft-Wasser-Wärmepumpe im Technikraum","bereich":"Technikraum im Keller beim Kunden","personen":2,"umgebung":["eng","treppe","boden","zeitdruck"],"angaben":{},
+  "schritte":[
+   {"vorgang":"bohren_stein","ausfuehrung":"handmaschine","material":["stein_komposit"]},
+   {"vorgang":"loeten_brennschneiden","ausfuehrung":"schweissgeraet","material":["brenngas","mineralwolle"]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["kaeltemittel"]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Wärmepumpe stand auf einer Palette, die wir über die Kellertreppe mit einer Sackkarre hereingeholt haben","fehlt":"Ausführung Sackkarre fehlt (Handhubwagen passt nicht); Schritt weggelassen"},
+  {"text":"Zwei Monteure arbeiten heute, meist ist aber nur einer im Raum","fehlt":"Alleinarbeit nicht ausdrücklich außer Ruf- und Sichtweite genannt, Umgebung nicht gewählt"},
+  {"text":"Das Flämmen geht direkt neben der Dämmwolle","fehlt":"Dämmwolle als brennbar nicht genannt; Umgebung „Brennbares an Wärmequelle“ nicht gewählt"},
+  {"text":"Der Kollege lötet die Kupferrohre","fehlt":"Material Kupferrohr nicht in den Stammdaten, ohne Rohr eingetragen"},
+  {"text":"Gerüstet werden die Werkzeuge im Transporter, gereinigt wird im Kundenhaus nur der Boden grob","fehlt":"Kein Vorgang beschrieben, kein Schritt"}
+ ],
+ "maengel":[
+  {"text":"Die Stromversorgung hängt an einer provisorischen Verteilung, das Kabel liegt auf dem Boden","art":"elektrik","gegenstand":"provisorische Verteilung und Kabel am Boden"},
+  {"text":"das Flämmen geht direkt neben der Dämmwolle","art":"arbeitsweise","gegenstand":"Löten mit Gasbrenner neben Dämmwolle"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Kollege bohrt mit dem Bohrhammer Löcher in die Betonwand, der Staub rieselt auf den Boden","sicher":true},
+  {"schritt":2,"stelle":"Der Kollege lötet die Kupferrohre mit einem Gasbrenner, das Flämmen geht direkt neben der Dämmwolle","sicher":false},
+  {"schritt":3,"stelle":"Kältemittel wird aus einer Flasche nachgefüllt","sicher":false}
+ ]}

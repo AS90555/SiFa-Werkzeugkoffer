@@ -1,0 +1,33 @@
+{"id":"R044-04","name":"R044-04","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Leim und Klebstoff (Gebinde im Regal, Fass)","material":"leim","sdb":null,"h":[]},
+           {"id":"s2","name":"Lösemittel (oberste Regalreihe)","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[
+  {"nr":1,"name":"Lager für Leime und Klebstoffe","bereich":"Möbelbau, Lager Leime und Klebstoffe","personen":1,"umgebung":["lager","boden","hitze"],"angaben":{"last_kg":30},
+   "schritte":[
+    {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["leim"]},
+    {"vorgang":"lagern_regal","ausfuehrung":"leiter","material":["leim","loesemittel"]},
+    {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["leim","loesemittel"]},
+    {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}
+   ]}
+ ],
+ "wuensche":[
+  {"text":"Umgefüllt wird ... mit einer Handpumpe aus dem großen Fass in kleine Flaschen.","fehlt":"Inhalt des Fasses nicht genannt, Leim nur aus Lagerart angenommen; Ausführung Handpumpe fehlt"},
+  {"text":"Zum Greifen nach oben steht eine Holzleiter am Regal.","fehlt":"Höhe des Regals nicht genannt; Leiter als Ausführung beim Ein- und Auslagern, kein Schritt Arbeiten in der Höhe"},
+  {"text":"Gelagert wird im Winter ohne Heizung","fehlt":"Kälte nicht ausdrücklich genannt, daher keine Umgebung Kälte"},
+  {"text":"Gereinigt wird am Ende der Schicht mit einem Lappen, der dann in den Hausmüll kommt.","fehlt":"Material verschmutzter Lappen: womit getränkt, nicht genannt; Entsorgung im Hausmüll"},
+  {"text":"Das Rüsten und Zählen der Bestände macht der Lagerleiter.","fehlt":"Kein Schritt, Tätigkeit nicht beschrieben"},
+  {"text":"Die Gebinde werden von Hand ins Regal gestellt, sie wiegen bis zu dreißig Kilo.","fehlt":"Griffe je Stunde nicht genannt; 30 kg ist Höchstwert"}
+ ],
+ "maengel":[
+  {"text":"Kanister und Eimer, teils ohne Deckel, oben eine Reihe Lösemittel.","art":"stoff_lagerung","gegenstand":"Gebinde ohne Deckel im Regal"},
+  {"text":"Die Etiketten sind teilweise verwischt.","art":"organisation","gegenstand":"Kennzeichnung der Gebinde"},
+  {"text":"Der Boden ist mit Leimresten verschmiert, es ist rutschig.","art":"weg_boden","gegenstand":"Boden am Umfülltisch"},
+  {"text":"eine Schutzbrille liegt am Tisch, wird aber nicht benutzt","art":"psa","gegenstand":"Schutzbrille beim Umfüllen"},
+  {"text":"im Sommer wird es in der Halle richtig heiß unter dem Dach. Ein Ventilator gibt es nicht.","art":"lueftung","gegenstand":"Lüftung im Lager"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Umgefüllt wird am Tisch neben der Leimküche, mit einer Handpumpe aus dem großen Fass in kleine Flaschen","sicher":false},
+  {"schritt":2,"stelle":"Zum Greifen nach oben steht eine Holzleiter am Regal","sicher":false},
+  {"schritt":3,"stelle":"Die Gebinde werden von Hand ins Regal gestellt, sie wiegen bis zu dreißig Kilo","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird am Ende der Schicht mit einem Lappen","sicher":true}
+ ]}

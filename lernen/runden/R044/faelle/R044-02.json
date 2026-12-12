@@ -1,0 +1,28 @@
+{"id":"R044-02","name":"R044-02","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[
+  {"nr":1,"name":"Sägelinie, Störungen","bereich":"Sägewerk, Störungen an der Linie, Nachtdienst","personen":1,"umgebung":["nachtdienst_allein","notaus_fern","dunkel","laerm_umgebung","boden","gefahrbereich"],"angaben":{},
+   "schritte":[
+    {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","rundholz","schnittholz"]},
+    {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","schneidwerkzeug"]}
+   ]}
+ ],
+ "wuensche":[
+  {"text":"Bei einem Stau muss sie auf die Bühne hinauf, die Leiter ist schmal und hat keinen Handlauf.","fehlt":"Bühnenhöhe nicht genannt, daher kein Schritt Arbeiten in der Höhe; Leiter nur als Mangel notiert"},
+  {"text":"Die Linie besteht aus Einzugsrollenbahn, Kreissäge und Besäumtisch, alles elektrisch angetrieben.","fehlt":"Kein Schritt für den Normalbetrieb der Linie beschrieben; Person wird nur bei Störung und Blattwechsel tätig"},
+  {"text":"Ein Stillstand dauert bis zu einer Stunde pro Nacht.","fehlt":"Angabe Dauer der Störungsbeseitigung je Nacht"},
+  {"text":"Die Sägeblätter wechselt die Person selbst, mit einem Schlüssel, etwa einmal pro Schicht.","fehlt":"Angabe Häufigkeit des Werkzeugwechsels"},
+  {"text":"Gereinigt wird am Morgen durch das Tagespersonal.","fehlt":"Reinigung durch andere Personen, nicht Teil dieses Arbeitsplatzes"}
+ ],
+ "maengel":[
+  {"text":"stellt die Person die Anlage nicht ab, sondern greift mit einem Haken von der Seite in den Bereich zwischen Rollen und Säge","art":"arbeitsweise","gegenstand":"Störungsbeseitigung bei laufender Anlage"},
+  {"text":"Die Rollen laufen weiter, während die Person das Holz löst, weil der Not-Aus in fünf Metern Entfernung liegt.","art":"schutzeinrichtung","gegenstand":"Not-Aus nicht in Reichweite"},
+  {"text":"die Leiter ist schmal und hat keinen Handlauf","art":"absturzsicherung","gegenstand":"Leiter zur Bühne"},
+  {"text":"Das Geländer an der Bühne ist an einer Stelle lose.","art":"absturzsicherung","gegenstand":"Geländer der Bühne"},
+  {"text":"Das Licht ist nur an den Hallenenden, zwischen den Maschinen ist es dunkel.","art":"beleuchtung","gegenstand":"Beleuchtung zwischen den Maschinen"},
+  {"text":"Sägemehl und Späne liegen bis zur Rollenbahn. Gerätschaften liegen auf dem Boden.","art":"weg_boden","gegenstand":"Boden an der Rollenbahn"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Wenn ein Stamm oder ein Brett hängen bleibt ... greift mit einem Haken von der Seite in den Bereich zwischen Rollen und Säge","sicher":true},
+  {"schritt":2,"stelle":"Die Sägeblätter wechselt die Person selbst, mit einem Schlüssel, wenn sie stumpf sind","sicher":true}
+ ]}

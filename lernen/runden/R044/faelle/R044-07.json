@@ -1,0 +1,22 @@
+{"id":"R044-07","name":"R044-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Abgasanlage am Härteofen, Wartung","bereich":"Wärmebehandlung","personen":1,"umgebung":["hitze","stickig","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["heisses_maschinenteil"]},
+   {"vorgang":"verschrauben","ausfuehrung":"von_hand","material":["heisses_maschinenteil"]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Kollege steht auf einer Arbeitsbühne aus Gerüst direkt neben dem Ofen, die Bühne ist etwa zwei Meter hoch","fehlt":"Arbeiten auf Gerüstbühne in zwei Meter Höhe; Vorgang „Arbeiten in der Höhe“ meint Decke, Dach oder Tor"},
+  {"text":"Man sieht Ablagerungen am Rohr und Ruß am Flansch; der Staub rieselt herunter","fehlt":"Material Ruß und Ablagerungen aus der Abgasanlage nicht in den Stammdaten"},
+  {"text":"Nebenan läuft der Brenner des zweiten Ofens, man hört ein Fauchen","fehlt":"Kein Lärm ausdrücklich genannt, Umgebung nicht gewählt"},
+  {"text":"Gerüstet wird von der Instandhaltung, gereinigt werden die Ofenkammern vom Schichtteam","fehlt":"Kein Vorgang beschrieben, kein Schritt"},
+  {"text":"Die Wartung wird meist nach Feierabend gemacht","fehlt":"Arbeit außerhalb der Betriebszeit, vermutlich wenige Personen; Alleinarbeit nicht ausdrücklich genannt"}
+ ],
+ "maengel":[
+  {"text":"Der Gasschlauch führt quer über den Boden, daneben liegen Ölreste und Werkzeugkisten","art":"weg_boden","gegenstand":"Gasschlauch, Ölreste und Werkzeugkisten am Boden"},
+  {"text":"Der Ofen wurde gerade abgeschaltet und ist noch nicht ganz abgekühlt","art":"arbeitsweise","gegenstand":"Arbeit am heißen Abgasrohr und Ofen"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Kollege kratzt den Flansch mit einem Spachtel ab, der Staub rieselt herunter","sicher":false},
+  {"schritt":2,"stelle":"Die Rohrschellen zieht er mit einem Schraubenschlüssel nach","sicher":false}
+ ]}
