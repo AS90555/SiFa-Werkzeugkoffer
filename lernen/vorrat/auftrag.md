@@ -8,16 +8,16 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 
 ## Gruppen und bisherige Zahl der Aufträge
 
-- t01: 37
-- t02: 37
-- t03: 37
-- t04: 37
-- t05: 37
-- t06: 37
-- t07: 37
-- t08: 37
-- t09: 36
-- t10: 36
+- t01: 41
+- t02: 41
+- t03: 41
+- t04: 40
+- t05: 40
+- t06: 40
+- t07: 40
+- t08: 41
+- t09: 45
+- t10: 47
 
 ## Die elf Gefährdungsfaktoren
 
@@ -33,12 +33,10 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 10. Psychische Belastung
 11. Sonstige Gefährdungen
 
-## Vorgemerkte Themen, die einen zweiten Fall brauchen (54)
+## Vorgemerkte Themen, die einen zweiten Fall brauchen (58)
 
-- Nachschlagen mit dem Hammer in Zwangshaltung beim Richten von Stahl
 - Abtrennen des Angussrests mit dem Stanzwerkzeug: Schneiden oder Quetschen der Hände
 - Erfassen der Hände an Drahtführung und Werkzeug eines Federwindeautomaten
-- Schwingendes Rohr beim Einheben mit dem Bagger in den Graben
 - Wegrollen eines Fahrzeugs auf dem Rollenprüfstand bei versagender Gurtsicherung
 - Herabfallendes Werkzeug aus dem Korb auf Passanten
 - Kippende schwere Drahtrolle quetscht Füße oder Hände
@@ -55,7 +53,6 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Dämmschaum spritzen: Haut und Atemwege
 - Verbrennen an warmer Ofentür
 - Rückschlag eines motorbetriebenen Erdbohrers
-- Notaus sitzt seitlich und wird im Störfall nicht genutzt
 - Revisionsklappe nur mit Schrauben gehalten, ohne Zuhaltung
 - In den Durchgang ragende Palette mit Rohren: Anstoßen und Herabfallen
 - Anstoßen des Kopfes an niedriger Decke im Keller
@@ -68,7 +65,6 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Ausrutschen auf dem Gitterrost dicht vor dem heißen Ofen
 - Schieben eines schweren Behälters von Hand über den Hallenboden belastet Rücken und Gelenke
 - Schlechte Sicht im Behälter bei nur einer Handlampe
-- Hautkontakt mit Farbe beim Auftragen von Hand
 - Streusalz in Augen und auf der Haut
 - Wegfliegende Kunststoffstücke beim Ausstanzen
 - Schwere Gestängestücke über Kopfhöhe von Hand heben
@@ -78,7 +74,6 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Schwere Last von Hand heben oder hebeln: Rücken und Schultern überlastet
 - Erfassen von Kleidung und Händen am drehenden Erdbohrer beim Befreien vom Lehm
 - Wechsel zwischen kalter Tür und warmer Presse
-- Passanten und Kinder im nicht abgesperrten Arbeitsbereich
 - Herabfallendes Federbein ohne Halterung
 - Wiederholtes Halten schwerer Federn
 - Absturz von fester Leiter mit Last in der Hand
@@ -89,6 +84,15 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Zeitdruck durch Zählung pro Auftrag
 - Wegrollen oder Kippen einer Maschine auf schrägem Boden
 - Quetschen von Händen und Füßen beim Ziehen oder Schieben schwerer Last von Hand
+- Windlast auf große Tafeln im Hubsteigerkorb
+- Funken auf brennbaren Holzbauteilen
+- Schimmel an Kellerwänden
+- Rückschlag eines gerissenen oder abgerutschten gespannten Drahtes
+- Lückenhafte Informationsweitergabe bei knapper Schichtübergabe
+- Stromschlag durch Handmaschine im leitfähigen engen Behälter
+- Keime und Schädlinge durch offenen Abfall im Aufenthaltsraum
+- Quetschen beim Anschlagen durch wechselnde, nicht eingewiesene Anschläger
+- Aufgewirbelter Staub beim Fegen von Regalböden
 
 ## Schon vorhanden (Branche: Bereich), nicht wiederholen
 
@@ -492,5 +496,53 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Metall, Behälterbau: Isolieren von Behältern mit Mineralwolle
 - Metall, Wartung: Reinigung von Dachrinnen und Oberlichtern der Halle
 - Metall, Montagebetrieb: Alleinarbeit im Außendienst mit Servicefahrzeug
+- Metall, Containerbau: Richten verzogener Stahlrahmen unter dem Container
+- Metall, Matratzenfederkernfertigung: Drahtrollen wechseln am Federkernautomaten
+- Holz, Leitungsmastbau: Einheben von Masten mit dem Bagger in die Baugrube
+- Metall, Werbetechnik: Montage von Leuchtbuchstaben vom Hubsteiger an der Straße
+- Metall, Chemieanlagenbau: Montage im Inneren eines Reaktorbehälters
+- Metall, Futtermittelanlagenbau: Nachrüsten der Fördertechnik im Silo
+- Metall, Weidezaunbau: Spannen und Ablängen von Draht von Hand
+- Metall, Druckformenbau: Entwickler und Fixierer im Nebenraum
+- Metall, Silobau: Zusammenbau der Schüsse auf Böcken in der Halle
+- Holz, Holzwerkstoffe: Nachtschicht an der Beschichtungsanlage, einzeln besetzt
+- Holz, Dachausbau: Zwischensparrendämmung mit Schaum
+- Metall, Trockenofenservice: Wartung von Umluftöfen bei Kunden
+- Metall, Verkehrsschilderbau: Setzen der Fundamente für Schilder im Gelände
+- Holz, Pelletverpackung: Sackabfüllanlage am Ende der Linie
+- Metall, Mühlenbau: Wartung am Schneckenförderer
+- Holz, Küchenstudio-Lager: Bereitstellung von Küchenkorpussen für die Montage
+- Metall, Sanitärinstallation: Rohrmontage im Altbaukeller
+- Metall, Tieflochbohren: Späneentsorgung und Container
+- Holz, Terrassenbau: Zuschnitt und Verlegen von Dielen beim Kunden
+- Metall, Treppenhausmontage: Anbringen von Handläufen
+- Holz, Zimmerei: Aufenthaltsraum im Baucontainer, Trocknen von Kleidung
+- Metall, Hausmeisterdienste im Gewerbepark: Streuen und Räumen auf Verkehrsflächen
+- Metall, Elektroschrott: Demontage von Leuchten und Lampen
+- Metall, Kesselschmiede: Entzundern mit Nadelpistolen
+- Metall, Abwasserbehälterbau: Montage im Pumpensumpf
+- Holz, Hobelwerk: Reinigen der Späneabsaugung im Dachstuhl
+- Metall, Wellblechfertigung: Profilieranlage, Coilwechsel
+- Metall, Gabelstaplerbau: Prüfstand für Hubgerüste
+- Holz, Kunststoffverarbeitung: Zerkleinerer für Verschnitt reinigen
+- Metall, Fahrradrahmenbau: Hartlöten und Richten von Rahmen
+- Metall, Schlüsseldienst: Fertigung von Schlüsseln, Fräsen und Entgraten
+- Holz, Bestattungsholzbau: Beizen und Polieren von Särgen
+- Metall, Tresorbau: Verladen schwerer Tresore mit dem Ameise-Hubwagen
+- Metall, Rasenmäherreparatur: Kraftstoffwechsel und Messerschärfen
+- Holz, Bürostuhlmontage: Montage an der Linie, Gasfedern einpressen
+- Metall, Kleingerätebau: Handmontage im Sitzen, Feinarbeit
+- Holz, Spielzeugherstellung: Schleifen und Lackieren kleiner Teile
+- Metall, Klimageräteservice: Reinigung von Verdampfern in Werkhallen
+- Holz, Möbelrestauration: Schleifen mit Exzenterschleifer, Dauerbetrieb
+- Metall, Wärmepumpenmontage: Montage im Technikraum bei Kunden
+- Holz, Dachstuhlbau: Abbund und Aufrichten im Betrieb
+- Metall, Fassadenreinigung: Reinigung von Metallfassaden mit Hochdruck
+- Holz, Möbelhandel: Auslieferung und Aufbau beim Kunden unter Zeitdruck
+- Metall, Fertigungssteuerung: Schichtleitung an der Montagelinie, Störungen
+- Holz, Sauna-Heizungsbau: Einbau von Saunaöfen
+- Metall, Laborausstattung: Kommissionierung und Verpackung von Glas und Stahl
+- Holz, Blockhausbau: Rundholz schälen mit dem Schälmesser
+- Metall, Trinkwasserbehälter: Reinigung von Behältern mit Chlor
 
 Ändere nichts außer deiner Vorschlagsdatei. Antworte am Ende nur mit einer Zeile: Zahl der Aufträge, davon zu vorgemerkten Themen.
