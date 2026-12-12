@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 11.12.2026. 73 von 189 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 12.12.2026. 77 von 193 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -516,3 +516,31 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
 - **Maßnahmen:** Trockenplatz für Kleidung getrennt und mit Abstand zu Heizgeräten einrichten · Nichts Brennbares über, unter oder dicht neben Heizgeräten und warmen Anlagen aufhängen oder ablegen, Abfälle und Reste im Umfeld regelmäßig entfernen · Abstände und Hinweise aus der Betriebsanleitung des Heizgeräts beachten
 - **Genannte Quellen:** ASR A2.2 Maßnahmen gegen Brände, Betriebsanleitung des Herstellers
+
+## R189 Aufwirbelnde Staubablagerungen und Ruß
+
+- **Gilt, wenn:** Staubende Ablagerungen oder Ruß, die beim Abkratzen oder Fegen aufwirbeln
+- **Gefährdung:** Atemwegserkrankung durch Staub
+- **Maßnahmen:** Ablagerungen absaugen oder feucht entfernen statt trocken abkratzen oder abkehren · Arbeitsverfahren festlegen, Dauer der Staubentwicklung begrenzen, Zugang für Unbeteiligte beschränken · Atemschutz, wenn Staub nicht vermieden werden kann
+- **Genannte Quellen:** Gefahrstoffverordnung
+
+## R190 Quetschen von Händen und Füßen beim Ziehen und Schieben schwerer Last von Hand
+
+- **Gilt, wenn:** Ziehen und Schieben von Lasten mit Wagen oder Karre
+- **Gefährdung:** Quetschen und Scheren an bewegten Teilen
+- **Maßnahmen:** Fahrwege eben, frei und ausreichend breit halten, damit Hände und Füße nicht zwischen Last und Hindernis geraten · Beschäftigte unterweisen: Hände an den Griffen halten, Füße außerhalb der Fahrspur, Last nur ziehen oder schieben, solange der Weg einsehbar ist · Sicherheitsschuhe mit Zehenschutz und geeignete Handschuhe tragen
+- **Genannte Quellen:** Lastenhandhabungsverordnung, Arbeitsschutzgesetz
+
+## R191 Eis und Glätte im Freien
+
+- **Gilt, wenn:** Eis oder Glätte auf Dach, Stufen oder Hof im Freien
+- **Gefährdung:** Stolpern, Rutschen, Stürzen
+- **Maßnahmen:** Eis beseitigen und abstumpfen, bevor gearbeitet oder gegangen wird · Bei Eis auf Dach oder Stufen die Arbeit verschieben oder zusätzlich gegen Absturz sichern · Rutschhemmendes Schuhwerk tragen
+- **Genannte Quellen:** Arbeitsstättenverordnung, Arbeitsschutzgesetz
+
+## R192 Steile oder rutschige Leiter beim Einstieg in einen Behälter
+
+- **Gilt, wenn:** (Silo oder Behälter) UND (Leiter oder Tritt)
+- **Gefährdung:** Absturz aus der Höhe
+- **Maßnahmen:** Leiter reinigen, auf Rutschfestigkeit und festen Sitz prüfen, Rückenschutz oder Steigschutz nutzen · Beim Auf- und Abstieg drei Haltepunkte, nichts in der Hand tragen, Einstieg nur mit Sicherungsposten · Rutschfestes Schuhwerk und, wo nötig, Auffanggurt tragen
+- **Genannte Quellen:** Betriebssicherheitsverordnung, Arbeitsschutzgesetz
