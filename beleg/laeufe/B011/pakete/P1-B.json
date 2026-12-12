@@ -1,0 +1,168 @@
+{
+ "lauf": "B011",
+ "paket": "P1",
+ "pruefer": "B",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R190",
+   "fingerabdruck": "5d86dd3193387fd3",
+   "name": "Quetschen von Händen und Füßen beim Ziehen und Schieben schwerer Last von Hand",
+   "gilt_wenn": "Ziehen und Schieben von Lasten mit Wagen oder Karre",
+   "entsteht": "Hände und Füße geraten beim Schieben oder Ziehen schwerer Last zwischen Last und Hindernis oder unter Rollen und Räder",
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R190-M1",
+     "text": "Fahrwege eben, frei und ausreichend breit halten, damit Hände und Füße nicht zwischen Last und Hindernis geraten"
+    },
+    {
+     "id": "R190-M2",
+     "text": "Beschäftigte unterweisen: Hände an den Griffen halten, Füße außerhalb der Fahrspur, Last nur ziehen oder schieben, solange der Weg einsehbar ist"
+    },
+    {
+     "id": "R190-M3",
+     "text": "Sicherheitsschuhe mit Zehenschutz und geeignete Handschuhe tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "lasthandhabv",
+     "titel": "Lastenhandhabungsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/LasthandhabV.txt"
+     ]
+    },
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R192",
+   "fingerabdruck": "5ad29cb20cd40466",
+   "name": "Steile oder rutschige Leiter beim Einstieg in einen Behälter",
+   "gilt_wenn": "(Silo oder Behälter) UND (Leiter oder Tritt)",
+   "entsteht": "Auf der Leiter in den Behälter rutscht man ab, oder die Leiter ist steil; man stürzt im Behälter nach unten",
+   "gefaehrdung": "Absturz aus der Höhe",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R192-M1",
+     "text": "Leiter reinigen, auf Rutschfestigkeit und festen Sitz prüfen, Rückenschutz oder Steigschutz nutzen"
+    },
+    {
+     "id": "R192-M2",
+     "text": "Beim Auf- und Abstieg drei Haltepunkte, nichts in der Hand tragen, Einstieg nur mit Sicherungsposten"
+    },
+    {
+     "id": "R192-M3",
+     "text": "Rutschfestes Schuhwerk und, wo nötig, Auffanggurt tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    },
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R189",
+   "fingerabdruck": "0025d65c7b8bddd7",
+   "name": "Aufwirbelnde Staubablagerungen und Ruß",
+   "gilt_wenn": "Staubende Ablagerungen oder Ruß, die beim Abkratzen oder Fegen aufwirbeln",
+   "entsteht": "Beim Abkratzen, Fegen oder Abklopfen von Ablagerungen rieselt feiner Staub herunter und wird eingeatmet",
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R189-M1",
+     "text": "Ablagerungen absaugen oder feucht entfernen statt trocken abkratzen oder abkehren"
+    },
+    {
+     "id": "R189-M2",
+     "text": "Arbeitsverfahren festlegen, Dauer der Staubentwicklung begrenzen, Zugang für Unbeteiligte beschränken"
+    },
+    {
+     "id": "R189-M3",
+     "text": "Atemschutz, wenn Staub nicht vermieden werden kann"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R191",
+   "fingerabdruck": "296752c505984ec3",
+   "name": "Eis und Glätte im Freien",
+   "gilt_wenn": "Eis oder Glätte auf Dach, Stufen oder Hof im Freien",
+   "entsteht": "Eis auf Dach, Stufen oder Hof macht den Untergrund glatt, man rutscht aus und stürzt",
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R191-M1",
+     "text": "Eis beseitigen und abstumpfen, bevor gearbeitet oder gegangen wird"
+    },
+    {
+     "id": "R191-M2",
+     "text": "Bei Eis auf Dach oder Stufen die Arbeit verschieben oder zusätzlich gegen Absturz sichern"
+    },
+    {
+     "id": "R191-M3",
+     "text": "Rutschhemmendes Schuhwerk tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbstaettv",
+     "titel": "Arbeitsstättenverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbStaettV.txt"
+     ]
+    },
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    }
+   ]
+  }
+ ]
+}
