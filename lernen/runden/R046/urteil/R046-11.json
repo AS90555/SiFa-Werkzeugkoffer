@@ -1,0 +1,58 @@
+{
+ "id": "R046-11",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Abdeckung der Förderschnecke abgeschraubt, derselbe Anlass."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Steile Stiege ohne Geländer, Absturzsicherung."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heißes Rohr, Berührung."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Holzstaub auf Boden und Rohren, Reinigungsplan und Zündquellen."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Schwelbrand im Silo: der Eintrag zu Glutnestern bezieht sich auf Asche, nicht auf Hackgut im Silo."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Einatmen von Staub beim Aschebox-Leeren: kein Eintrag zu Atemwegen am Platz."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "berechtigt",
+   "grund": "Das Gebläse brummt laut."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Steile Stiege und Holzstaub am Boden."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "berechtigt",
+   "grund": "Asche wird von Hand gezogen und in einen Metallbehälter geleert."
+  }
+ ]
+}

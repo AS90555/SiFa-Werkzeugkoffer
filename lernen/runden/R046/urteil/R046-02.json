@@ -1,0 +1,63 @@
+{
+ "id": "R046-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "grund": "Stumpfe Schneide des Seitenschneiders, Mangel genau dieser Anlass."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Überbrückte Lichtschranke, Mangel genau dieser Anlass."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Angüsse am Boden, Maßnahmen zum Freihalten passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Dämpfe der Schmelze, Erfassen und Lüften passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Unverkleidete Heizzylinder, Verbrennung an heißen Flächen; Handschuhe und Schutzkleidung passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "grund": "Ständiges Greifen alle paar Sekunden, Bewertung und Wechsel passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Werkzeugwechsel durch den Einrichter an einer hydraulischen Maschine."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Seitenschneider zum Trennen der Angüsse."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "berechtigt",
+   "grund": "Die Absaugung summt laut, Spritzgießmaschine im Zweischichtbetrieb."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Maschine, Unterweisung und Betriebsanweisung sind zu prüfen."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "R046-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Offener Riementrieb, Mangel genau dieser Anlass."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Ventilator läuft nach, Nachlaufzeit und Eingreifen erst nach Stillstand."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Brühe auf Bühne und Leiter, Verunreinigungen beseitigen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Kassetten über zwanzig Kilo, Hebehilfe passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Ausblasen mit Druckluft, Saugen statt Abblasen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laut im Gehäuse, Gehörschutz und Lärmminderung."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Wartung an der ausgeschalteten Anlage."
+  },
+  {
+   "gefaehrdung": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "urteil": "berechtigt",
+   "grund": "Kassetten sind mit Öl und Kühlschmierstoff getränkt."
+  },
+  {
+   "gefaehrdung": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "urteil": "berechtigt",
+   "grund": "Der Meister will die Anlage bis Schichtbeginn laufen haben, es wird schnell gearbeitet."
+  },
+  {
+   "gefaehrdung": "Absturz aus der Höhe",
+   "urteil": "berechtigt",
+   "grund": "Aufstieg über Stahlleiter und Bühne."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Keine Last über Personen im Protokoll."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Schläuche werden mit Druckluft ausgeblasen, Staub fliegt durch die Halle."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "Der Keilriemen ist abgenutzt."
+  }
+ ]
+}

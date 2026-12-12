@@ -1,0 +1,73 @@
+{
+ "id": "R046-14",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel aus demselben Anlass: steht direkt neben dem angehobenen Behälter."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Lkw fahren rückwärts an."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Feiner Holzstaub in der Luft, Abblasen mit Druckluft."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Mangel aus demselben Anlass: Mulde nicht abgedeckt, Glutnester."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Absauganlage so laut, dass man sich nur mit Gesten verständigt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Eis auf den Stufen, Schotter mit Pfützen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "urteil": "typisch",
+   "grund": "Gabelstapler hebt den Behälter, Hof mit Eis und Unebenheit."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "berechtigt",
+   "grund": "Glutnester in den Spänen und Staub in der Luft."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "unbegruendet",
+   "grund": "Heiße Teile werden nicht beschrieben."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Reinigung mit Druckluft wirbelt Staub auf."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "berechtigt",
+   "grund": "Glutnester in den Spänen werden ausdrücklich genannt."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Staplerschlüssel hängen frei, jeder kann fahren."
+  }
+ ]
+}

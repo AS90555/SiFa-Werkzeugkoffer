@@ -1,0 +1,48 @@
+{
+ "id": "R046-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Abrutschen auf der Leiter: die Maßnahmen Erlaubnisschein und Sicherungsposten passen nicht zur rutschigen Leiter."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lösemitteldämpfe, Erfassen und Lüften passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Lampenkabel im Wasser, Kabel vom Nassen fernhalten."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Mangel Lüfter läuft nur zeitweise, derselbe Anlass; Lüftung instand setzen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Knien auf dem Boden, Zwangshaltung bewerten."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Verschüttung, Sauerstoffmangel oder Absturz in Silos, Behältern und engen Räumen",
+   "grund": "Alleinarbeit im Behälter, Sicherungsposten und Erlaubnisschein passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Anstoßen oder Einklemmen beim Durchstieg durch enge Öffnungen",
+   "urteil": "berechtigt",
+   "grund": "Einstieg durch ein Mannloch."
+  }
+ ]
+}

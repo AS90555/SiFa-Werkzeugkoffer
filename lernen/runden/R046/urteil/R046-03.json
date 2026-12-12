@@ -1,0 +1,74 @@
+{
+ "id": "R046-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Heben von dreißig Kilo, Hebehilfe passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Stapler nah an Arbeitsplätzen, Fahr- und Gehwege trennen und kennzeichnen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Nasser Boden mit Sägemehl an der Rampe, Verunreinigungen beseitigen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Lose Gurte und Ladungssicherung, Zurrmittel und Unterweisung passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Mangel Holzstaubabsaugung halb angeschlossen, derselbe Anlass; Absaugung instand setzen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Offenes Tor, Kälte im Winter, Heizen und Kleidung passen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Ausfallende Pausen und drängende Lieferung."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Stapel, Wagen oder Paket kippt",
+   "urteil": "typisch",
+   "grund": "Wangen auf Bock und Paletten, Kippen von Stapeln ist typisch."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Schwere Wangen werden von Hand abgesetzt."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "urteil": "berechtigt",
+   "grund": "Man bückt sich über die hüfthohe Kante."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Der Stapler fährt sehr nah an den Arbeitsplätzen vorbei."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Abgetretene Fahrwegmarkierung, jeder entscheidet selbst über die Ladungssicherung."
+  }
+ ]
+}
