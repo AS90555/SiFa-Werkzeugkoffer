@@ -8926,5 +8926,83 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R195",
+  "name": "Streusalz beim Einfüllen und Streuen",
+  "wenn": "m.streusalz",
+  "entsteht": "Salz und Sole stauben oder spritzen beim Einfüllen und Streuen in Augen und auf die Haut",
+  "gefaehrdung": "g-haut-augen",
+  "massnahmen": [
+   {
+    "id": "R195-M1",
+    "art": "T",
+    "text": "Salz so einfüllen und ausbringen, dass es nicht aufstäubt oder aus Kopfhöhe herabfällt"
+   },
+   {
+    "id": "R195-M2",
+    "art": "O",
+    "text": "Haut und Kleidung nach dem Streuen vom Salz reinigen, Hautschutz- und Reinigungsplan festlegen"
+   },
+   {
+    "id": "R195-M3",
+    "art": "P",
+    "text": "Schutzbrille und geeignete Handschuhe beim Einfüllen und Nachstreuen tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   },
+   {
+    "id": "psa-bv",
+    "stelle": null
+   },
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R196",
+  "name": "Drehender Erdbohrer am Traktor",
+  "wenn": "a.erdbohrer_traktor",
+  "entsteht": "Der drehende Bohrer kann beim Bohren und beim Befreien vom Lehm Kleidung und Hände erfassen",
+  "gefaehrdung": "g-einzug",
+  "massnahmen": [
+   {
+    "id": "R196-M1",
+    "art": "T",
+    "text": "Zapfwellenschutz und Bohrerschutz vollständig angebracht und wirksam halten"
+   },
+   {
+    "id": "R196-M2",
+    "art": "O",
+    "text": "Bohrer nur bei abgestelltem und gegen Wiederanlauf gesichertem Antrieb vom Lehm befreien, Personen außerhalb des Bohrbereichs halten"
+   },
+   {
+    "id": "R196-M3",
+    "art": "P",
+    "text": "Eng anliegende Kleidung tragen, keine losen Teile am Körper"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "betrsichv",
+    "stelle": null
+   },
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

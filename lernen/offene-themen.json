@@ -64,6 +64,10 @@
    {
     "kennung": "R043-10",
     "stelle": "Die Böcke werden mit dem Hubwagen umgestellt"
+   },
+   {
+    "kennung": "R049-01",
+    "stelle": "mit dem Hubwagen an"
    }
   ]
  },
@@ -294,16 +298,6 @@
   ]
  },
  {
-  "thema": "Streusalz in Augen und auf der Haut",
-  "seit": "R034",
-  "anlass": [
-   {
-    "kennung": "R034-16",
-    "stelle": "Gestreut wird Salz aus dem Silo"
-   }
-  ]
- },
- {
   "thema": "Wegfliegende Kunststoffstücke beim Ausstanzen",
   "seit": "R034",
   "anlass": [
@@ -370,16 +364,6 @@
    {
     "kennung": "R046-05",
     "stelle": "werden von Hand auf die Abspulgestelle gesetzt"
-   }
-  ]
- },
- {
-  "thema": "Erfassen von Kleidung und Händen am drehenden Erdbohrer beim Befreien vom Lehm",
-  "seit": "R036",
-  "anlass": [
-   {
-    "kennung": "R036-08",
-    "stelle": "Der Boden ist lehmig und hängt nach dem Regen fest am Bohrer"
    }
   ]
  },
@@ -690,6 +674,26 @@
    {
     "kennung": "R048-08",
     "stelle": "Keile fehlen aber teils"
+   }
+  ]
+ },
+ {
+  "thema": "Verständigung per Handzeichen ohne Funk beim Kranbetrieb",
+  "seit": "R049",
+  "anlass": [
+   {
+    "kennung": "R049-06",
+    "stelle": "Der Kranführer arbeitet nach Handzeichen, Funk gibt es nicht."
+   }
+  ]
+ },
+ {
+  "thema": "Alte Nägel im Sand zwischen Palettenstapeln",
+  "seit": "R049",
+  "anlass": [
+   {
+    "kennung": "R049-04",
+    "stelle": "Die alten Nägel liegen im Sand zwischen den Stapeln auf dem Boden"
    }
   ]
  }

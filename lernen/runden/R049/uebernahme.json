@@ -1,0 +1,33 @@
+{
+ "runde": "R049",
+ "uebernommen": {
+  "merkmale": [
+   "m.streusalz",
+   "a.erdbohrer_traktor"
+  ],
+  "gefaehrdungen": [],
+  "stammdaten": [
+   "material/streusalz",
+   "ausfuehrung/erdbohrer_traktor",
+   "material/konstruktionsvollholz",
+   "material/gitterkorb",
+   "material/daempfe_weichmacher"
+  ],
+  "woerter": [
+   "streusalz, streugut, auftausalz",
+   "zapfwellenbohrer, traktorbohrer",
+   "konstruktionsvollholz, vollholzbalken",
+   "gitterkorb, drahtkorb, gabionenkorb, gitterbleche",
+   "weichmacher, weichmacherdämpfe",
+   "abgasrohr, abgasanlage",
+   "schweißkabel, schweisskabel, schweißleitung"
+  ],
+  "regeln": [
+   "R195 Streusalz beim Einfüllen und Streuen",
+   "R196 Drehender Erdbohrer am Traktor"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 65
+}

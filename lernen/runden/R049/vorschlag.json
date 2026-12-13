@@ -1,0 +1,50 @@
+{"runde": "R049",
+ "merkmale": [
+  {"id": "m.streusalz", "name": "Streusalz, Sole und Streugut: Reizung von Haut und Augen beim Einfüllen und Streuen"},
+  {"id": "a.erdbohrer_traktor", "name": "Erdbohrer am Traktor oder Zapfwellenantrieb: drehender Bohrer kann Kleidung und Hände erfassen"}
+ ],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "streusalz", "name": "Streusalz, Sole, Salz-Splitt-Gemisch zum Streuen", "merkmale": ["m.streusalz"],
+   "anlass": [{"kennung": "R049-13", "stelle": "ein Streuwagen für Salz und Splitt"}]},
+  {"typ": "ausfuehrung", "id": "erdbohrer_traktor", "name": "Erdbohrer am Traktor, Zapfwellenantrieb", "merkmale": ["a.erdbohrer_traktor", "a.maschine"],
+   "anlass": [{"kennung": "R049-09", "stelle": "Das Loch wird mit einem Erdbohrer gebohrt, der an einem kleinen Traktor hängt"}]},
+  {"typ": "material", "id": "konstruktionsvollholz", "name": "Konstruktionsvollholz, Balken, lang und schwer", "merkmale": ["m.holz", "m.langgut", "m.splitternd", "m.schwer"],
+   "anlass": [{"kennung": "R049-15", "stelle": "Konstruktionsvollholz, bis sechs Meter lang und einige Zentner schwer"}]},
+  {"typ": "material", "id": "gitterkorb", "name": "Gitterkorb, Drahtkorb, Gitterblech aus Draht", "merkmale": ["m.metall", "m.sperrig", "m.scharfkantig"],
+   "anlass": [{"kennung": "R049-01", "stelle": "wiegen leer schon einige Dutzend Kilo"}]},
+  {"typ": "material", "id": "daempfe_weichmacher", "name": "Dämpfe von Weichmacher aus Kunststoff oder Elastomer", "merkmale": ["m.freigesetzt"],
+   "anlass": [{"kennung": "R049-14", "stelle": "die Luft riecht leicht nach Weichmacher"}]}
+ ],
+ "woerter": [
+  {"worte": ["streusalz", "streugut", "auftausalz"], "material": ["streusalz"]},
+  {"worte": ["zapfwellenbohrer", "traktorbohrer"], "ausfuehrung": "erdbohrer_traktor"},
+  {"worte": ["konstruktionsvollholz", "vollholzbalken"], "material": ["konstruktionsvollholz"]},
+  {"worte": ["gitterkorb", "drahtkorb", "gabionenkorb", "gitterbleche"], "material": ["gitterkorb"]},
+  {"worte": ["weichmacher", "weichmacherdämpfe"], "material": ["daempfe_weichmacher"]},
+  {"worte": ["abgasrohr", "abgasanlage"], "material": ["heisses_maschinenteil"]},
+  {"worte": ["schweißkabel", "schweisskabel", "schweißleitung"], "material": ["elektro_betriebsmittel"]}
+ ],
+ "regeln": [
+  {"name": "Streusalz beim Einfüllen und Streuen", "wenn": "m.streusalz", "entsteht": "Salz und Sole stauben oder spritzen beim Einfüllen und Streuen in Augen und auf die Haut", "gefaehrdung": "g-haut-augen",
+   "massnahmen": [
+    {"art": "T", "text": "Salz so einfüllen und ausbringen, dass es nicht aufstäubt oder aus Kopfhöhe herabfällt"},
+    {"art": "O", "text": "Haut und Kleidung nach dem Streuen vom Salz reinigen, Hautschutz- und Reinigungsplan festlegen"},
+    {"art": "P", "text": "Schutzbrille und geeignete Handschuhe beim Einfüllen und Nachstreuen tragen"}],
+   "quellen": ["gefstoffv", "psa-bv", "arbschg"],
+   "anlass": [{"kennung": "R034-16", "stelle": "Gestreut wird Salz aus dem Silo"}, {"kennung": "R049-02", "stelle": "Salz und Splitt mit dem Frontlader"}]},
+  {"name": "Drehender Erdbohrer am Traktor", "wenn": "a.erdbohrer_traktor", "entsteht": "Der drehende Bohrer kann beim Bohren und beim Befreien vom Lehm Kleidung und Hände erfassen", "gefaehrdung": "g-einzug",
+   "massnahmen": [
+    {"art": "T", "text": "Zapfwellenschutz und Bohrerschutz vollständig angebracht und wirksam halten"},
+    {"art": "O", "text": "Bohrer nur bei abgestelltem und gegen Wiederanlauf gesichertem Antrieb vom Lehm befreien, Personen außerhalb des Bohrbereichs halten"},
+    {"art": "P", "text": "Eng anliegende Kleidung tragen, keine losen Teile am Körper"}],
+   "quellen": ["betrsichv", "arbschg"],
+   "anlass": [{"kennung": "R036-08", "stelle": "Der Boden ist lehmig und hängt nach dem Regen fest am Bohrer"}, {"kennung": "R049-09", "stelle": "Das Loch wird mit einem Erdbohrer gebohrt, der an einem kleinen Traktor hängt"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Hubwagen ohne Angabe zum Antrieb", "zu": "Gabelhubwagen ohne Angabe zum Antrieb", "grund": "Wort hubwagen ist schon im Wörterbuch (mit Hinweis Antrieb erfragen); Antrieb darf nicht geraten werden", "anlass": [{"kennung": "R049-01", "stelle": "mit dem Hubwagen an"}]},
+  {"thema": "Verständigung per Handzeichen ohne Funk beim Kranbetrieb", "grund": "Einzelfall", "anlass": [{"kennung": "R049-06", "stelle": "Der Kranführer arbeitet nach Handzeichen, Funk gibt es nicht."}]},
+  {"thema": "Alte Nägel im Sand zwischen Palettenstapeln", "grund": "Einzelfall", "anlass": [{"kennung": "R049-04", "stelle": "Die alten Nägel liegen im Sand zwischen den Stapeln auf dem Boden"}]}
+ ],
+ "erledigt": ["Streusalz in Augen und auf der Haut", "Erfassen von Kleidung und Händen am drehenden Erdbohrer beim Befreien vom Lehm"]
+}

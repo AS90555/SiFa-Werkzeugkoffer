@@ -1178,6 +1178,39 @@
     "m.gefahrstoff",
     "m.reiniger"
    ]
+  },
+  {
+   "id": "streusalz",
+   "name": "Streusalz, Sole, Salz-Splitt-Gemisch zum Streuen",
+   "merkmale": [
+    "m.streusalz"
+   ]
+  },
+  {
+   "id": "konstruktionsvollholz",
+   "name": "Konstruktionsvollholz, Balken, lang und schwer",
+   "merkmale": [
+    "m.holz",
+    "m.langgut",
+    "m.splitternd",
+    "m.schwer"
+   ]
+  },
+  {
+   "id": "gitterkorb",
+   "name": "Gitterkorb, Drahtkorb, Gitterblech aus Draht",
+   "merkmale": [
+    "m.metall",
+    "m.sperrig",
+    "m.scharfkantig"
+   ]
+  },
+  {
+   "id": "daempfe_weichmacher",
+   "name": "Dämpfe von Weichmacher aus Kunststoff oder Elastomer",
+   "merkmale": [
+    "m.freigesetzt"
+   ]
   }
  ],
  "vorgang": [
@@ -2109,6 +2142,14 @@
    "name": "Schaber, Handwerkzeug zum Abschaben",
    "merkmale": [
     "a.handwerkzeug_klinge"
+   ]
+  },
+  {
+   "id": "erdbohrer_traktor",
+   "name": "Erdbohrer am Traktor, Zapfwellenantrieb",
+   "merkmale": [
+    "a.erdbohrer_traktor",
+    "a.maschine"
    ]
   }
  ],
