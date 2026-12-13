@@ -1,0 +1,21 @@
+{"id":"R048-05","name":"R048-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Verladehof verzinkte Teile","bereich":"Verladung","personen":2,"umgebung":["aussen","fahrverkehr","laerm_umgebung","boden","nasser_boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":["stahlprofil","stahlgestell","kraetze","prozessrauch"]},
+   {"vorgang":"ladung_sichern","ausfuehrung":"von_hand","material":["stahlprofil","stahlgestell","kraetze","prozessrauch"]}]}],
+ "wuensche":[
+  {"text":"Der Stapler ist ein Dieselstapler mit Hubmast","fehlt":"Gabelstapler mit Dieselantrieb (nur elektrisch oder Antrieb unbekannt)"},
+  {"text":"die andere schlägt die Ladung an, angeschlagen wird von Hand, Rundschlingen und Ketten","fehlt":"Anschlagen am Stapler ohne Kran; Vorgang Anschlagen gilt nur für den Kran, deshalb nur Ladung sichern angelegt"},
+  {"text":"Die Teile kommen frisch aus dem Zinkbad","fehlt":"Frisch verzinktes Werkstück (heiß ist nicht gesagt), Gitterroste und Geländer als Material"},
+  {"text":"Gereinigt und gerüstet wird der Platz von der Frühschicht","fehlt":"Keine Beschreibung, was getan wird, deshalb kein Schritt"}],
+ "maengel":[
+  {"text":"an einer Gabel sieht man eine Verbiegung","art":"arbeitsmittel_defekt","gegenstand":"Gabel des Staplers"},
+  {"text":"die Ketten liegen zum Teil einfach auf dem Boden","gegenstand":"Ketten"},
+  {"text":"die Person steht dabei oft zwischen Stapler und Stapel","art":"arbeitsweise","gegenstand":"Anschläger zwischen Stapler und Stapel"},
+  {"text":"Der Hof ist nicht eben, es stehen Pfützen, und die Fläche ist zugestellt mit Paletten und Restteilen","art":"weg_boden","gegenstand":"Hof"},
+  {"text":"Der Lkw fährt rückwärts an die Rampe, dabei steht niemand als Einweiser da","gegenstand":"Einweisung des Lkw"},
+  {"text":"getragen werden Handschuhe, aber keine Atemschutzmaske","art":"psa","gegenstand":"Atemschutz bei Dämpfen"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"eine Person fährt den Stapler","sicher":false},
+  {"schritt":2,"stelle":"Die Ladung wird mit Rundschlingen und Ketten gesichert","sicher":false}]}

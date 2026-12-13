@@ -1,0 +1,26 @@
+{"id":"R048-06","name":"R048-06","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Chlorlösung","material":"desinfektionsmittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Reinigung Trinkwasserbehälter","bereich":"Wasserversorgung","personen":2,"umgebung":["silo","eng","zwangshaltung","dunkel","nasser_boden"],"angaben":{"einstieg":true},
+  "schritte":[
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["desinfektionsmittel"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["desinfektionsmittel"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Mit Chlor wird gearbeitet, die Lösung steht in einem Kanister","fehlt":"Chlorlösung als Stoff; als Desinfektionsmittel eingetragen, unsicher"},
+  {"text":"Das Chlor wird mit einer Handpumpe in den Behälter gegeben","fehlt":"Ausführung Handpumpe"},
+  {"text":"Nach dem Spülen wird das Wasser abgelassen, die Schmutzreste werden mit einem Sauger entfernt","fehlt":"Ausführung Sauger und Material Schmutzreste im Behälter"},
+  {"text":"zu erreichen über eine Steigleiter","fehlt":"Einstieg über Steigleiter in unterirdischen Raum; Ausführung Leiter ohne passenden Vorgang"},
+  {"text":"eine Person steigt ein und die andere steht oben am Einstieg","fehlt":"Sicherung und Überwachung der einsteigenden Person als Angabe"},
+  {"text":"mit dem Schlauch über der Schulter laufen","fehlt":"Tragen des Schlauchs ohne Gewichtsangabe"},
+  {"text":"Gewartet und gerüstet wird die Pumpe vom Betriebsteam","fehlt":"Keine Beschreibung, was getan wird, deshalb kein Schritt"}],
+ "maengel":[
+  {"text":"der Deckel ist nicht fest verschlossen","art":"stoff_lagerung","gegenstand":"Chlorkanister"},
+  {"text":"Ein Lüfter steht oben am Einstieg, er läuft aber nur zeitweise","art":"lueftung","gegenstand":"Lüfter am Einstieg"},
+  {"text":"weil das Kabel an einer Stelle geflickt ist","art":"elektrik","gegenstand":"Kabel des Lüfters"},
+  {"text":"die Handschuhe sind dünn","art":"psa","gegenstand":"Handschuhe beim Umgang mit Chlor"},
+  {"text":"Das Licht kommt aus einer einzelnen Handlampe","art":"beleuchtung","gegenstand":"Beleuchtung im Behälter"},
+  {"text":"die Kabeltrommel liegt im Wasser am Boden des Vorraums","art":"elektrik","gegenstand":"Kabeltrommel"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Das Chlor wird mit einer Handpumpe in den Behälter gegeben","sicher":false},
+  {"schritt":2,"stelle":"mit einer Bürste an den Wänden verteilt","sicher":true},
+  {"schritt":3,"stelle":"die Schmutzreste werden mit einem Sauger entfernt","sicher":false}]}

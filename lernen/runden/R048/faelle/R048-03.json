@@ -1,0 +1,38 @@
+{"id":"R048-03","name":"R048-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Schneidmühle","bereich":"Zerkleinern von Mahlgut","personen":2,"umgebung":["laerm_umgebung","boden","dunkel"],"angaben":{},
+  "schritte":[
+   {"vorgang":"zerkleinern","ausfuehrung":"zerkleinerer","material":[]},
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":[]},
+   {"vorgang":"entleeren","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"zerkleinerer","material":[]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"nachlauf_antrieb","material":["anlage"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Hier werden Folien und Hartkunststoffteile zerkleinert ... Polyethylen aus Gewerbeabfall, dazu kommen Staubreste","fehlt":"Material Kunststoffmahlgut, Folie, Polyethylen und Kunststoffstaub fehlt in den Stammdaten"},
+  {"text":"einer befüllt, einer leert den Auffangbehälter","fehlt":"Leeren des Auffangbehälters passt zu keinem genauen Vorgang; maschine_bedienen gewählt, unsicher"},
+  {"text":"Befüllt wird mit dem Gabelstapler oder per Hand aus Big Bags","fehlt":"Material Big Bag, Mahlgut fehlt; Antrieb des Staplers nicht genannt"},
+  {"text":"die Mühle hat einen offenen Einzug mit einem Rüttelförderer davor","fehlt":"Rüttelförderer ohne beschriebene Tätigkeit, daher kein Schritt"},
+  {"text":"auf den Trägern liegt Staub","fehlt":"Staubablagerung auf Trägern ohne passendes Material; Staub-Ablagerung nicht als Material erfasst"},
+  {"text":"Gereinigt wird einmal pro Schicht mit dem Besen und einem Druckluftschlauch","fehlt":"Besen: Vorgang kehren nicht als eigener Schritt, da die Reinigung der Anlage als Sonderbetrieb gilt; Material Staub fehlt"},
+  {"text":"der Mitarbeiter stellt die Anlage danach selbst wieder ein, ohne dass jemand zusieht","fehlt":"Wiederanlauf nach Reinigung nur als Hinweis, kein eigener Vorgang"}
+ ],
+ "maengel":[
+  {"text":"die Mühle hat einen offenen Einzug mit einem Rüttelförderer davor","art":"schutzeinrichtung","gegenstand":"offener Einzug der Schneidmühle"},
+  {"text":"das Auflösen der Verstopfung macht der Mitarbeiter mit einem Stab von oben, während der Motor noch ausläuft","art":"arbeitsweise","gegenstand":"Störungsbeseitigung bei auslaufendem Rotor"},
+  {"text":"Der Boden ist mit Mahlgut bedeckt","art":"weg_boden","gegenstand":"Boden mit Mahlgut bedeckt"},
+  {"text":"Die Absaugung läuft, aber der Filter ist seit Wochen nicht gewechselt","art":"lueftung","gegenstand":"Filter der Absaugung"},
+  {"text":"Die Beleuchtung über der Mühle ist schwach","art":"beleuchtung","gegenstand":"Beleuchtung über der Mühle"},
+  {"text":"die Sicherheitsschilder sind vergilbt","art":"organisation","gegenstand":"vergilbte Sicherheitsschilder"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Hier werden Folien und Hartkunststoffteile zerkleinert, die Mühle ist ein Rotorschneidwerk","sicher":true},
+  {"schritt":2,"stelle":"Befüllt wird mit dem Gabelstapler","sicher":false},
+  {"schritt":3,"stelle":"oder per Hand aus Big Bags","sicher":false},
+  {"schritt":4,"stelle":"einer befüllt, einer leert den Auffangbehälter","sicher":false},
+  {"schritt":5,"stelle":"Wenn sich der Rotor verklemmt, muss man den Deckel öffnen, und das Auflösen der Verstopfung macht der Mitarbeiter mit einem Stab von oben, während der Motor noch ausläuft","sicher":true},
+  {"schritt":6,"stelle":"Gereinigt wird einmal pro Schicht mit dem Besen und einem Druckluftschlauch, der Mitarbeiter stellt die Anlage danach selbst wieder ein","sicher":false},
+  {"schritt":7,"stelle":"mit dem Besen und einem Druckluftschlauch","sicher":false}
+ ]}

@@ -1,0 +1,19 @@
+{"id":"R048-07","name":"R048-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Außenlager Stabstahl","bereich":"Lager","personen":1,"umgebung":["lager","kalt","boden","dunkel"],"angaben":{},
+  "schritte":[
+   {"vorgang":"lagern_regal","ausfuehrung":"von_hand","material":["stahlprofil"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["stahlprofil"]}]}],
+ "wuensche":[
+  {"text":"Gearbeitet wird allein, eine Person holt die Bestellungen","fehlt":"Alleinarbeit außer Ruf- und Sichtweite ist nicht ausdrücklich gesagt, deshalb nicht gewählt"},
+  {"text":"einzelne Bunde wiegen mehrere Kilo","fehlt":"Kein genaues Gewicht, keine Griffe je Stunde"},
+  {"text":"hebt sie aufs Förderband oder auf einen Handwagen","fehlt":"Ausführung Handwagen ohne Antrieb (nur Handhubwagen); Fördern am Band nicht als eigener Schritt beschrieben"},
+  {"text":"die Höhen gehen bis drei Meter. Eine Leiter ist vorhanden","fehlt":"Nutzung der Leiter für Arbeiten in der Höhe nicht beschrieben"}],
+ "maengel":[
+  {"text":"oben auf dem Regal liegt loses Material","art":"last_ungesichert","gegenstand":"loses Material auf dem Regal"},
+  {"text":"Das Außenlager hat einen Boden aus Schotter, der bei Regen matschig ist","art":"weg_boden","gegenstand":"Boden im Außenlager"},
+  {"text":"Eine Leiter ist vorhanden, sie steht aber zum Teil schief an einer Stütze","art":"absturzsicherung","gegenstand":"Leiter"},
+  {"text":"Die Beleuchtung ist eine Lampe an der Decke, sie reicht nicht bis in die hinteren Regalreihen","art":"beleuchtung","gegenstand":"Beleuchtung hintere Regalreihen"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Stäbe werden von Hand herausgezogen","sicher":true},
+  {"schritt":2,"stelle":"die Person hebt sie aufs Förderband oder auf einen Handwagen","sicher":true}]}

@@ -1,0 +1,28 @@
+{"id":"R048-02","name":"R048-02","betrieb":{"beschaeftigte":2},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Öl-Emulsion zur Kühlung der Fräse","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Schlüsselfertigung Fräsen und Entgraten","bereich":"Fräsen und Entgraten","personen":1,"umgebung":["werkstatt","nasser_boden"],"angaben":{"gleichfoermig":true,"kss_wassergemischt":true},
+  "schritte":[
+   {"vorgang":"zerspanen_metall","ausfuehrung":"halbautomat","material":["metallwerkstueck","kuehlschmierstoff"]},
+   {"vorgang":"entgraten","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"entgraten","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck","metallspaene"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["metallspaene"]}
+  ]}],
+ "wuensche":[
+  {"text":"daneben steht ein kleiner Tischbohrer","fehlt":"Nutzung nicht beschrieben, daher kein Schritt"},
+  {"text":"Das Material sind Messing- und Nickelsilber-Rohlinge, kleine Teile von wenigen Gramm","fehlt":"Material Messing, Nickelsilber (nickelhaltig) fehlt; metallwerkstueck gewählt; Gewicht nur wenige Gramm, keine Angabe last_kg"},
+  {"text":"Der Rohling wird eingespannt, ein Schablonenstift fährt die Kontur ab, und das Fräsblatt schneidet mit","fehlt":"Ausführung Kopierfräse mit Schablone fehlt; halbautomat gewählt (Einspannen von Hand), unsicher"},
+  {"text":"in der Regel etwa zweihundert Schlüssel am Tag","fehlt":"Angabe gleichfoermig aus Zahl und ganztägiger Arbeit abgeleitet; Umgebung Taktarbeit nicht ausdrücklich genannt"},
+  {"text":"Gerüstet und gereinigt wird von dem Mitarbeiter selbst","fehlt":"Rüsten und Reinigen nicht beschrieben, daher kein Schritt Sonderbetrieb"},
+  {"text":"mit Druckluft pustet er den Tisch am Ende sauber","fehlt":"Druckluft am Tisch mit Spänen; Ausführung Druckluftpistole fehlt, von_hand gewählt"}
+ ],
+ "maengel":[
+  {"text":"Die Schutzhaube über der Fräse ist hochgeklappt, weil sie beim Einlegen stört","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Schlüsselfräsmaschine"},
+  {"text":"der Schlauch ist zum Teil undicht, auf dem Boden liegt eine nasse Stelle","art":"arbeitsmittel_defekt","gegenstand":"Kühlmittelschlauch der Fräse"},
+  {"text":"auf dem Boden liegt eine nasse Stelle","art":"weg_boden","gegenstand":"nasse Stelle am Boden unter der Fräse"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Fräse ist eine automatische Kopierfräse: Der Rohling wird eingespannt, ein Schablonenstift fährt die Kontur ab","sicher":false},
+  {"schritt":2,"stelle":"Zum Entgraten nimmt er eine Feile","sicher":true},
+  {"schritt":3,"stelle":"eine Bürstenscheibe am Winkelschleifer, der auf dem Tisch steht. Die Späne fliegen ab","sicher":false},
+  {"schritt":4,"stelle":"mit Druckluft pustet er den Tisch am Ende sauber","sicher":true}
+ ]}
