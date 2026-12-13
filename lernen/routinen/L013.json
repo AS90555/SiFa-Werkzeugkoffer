@@ -1,10 +1,12 @@
 {
  "id": "L013",
  "begonnen": "2026-12-13",
- "schritt": "belege",
+ "schritt": "freigabe",
  "notizen": [],
  "vorrat": null,
  "zyklus": "Z013",
  "beleglauf": "B012",
- "fertig": false
+ "fertig": false,
+ "belegVersuche": 1,
+ "belegErgebnis": "| neue Quelle | 0 | belegt, aber aus einem Dokument, das noch nicht im Quellenverzeichnis steht | | veraltet oder Bericht fehlt | 0 | seit der Paketbildung geändert oder nicht bearbeitet | In die Bibliothek übernommen."
 }

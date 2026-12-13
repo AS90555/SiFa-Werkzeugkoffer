@@ -8867,28 +8867,44 @@
    {
     "id": "R193-M1",
     "art": "T",
-    "text": "Lampen bruchsicher in dafür vorgesehene Behälter ablegen, Glasbruch und Staub nicht trocken kehren oder abblasen, sondern aufsaugen oder feucht aufnehmen"
+    "text": "Lampen bruchsicher in dafür vorgesehene Behälter ablegen, Glasbruch und Staub nicht trocken kehren oder abblasen, sondern aufsaugen oder feucht aufnehmen",
+    "fundstelle": "keine"
    },
    {
     "id": "R193-M2",
     "art": "O",
-    "text": "Handhabung zerbrochener Lampen in der Betriebsanweisung regeln und unterweisen"
+    "text": "Handhabung zerbrochener Lampen in der Betriebsanweisung regeln und unterweisen",
+    "beleg": {
+     "quelle": "gefstoffv",
+     "stelle": "§ 14 Abs. 1 Satz 1"
+    }
    },
    {
     "id": "R193-M3",
     "art": "P",
-    "text": "Schnittfeste Handschuhe und Schutzbrille beim Umgang mit Glasbruch"
+    "text": "Schnittfeste Handschuhe und Schutzbrille beim Umgang mit Glasbruch",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
     "id": "gefstoffv",
-    "stelle": null
+    "stelle": "§ 14 Abs. 1 Satz 1"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B012",
+   "datum": "2026-12-13",
+   "pruefungen": 2,
+   "fingerabdruck": "0408a61df83581b2",
+   "ohneFundstelle": [
+    "R193-M1",
+    "R193-M3"
+   ]
+  }
  },
  {
   "id": "R194",
@@ -8978,31 +8994,43 @@
    {
     "id": "R196-M1",
     "art": "T",
-    "text": "Zapfwellenschutz und Bohrerschutz vollständig angebracht und wirksam halten"
+    "text": "Zapfwellenschutz und Bohrerschutz vollständig angebracht und wirksam halten",
+    "beleg": {
+     "quelle": "betrsichv",
+     "stelle": "§ 6 Abs. 2 Satz 1"
+    }
    },
    {
     "id": "R196-M2",
     "art": "O",
-    "text": "Bohrer nur bei abgestelltem und gegen Wiederanlauf gesichertem Antrieb vom Lehm befreien, Personen außerhalb des Bohrbereichs halten"
+    "text": "Bohrer nur bei abgestelltem und gegen Wiederanlauf gesichertem Antrieb vom Lehm befreien, Personen außerhalb des Bohrbereichs halten",
+    "fundstelle": "keine"
    },
    {
     "id": "R196-M3",
     "art": "P",
-    "text": "Eng anliegende Kleidung tragen, keine losen Teile am Körper"
+    "text": "Eng anliegende Kleidung tragen, keine losen Teile am Körper",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
     "id": "betrsichv",
-    "stelle": null
-   },
-   {
-    "id": "arbschg",
-    "stelle": null
+    "stelle": "§ 6 Abs. 2 Satz 1"
    }
   ],
   "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B012",
+   "datum": "2026-12-13",
+   "pruefungen": 2,
+   "fingerabdruck": "db5f9edd62ce9f8d",
+   "ohneFundstelle": [
+    "R196-M2",
+    "R196-M3"
+   ]
+  }
  }
 ]
