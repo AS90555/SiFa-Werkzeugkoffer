@@ -1,0 +1,42 @@
+{"runde": "R047",
+ "merkmale": [{"id": "m.lampenbruch", "name": "Zerbrochene Leuchtstofflampen und Altlampen: Glasbruch, Leuchtstaub, mögliches Quecksilber"}],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "holzkleinteil", "name": "Kleine Holzteile, Rohlinge, Spielfiguren", "merkmale": ["m.holz"],
+   "anlass": [{"kennung": "R047-01", "stelle": "Die Rohlinge kommen vom Fräsen in Kisten"}]},
+  {"typ": "material", "id": "leuchtstoffroehre", "name": "Leuchtstoffröhren und Altlampen, Glasbruch", "merkmale": ["m.glas", "m.lampenbruch"],
+   "anlass": [{"kennung": "R047-08", "stelle": "dabei bricht gelegentlich Glas"}]},
+  {"typ": "material", "id": "vorschaltgeraet", "name": "Vorschaltgerät mit Kondensator, Restladung möglich", "merkmale": ["m.spannungsfuehrend"],
+   "anlass": [{"kennung": "R047-08", "stelle": "man weiß dann nicht, ob ein Kondensator noch geladen ist"}]},
+  {"typ": "material", "id": "moebel", "name": "Möbel, Schränke, Kommoden, Schrankteile", "merkmale": ["m.holz", "m.sperrig"],
+   "anlass": [{"kennung": "R047-07", "stelle": "Schränke sind bis zu zwei Meter hoch"}]},
+  {"typ": "material", "id": "dachfenster", "name": "Dachfenster mit Metallrahmen", "merkmale": ["m.metall", "m.sperrig"],
+   "anlass": [{"kennung": "R047-03", "stelle": "Dachfenster haben einen Metallrahmen"}]},
+  {"typ": "ausfuehrung", "id": "schaber", "name": "Schaber, Handwerkzeug zum Abschaben", "merkmale": ["a.handwerkzeug_klinge"],
+   "anlass": [{"kennung": "R047-03", "stelle": "Der Schaum wird nach dem Aushärten vom Bock abgeschabt"}]}
+ ],
+ "woerter": [
+  {"worte": ["rohlinge", "spielfiguren", "bausteine"], "material": ["holzkleinteil"]},
+  {"worte": ["leuchtstoffröhre", "leuchtstoffröhren", "leuchtstofflampe", "altlampen"], "material": ["leuchtstoffroehre"]},
+  {"worte": ["vorschaltgerät", "vorschaltgeräte"], "material": ["vorschaltgeraet"]},
+  {"worte": ["kommode", "kommoden", "schränke"], "material": ["moebel"]},
+  {"worte": ["dachfenster"], "material": ["dachfenster"]},
+  {"worte": ["schaber", "abgeschabt", "abschaben"], "ausfuehrung": "schaber"},
+  {"worte": ["trittleiter", "klappleiter"], "ausfuehrung": "leiter"}
+ ],
+ "regeln": [
+  {"name": "Zerbrochene Leuchtstofflampen und Altlampen", "wenn": "m.lampenbruch",
+   "entsteht": "Beim Zerbrechen von Lampen können Leuchtstaub und Quecksilber frei werden und am Arbeitsplatz liegen bleiben",
+   "gefaehrdung": "g-gefahrstoff",
+   "massnahmen": [{"art": "T", "text": "Lampen bruchsicher in dafür vorgesehene Behälter ablegen, Glasbruch und Staub nicht trocken kehren oder abblasen, sondern aufsaugen oder feucht aufnehmen"},
+                  {"art": "O", "text": "Handhabung zerbrochener Lampen in der Betriebsanweisung regeln und unterweisen"},
+                  {"art": "P", "text": "Schnittfeste Handschuhe und Schutzbrille beim Umgang mit Glasbruch"}],
+   "quellen": ["gefstoffv"],
+   "anlass": [{"kennung": "R047-08", "stelle": "dabei bricht gelegentlich Glas"}, {"kennung": "R035-07", "stelle": "die alten Lampen, die etwas Quecksilber enthalten können"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Wechsel des Verdünners an der Spritzpistole", "grund": "Einzelfall", "anlass": [{"kennung": "R047-01", "stelle": "weil der Verdünner für die Pistole ständig gewechselt wird"}]},
+  {"thema": "Lkw rangiert rückwärts an die Rampe", "grund": "Einzelfall", "anlass": [{"kennung": "R047-02", "stelle": "fährt der Lkw rückwärts an die Rampe"}]}
+ ],
+ "erledigt": ["Quecksilber aus gebrochenen Altlampen"]
+}

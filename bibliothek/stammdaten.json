@@ -1114,6 +1114,44 @@
    "merkmale": [
     "m.heiss"
    ]
+  },
+  {
+   "id": "holzkleinteil",
+   "name": "Kleine Holzteile, Rohlinge, Spielfiguren",
+   "merkmale": [
+    "m.holz"
+   ]
+  },
+  {
+   "id": "leuchtstoffroehre",
+   "name": "Leuchtstoffröhren und Altlampen, Glasbruch",
+   "merkmale": [
+    "m.glas",
+    "m.lampenbruch"
+   ]
+  },
+  {
+   "id": "vorschaltgeraet",
+   "name": "Vorschaltgerät mit Kondensator, Restladung möglich",
+   "merkmale": [
+    "m.spannungsfuehrend"
+   ]
+  },
+  {
+   "id": "moebel",
+   "name": "Möbel, Schränke, Kommoden, Schrankteile",
+   "merkmale": [
+    "m.holz",
+    "m.sperrig"
+   ]
+  },
+  {
+   "id": "dachfenster",
+   "name": "Dachfenster mit Metallrahmen",
+   "merkmale": [
+    "m.metall",
+    "m.sperrig"
+   ]
   }
  ],
  "vorgang": [
@@ -2038,6 +2076,13 @@
    "merkmale": [
     "a.batterie",
     "a.drehteil_offen"
+   ]
+  },
+  {
+   "id": "schaber",
+   "name": "Schaber, Handwerkzeug zum Abschaben",
+   "merkmale": [
+    "a.handwerkzeug_klinge"
    ]
   }
  ],

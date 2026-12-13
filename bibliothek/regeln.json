@@ -8856,5 +8856,38 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R193",
+  "name": "Zerbrochene Leuchtstofflampen und Altlampen",
+  "wenn": "m.lampenbruch",
+  "entsteht": "Beim Zerbrechen von Lampen können Leuchtstaub und Quecksilber frei werden und am Arbeitsplatz liegen bleiben",
+  "gefaehrdung": "g-gefahrstoff",
+  "massnahmen": [
+   {
+    "id": "R193-M1",
+    "art": "T",
+    "text": "Lampen bruchsicher in dafür vorgesehene Behälter ablegen, Glasbruch und Staub nicht trocken kehren oder abblasen, sondern aufsaugen oder feucht aufnehmen"
+   },
+   {
+    "id": "R193-M2",
+    "art": "O",
+    "text": "Handhabung zerbrochener Lampen in der Betriebsanweisung regeln und unterweisen"
+   },
+   {
+    "id": "R193-M3",
+    "art": "P",
+    "text": "Schnittfeste Handschuhe und Schutzbrille beim Umgang mit Glasbruch"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]
