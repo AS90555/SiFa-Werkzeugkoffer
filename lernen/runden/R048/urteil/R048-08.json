@@ -1,0 +1,71 @@
+{
+ "id": "R048-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Keile fehlen teils; Maßnahme Last gegen Rutschen sichern passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "rueckfrage",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Das Schutzmittel erscheint nur als Rückfrage zum Gefahrstoff."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Pfosten werden von Hand über den Rand gezogen; Hebehilfe und Tätigkeitswechsel passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Absturz von der Ladefläche steht nicht in der Systemliste; der Eintrag zum Rutschen betrifft Späne und Öl am Boden, nicht die Ladefläche."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "berechtigt",
+   "grund": "\"Die Pakete hebt man mit dem Gabelstapler auf die Ladefläche\"."
+  },
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "urteil": "unbegruendet",
+   "grund": "Zustand des Hofs und Stapler-Standsicherheit werden nicht beschrieben."
+  },
+  {
+   "gefaehrdung": "Handverletzung durch Splitter und Kanten",
+   "urteil": "typisch",
+   "grund": "Rohe Holzpfosten werden von Hand gezogen und gestapelt."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "unbegruendet",
+   "grund": "Keine Instandhaltung oder Störungsbeseitigung beschrieben."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Holzstaub",
+   "urteil": "berechtigt",
+   "grund": "\"liegt viel Sägemehl auf dem Boden\"."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "typisch",
+   "grund": "Sägemehlablagerungen gehören typisch zur Prüfung."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "\"liegt viel Sägemehl auf dem Boden\"."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "\"Getragen werden Stoffhandschuhe, manche ziehen die Ärmel nicht lang genug\"."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "R048-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Der Eintrag zu Absturz in Behältern nennt nur Erlaubnisschein und Sicherungsposten, keine Maßnahme zum Auf- und Absteigen auf der Steigleiter."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Chlorlösung, Dämpfe und Hautkontakt; Einstufung, Hautkontakt vermeiden und Handschuhe passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Kabeltrommel liegt im Wasser; Maßnahme beschädigte Betriebsmittel entziehen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lüfter läuft nur zeitweise; Maßnahme Lüftung instand setzen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Gebücktes Gehen im engen Zugang; Maßnahmen zu Zwangshaltung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verschüttung, Sauerstoffmangel oder Absturz in Silos, Behältern und engen Räumen",
+   "urteil": "berechtigt",
+   "grund": "Einstieg in unterirdischen Behälter, eine Person steht oben am Einstieg."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "\"Das Licht kommt aus einer einzelnen Handlampe\"."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "typisch",
+   "grund": "Schlauch, Kabeltrommel und Wasser im engen Vorraum."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "\"der Deckel ist nicht fest verschlossen\"."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "\"die Handschuhe sind dünn\"."
+  }
+ ]
+}

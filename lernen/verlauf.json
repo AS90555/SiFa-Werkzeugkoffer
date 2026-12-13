@@ -2745,5 +2745,53 @@
    }
   },
   "geschlossen": true
+ },
+ {
+  "runde": "R048",
+  "art": "lern",
+  "datum": "2026-12-13",
+  "plaetze": 8,
+  "blind": true,
+  "feld": "bghm",
+  "mass": "schiedsrichter",
+  "quote": 86,
+  "getroffen": 31,
+  "gewertet": 36,
+  "wahrheitUnbegruendet": 0,
+  "zusatzBerechtigt": 34,
+  "zusatzTypisch": 16,
+  "zusatzUnbegruendet": 5,
+  "regeln": 194,
+  "jeFaktor": {
+   "1": {
+    "getroffen": 9,
+    "verfehlt": 3
+   },
+   "2": {
+    "getroffen": 1,
+    "verfehlt": 0
+   },
+   "3": {
+    "getroffen": 7,
+    "verfehlt": 0
+   },
+   "5": {
+    "getroffen": 1,
+    "verfehlt": 2
+   },
+   "7": {
+    "getroffen": 2,
+    "verfehlt": 0
+   },
+   "8": {
+    "getroffen": 5,
+    "verfehlt": 0
+   },
+   "9": {
+    "getroffen": 6,
+    "verfehlt": 0
+   }
+  },
+  "geschlossen": false
  }
 ]

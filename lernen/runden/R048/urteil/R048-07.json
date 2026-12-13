@@ -1,0 +1,46 @@
+{
+ "id": "R048-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Loses Material oben auf dem Regal; Sicherung gegen Herabfallen und Last sichern passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Stahlbunde von mehreren Kilo von Hand heben; Hebehilfe passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Schief stehende Leiter; Maßnahme Absturzsicherung passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Matschiger Schotterboden; Verkehrswege freihalten, rutschhemmende Schuhe passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Stabstahl wird von Hand gezogen; Handschuhe sind getragen."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "\"Die Halle ist im Winter kalt\"."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "\"reicht nicht bis in die hinteren Regalreihen\"."
+  }
+ ]
+}

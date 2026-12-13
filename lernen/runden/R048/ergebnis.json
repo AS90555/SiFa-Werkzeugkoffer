@@ -1,0 +1,138 @@
+{
+ "runde": "R048",
+ "blind": true,
+ "regeln": 194,
+ "quote": 86,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 48,
+  "schritte": 35,
+  "maengel": 36
+ },
+ "faelle": [
+  {
+   "id": "R048-01",
+   "arbeitsplatz": "Hebebühne für Fahrwerkswechsel an Anhängern",
+   "branche": "Kfz, Anhängerwerkstatt",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R048-02",
+   "arbeitsplatz": "Schlüsselfräsmaschine mit Entgratplatz",
+   "branche": "Metall, Schlüsseldienst",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R048-03",
+   "arbeitsplatz": "Schneidmühle für Mahlgut mit Reinigung",
+   "branche": "Metall, Kunststoffrecycling",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R048-04",
+   "arbeitsplatz": "Armaturenmontage am Tankmantel",
+   "branche": "Metall, Tankwagenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R048-05",
+   "arbeitsplatz": "Verladen und Transport verzinkter Teile auf dem Hof",
+   "branche": "Metall, Verzinkerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R048-06",
+   "arbeitsplatz": "Reinigung von Behältern mit Chlor",
+   "branche": "Metall, Trinkwasserbehälter",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R048-07",
+   "arbeitsplatz": "Kommissionieren von Stabstahl im Außenlager",
+   "branche": "Metall, Stahlhandel",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R048-08",
+   "arbeitsplatz": "Verladen von Pfosten aus druckimprägniertem Holz",
+   "branche": "Holz, Zaunbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 9,
+   "verfehlt": 3
+  },
+  "2": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 7,
+   "verfehlt": 0
+  },
+  "5": {
+   "getroffen": 1,
+   "verfehlt": 2
+  },
+  "7": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 5,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 6,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 86,
+  "getroffen": 31,
+  "rueckfrage": 1,
+  "verfehlt": 4,
+  "unbegruendet": 0,
+  "zBerechtigt": 34,
+  "zTypisch": 16,
+  "zUnbegruendet": 5
+ }
+}

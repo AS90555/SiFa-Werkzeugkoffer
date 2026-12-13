@@ -1,0 +1,82 @@
+{
+ "id": "R048-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Leiter nicht festgestellt, Armatur über Kopf; Maßnahmen zu Leiter und Absturzsicherung passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Ventile von 20 bis 30 kg heben; Hebehilfe passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Umfallende Druckgasflasche, abgerissenes Ventil",
+   "grund": "Flaschen nicht angekettet; Maßnahme Flasche gegen Umfallen sichern passt, der Brandanteil steht als Zusatzfund."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Dichtmasse mit der Hand verteilt; Schutzhandschuhe und Sicherheitsdatenblatt passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Zugluft im Winter, Wärme im Sommer; Heizen, Kleidung, Lüftung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "berechtigt",
+   "grund": "\"die Späne bleiben liegen\" und Arbeit mit Blech."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Schweißrauch",
+   "urteil": "typisch",
+   "grund": "Angeschweißt wird mit Schutzgasgerät; Schweißrauch gehört typisch dazu."
+  },
+  {
+   "gefaehrdung": "Augen- und Hautschaden durch optische Strahlung",
+   "urteil": "typisch",
+   "grund": "Lichtbogenschweißen ohne ausdrückliche Nennung der Strahlung."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "berechtigt",
+   "grund": "\"es sprühen Funken\"."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "berechtigt",
+   "grund": "Funken beim Schweißen neben Schutzgasflaschen am Tank."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "berechtigt",
+   "grund": "Armaturen von 20 bis 30 kg über Kopf, Flaschen nicht angekettet."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "urteil": "berechtigt",
+   "grund": "Armatur wird \"mit beiden Händen über Kopf\" gehalten, den ganzen Tag."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "\"der zweite steht meist zu weit weg\"."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "\"die Späne bleiben liegen, wenn es schnell gehen muss\"."
+  }
+ ]
+}

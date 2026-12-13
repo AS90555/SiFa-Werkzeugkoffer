@@ -1,0 +1,51 @@
+{
+ "id": "R048-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Achse hängt halb in der Luft und wird mit dem Hallenkran gehoben; Maßnahme \"Niemand unter der schwebenden Last\" passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Offene Altölflasche ohne Deckel und Bremsenreiniger am Boden; Maßnahme Behälter geschlossen halten passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Der einzige passende Eintrag (offene Stoffe, Brand) ist schon dem Stoffkontakt zugeordnet; kein eigener Eintrag zum Brand durch Bremsenreiniger."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lüfter läuft nicht; Maßnahme Lüftung instand setzen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt nur gelegentlichen Schlagschrauber-Einsatz, dreimal pro Woche, keine gleichförmige Dauerarbeit."
+  },
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "urteil": "typisch",
+   "grund": "Anhänger steht auf zweistempliger Hebebühne, Achse hängt; Aufnahmepunkte gehören dort typischerweise geprüft."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Hebebühne, Schlagschrauber und Hallenkran sind kraftbetriebene Maschinen; Unterweisung und Betriebsanweisung sind zu prüfen."
+  },
+  {
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "urteil": "berechtigt",
+   "grund": "\"Die Feder spannt er mit einer Spannvorrichtung, die er von Hand festschraubt.\""
+  }
+ ]
+}
