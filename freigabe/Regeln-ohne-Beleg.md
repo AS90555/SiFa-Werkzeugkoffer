@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 12.12.2026. 77 von 193 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 13.12.2026. 79 von 197 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -544,3 +544,17 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Gefährdung:** Absturz aus der Höhe
 - **Maßnahmen:** Leiter reinigen, auf Rutschfestigkeit und festen Sitz prüfen, Rückenschutz oder Steigschutz nutzen · Beim Auf- und Abstieg drei Haltepunkte, nichts in der Hand tragen, Einstieg nur mit Sicherungsposten · Rutschfestes Schuhwerk und, wo nötig, Auffanggurt tragen
 - **Genannte Quellen:** Betriebssicherheitsverordnung, Arbeitsschutzgesetz
+
+## R194 Druckimprägniertes Holz: Hautkontakt mit Holzschutzmittel
+
+- **Gilt, wenn:** Holz mit anhaftendem Holzschutzmittel (druckimprägniert), Hautkontakt beim Anfassen
+- **Gefährdung:** Verätzung, Reizung oder Verkleben von Haut und Augen
+- **Maßnahmen:** Holz möglichst mit Hebezeug, Greifer oder Zange statt mit bloßer Hand umsetzen · Angaben des Herstellers und das Sicherheitsdatenblatt des Holzschutzmittels beachten und die Beschäftigten darüber unterweisen; vor Pausen Hände waschen · Dichte Schutzhandschuhe, die zum Holzschutzmittel passen, und Kleidung mit langen Ärmeln tragen
+- **Genannte Quellen:** Gefahrstoffverordnung, TRGS 401 Gefährdung durch Hautkontakt
+
+## R195 Streusalz beim Einfüllen und Streuen
+
+- **Gilt, wenn:** Streusalz, Sole und Streugut: Reizung von Haut und Augen beim Einfüllen und Streuen
+- **Gefährdung:** Verätzung, Reizung oder Verkleben von Haut und Augen
+- **Maßnahmen:** Salz so einfüllen und ausbringen, dass es nicht aufstäubt oder aus Kopfhöhe herabfällt · Haut und Kleidung nach dem Streuen vom Salz reinigen, Hautschutz- und Reinigungsplan festlegen · Schutzbrille und geeignete Handschuhe beim Einfüllen und Nachstreuen tragen
+- **Genannte Quellen:** Gefahrstoffverordnung, PSA-Benutzungsverordnung, Arbeitsschutzgesetz

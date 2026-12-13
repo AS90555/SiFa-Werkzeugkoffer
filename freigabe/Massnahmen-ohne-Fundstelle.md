@@ -1,6 +1,6 @@
 # Maßnahmen ohne Fundstelle
 
-Stand 12.12.2026. 87 Maßnahmen. Beide Prüfer haben sie im Regelwerk gesucht und keine wörtliche Fundstelle gefunden. Die Regel selbst ist belegt; diese Maßnahmen stehen im Bericht als „fachliche Empfehlung, ohne Fundstelle“. Sie können trotzdem richtig sein. Je Zeile entscheidest du:
+Stand 13.12.2026. 91 Maßnahmen. Beide Prüfer haben sie im Regelwerk gesucht und keine wörtliche Fundstelle gefunden. Die Regel selbst ist belegt; diese Maßnahmen stehen im Bericht als „fachliche Empfehlung, ohne Fundstelle“. Sie können trotzdem richtig sein. Je Zeile entscheidest du:
 
 - **Erfahrung:** Die Maßnahme bleibt und wird als Empfehlung der Fachkraft gekennzeichnet.
 - **Streichen:** Die Maßnahme entfällt.
@@ -97,3 +97,7 @@ Antwort im Gespräch, zum Beispiel: „alle Erfahrung außer R14-M2 streichen“
 | R182-M3 | Enger Gang mit Mitgänger-Hubwagen | Sicherheitsschuhe | B009 |
 | R183-M2 | Frei laufendes drehendes Teil | Eingriffe, Reinigen und Fremdkörper entfernen nur bei Stillstand und gesichertem Antrieb, Unterweisung | B010 |
 | R183-M3 | Frei laufendes drehendes Teil | Enganliegende Kleidung, keine losen Handschuhe | B010 |
+| R193-M1 | Zerbrochene Leuchtstofflampen und Altlampen | Lampen bruchsicher in dafür vorgesehene Behälter ablegen, Glasbruch und Staub nicht trocken kehren oder abblasen, sondern aufsaugen oder feucht aufnehmen | B012 |
+| R193-M3 | Zerbrochene Leuchtstofflampen und Altlampen | Schnittfeste Handschuhe und Schutzbrille beim Umgang mit Glasbruch | B012 |
+| R196-M2 | Drehender Erdbohrer am Traktor | Bohrer nur bei abgestelltem und gegen Wiederanlauf gesichertem Antrieb vom Lehm befreien, Personen außerhalb des Bohrbereichs halten | B012 |
+| R196-M3 | Drehender Erdbohrer am Traktor | Eng anliegende Kleidung tragen, keine losen Teile am Körper | B012 |
