@@ -220,16 +220,6 @@
   ]
  },
  {
-  "thema": "Hautkontakt mit kesseldruckimprägniertem Holz",
-  "seit": "R031",
-  "anlass": [
-   {
-    "kennung": "R031-11",
-    "stelle": "an den Händen bleibt es kleben"
-   }
-  ]
- },
- {
   "thema": "Schleifen mit Handvorschub: Werkzeug wird ohne dichte Auflage weggerissen",
   "seit": "R031",
   "anlass": [
@@ -670,6 +660,36 @@
    {
     "kennung": "R047-02",
     "stelle": "fährt der Lkw rückwärts an die Rampe"
+   }
+  ]
+ },
+ {
+  "thema": "Absturz von der feuchten, glatten Ladefläche beim Verladen",
+  "seit": "R048",
+  "anlass": [
+   {
+    "kennung": "R048-08",
+    "stelle": "sie sind feucht und glatt"
+   }
+  ]
+ },
+ {
+  "thema": "Absturz beim Auf- und Absteigen auf der Steigleiter in den unterirdischen Behälterraum",
+  "seit": "R048",
+  "anlass": [
+   {
+    "kennung": "R048-06",
+    "stelle": "über eine Steigleiter zu erreichen"
+   }
+  ]
+ },
+ {
+  "thema": "Verrutschender Pfostenstapel auf der Ladefläche, Holzkeile fehlen",
+  "seit": "R048",
+  "anlass": [
+   {
+    "kennung": "R048-08",
+    "stelle": "Keile fehlen aber teils"
    }
   ]
  }

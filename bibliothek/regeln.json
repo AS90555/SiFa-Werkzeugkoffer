@@ -8889,5 +8889,42 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R194",
+  "name": "Druckimprägniertes Holz: Hautkontakt mit Holzschutzmittel",
+  "wenn": "m.holz_impraegniert",
+  "entsteht": "Das Holzschutzmittel haftet an der Oberfläche und gelangt beim Anfassen auf Hände und Haut",
+  "gefaehrdung": "g-haut-augen",
+  "massnahmen": [
+   {
+    "id": "R194-M1",
+    "art": "T",
+    "text": "Holz möglichst mit Hebezeug, Greifer oder Zange statt mit bloßer Hand umsetzen"
+   },
+   {
+    "id": "R194-M2",
+    "art": "O",
+    "text": "Angaben des Herstellers und das Sicherheitsdatenblatt des Holzschutzmittels beachten und die Beschäftigten darüber unterweisen; vor Pausen Hände waschen"
+   },
+   {
+    "id": "R194-M3",
+    "art": "P",
+    "text": "Dichte Schutzhandschuhe, die zum Holzschutzmittel passen, und Kleidung mit langen Ärmeln tragen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   },
+   {
+    "id": "trgs-401",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

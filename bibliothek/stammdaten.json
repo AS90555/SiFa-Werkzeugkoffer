@@ -1152,6 +1152,32 @@
     "m.metall",
     "m.sperrig"
    ]
+  },
+  {
+   "id": "kunststoffstaub",
+   "name": "Kunststoffstaub, Staubreste und Staubablagerungen von zerkleinertem Kunststoff",
+   "merkmale": [
+    "m.staub",
+    "m.staub_ablagerung"
+   ]
+  },
+  {
+   "id": "holz_impraegniert",
+   "name": "Druckimprägniertes Holz, Pfosten oder Kantel mit anhaftendem Holzschutzmittel",
+   "merkmale": [
+    "m.holz",
+    "m.langgut",
+    "m.splitternd",
+    "m.holz_impraegniert"
+   ]
+  },
+  {
+   "id": "chlorloesung",
+   "name": "Chlorlösung, Chlorreiniger zum Desinfizieren von Behältern",
+   "merkmale": [
+    "m.gefahrstoff",
+    "m.reiniger"
+   ]
   }
  ],
  "vorgang": [
