@@ -1,0 +1,77 @@
+{
+ "id": "R049-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Tischkreissäge mit hochgeklappter Haube, Schutzeinrichtungen benutzen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Durchstechen durch Nägel am Boden meint kein Eintrag, Stolpern ist eine andere Gefahr."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Schimmel und biologische Belastung fehlen in der Systemliste."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Staub beim Sägen, Absaugung und Reinigung passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm von Säge, Kompressor und Stapler, Gehörschutz passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "berechtigt",
+   "grund": "Gabelstapler bringt die Paletten an den Platz."
+  },
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "urteil": "unbegruendet",
+   "grund": "Nichts zu Kippen oder Bedienfehlern des Staplers im Protokoll."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "typisch",
+   "grund": "Sägen von Holz, Späne und Staub liegen."
+  },
+  {
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "urteil": "berechtigt",
+   "grund": "Druckluftnagler."
+  },
+  {
+   "gefaehrdung": "Stapel, Wagen oder Paket kippt",
+   "urteil": "berechtigt",
+   "grund": "Palettenstapel bis eineinhalb Tonnen."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Schläuche liegen im Weg, Späne bleiben liegen."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Tischkreissäge und Nagler."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Schutzhaube ist hochgeklappt."
+  }
+ ]
+}

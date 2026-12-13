@@ -1,0 +1,92 @@
+{
+ "id": "R049-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Gerüst ohne Geländer, Absturzsicherung herstellen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Verständigung per Handzeichen ohne Funk wird von keiner Maßnahme der Systemliste behandelt."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Stromschlag am nassen Podest steht nicht in der Systemliste."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Schweißfunken, Brennbares entfernen und Feuerlöscher passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "grund": "Regen und Wind, Schutz vor Witterung passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Nur gelegentliches Verschrauben, keine gleichförmige Arbeit genannt."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Schweißrauch",
+   "urteil": "typisch",
+   "grund": "Laschen werden geschweißt."
+  },
+  {
+   "gefaehrdung": "Augen- und Hautschaden durch optische Strahlung",
+   "urteil": "typisch",
+   "grund": "Schweißen am Podest."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Schweißen mit Funken und heißen Teilen."
+  },
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "Ein Teil der Treppe hängt am Kran."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Kabel, Schrauben, Späne und nasses Gerüst."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Arbeiten auf dem Podest mit Werkzeug und Bauteilen, Kranarbeiten darunter."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "unbegruendet",
+   "grund": "Schweißrauch ist schon gesondert abgedeckt, nichts Weiteres genannt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Schweißgerät, Akkuschrauber und Kran."
+  },
+  {
+   "gefaehrdung": "Im Brandfall sind Fluchtweg oder Löschmittel nicht erreichbar",
+   "urteil": "berechtigt",
+   "grund": "Feuerlöscher steht am Zaun, weit weg."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Freigabe des Gerüsts nicht unterschrieben."
+  }
+ ]
+}
