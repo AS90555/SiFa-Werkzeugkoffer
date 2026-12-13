@@ -1,0 +1,26 @@
+{"id":"R049-06","name":"R049-06","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Montage einer Fluchttreppe aus Stahl","bereich":"Außenmontage","personen":3,"umgebung":["aussen","witterung","nasser_boden","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":[]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":[]},
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["prozessrauch"]},
+   {"vorgang":"buehnenarbeit","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"ein Teil der Treppe hängt am Kran","fehlt":"Material Treppenteil aus Stahl fehlt (nur Holztreppenteil vorhanden); Schritt ohne Material"},
+  {"text":"Die Männer oben auf dem Podest setzen die Stufen ein und verschrauben sie","fehlt":"Stufen und Schrauben ohne passendes Material"},
+  {"text":"Gebohrt wird mit einem Akkuschrauber","fehlt":"Bohren in Stahl nicht als eigener Schritt angelegt, da Akkuschrauber und Bohrmaschine widersprüchlich beschrieben sind"},
+  {"text":"Der Kranführer arbeitet nach Handzeichen, Funk gibt es nicht","fehlt":"Verständigung beim Kranbetrieb ohne Funk ist weder Umgebung noch Mangelart"},
+  {"text":"der Abfall ist nicht getrennt","fehlt":"Abfalltrennung ohne Mangelart"}],
+ "maengel":[
+  {"text":"auf einer Seite fehlt noch das Geländer, dort steht ein Gitter lose angelehnt","art":"absturzsicherung","gegenstand":"Geländer am Arbeitsgerüst"},
+  {"text":"Kabel und Schlauch über das Podest laufen","art":"weg_boden","gegenstand":"Kabel und Schlauch auf dem Podest"},
+  {"text":"Auf dem Boden liegen Schrauben, Späne vom Trennen und ein Stapel Bleche","art":"weg_boden","gegenstand":"Schrauben, Späne und Bleche am Boden"},
+  {"text":"Ein Feuerlöscher steht am Zaun, weit weg","art":"rettung_verstellt","gegenstand":"Feuerlöscher"},
+  {"text":"das Gerüst ist nass","art":"weg_boden","gegenstand":"nasses Gerüst"},
+  {"text":"Die Freigabe des Gerüsts steht auf einem Zettel, unterschrieben ist sie nicht","art":"organisation","gegenstand":"Gerüstfreigabe"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"ein Teil der Treppe hängt am Kran, und der Kranführer steht unten am Steuerkasten","sicher":true},
+  {"schritt":2,"stelle":"setzen die Stufen ein und verschrauben sie","sicher":true},
+  {"schritt":3,"stelle":"Dazu schweißen sie Laschen an, mit einem Schweißgerät","sicher":true},
+  {"schritt":4,"stelle":"Das Podest ist ein Arbeitsgerüst, auf einer Seite fehlt noch das Geländer","sicher":false}]}

@@ -1,0 +1,21 @@
+{"id":"R049-14","name":"R049-14","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Handpresse für Dichtungsscheiben","bereich":"Ausstanzen von Dichtungsscheiben an der Handpresse","personen":2,"umgebung":["taktarbeit","hitze","boden"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"umformen","ausfuehrung":"presse","material":[]},
+   {"vorgang":"verpacken","ausfuehrung":"von_hand","material":["packgut"]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Kunststoff ist ein weicher Elastomerwerkstoff in Bahnen","fehlt":"Material Elastomerbahn, Kunststoffbahn"},
+  {"text":"die Luft riecht leicht nach Weichmacher","fehlt":"Material Weichmacherdämpfe; nur Lösemitteldämpfe vorhanden"},
+  {"text":"Rüsten macht die Instandhaltung, das Werkzeug wird beim Wechsel nicht gereinigt","fehlt":"Tätigkeit am Werkzeug nicht beschrieben, daher kein Schritt"}
+ ],
+ "maengel":[
+  {"text":"Eine Lichtschranke gibt es nicht","art":"schutzeinrichtung","gegenstand":"Lichtschranke an der Presse"},
+  {"text":"die Schutzhaube fehlt an dieser Presse seit einiger Zeit","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Presse"},
+  {"text":"Grat und Abfall liegen zwischen den Schichten auf dem Boden","art":"weg_boden","gegenstand":"Boden an der Presse"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Stößel wird mit dem Fuß über ein Pedal ausgelöst, die Hände liegen dabei auf dem Werkstück in der Form","sicher":true},
+  {"schritt":2,"stelle":"eine zweite packt die fertigen Scheiben in Kartons","sicher":true}
+ ]}

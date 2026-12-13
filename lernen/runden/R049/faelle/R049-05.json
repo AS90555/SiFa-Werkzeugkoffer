@@ -1,0 +1,23 @@
+{"id":"R049-05","name":"R049-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Rückbau und Sammeln von Leuchtstofflampen","bereich":"Lager, hinterer Bereich zwischen den Regalen","personen":2,"umgebung":["lager","dunkel","boden"],"angaben":{"griffe_tag":200},
+  "schritte":[
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":["leuchtstoffroehre"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["leuchtstoffroehre","vorschaltgeraet"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["leuchtstoffroehre"]}]}],
+ "wuensche":[
+  {"text":"Auf den Verpackungen steht ein Warnsymbol","fehlt":"Der Stoff (zum Beispiel Quecksilber in den Röhren) wird nicht genannt, daher kein Stoff eingetragen"},
+  {"text":"einer steht oben auf der Leiter, der andere reicht die Kisten an","fehlt":"Das Reichen der Kisten ist als Handhaben ohne Gewicht eingetragen; Kistengewicht fehlt"},
+  {"text":"Röhre aus der Fassung nehmen, drehen und herausziehen","fehlt":"Ausbau von Lampen über Kopf ist nur als Arbeiten in der Höhe mit Leiter abbildbar; Vorgang für Lampenrückbau fehlt"}],
+ "maengel":[
+  {"text":"die oberste Stufe wird als Ablage benutzt","art":"arbeitsweise","gegenstand":"Stehleiter, oberste Stufe als Ablage"},
+  {"text":"die Leitern werden nicht regelmäßig geprüft","art":"organisation","gegenstand":"Leiterprüfung"},
+  {"text":"eine offene Kiste für die Vorschaltgeräte, die schon bis oben gefüllt ist","art":"arbeitsweise","gegenstand":"überfüllte offene Kiste"},
+  {"text":"Eine Röhre ist vorhin am Boden zerbrochen, die Scherben liegen noch zwischen den Paletten","art":"weg_boden","gegenstand":"Scherben am Boden"},
+  {"text":"einen Sauger gibt es hier nicht","art":"hilfsmittel","gegenstand":"Sauger für Glasbruch"},
+  {"text":"Handschuhe trägt niemand","art":"psa","gegenstand":"Handschuhe"},
+  {"text":"Die Beleuchtung ist schwach, im Regal weiter hinten ist es fast dunkel","art":"beleuchtung","gegenstand":"Beleuchtung im Regal"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"einer steht oben auf der Leiter ... nimmt jede Röhre von Hand aus der Fassung","sicher":false},
+  {"schritt":2,"stelle":"Die ausgebauten Röhren legt er auf eine Palette ... Kiste für die Vorschaltgeräte; Pro Schicht etwa zweihundert Röhren","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird nur am Schichtende, meist mit dem Besen","sicher":true}]}

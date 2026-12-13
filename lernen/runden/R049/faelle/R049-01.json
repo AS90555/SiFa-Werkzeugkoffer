@@ -1,0 +1,80 @@
+{
+ "id": "R049-01",
+ "name": "R049-01",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Binden und Zuschneiden der Drahtkörbe",
+   "bereich": "Gabionenfertigung",
+   "personen": 2,
+   "umgebung": [
+    "halle",
+    "laerm_umgebung",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "schneiden",
+     "ausfuehrung": "halbautomat",
+     "material": [
+      "federdraht",
+      "handschuh_erfassbar"
+     ]
+    },
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "drahtende_scharf"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Drahtmatten kommen als Rollen und als Gitterbleche mit dem Hubwagen an.",
+   "fehlt": "Antrieb des Hubwagens unbekannt (handhubwagen oder mitgaenger_elektro); Schritt weggelassen"
+  },
+  {
+   "text": "vorgefertigte Gitterbleche, Gitterteile zu einem Korb verbunden",
+   "fehlt": "Material Gitterblech oder Drahtgitter fehlt"
+  },
+  {
+   "text": "Körbe etwa einen Meter breit, zwei Meter lang, einige Dutzend Kilo; Stapler holt die fertigen Körbe ab",
+   "fehlt": "Genaues Gewicht fehlt; Handhaben und Abtransport nicht als Schritt angelegt; Material Gitterkorb fehlt"
+  },
+  {
+   "text": "Die Wartung der Maschine übernimmt eine externe Firma.",
+   "fehlt": "Wartung durch Fremdfirma, kein Schritt beschrieben"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "die Schutzabdeckung am Messer der Schneidemaschine fehlt",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzabdeckung am Messer der Schneidemaschine"
+  },
+  {
+   "text": "Am Boden liegen abgeschnittene Drahtenden herum",
+   "art": "weg_boden",
+   "gegenstand": "Boden mit Drahtenden"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "kleine Schneidemaschine als Standgerät mit Fußpedal, der Draht wird von Hand eingelegt; dünne Baumwollhandschuhe",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Gitterteile mit Bindedraht von Hand zu einem Korb verbunden, die Enden biegt man mit der Zange um",
+   "sicher": false
+  }
+ ]
+}

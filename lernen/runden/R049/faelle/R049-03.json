@@ -1,0 +1,144 @@
+{
+ "id": "R049-03",
+ "name": "R049-03",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Lasur, lösemittelhaltig",
+   "material": "lack",
+   "sdb": null,
+   "h": []
+  },
+  {
+   "id": "s2",
+   "name": "Verdünner",
+   "material": "loesemittel",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Schleifen und Streichen von Fassadenteilen",
+   "bereich": "Fassade eines Holzbaus im Freien",
+   "personen": 3,
+   "umgebung": [
+    "aussen",
+    "witterung"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "schleifen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "schnittholz",
+      "holzstaub",
+      "elektro_betriebsmittel"
+     ]
+    },
+    {
+     "vorgang": "auftragen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "lack",
+      "daempfe_loesemittel"
+     ]
+    },
+    {
+     "vorgang": "spruehen",
+     "ausfuehrung": "hochdruckgeraet",
+     "material": [
+      "lack"
+     ]
+    },
+    {
+     "vorgang": "buehnenarbeit",
+     "ausfuehrung": "leiter",
+     "material": [
+      "schnittholz"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "loesemittel",
+      "oelige_lappen"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Teile werden über ein Gerüst auf vier Metern Höhe gehoben, oben steht eine Leiter",
+   "fehlt": "Unklar, ob von Hand oder mit Hebezeug gehoben; Schritt als Gerüstarbeit mit Leiter nur unsicher zugeordnet"
+  },
+  {
+   "text": "Lasur, die nach Lösemittel riecht",
+   "fehlt": "Lasur als eigenes Material fehlt, hilfsweise Lack"
+  },
+  {
+   "text": "Gerät mit Schlauch (Airless)",
+   "fehlt": "Material Spritznebel nicht ausdrücklich genannt, nicht eingetragen"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "oben steht eine Leiter, die nicht festgestellt ist",
+   "art": "absturzsicherung",
+   "gegenstand": "nicht festgestellte Leiter"
+  },
+  {
+   "text": "Das Gerüst hat auf einer Seite keine Holme.",
+   "art": "absturzsicherung",
+   "gegenstand": "Gerüst ohne Holme"
+  },
+  {
+   "text": "am Gerät gibt es keine Absaugung, man bläst den Staub mit dem Pinsel weg",
+   "art": "lueftung",
+   "gegenstand": "Exzenterschleifer ohne Absaugung"
+  },
+  {
+   "text": "die Verlängerung liegt quer über den Rasen",
+   "art": "elektrik",
+   "gegenstand": "Verlängerungskabel im Weg"
+  },
+  {
+   "text": "die Mitarbeiter arbeiten ohne Kopfbedeckung",
+   "art": "psa",
+   "gegenstand": "Kopfbedeckung gegen Sonne"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Geschliffen wird mit einem Exzenterschleifer am Kabel; Fassadenbretter aus Lärche",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Gestrichen wird mit der Rolle und einer Lasur, die nach Lösemittel riecht",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Zum Spritzen nimmt man ein Airless-Gerät mit Schlauch",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Die Teile werden über ein Gerüst auf vier Metern Höhe gehoben, oben steht eine Leiter",
+   "sicher": false
+  },
+  {
+   "schritt": 5,
+   "stelle": "Reinigen die Helfer mit Lappen und Verdünner im Eimer",
+   "sicher": true
+  }
+ ]
+}

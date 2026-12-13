@@ -1,0 +1,27 @@
+{"id":"R049-16","name":"R049-16","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Treppenhaus Neubau","bereich":"Anbringen von Handläufen","personen":2,"umgebung":["treppe","dunkel","boden","zwangshaltung","funkenflug"],"angaben":{},
+  "schritte":[
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":["stahlprofil"]},
+   {"vorgang":"bohren_stein","ausfuehrung":"handmaschine","material":["stein_komposit"]},
+   {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":["stahlprofil"]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Handlauf ist ein gebogenes Rohr aus Edelstahl, etwa drei Meter lang und mehrere Kilogramm schwer","fehlt":"Gewicht nicht genau genannt; Material Edelstahlrohr nur näherungsweise als Stahlprofil"},
+  {"text":"er wird über eine Steigleiter oder einen Klappbock gehalten","fehlt":"Arbeiten über Kopf auf Leiter oder Klappbock als Höhenarbeit mit Ausführung"},
+  {"text":"Abfall wird nicht getrennt","fehlt":"Abfallentsorgung, Mülltrennung als Vorgang"}
+ ],
+ "maengel":[
+  {"text":"die Maschine ist nicht geprüft","art":"organisation","gegenstand":"Akkubohrschlagmaschine"},
+  {"text":"das Kabel hat keinen Fehlerstromschutz sichtbar","art":"elektrik","gegenstand":"Kabel der Baustellenlampe"},
+  {"text":"eine Baustellenlampe an einem Kabel, das über die Stufen läuft","art":"elektrik","gegenstand":"Kabel über den Stufen"},
+  {"text":"Die Stufen sind zum Teil noch mit Sand und Dreck belegt","art":"weg_boden","gegenstand":"Stufen"},
+  {"text":"Funken fliegen in Richtung Treppenlauf, wo Material lagert","art":"arbeitsweise","gegenstand":"Trennschleifen neben gelagertem Material"},
+  {"text":"Nach Feierabend liegen die Rohrreste auf dem Boden","art":"weg_boden","gegenstand":"Rohrreste"},
+  {"text":"Abfall wird nicht getrennt"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"einer hält den Lauf, Handläufe aus Stahlrohr an der Wand anbringen","sicher":false},
+  {"schritt":2,"stelle":"Gebohrt wird mit einer Akkubohrschlagmaschine in die Betonwand","sicher":true},
+  {"schritt":3,"stelle":"Für das Schleifen der Schnittkanten am Rohr steht ein Trennschleifer mit Scheibe","sicher":true}
+ ]}

@@ -1,0 +1,20 @@
+{"id":"R049-07","name":"R049-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Richten verzogener Container-Rahmen","bereich":"Richten verzogener Rahmen","personen":2,"umgebung":["werkstatt","eng","laerm_umgebung","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"richten_hand","ausfuehrung":"von_hand","material":["stahlgestell"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["stahlgestell"]}]}],
+ "wuensche":[
+  {"text":"bedient von der Seite eine hydraulische Richtpresse mit Handpumpe","fehlt":"Richten mit handbetriebener Hydraulikpresse ist kein Vorgang; nicht passend gebogen, Schritt weggelassen"},
+  {"text":"die Rahmen sind schwer, mehrere Zentner","fehlt":"Genaues Gewicht je Griff fehlt, daher keine Angabe last_kg"},
+  {"text":"liegt halb unter dem Container auf einer Rollmatte","fehlt":"Arbeiten liegend unter einer aufgebockten Last; Zwangshaltung nennt nur gebückt, kniend, über Kopf"}],
+ "maengel":[
+  {"text":"Der Container hängt nur auf den Böcken, und einer der Böcke wackelt","art":"last_ungesichert","gegenstand":"Container auf wackelndem Bock"},
+  {"text":"liegt halb unter dem Container","art":"arbeitsweise","gegenstand":"Arbeiten unter ungesicherter Last"},
+  {"text":"Gewicht und Druck werden nach Gefühl eingestellt","art":"arbeitsweise","gegenstand":"Richten nach Gefühl"},
+  {"text":"der Schlauch hängt über den Boden","art":"weg_boden","gegenstand":"Hydraulikschlauch am Boden"},
+  {"text":"die Pumpe quietscht"},
+  {"text":"Gereinigt wird der Boden selten, Schweißperlen und Späne liegen überall","art":"weg_boden","gegenstand":"Schweißperlen und Späne am Boden"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"klopft mit einem Vorschlaghammer gegen den Träger","sicher":true},
+  {"schritt":2,"stelle":"der andere hebt die Stücke mit den Händen","sicher":false}]}

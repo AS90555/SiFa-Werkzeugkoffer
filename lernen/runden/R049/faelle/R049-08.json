@@ -1,0 +1,24 @@
+{"id":"R049-08","name":"R049-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Montage von Wandelementen","bereich":"Montage","personen":3,"umgebung":["werkstatt","zeitdruck","boden","zwangshaltung","fahrverkehr"],"angaben":{},
+  "schritte":[
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["plattenware","kantel"]},
+   {"vorgang":"eintreiben","ausfuehrung":"druckluft_klammergeraet","material":["plattenware"]},
+   {"vorgang":"saegen","ausfuehrung":"handmaschine","material":["kantel","plattenware","holzstaub"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["rahmen"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Mit einer Druckluftnagelpistole werden die Rückwände befestigt","fehlt":"Nagelpistole ist nicht als Ausführung vorhanden; Druckluft-Klammergerät nur als nächste Näherung"},
+  {"text":"der Kompressor steht ein paar Meter weiter und läuft ständig","fehlt":"Kein Hinweis auf laut oder schreiend; Lärm daher nicht als Umgebung eingetragen"},
+  {"text":"Die Elemente werden zu zweit gehoben, sie sind schwer und unhandlich","fehlt":"Gewicht der Elemente fehlt, keine Angabe last_kg"},
+  {"text":"Die Beleuchtung kommt von oben, ist aber nicht überall gleich","fehlt":"Nicht ausdrücklich schwach oder dunkel, daher keine Umgebung"},
+  {"text":"Das Lager für Platten liegt direkt neben dem Montageplatz","fehlt":"Nachbar-Lager ohne eigene Umgebung"}],
+ "maengel":[
+  {"text":"Der Boden ist mit Schläuchen und Kabeln für Strom und Druckluft durchzogen, die liegen quer über den Arbeitsweg","art":"weg_boden","gegenstand":"Schläuche und Kabel quer über dem Arbeitsweg"},
+  {"text":"Staub von den Platten liegt auf allem, abgesaugt wird nicht","art":"lueftung","gegenstand":"fehlende Absaugung"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Platten werden mit einem Akkuschrauber verschraubt","sicher":true},
+  {"schritt":2,"stelle":"Mit einer Druckluftnagelpistole werden die Rückwände befestigt","sicher":false},
+  {"schritt":3,"stelle":"Zum Ablängen ist eine Handkreissäge in Gebrauch","sicher":true},
+  {"schritt":4,"stelle":"Die Elemente werden zu zweit gehoben","sicher":true},
+  {"schritt":5,"stelle":"man fegt am Ende","sicher":true}]}

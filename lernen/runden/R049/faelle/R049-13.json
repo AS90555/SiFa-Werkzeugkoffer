@@ -1,0 +1,27 @@
+{"id":"R049-13","name":"R049-13","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Streuen und Räumen auf Hof, Zufahrt und Gehwegen","bereich":"Streuen und Räumen auf Verkehrsflächen","personen":2,"umgebung":["aussen","dunkel","eis","nasser_boden","fahrverkehr","betriebsfremde","alleinarbeit"],"angaben":{"last_kg":25},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"entleeren","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Fahrer steigt vorne am Traktor ein und fährt das Schild rückwärts und vorwärts (Kleintraktor mit Schneeschild)","fehlt":"Ausführung für Fahrzeug im Betriebsgelände (Kleintraktor, Frontanbau); Fahren ist nur als Fahrt auf öffentlicher Straße oder mit Stapler abgebildet"},
+  {"text":"die Schneeschaufel auf dem Gehweg wird von Hand geführt","fehlt":"Material Schnee"},
+  {"text":"Das Streugut wird aus einem Sack in den Streuwagen gekippt","fehlt":"Material Streusalz, Splitt; Streuen mit dem Streuwagen als eigener Vorgang"},
+  {"text":"eine Schneefräse auf einem Anhänger","fehlt":"Bedienen der Schneefräse im Einsatz, Ausführung Motorgerät"},
+  {"text":"der Fahrer tankt selbst","fehlt":"Betanken mit Kraftstoff; Kraftstoffart nicht genannt (Benzin oder Diesel)"},
+  {"text":"Die Trageweite zu den Splittsäcken ist lang","fehlt":"Angabe Tragestrecke in Metern, Griffe je Stunde nicht genannt"}
+ ],
+ "maengel":[
+  {"text":"Ein Hinweisschild für den Fahrbetrieb fehlt","art":"organisation","gegenstand":"Hinweisschild für den Fahrbetrieb"},
+  {"text":"Die Hofbeleuchtung ist eine einzelne Lampe am Tor","art":"beleuchtung","gegenstand":"Hofbeleuchtung"},
+  {"text":"dazu steht man auf dem Hof, teilweise auf rutschigem Eis","art":"weg_boden","gegenstand":"Hof mit Eis"},
+  {"text":"dabei steht das Wasser auf dem Boden","art":"weg_boden","gegenstand":"Hof beim Abspritzen der Streuwagen"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Trageweite zu den Splittsäcken ist lang, die Säcke wiegen 25 Kilogramm; die Schneeschaufel auf dem Gehweg wird von Hand geführt","sicher":false},
+  {"schritt":2,"stelle":"Das Streugut wird aus einem Sack in den Streuwagen gekippt","sicher":true},
+  {"schritt":3,"stelle":"die Fräse wird an der Werkstatt gereinigt; Die Streuwagen werden zwischendurch mit dem Wasserschlauch abgespritzt","sicher":false}
+ ]}

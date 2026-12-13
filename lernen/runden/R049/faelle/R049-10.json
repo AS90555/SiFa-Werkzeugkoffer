@@ -1,0 +1,20 @@
+{"id":"R049-10","name":"R049-10","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Brunnenbohrgerät am Bohrloch","bereich":"Hof","personen":2,"umgebung":["aussen","witterung","kalt","nasser_boden","boden","laerm_umgebung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["stahlprofil"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["stahlprofil"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"hochdruckreiniger","material":["stahlprofil"]}]}],
+ "wuensche":[
+  {"text":"läuft Spülwasser mit Bentonit aus den Rohren","fehlt":"Material Spülwasser mit Bentonit"},
+  {"text":"am Steuerpult steht der Bohrmeister","fehlt":"Ausführung für Bohrgerät mit Dieselmotor bedienen (Vorgang Anlage fahren, Maschine bedienen passt, Ausführung fehlt)"},
+  {"text":"Der Motor und das Abgasrohr sind heiß, das Stromkabel vom Pumpenaggregat","fehlt":"kein Schritt, dem heißes Maschinenteil, Abgase und Kabel sicher zugeordnet werden können"},
+  {"text":"Gerüstet und gewartet wird das Gerät am Abend","fehlt":"Es wird nicht beschrieben, was an der Maschine getan wird, daher kein Schritt Sonderbetrieb"},
+  {"text":"Die Gestängerohre liegen danach am Boden, bis sie wieder eingesetzt werden","fehlt":"Vorgang Lagern am Boden von Langgut"}],
+ "maengel":[
+  {"text":"das Stromkabel vom Pumpenaggregat liegt teilweise im Schlamm","art":"elektrik","gegenstand":"Stromkabel vom Pumpenaggregat im Schlamm"},
+  {"text":"der Boden um das Loch ist nass und matschig","art":"weg_boden","gegenstand":"Boden um das Bohrloch"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"das Gestänge wird mit der Winde aus dem Loch gehoben","sicher":false},
+  {"schritt":2,"stelle":"das nächste Rohr wird von Hand abgekuppelt und zur Seite gelegt","sicher":true},
+  {"schritt":3,"stelle":"mit einem Hochdruckreiniger abgespritzt, der an einem Schlauch vom Schlauchwagen hängt","sicher":true}]}
