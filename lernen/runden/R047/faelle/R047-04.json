@@ -1,0 +1,23 @@
+{"id":"R047-04","name":"R047-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[
+  {"nr":1,"name":"Zerkleinerer, Reinigung einmal pro Woche","bereich":"Ende der Fertigungslinie","personen":1,"umgebung":["laerm_umgebung","zeitdruck","boden"],"angaben":{},
+   "schritte":[
+    {"vorgang":"sonderbetrieb","ausfuehrung":"nachlauf_antrieb","material":["anlage"]},
+    {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["holzstaub","anlage"]},
+    {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Dazu steht die Person auf eine Trittleiter neben dem Trichter","fehlt":"Kein passender Vorgang für Reinigen von der Leiter; Leiter nicht als Ausführung eingetragen"},
+  {"text":"Staub aus Holz und Kunststoff","fehlt":"Kein Material für Kunststoffstaub und Kunststoffreste"},
+  {"text":"Danach wischt sie den Boden mit einem Lappen, Reste liegen um die Box herum","fehlt":"Kein Material für Verschnittreste aus Kunststoff und Holzplatten"},
+  {"text":"Gerüstet wird der Zerkleinerer von der Instandhaltung, die auch die Messer wechselt","fehlt":"Kein Schritt dieser Station, da von der Instandhaltung gemacht"}],
+ "maengel":[
+  {"text":"das Hauptschalter-Schloss ist vorhanden, aber der Schlüssel steckt","art":"schutzeinrichtung","gegenstand":"Hauptschalter-Schloss des Zerkleinerers"},
+  {"text":"Das Gerät wird für die Reinigung nicht vollständig abgeschaltet, sondern nur leer laufen gelassen, weil die Schicht drängt","art":"arbeitsweise","gegenstand":"Reinigung ohne Abschalten"},
+  {"text":"Die Walzen laufen dann noch etwas nach, und die Person greift trotzdem hinein","art":"arbeitsweise","gegenstand":"Eingreifen in nachlaufende Walzen"},
+  {"text":"Die Person trägt eine Schutzbrille, aber keine Atemmaske","art":"psa","gegenstand":"Atemschutz"},
+  {"text":"Reste liegen um die Box herum","art":"weg_boden","gegenstand":"Boden um die Box"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Walzen laufen dann noch etwas nach, und die Person greift trotzdem hinein","sicher":true},
+  {"schritt":2,"stelle":"Gereinigt wird mit Druckluft","sicher":true},
+  {"schritt":3,"stelle":"Danach wischt sie den Boden mit einem Lappen","sicher":true}]}
