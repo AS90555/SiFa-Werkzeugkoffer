@@ -1,0 +1,67 @@
+{
+ "id": "R047-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Halle nicht belüftet, süßlicher Geruch; Eintrag mit Mangel zur fehlenden Lüftung, Maßnahme Lüftung passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Hautkontakt und Allergie beim Schaum; Hautkontakt vermeiden und Handschuhe passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Schläuche quer durch den Gang; Verkehrswege freihalten passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Oft über den Rahmen gebeugt; Arbeitshöhe gestalten passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Schneiden beim Abschaben des Schaums: Kein Eintrag zu Schnitt- oder Stichverletzung."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "Bei schweren Teilen kommt eine zweite Person zum Heben dazu."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "unbegruendet",
+   "grund": "Rüsten und Behälterwechsel sind kein Anlass für Anlauf bei Eingriff."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Die Hände sind klebrig, Spezialreiniger aus der Flasche."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "berechtigt",
+   "grund": "Halle nicht belüftet, Tor zu."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "unbegruendet",
+   "grund": "Zweifel, Dosierpistole ist keine kraftbetriebene Maschine im Sinne des Eintrags."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Brille, aber keine Handschuhe trotz klebrigem Schaum."
+  }
+ ]
+}

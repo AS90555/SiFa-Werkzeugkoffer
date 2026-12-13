@@ -1,0 +1,62 @@
+{
+ "id": "R047-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Helfer gehen neben dem Stapler; Fahr- und Gehwege trennen, Sicht passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Kante nicht durch Geländer gesichert; Absturzsicherung passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Ladungssicherung nach Gefühl; Ladung vor Abfahrt kontrollieren passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schwere Schrankteile über fünfzig Kilo; Hebehilfe passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Hektik vor der Abfahrt des Lkw; Arbeitsabläufe gestalten passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "urteil": "unbegruendet",
+   "grund": "Eintrag betrifft Nässe, Eis und Unebenheit, dazu nichts im Protokoll."
+  },
+  {
+   "gefaehrdung": "Stapel, Wagen oder Paket kippt",
+   "urteil": "typisch",
+   "grund": "Hohe Schränke auf Rollwagen und Paletten, Kippen nicht genannt."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Verpackungsreste liegen am Schichtende noch herum."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Die Helfer gehen neben dem Stapler her."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Sicherung nach Gefühl, eine Kontrolle gibt es nicht."
+  }
+ ]
+}

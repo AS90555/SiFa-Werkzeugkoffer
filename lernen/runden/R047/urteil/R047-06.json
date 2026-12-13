@@ -1,0 +1,51 @@
+{
+ "id": "R047-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Säure beim Nachfüllen; Spritzschutz, Handschuhe, Schutzbrille passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Dämpfe wegen schwacher Absaugung; Eintrag mit Mangel, Absaugung instand setzen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Warme Beizlösung; Handschuhe und Schutzkleidung passen, wenn auch die Lösung nur warm ist."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Behälter am Kran; Aufenthalt unter und neben der Last vermeiden passt, Pendeln nur teilweise."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "unbegruendet",
+   "grund": "Kein Anlass im Protokoll."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Der Behälter wird mit dem Kran gehoben, nicht von Hand."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Beim Nachfüllen tropft es gelegentlich auf den Boden."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Kein Hinweis auf von Hand abgesetzte Last."
+  }
+ ]
+}
