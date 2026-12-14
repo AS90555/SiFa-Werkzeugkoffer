@@ -1,0 +1,56 @@
+{
+ "runde": "R050",
+ "art": "lern",
+ "blind": true,
+ "feld": "bghm",
+ "auftraege": [
+  {
+   "kennung": "R050-01",
+   "auftrag": "a588",
+   "branche": "Metall, Instandhaltung",
+   "bereich": "Wartung des Kühlturms auf dem Betriebsgelände"
+  },
+  {
+   "kennung": "R050-02",
+   "auftrag": "a594",
+   "branche": "Metall, Wertstoffhof",
+   "bereich": "Sortieren von Metallschrott von Hand"
+  },
+  {
+   "kennung": "R050-03",
+   "auftrag": "a571",
+   "branche": "Metall, Drehteilefertigung",
+   "bereich": "Mehrspindelautomaten, Spänecontainer"
+  },
+  {
+   "kennung": "R050-04",
+   "auftrag": "a561",
+   "branche": "Metall, Werkstoffprüfung",
+   "bereich": "Farbeindringprüfung und Dunkelkammer"
+  },
+  {
+   "kennung": "R050-05",
+   "auftrag": "a599",
+   "branche": "Metall, Sondermaschinen",
+   "bereich": "Probelauf mit Kundenabnahme"
+  },
+  {
+   "kennung": "R050-06",
+   "auftrag": "a566",
+   "branche": "Metall, Kleinserienlackierung",
+   "bereich": "Einbrennofen für Kleinteile in der Werkstatt"
+  },
+  {
+   "kennung": "R050-07",
+   "auftrag": "a573",
+   "branche": "Holz, Balkonbau",
+   "bereich": "Montage von Holzbalkonen im Obergeschoss"
+  },
+  {
+   "kennung": "R050-08",
+   "auftrag": "a570",
+   "branche": "Metall, Betriebselektrik",
+   "bereich": "Zählerschrankmontage im Altbaukeller"
+  }
+ ]
+}
