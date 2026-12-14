@@ -1,6 +1,6 @@
 # Leitstand
 
-Stand nach R051 und Beleg-Lauf B012. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
+Stand nach R052 und Beleg-Lauf B012. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
 
 ## Als Nächstes fällig
 
@@ -12,10 +12,6 @@ Stand nach R051 und Beleg-Lauf B012. Diese Datei schreibt `node lernen/leitstand
 - **Freigabe-Paket F011:** 1 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F011.md`.
 - **Freigabe-Paket F012:** 2 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F012.md`.
 
-## Hinweise
-
-- Stopp-Regel: Die Quote ist von 90 % (R046) auf 88 % (R049) gefallen. Erst die Ursache klären, dann weiter füttern.
-
 ## Kennzahlen
 
 | Größe | Wert |
@@ -23,13 +19,13 @@ Stand nach R051 und Beleg-Lauf B012. Diese Datei schreibt `node lernen/leitstand
 | Regeln | 199 |
 | Organisationspflichten | 20 |
 | Gefährdungen | 70 |
-| Stammdaten | 339 |
-| Wörterbuch | 347 |
+| Stammdaten | 340 |
+| Wörterbuch | 349 |
 | Regeln doppelt belegt | 118 von 199 (59 %) |
 | Regeln nur einfach geprüft | 0 |
 | Pflichten doppelt belegt | 20 von 20 |
 | Von Andre freigegeben | 100 Regeln, 20 Pflichten |
-| Freie Aufträge im Abdeckungsplan | 81 von 599 |
+| Freie Aufträge im Abdeckungsplan | 65 von 599 |
 
 ## Runden
 
@@ -86,6 +82,7 @@ Stand nach R051 und Beleg-Lauf B012. Diese Datei schreibt `node lernen/leitstand
 | R049 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 88 % | 70 von 80 | 52 | 42 | 15 | ja |
 | R050 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 82 % | 36 von 44 | 30 | 12 | 6 | ja |
 | R051 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 84 % | 32 von 38 | 25 | 7 | 5 | ja |
+| R052 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 92 % | 86 von 93 | 39 | 27 | 9 | ja |
 
 ## Beleg-Läufe
 
