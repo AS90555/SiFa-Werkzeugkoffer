@@ -9032,5 +9032,42 @@
     "R196-M3"
    ]
   }
+ },
+ {
+  "id": "R197",
+  "name": "Nasser Boden oder nasse Standfläche: Ausrutschen",
+  "wenn": "u.nass",
+  "entsteht": "Nässe, Pfützen oder glatte nasse Flächen am Arbeitsplatz lassen Personen ausrutschen und stürzen",
+  "gefaehrdung": "g-sturz",
+  "massnahmen": [
+   {
+    "id": "R197-M1",
+    "art": "T",
+    "text": "Rutschhemmende Beläge oder Roste auf nassen Standflächen vorsehen"
+   },
+   {
+    "id": "R197-M2",
+    "art": "O",
+    "text": "Nasse Stellen beseitigen oder kennzeichnen, Wasser ableiten"
+   },
+   {
+    "id": "R197-M3",
+    "art": "P",
+    "text": "Rutschhemmende Sicherheitsschuhe"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbstaettv",
+    "stelle": null
+   },
+   {
+    "id": "asr-a1-5",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

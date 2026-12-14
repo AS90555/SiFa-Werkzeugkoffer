@@ -624,6 +624,10 @@
    {
     "kennung": "R046-13",
     "stelle": "ansonsten ist es warm unter dem Dach"
+   },
+   {
+    "kennung": "R050-03",
+    "stelle": "Die Hallenluft ist warm, die Fenster sind zu."
    }
   ]
  },
@@ -694,6 +698,26 @@
    {
     "kennung": "R049-04",
     "stelle": "Die alten Nägel liegen im Sand zwischen den Stapeln auf dem Boden"
+   }
+  ]
+ },
+ {
+  "thema": "Brand und Restinhalt in alten Fässern und Gasflaschen im Schrott",
+  "seit": "R050",
+  "anlass": [
+   {
+    "kennung": "R050-02",
+    "stelle": "alte Fässer und Gasflaschen"
+   }
+  ]
+ },
+ {
+  "thema": "Hautkontakt beim Umfüllen von Wasserbehandlungschemie von Hand",
+  "seit": "R050",
+  "anlass": [
+   {
+    "kennung": "R050-01",
+    "stelle": "kippt ihn von Hand in den Zulauf"
    }
   ]
  }

@@ -1,0 +1,15 @@
+{"runde": "R050",
+ "merkmale": [],
+ "gefaehrdungen": [],
+ "stammdaten": [],
+ "woerter": [{"worte": ["pfützen", "teils nass"], "umgebung": ["nasser_boden"]}],
+ "regeln": [{"name": "Nasser Boden oder nasse Standfläche: Ausrutschen", "wenn": "u.nass", "entsteht": "Nässe, Pfützen oder glatte nasse Flächen am Arbeitsplatz lassen Personen ausrutschen und stürzen", "gefaehrdung": "g-sturz",
+   "massnahmen": [{"art": "T", "text": "Rutschhemmende Beläge oder Roste auf nassen Standflächen vorsehen"}, {"art": "O", "text": "Nasse Stellen beseitigen oder kennzeichnen, Wasser ableiten"}, {"art": "P", "text": "Rutschhemmende Sicherheitsschuhe"}],
+   "quellen": ["arbstaettv", "asr-a1-5"],
+   "anlass": [{"kennung": "R050-02", "stelle": "wird die Betonfläche glatt, die Pfützen stehen"}, {"kennung": "R050-01", "stelle": "die Platten sind nass und glatt"}]}],
+ "nicht_aufgenommen": [
+  {"thema": "Hitzebelastung durch warme Halle ohne Lüftung", "zu": "Wärme unter dem Dach ohne Hitzeangabe", "grund": "Regel Hitze besteht schon; es fehlt nur die sichere Erkennung ohne Hitzeangabe, kein passendes Wort ohne Fehltreffer", "anlass": [{"kennung": "R050-03", "stelle": "Die Hallenluft ist warm, die Fenster sind zu."}]},
+  {"thema": "Brand und Restinhalt in alten Fässern und Gasflaschen im Schrott", "grund": "Einzelfall", "anlass": [{"kennung": "R050-02", "stelle": "alte Fässer und Gasflaschen"}]},
+  {"thema": "Hautkontakt beim Umfüllen von Wasserbehandlungschemie von Hand", "grund": "Einzelfall", "anlass": [{"kennung": "R050-01", "stelle": "kippt ihn von Hand in den Zulauf"}]}
+ ],
+ "erledigt": []}
