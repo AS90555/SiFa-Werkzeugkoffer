@@ -1,0 +1,28 @@
+{"id":"R052-12","name":"R052-12","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Gasflaschenwechsel am Stapler","bereich":"Hof, Ladepunkt der Stapler","personen":2,"umgebung":["aussen","fahrverkehr","zeitdruck"],"angaben":{"last_kg":25},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","druckgasflasche","brenngas"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["druckgasflasche"]},
+   {"vorgang":"einsetzen","ausfuehrung":"von_hand","material":["druckgasflasche"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["druckgasflasche"]}
+  ]}],
+ "wuensche":[
+  {"text":"Gelagert werden die Flaschen auf einer Palette im Freien, ein Teil liegt dabei in der Sonne.","fehlt":"Vorgang Lagern von Gasflaschen im Freien fehlt: Schritt weggelassen"},
+  {"text":"Beim Lösen der Kupplung riecht es oft nach Gas.","fehlt":"Kein Material für austretendes Gas beim Kupplungslösen"},
+  {"text":"die Stapler sollen nach zehn Minuten wieder laufen","fehlt":"Zeitvorgabe ohne Angabe; als Zeitdruck eingetragen"}
+ ],
+ "maengel":[
+  {"text":"eine Prüfung mit Seifenwasser gibt es nicht","art":"organisation","gegenstand":"Dichtheitsprüfung nach dem Flaschenwechsel"},
+  {"text":"ein Teil liegt dabei in der Sonne","art":"stoff_lagerung","gegenstand":"Gasflaschen in der Sonne"},
+  {"text":"ein Schild steht nicht","art":"organisation","gegenstand":"Hinweisschild für Fahrverkehr im Hof"},
+  {"text":"Die Halterungen sind verbogen an einem der Stapler.","art":"arbeitsmittel_defekt","gegenstand":"Flaschenhalterung am Stapler"},
+  {"text":"Beim Lösen der Kupplung riecht es oft nach Gas.","gegenstand":"Gasaustritt an der Schlauchkupplung"},
+  {"text":"Gereinigt wird der Platz nicht.","gegenstand":"Platz am Ladepunkt"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Stapler wird abgestellt, die Flasche wird aus der Halterung gezogen, das Ventil wird zugedreht und die Schlauchkupplung gelöst","sicher":false},
+  {"schritt":2,"stelle":"Die volle Flasche wiegt rund 25 Kilogramm, sie wird von Hand zu einer Gitterbox am Zaun getragen","sicher":true},
+  {"schritt":3,"stelle":"danach wird die neue eingesetzt","sicher":true},
+  {"schritt":4,"stelle":"wird am Stapler kurz geschaut, ob alles dicht ist","sicher":true}
+ ]}

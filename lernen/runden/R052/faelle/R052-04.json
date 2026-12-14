@@ -1,0 +1,22 @@
+{"id":"R052-04","name":"R052-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Federkernautomat","bereich":"Metall","personen":2,"umgebung":["laerm_umgebung","boden"],"angaben":{"last_kg":150},
+   "schritte":[
+    {"vorgang":"umformen","ausfuehrung":"vollautomat","material":["federdraht"]},
+    {"vorgang":"heben","ausfuehrung":"hebezeug","material":["federdraht"]},
+    {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["drahtende_scharf"]},
+    {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+    {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Vor der Maschine liegt ein Gitter aus Blech, das man beim Wechseln anhebt","fehlt":"Drahtwechsel bei angehobenem Schutzgitter: kein eigener Vorgang für Materialwechsel an der Maschine"},
+  {"text":"Das Öl der Maschine tropft auf den Boden","fehlt":"Material Öl der Maschine nicht als Gefahrstoff eingetragen, Stoffangabe fehlt"},
+  {"text":"die Drahtreste sammelt jemand in eine Kiste","fehlt":"Kein Material für Drahtreste; kein Schritt angelegt"}],
+ "maengel":[
+  {"text":"Vor der Maschine liegt ein Gitter aus Blech, das man beim Wechseln anhebt, es klemmt oft und wird mit dem Fuß aufgedrückt","art":"schutzeinrichtung","gegenstand":"Schutzgitter vor dem Federkernautomaten"},
+  {"text":"Das Öl der Maschine tropft auf den Boden, dort liegt eine Matte, die schon voll ist","art":"weg_boden","gegenstand":"Boden vor dem Federkernautomaten"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Maschine biegt und stanzt den Draht in hohem Takt","sicher":true},
+  {"schritt":2,"stelle":"hängt der Kollege den Ring mit einem Kettenzug an den Haken","sicher":true},
+  {"schritt":3,"stelle":"zieht das Drahtende von Hand durch die Führung","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt werden die Stanzen einmal pro Schicht von der Instandhaltung","sicher":false},
+  {"schritt":5,"stelle":"dann stellt der Einrichter die Biegeeinheiten neu ein","sicher":true}]}

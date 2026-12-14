@@ -1,0 +1,24 @@
+{"id":"R052-13","name":"R052-13","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Lauge","material":"beize_saeure","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Innenreinigung Tankcontainer","bereich":"Innenreinigung von Tankcontainern","personen":2,
+  "umgebung":["enger_durchstieg","eng","dunkel","laerm_umgebung","boden"],"angaben":{"einstieg":true},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["stahlbehaelter"]},
+   {"vorgang":"verschrauben","ausfuehrung":"von_hand","material":["stahlbehaelter"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"hochdruckreiniger","material":["beize_saeure","daempfe_loesemittel"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Restinhalt aus dem Tank gelöst; Schlamm kommt in Fässer","fehlt":"Material Restinhalt oder Schlamm aus Tankcontainer"},
+  {"text":"Kollege steigt in den Behälter, einer steht am Einstieg","fehlt":"Vorgang Einsteigen und Sichern am Einstieg"},
+  {"text":"Mit Lauge und Wasser gereinigt, im Container riecht es stark nach Lösemittel","fehlt":"Stoff Lösemittel nicht sicher benannt, nur Geruch"}],
+ "maengel":[
+  {"text":"Die Leiter am Einstieg ... hat eine gerissene Sprosse, die Kollegen sagen, sie halten sich trotzdem daran fest","art":"absturzsicherung","gegenstand":"Steighilfe am Einstieg"},
+  {"text":"Der Schlauch liegt quer über den Hallenboden, dort ist schon jemand fast drüber gestolpert","art":"weg_boden","gegenstand":"Schlauch auf dem Boden"},
+  {"text":"Die Lüftung ist ein kleiner Ventilator am Hallentor","art":"lueftung","gegenstand":"Lüftung im Container"},
+  {"text":"Die Schutzhandschuhe hängen am Haken, werden aber nicht immer getragen","art":"psa","gegenstand":"Schutzhandschuhe"},
+  {"text":"Atemmaske mit Filter, den hat er seit dem Frühjahr nicht gewechselt","art":"psa","gegenstand":"Atemschutzfilter"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Tankcontainer wird vom Hallenkran auf die Reinigungsstation gesetzt","sicher":true},
+  {"schritt":2,"stelle":"dann wird die Verschlussschraube am Mannloch aufgedreht","sicher":true},
+  {"schritt":3,"stelle":"Mit einer Hochdruckspritze ... wird der Restinhalt aus dem Tank gelöst. Gereinigt wird mit Lauge und Wasser","sicher":true},
+  {"schritt":4,"stelle":"Am Schichtende wird der Platz mit dem Besen gekehrt","sicher":true}]}

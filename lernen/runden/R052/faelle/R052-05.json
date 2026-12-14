@@ -1,0 +1,88 @@
+{
+ "id": "R052-05",
+ "name": "R052-05",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Entladeplatz am Hacker",
+   "bereich": "Hackschnitzelherstellung",
+   "personen": 2,
+   "umgebung": [
+    "laerm_umgebung",
+    "dunkel",
+    "boden",
+    "fahrverkehr"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "zerkleinern",
+     "ausfuehrung": "zerkleinerer",
+     "material": [
+      "restholz",
+      "rundholz",
+      "holzstaub"
+     ]
+    },
+    {
+     "vorgang": "werkzeug_wechseln",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Der Lkw oder der Container wird mit dem Teleskoplader oder mit dem Greifer in die Aufgabeöffnung gekippt",
+   "fehlt": "Ausführung Teleskoplader oder Greifer fehlt; Schritt Abladen und Kippen weggelassen"
+  },
+  {
+   "text": "einer fährt, einer steht daneben und gibt Zeichen",
+   "fehlt": "Einweisen, Zeichen geben als Vorgang fehlt"
+  },
+  {
+   "text": "Förderband neben der Öffnung, das die Schnitzel weiterträgt",
+   "fehlt": "Gefährdung durch laufendes Förderband neben dem Platz ohne passenden Schritt oder Umgebung"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "an der Seite des Hackers ist eine Abdeckhaube, die offen ist",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Abdeckhaube am Hacker"
+  },
+  {
+   "text": "der Schalter am Bedienfeld ist nicht verriegelt",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schalter am Bedienfeld beim Messerwechsel"
+  },
+  {
+   "text": "Der Boden an der Rampe ist oft feucht und mit Rinde bedeckt",
+   "art": "weg_boden",
+   "gegenstand": "Boden an der Rampe"
+  },
+  {
+   "text": "die Lampe über dem Tor ist seit einiger Zeit defekt",
+   "art": "beleuchtung",
+   "gegenstand": "Lampe über dem Tor"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Maschine läuft, sobald die Ladung drin ist ... Restholz und Rundholzabschnitten ... Staub hängt in der Luft",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Das Messer wird alle paar Wochen gewechselt, dafür steht der Hacker still",
+   "sicher": true
+  }
+ ]
+}

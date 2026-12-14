@@ -1,0 +1,28 @@
+{"id":"R052-10","name":"R052-10","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Montage Pufferspeicher auf Holzböcken","bereich":"Montagehalle","personen":3,"umgebung":["werkstatt","laerm_umgebung","sommerwaerme","hallenlueftung_schwach","boden","zwangshaltung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["stahlbehaelter","inertgas","druckgasflasche"]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["blech"]},
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":["blech"]},
+   {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":["stahlbehaelter"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["metallspaene"]}
+  ]}],
+ "wuensche":[
+  {"text":"Beim Schleifen der Schweißnähte fliegt Staub durch die Luft","fehlt":"Staub in der Luft beim Schleifen von Metall: kein passendes Material (Schleifstaub nur als abgelagert)"},
+  {"text":"Gerüstet werden die Böcke am Morgen vom Vorarbeiter","fehlt":"Kein Schritt: es steht nicht da, was beim Rüsten getan wird"},
+  {"text":"Die Behälter wiegen bis zu zwei Tonnen","fehlt":"Keine Angabe für Gewicht von Last am Kran"}
+ ],
+ "maengel":[
+  {"text":"dabei steht die Person zwischen Bock und Blechkante","art":"arbeitsweise","gegenstand":"Standort zwischen Bock und Blechkante beim Kranhub"},
+  {"text":"eine Absaugung gibt es nur an einer Schleifmaschine","art":"lueftung","gegenstand":"Absaugung beim Schleifen"},
+  {"text":"das Dach hat keine Lüftung","art":"lueftung","gegenstand":"Hallenlüftung"},
+  {"text":"Späne liegen oft noch unter den Böcken","art":"weg_boden","gegenstand":"Späne unter den Böcken"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Mannlöcher werden von Hand eingeschweißt, dazu liegt der Schweißer halb unter dem Behälter. Geschweißt wird mit Schutzgas","sicher":true},
+  {"schritt":2,"stelle":"Die Bleche werden mit einem Kran aufgelegt","sicher":true},
+  {"schritt":3,"stelle":"mit Schraubzwingen fixiert","sicher":false},
+  {"schritt":4,"stelle":"Beim Schleifen der Schweißnähte","sicher":false},
+  {"schritt":5,"stelle":"gereinigt wird nur am Freitag mit dem Besen, Späne","sicher":true}
+ ]}

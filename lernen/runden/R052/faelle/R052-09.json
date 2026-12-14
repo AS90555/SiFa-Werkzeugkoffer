@@ -1,0 +1,21 @@
+{"id":"R052-09","name":"R052-09","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Wareneingang Palettenlager, Rampe und Hochregal","bereich":"Wareneingang","personen":2,"umgebung":["lager","fahrverkehr","witterung","kalt","nasser_boden","dunkel"],"angaben":{},
+  "schritte":[
+   {"vorgang":"bewegen","ausfuehrung":"mitgaenger_elektro","material":["bandstahl","packgut","oel_schmierstoff"]},
+   {"vorgang":"lagern_regal","ausfuehrung":"gabelstapler","material":["palette_gestapelt"]}
+  ]}],
+ "wuensche":[
+  {"text":"Paletten oft zwischen achthundert und tausend Kilogramm schwer","fehlt":"Last je Griff gilt für Handlasten; Palettengewicht von Stapler und Hubwagen hat keine passende Angabe, außerdem nur als Spanne genannt"},
+  {"text":"Die Rampe ist nicht überdacht","fehlt":"Rampe ohne Dach ist als Witterung eingetragen; ob die Rampe ein Gefälle hat, steht nicht im Protokoll"}
+ ],
+ "maengel":[
+  {"text":"Die Beleuchtung ist an der Ecke hinter dem Tor schwach, dort sieht man den Boden schlecht.","art":"beleuchtung","gegenstand":"Beleuchtung an der Ecke hinter dem Tor"},
+  {"text":"im Winter steht hier Wasser","art":"weg_boden","gegenstand":"Rampe mit stehendem Wasser"},
+  {"text":"die Markierung ist an der Rampe fast abgefahren","art":"organisation","gegenstand":"Markierung der Fußgängerwege an der Rampe"},
+  {"text":"Die Prüfplakette an einem der Hubwagen ist verblasst, man kann das Datum nicht mehr lesen.","art":"organisation","gegenstand":"Prüfplakette am Hubwagen"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"zieht die Ware mit einem elektrischen Gabelhubwagen von der Rampe auf die Palette, die Deichsel wird von Hand geführt, und der Mann läuft nebenher","sicher":true},
+  {"schritt":2,"stelle":"fährt ein Gabelstapler die Palette ins Hochregal","sicher":true}
+ ]}

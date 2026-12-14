@@ -1,0 +1,98 @@
+{
+ "id": "R052-06",
+ "name": "R052-06",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Filterwechsel an der Absaugung des Schmelzofens",
+   "bereich": "Gießerei",
+   "personen": 2,
+   "umgebung": [
+    "hitze",
+    "laerm_umgebung",
+    "eng",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter",
+     "material": []
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Der Staub im Behälter unten ist grau und fein und wird in Big Bags gesammelt",
+   "fehlt": "Material Filterstaub aus der Ofenabsaugung fehlt (Schweißstaub passt nicht sicher)"
+  },
+  {
+   "text": "Nach dem Wechsel wird der Bereich nur mit dem Besen gekehrt",
+   "fehlt": "Material Filterstaub beim Kehren fehlt"
+  },
+  {
+   "text": "oben auf dem Gerüst ... Gerüst",
+   "fehlt": "Arbeiten auf Gerüst mit der Revisionsklappe: Ausführung für Bühnenarbeit mit Leiter fehlt"
+  },
+  {
+   "text": "Big Bags, die ein Gabelstapler wegfährt",
+   "fehlt": "Wegfahren der Big Bags ist keine Tätigkeit der Person; kein Schritt angelegt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Leiter steht auf Betonboden, der an der Stelle nicht eben ist",
+   "art": "absturzsicherung",
+   "gegenstand": "Leiter am Filtergehäuse"
+  },
+  {
+   "text": "auf dem Gerüst liegen Reste von Filterstaub",
+   "art": "weg_boden",
+   "gegenstand": "Gerüst am Filtergehäuse"
+  },
+  {
+   "text": "eine Absaugung dafür gibt es nicht",
+   "art": "lueftung",
+   "gegenstand": "Absaugung beim Kehren"
+  },
+  {
+   "text": "wenn die Filter voll sind, wird der Luftzug schlecht, und dann wird es in der Halle trüb",
+   "art": "lueftung",
+   "gegenstand": "Absaugung des Schmelzofens"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "steigt eine Person auf eine Leiter, die seitlich am Filtergehäuse angelegt ist",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "öffnet die Revisionsklappe, zieht die alten Taschen einzeln heraus und steckt die neuen hinein",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Nach dem Wechsel wird der Bereich nur mit dem Besen gekehrt",
+   "sicher": true
+  }
+ ]
+}

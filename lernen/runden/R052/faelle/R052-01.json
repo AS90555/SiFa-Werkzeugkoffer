@@ -1,0 +1,26 @@
+{"id":"R052-01","name":"R052-01","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Flüssiggas (Gasflaschen und Leitungen am Wohnwagen)","material":"brenngas","sdb":null,"h":[]},
+  {"id":"s2","name":"Lecksuchspray","material":"spruehdose","sdb":null,"h":[]},
+  {"id":"s3","name":"Bremsenreiniger","material":"kaltreiniger","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Prüfplatz Gasanlage","bereich":"Prüfung der Gasanlage","personen":2,"umgebung":["boden","zuendquelle","zwangshaltung"],"angaben":{},
+   "schritte":[
+    {"vorgang":"pruefen","ausfuehrung":"hebebuehne","material":["brenngas"]},
+    {"vorgang":"druckpruefen","ausfuehrung":"von_hand","material":["brenngas"]},
+    {"vorgang":"spruehen","ausfuehrung":"von_hand","material":["spruehdose"]},
+    {"vorgang":"verschrauben","ausfuehrung":"von_hand","material":[]},
+    {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["kaltreiniger"]}]}],
+ "wuensche":[
+  {"text":"Geprüft wird mit einem Druckprüfgerät, das aus einem Schlauchset mit Manometer besteht","fehlt":"Keine passende Ausführung für ein Niederdruck-Prüfgerät mit Manometer an der Gasanlage; von_hand als Näherung"},
+  {"text":"Die Flaschen mit Flüssiggas stehen in einem Käfig an der Außenwand, der Käfig ist verschlossen","fehlt":"Kein Vorgang und keine Ausführung für das Lagern von Gasflaschen im Käfig"},
+  {"text":"der Prüfer kriecht unter den Wagen, um die Leitungen von der Flasche bis zu den Geräten abzusehen","fehlt":"Keine eigene Ausführung für Prüfen unter einem Fahrzeug auf der Hebebühne; Hebebühne als Näherung"}],
+ "maengel":[
+  {"text":"der Käfig ist verschlossen, aber der Schlüssel hängt am Brett direkt daneben"},
+  {"text":"der Boden ist mit Öl und Fett verschmutzt","art":"weg_boden","gegenstand":"Boden im Prüfbereich"},
+  {"text":"Eine Lüftung gibt es im Prüfbereich nicht, nur das Tor, das je nach Wetter offen oder zu steht","art":"lueftung","gegenstand":"Prüfbereich"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"der Prüfer kriecht unter den Wagen, um die Leitungen von der Flasche bis zu den Geräten abzusehen","sicher":true},
+  {"schritt":2,"stelle":"Geprüft wird mit einem Druckprüfgerät, das aus einem Schlauchset mit Manometer besteht","sicher":false},
+  {"schritt":3,"stelle":"einem Lecksuchspray, das man auf die Verschraubungen sprüht","sicher":true},
+  {"schritt":4,"stelle":"Der Prüfer zieht die Verschraubungen von Hand nach, mit einem Gabelschlüssel","sicher":true},
+  {"schritt":5,"stelle":"Gereinigt wird die Box von der Werkstatt selbst, meist am Abend, mit Lappen und Bremsenreiniger","sicher":false}]}

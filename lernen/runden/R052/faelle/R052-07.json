@@ -1,0 +1,104 @@
+{
+ "id": "R052-07",
+ "name": "R052-07",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Prüfstand für Druckluftwerkzeuge",
+   "bereich": "Prüfung",
+   "personen": 1,
+   "umgebung": [
+    "laerm_umgebung",
+    "kalt",
+    "boden",
+    "zwangshaltung"
+   ],
+   "angaben": {
+    "last_kg": 2
+   },
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "probelauf",
+     "ausfuehrung": "halbautomat",
+     "material": []
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "nebel_aerosol"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Werkzeuge wiegen zwischen einem und zwei Kilo",
+   "fehlt": "Gewicht als Spanne angegeben; obere Grenze 2 kg eingetragen. Griffe je Stunde nicht genannt"
+  },
+  {
+   "text": "Schrauber, Schleifer und Hammer",
+   "fehlt": "Material Druckluftwerkzeug fehlt"
+  },
+  {
+   "text": "Die Späne vom Schleifen fallen auf den Boden",
+   "fehlt": "Material der Späne nicht genannt; nicht als Metallspäne eingetragen"
+  },
+  {
+   "text": "Druckluftnetz mit etwa sechs bar, Pfeifen der Ventile",
+   "fehlt": "Druckluft als Gefährdung an Leitung und Anschluss ohne passenden Schritt"
+  },
+  {
+   "text": "Die Werkzeuge werden von Hand eingespannt, dann mit dem Fußschalter oder dem Hebel gestartet",
+   "fehlt": "Ausführung Prüfstand mit Bremsstand fehlt; Halbautomat nur als Näherung"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Ein Schutzgitter gibt es am Stand nicht",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzgitter am Prüfstand"
+  },
+  {
+   "text": "der Schlauch liegt quer über den Boden",
+   "art": "weg_boden",
+   "gegenstand": "Druckluftschlauch"
+  },
+  {
+   "text": "dort liegen auch Ölreste von der Montage",
+   "art": "weg_boden",
+   "gegenstand": "Boden am Prüfstand"
+  },
+  {
+   "text": "die Prüfperson bläst die Werkzeuge mit Druckluft ab, dabei fliegen Späne und Ölnebel durch den Raum",
+   "art": "arbeitsweise",
+   "gegenstand": "Abblasen mit Druckluft"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "man hält sie ständig über Kopfhöhe oder mit ausgestreckten Armen",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "gegen einen Bremsstand gefahren ... mit dem Fußschalter oder dem Hebel gestartet, die Drehzahl liest man am Display ab",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "bläst die Werkzeuge mit Druckluft ab, dabei fliegen Späne und Ölnebel durch den Raum",
+   "sicher": true
+  }
+ ]
+}
