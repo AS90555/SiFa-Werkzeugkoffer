@@ -1,0 +1,83 @@
+{
+ "lauf": "B013",
+ "paket": "P1",
+ "pruefer": "A",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R197",
+   "fingerabdruck": "ff21128e7ed1e2d3",
+   "name": "Nasser Boden oder nasse Standfläche: Ausrutschen",
+   "gilt_wenn": "Nasser Boden oder stehendes Wasser am Arbeitsplatz",
+   "entsteht": "Nässe, Pfützen oder glatte nasse Flächen am Arbeitsplatz lassen Personen ausrutschen und stürzen",
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R197-M1",
+     "text": "Rutschhemmende Beläge oder Roste auf nassen Standflächen vorsehen"
+    },
+    {
+     "id": "R197-M2",
+     "text": "Nasse Stellen beseitigen oder kennzeichnen, Wasser ableiten"
+    },
+    {
+     "id": "R197-M3",
+     "text": "Rutschhemmende Sicherheitsschuhe"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbstaettv",
+     "titel": "Arbeitsstättenverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbStaettV.txt"
+     ],
+     "behauptete_stelle": null
+    },
+    {
+     "id": "asr-a1-5",
+     "titel": "ASR A1.5 Fußböden",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "ASR/ASR-A1-5.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R198",
+   "fingerabdruck": "2578408ba6deae8e",
+   "name": "Brennbarer Abfall im Sammelbehälter neben heißer Anlage",
+   "gilt_wenn": "Brennbarer Abfall oder Späne im Sammelbehälter neben einer heißen Anlage",
+   "entsteht": "Brennbarer Abfall oder heiße Späne sammeln sich in einem Behälter neben einer heißen Anlage und können sich entzünden",
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R198-M1",
+     "text": "Abfall in geschlossenen, nicht brennbaren Behältern sammeln und nicht neben heißen Teilen abstellen"
+    },
+    {
+     "id": "R198-M2",
+     "text": "Behälter regelmäßig leeren, Abfall nicht über Nacht an der Anlage lassen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  }
+ ]
+}
