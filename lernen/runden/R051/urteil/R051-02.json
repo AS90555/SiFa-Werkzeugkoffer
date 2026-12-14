@@ -1,0 +1,46 @@
+{
+ "id": "R051-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts zu Dämpfen, Tropfen oder Schutzbrille bei Zweikomponenten-Schaum in der Liste."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts zu Entzündung von Lösemittel oder Schaum in der Liste."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Offene Tür im Winter, Zug und Kälte; Heizen und Kälteschutzkleidung passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Weites Vorbeugen und Knien; Arbeitshöhe und Zwangshaltungsbewertung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Fertige Elemente schiebt man mit dem Stapler weiter, etwa dreißig am Tag."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die Schaumreste fallen auf den Boden."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebenes Dosiergerät mit Pistole: Unterweisung und Betriebsanweisung gehören dazu."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "R051-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Kabeltrommel auf Ölpfütze, Handlampe; Maßnahme zu beschädigten Betriebsmitteln passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Ungeheizte Halle, offenes Tor; Heizen und Kälteschutz passen (Dunkelheit/Stolpern siehe zusätzlich)."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Allein nachts Störungen beheben; Maßnahmen zu Nachtdienst und Hilfe passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "grund": "Allein, kein Handy, kein Rundgang; Personenschutz und Notruf passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Fehlersuche an der Anlage mit Spannung wegnehmen am Schaltschrank."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Kabeltrommel auf Ölpfütze, Kabel zur Handlampe."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die Halle ist zu drei Vierteln dunkel."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Notfallanleitung an der Tür ist verblasst."
+  }
+ ]
+}

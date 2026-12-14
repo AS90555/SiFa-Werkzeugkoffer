@@ -1,0 +1,51 @@
+{
+ "id": "R051-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Absturz in den Schacht über die verbogene, rostige Leiter; Absturzsicherung und Abdeckung passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Giftiges Gas im Schacht ohne Messgerät und Belüftung; Lüften und Erfassen passen zur Ursache."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Infektion durch Krankheitserreger bei Kontakt mit Menschen, Tieren, Abwasser oder Abfall",
+   "grund": "Schmutzwasser-Schlamm von Hand; Waschgelegenheit, Handschuhe und Vorsorge passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Eimer mit 20 bis 25 kg von Hand hochziehen; Hebehilfe und Bewertung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Metallspäne im Schlamm, von Hand geschaufelt, Handschuhe nur Gummi."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Hautkontakt mit Schlamm und Ölfilm beim Schaufeln und Reinigen."
+  },
+  {
+   "gefaehrdung": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "urteil": "berechtigt",
+   "grund": "Schaufeln werden mit dem Hochdruckreiniger abgespritzt."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Ein Warnschild am Deckel fehlt."
+  }
+ ]
+}
