@@ -1,0 +1,62 @@
+{
+ "id": "R052-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Profil rutscht beim Herausziehen aus dem Regal, Sicherung gegen Herabfallen und Regalprüfung passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Stapler im selben Gang, Trennung der Wege und Sicht passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Tragen von Profilen bis 20 kg, Hebehilfe und Bewertung passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Kabel quer über dem Boden, Stolperstellen beseitigen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hitze im Sommer, Lüftung und Trinkpausen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine scharfen Kanten."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "„zwei davon flackern“."
+  },
+  {
+   "gefaehrdung": "Stapel, Wagen oder Paket kippt",
+   "urteil": "unbegruendet",
+   "grund": "Keine Stapel im Protokoll, nur Regale."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Stapler „hat keinen Warnton, nur ein Blinklicht“."
+  },
+  {
+   "gefaehrdung": "Elektrischer Schlag, Störlichtbogen",
+   "urteil": "typisch",
+   "grund": "Ladekabel am Boden im Staplerverkehr, elektrisches Betriebsmittel wird dort geprüft."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "R052-12",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Mangel: Flasche in der Sonne, Brand und Zündquellen fernhalten passt zur Lagerung."
+  },
+  {
+   "nr": 2,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Das Einatmen von Gas ist nur als Rückfrage (Gefahrstoff nach Einstufung) vorhanden."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Verkehr auf dem Hof, Fahr- und Gehwege trennen und Sicht schaffen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Hebehilfe passt zum Tragen der 25-kg-Flasche."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Umfallende Druckgasflasche, abgerissenes Ventil",
+   "grund": "Flasche gegen Umfallen sichern passt zur herunterfallenden Flasche."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Hektik durch die Vorgabe zehn Minuten, Arbeitsabläufe gestalten passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Propangas, es riecht nach Gas beim Lösen der Kupplung."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: keine Dichtheitsprüfung mit Seifenwasser, ein Schild steht nicht."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die Halterungen sind verbogen an einem der Stapler."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll beschreibt keinen Eingriff in laufende Anlagen, nur das Wechseln der Flasche am abgestellten Stapler."
+  }
+ ]
+}

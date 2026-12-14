@@ -1,0 +1,89 @@
+{
+ "id": "R052-11",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Winkelschleifer, Schutzhaube und Werkstück fixiert passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unerwarteter Anlauf im Sonderbetrieb",
+   "grund": "Abschalten und gegen Wiedereinschalten sichern passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Kabel über nasser Wiese, Betriebsmittel nicht im Nassen verlegen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Lösemittel, Dämpfe und Hautkontakt, Schutzhandschuhe und Sicherheitsdatenblatt passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Entzündbare Flüssigkeit und Dämpfe, Zündquellen fernhalten passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heiße Platten, hitzebeständige Handschuhe passen."
+  },
+  {
+   "nr": 7,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Das umstürzende Zelt im Wind ist nicht gemeint, die Witterungsmaßnahme meint den Schutz, nicht ein flatterndes Zelt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Winkelschleifer und Generator, typisch."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Lösemittel und Kleber."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Heizpresse mit Presskraft, typisch."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: draußen, Regen, Wind."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Winkelschleifer und Heizpresse, Unterweisung gehört typisch dazu."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: nasse Wiese und Regen, Reste bleiben liegen."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die Presse hat keine feste Abdeckung."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Lösemittel-Dosen stehen teils ungedeckelt neben dem Gurt."
+  }
+ ]
+}

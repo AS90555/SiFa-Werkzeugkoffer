@@ -1,0 +1,120 @@
+{
+ "id": "R052-10",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel: Person steht zwischen Bock und Blechkante, sichere Arbeitsweise festlegen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Kranlast bis zwei Tonnen, Niemand unter der schwebenden Last passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Schleifstaub, Absaugung an der Entstehungsstelle passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Funken und Späne, Brennbares aus dem Funkenbereich entfernen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Funkenflug und Spritzer, Abschirmen und Schutzkleidung passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Schreien wegen Kompressoren, Gehörschutz passt."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Sommerhitze ohne Lüftung, Lüftung und Trinkpausen passen."
+  },
+  {
+   "nr": 8,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Liegen unter dem Behälter, Zwangshaltung vermeiden passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "typisch",
+   "grund": "Schleifen der Schweißnähte gehört typisch zu Schleifmaschinen."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Bleche werden mit dem Kran gehoben, Heben von Hand wird nicht beschrieben."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Stahlbleche mit Kanten und Schweißnähten schleifen, typisch."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Schweißrauch",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Geschweißt wird mit Schutzgas, Mannlöcher werden eingeschweißt."
+  },
+  {
+   "gefaehrdung": "Augen- und Hautschaden durch optische Strahlung",
+   "urteil": "typisch",
+   "grund": "Schweißen gehört typisch dazu."
+  },
+  {
+   "gefaehrdung": "Umfallende Druckgasflasche, abgerissenes Ventil",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: die Flaschen stehen in einem Gestell neben dem Bock."
+  },
+  {
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "urteil": "typisch",
+   "grund": "Schleifen und Funkenflug, typisch."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Späne liegen oft noch unter den Böcken."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Bleche werden aufgelegt, Person steht zwischen Bock und Blechkante."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "unbegruendet",
+   "grund": "Stickige Luft wird nicht genannt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kran, Funkfernbedienung und Schleifmaschine, Unterweisung gehört typisch dazu."
+  },
+  {
+   "gefaehrdung": "Ersticken durch Gase, die den Sauerstoff verdrängen",
+   "urteil": "typisch",
+   "grund": "Argon und Kohlendioxid beim Schweißen an engen Behältern, typisch."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Absaugung nur an einer Schleifmaschine, das Dach hat keine Lüftung."
+  }
+ ]
+}

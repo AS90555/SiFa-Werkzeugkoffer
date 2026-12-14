@@ -1,0 +1,68 @@
+{
+ "id": "R052-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel „Schlauch liegt quer über den Boden“, Verkehrswege freihalten."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangel „Schutzgitter gibt es nicht“, gleiche Gefahr."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm beim Prüflauf, Gehörschutz passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Abblasen mit Druckluft, Saugen statt Abblasen und Schutzbrille passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Halten über Kopfhöhe und mit ausgestreckten Armen, Arbeitshöhe gestalten."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel „Ölreste“ am Boden, Verunreinigungen beseitigen und rutschhemmender Boden."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Werkzeuge werden von Hand eingespannt und im Prüflauf gestartet."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "„Die Halle ist kühl, besonders an der Tür zum Hof“."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "„Ölnebel“ beim Abblasen."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Prüfstand an Druckluftnetz, Unterweisung und Betriebsanweisung."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Die Prüfperson bläst die Werkzeuge mit Druckluft ab."
+  }
+ ]
+}

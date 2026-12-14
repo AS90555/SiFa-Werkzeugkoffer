@@ -1,0 +1,68 @@
+{
+ "id": "R052-09",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Einklemmen zwischen Hubwagen und Rampe oder Regal beim Nebenherlaufen wird nicht genannt; die Fahrzeugmaßnahmen passen nicht zum Quetschen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Fahr- und Gehwege trennen und kennzeichnen passt zur abgefahrenen Markierung im Wareneingang."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Sicherung gegen Herabfallen passt zur schweren Palette beim Umsetzen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "grund": "Mangel Prüfplakette verblasst, Prüfung nachholen passt zur fehlenden erkennbaren Prüfung."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Wasser auf der Rampe im Winter, Maßnahmen zu nassen Stellen passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Schwache Beleuchtung hinter dem Tor, Beleuchtung instand setzen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "typisch",
+   "grund": "Elektrischer Hubwagen mit Ladestation (Protokoll: an die Ladestation gestellt), Laden gehört typisch dazu."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: im Winter steht hier Wasser und es zieht."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die Rampe ist nicht überdacht."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: an den Coils hängt manchmal Öl von der Verpackung."
+  },
+  {
+   "gefaehrdung": "Stapel, Wagen oder Paket kippt",
+   "urteil": "unbegruendet",
+   "grund": "Es werden keine hohen Stapel beschrieben, nur einzelne Paletten."
+  }
+ ]
+}

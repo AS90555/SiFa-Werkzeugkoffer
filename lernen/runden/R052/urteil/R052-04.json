@@ -1,0 +1,56 @@
+{
+ "id": "R052-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schnitt- und Stichverletzung",
+   "grund": "Scharfes Drahtende, schnittfeste Handschuhe passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Ring am Kettenzug einhängen, Hände nicht zwischen Last und festem Teil, Last erst führen wenn ruhig."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kein Eintrag für Rücken, Schultern, Arme beim Durchziehen; die Rückfrage zu gleichförmiger Arbeit meint etwas anderes."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm des Automaten, Gehörschutz und Lärmminderung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Drahtwechsel, Reinigen der Stanzen und Rüsten an einer kraftbetriebenen Maschine."
+  },
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "Ring von etwa 150 kg hängt am Kettenzug."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "„Das Öl der Maschine tropft auf den Boden“."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Maschine, Unterweisung und Betriebsanweisung werden geprüft."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Gitter klemmt und wird mit dem Fuß aufgedrückt."
+  }
+ ]
+}
