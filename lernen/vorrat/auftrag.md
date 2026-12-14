@@ -8,16 +8,16 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 
 ## Gruppen und bisherige Zahl der Aufträge
 
-- t01: 41
-- t02: 41
-- t03: 41
-- t04: 40
-- t05: 40
-- t06: 40
-- t07: 40
-- t08: 41
-- t09: 45
-- t10: 47
+- t01: 45
+- t02: 44
+- t03: 44
+- t04: 47
+- t05: 47
+- t06: 47
+- t07: 48
+- t08: 45
+- t09: 48
+- t10: 49
 
 ## Die elf Gefährdungsfaktoren
 
@@ -33,7 +33,7 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 10. Psychische Belastung
 11. Sonstige Gefährdungen
 
-## Vorgemerkte Themen, die einen zweiten Fall brauchen (58)
+## Vorgemerkte Themen, die einen zweiten Fall brauchen (65)
 
 - Abtrennen des Angussrests mit dem Stanzwerkzeug: Schneiden oder Quetschen der Hände
 - Erfassen der Hände an Drahtführung und Werkzeug eines Federwindeautomaten
@@ -42,8 +42,6 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Kippende schwere Drahtrolle quetscht Füße oder Hände
 - Gabelhubwagen ohne Angabe zum Antrieb
 - Fehlende Rettungsausrüstung beim Behältereinstieg
-- Aufwirbelndes feines Restpulver im Silo
-- Absturz auf steiler Leiter im Behälter
 - Handkurbel und Schlammkübel überlasten Schultern und Rücken
 - Seitenschneider von Hand: Schnitt an Drahtenden
 - Chemikalien in Kanistern an der Dunkelkammer
@@ -57,7 +55,6 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - In den Durchgang ragende Palette mit Rohren: Anstoßen und Herabfallen
 - Anstoßen des Kopfes an niedriger Decke im Keller
 - Brand durch heiße ölgetränkte Späne im Sammelbehälter
-- Hautkontakt mit kesseldruckimprägniertem Holz
 - Schleifen mit Handvorschub: Werkzeug wird ohne dichte Auflage weggerissen
 - Absturz beim Stehen auf dem Geländer
 - Kohlenmonoxid aus Holzfeuerung im geschlossenen Raum
@@ -65,14 +62,11 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Ausrutschen auf dem Gitterrost dicht vor dem heißen Ofen
 - Schieben eines schweren Behälters von Hand über den Hallenboden belastet Rücken und Gelenke
 - Schlechte Sicht im Behälter bei nur einer Handlampe
-- Streusalz in Augen und auf der Haut
 - Wegfliegende Kunststoffstücke beim Ausstanzen
 - Schwere Gestängestücke über Kopfhöhe von Hand heben
-- Quecksilber aus gebrochenen Altlampen
 - Lärm erschwert Verständigung und Warnrufe
 - Pumpe läuft unbemerkt an, während jemand im Tank arbeitet
 - Schwere Last von Hand heben oder hebeln: Rücken und Schultern überlastet
-- Erfassen von Kleidung und Händen am drehenden Erdbohrer beim Befreien vom Lehm
 - Wechsel zwischen kalter Tür und warmer Presse
 - Herabfallendes Federbein ohne Halterung
 - Wiederholtes Halten schwerer Federn
@@ -83,7 +77,6 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Verdecktes Sicherheitsventil am Druckluftbehälter
 - Zeitdruck durch Zählung pro Auftrag
 - Wegrollen oder Kippen einer Maschine auf schrägem Boden
-- Quetschen von Händen und Füßen beim Ziehen oder Schieben schwerer Last von Hand
 - Windlast auf große Tafeln im Hubsteigerkorb
 - Funken auf brennbaren Holzbauteilen
 - Schimmel an Kellerwänden
@@ -92,7 +85,21 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Stromschlag durch Handmaschine im leitfähigen engen Behälter
 - Keime und Schädlinge durch offenen Abfall im Aufenthaltsraum
 - Quetschen beim Anschlagen durch wechselnde, nicht eingewiesene Anschläger
-- Aufgewirbelter Staub beim Fegen von Regalböden
+- Einklemmen durch rollende und nachgeschobene Stämme an der Zuführkette
+- Brand am Gasschlauch, der über Boden neben Ölresten liegt
+- Einzelfall: Heizlüfter an Steckdosenleiste auf dem Boden
+- Brand durch Fettablagerung im Abluftkanal
+- Brand durch Lack und Holzleim im Blechschrank
+- Schwelbrand von Hackgut im Silo
+- Stromschlag durch nassen Boden am Schaltschrank
+- Wärme unter dem Dach ohne Hitzeangabe
+- Wechsel des Verdünners an der Spritzpistole
+- Lkw rangiert rückwärts an die Rampe
+- Absturz von der feuchten, glatten Ladefläche beim Verladen
+- Absturz beim Auf- und Absteigen auf der Steigleiter in den unterirdischen Behälterraum
+- Verrutschender Pfostenstapel auf der Ladefläche, Holzkeile fehlen
+- Verständigung per Handzeichen ohne Funk beim Kranbetrieb
+- Alte Nägel im Sand zwischen Palettenstapeln
 
 ## Schon vorhanden (Branche: Bereich), nicht wiederholen
 
@@ -544,5 +551,53 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Metall, Laborausstattung: Kommissionierung und Verpackung von Glas und Stahl
 - Holz, Blockhausbau: Rundholz schälen mit dem Schälmesser
 - Metall, Trinkwasserbehälter: Reinigung von Behältern mit Chlor
+- Metall, Schraubenfedern: Federwindeautomat für Ventilfedern, Drahtwechsel
+- Kunststoff, Behälterbau: Entnahme von Teilen und Trennen der Angüsse am Spritzgießwerkzeug
+- Metall, Hochregallager: Gabelhubwagen im Palettenlager, Wareneingang
+- Metall, Siloreinigung: Einstieg in einen Lagerbehälter zur Inspektion
+- Holz, Spielgerätebau: Pfostenlöcher bohren mit dem Erdbohrer
+- Metall, Kunststoffrecycling: Zerkleinern von Mahlgut in der Schneidmühle, Reinigung
+- Holz, Sägewerk: Nachtdienst an der Sägelinie bei Störungen, einzeln besetzt
+- Metall, Dachdeckerzubehör: Kaltschäumen von Dachfenstern beim Einbau
+- Metall, Bäckereitechnik: Reinigung und Wartung des Backofens im Betrieb
+- Holz, Messebau: Montage von Wandelementen auf dem Hallenboden
+- Metall, Späneaufbereitung: Späne sammeln und Behälter leeren am Bearbeitungszentrum
+- Holz, Zaunbau: Verladen von Pfosten aus druckimprägniertem Holz
+- Metall, Kunststoffwerkzeugbau: Schleifen von Formeinsätzen am Bandschleifer
+- Metall, Hallenbau: Arbeiten an der Brüstung der Kranbahnbühne
+- Holz, Brennstoffhandel: Heizraum mit Holzkessel im Betrieb, Kontrolle
+- Holz, Zimmerei: Entleeren von Spänebehältern auf dem Betriebshof
+- Metall, Kupferverarbeitung: Gießplatz und Schmelzofen für Messingteile, Roste am Ofen
+- Metall, Maschinenbau: Verfahren schwerer Gestelle im Versandbereich
+- Metall, Wassertechnik: Inspektion eines Druckkessels von innen
+- Metall, Landtechnik: Wartung und Streuen mit Winterdienstgeräten
+- Kunststoff, Dichtungsfertigung: Ausstanzen von Dichtungsscheiben an der Handpresse
+- Metall, Brunnenbau: Ziehen von Bohrgestänge aus dem Bohrloch
+- Metall, Lampenhandel: Rückbau und Sammeln von Leuchtstofflampen im Lager
+- Holz, Sägewerk: Wartung an der Entrindungsmaschine mit Kommunikation
+- Metall, Rohrbiegerei: Reinigung der Biegedorne und Werkzeugwechsel
+- Holz, Fertighausbau: Nagelbrücke und Wandfertigung, Rüsten
+- Metall, Fassadenbau: Zuschnitt von Aluminiumblechen an der Tafelschere
+- Metall, Behälterbau: Beizen und Passivieren von Edelstahlbehältern
+- Holz, Dachdeckerbetrieb: Lager für Dachbahnen und Dämmstoffe
+- Kunststoff, Folientechnik: Wartung der Blasfolienanlage am Extruder
+- Metall, Hubtechnik: Wartung von Scherenhebebühnen beim Kunden
+- Metall, Lüftungstechnik: Reinigung von Küchenabluftkanälen
+- Holz, Holzbau: Schleifen und Streichen von Fassadenteilen im Freien
+- Metall, Maschinenbau: Rüsten der Vertikaldrehmaschine für große Flansche
+- Metall, Stahlhandel: Kommissionieren von Stabstahl im Außenlager
+- Holz, Treppenbau: Verpacken und Versand von Treppenwangen
+- Holz, Möbelbau: Lagerung und Umfüllen von Leimen und Klebstoffen
+- Holz, Dachstuhlbau: Arbeiten auf dem Dachstuhl bei Wind
+- Metall, Zerspanung: Absaugung und Nebelabscheider warten
+- Metall, Elektromontage: Verdrahten von Schaltschränken im Prüffeld
+- Metall, Freileitungsbau: Rüsten von Werkzeugen und Material im Werkstattlager
+- Metall, Wärmebehandlung: Warten der Abgasanlage am Härteofen
+- Holz, Möbelfertigung: Reinigung der Lackieranlage und Wechsel der Filter
+- Holz, Spanplattenwerk: Reinigung der Kühlwender und Besäumung
+- Metall, Gießerei: Putzen von Gussteilen an Schleifböcken
+- Metall, Kupferverarbeitung: Warenannahme und Wiegen von Altmetall
+- Holz, Fassbau: Spundlöcher fräsen und Fässer ausbrennen
+- Metall, Kabelbau: Wartung der Kabelverseilmaschine
 
 Ändere nichts außer deiner Vorschlagsdatei. Antworte am Ende nur mit einer Zeile: Zahl der Aufträge, davon zu vorgemerkten Themen.
