@@ -1,0 +1,63 @@
+{
+ "id": "R050-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Absturz beim Aufstieg über Leiter; Maßnahmen zu Leiter und Absturzsicherung passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Schaltkasten mit nicht schließender Tür, Mangel vor Ort, Maßnahme Schaltschränke geschlossen halten passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts in der Systemliste meint Hautkontakt oder Spritzer mit Chemikalien beim Umfüllen."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Keine Gefährdung zu Aerosolen oder Keimen aus dem Kühlwasser in der Systemliste."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "grund": "Sonne und Glätte im Freien, Maßnahme Witterungsschutz und Schutzausrüstung passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schwere Platten von Hand heben, Hebehilfe als Maßnahme passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "berechtigt",
+   "grund": "Werkzeug und Platten über Personen; Protokoll: \"Eine Absperrung um den Bereich unten gibt es nicht\"."
+  },
+  {
+   "gefaehrdung": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Gereinigt wird der Turm mit dem Hochdruckreiniger\"."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: vereistes Blech und \"der Schlauch oft auf der Treppe\"."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Gitter der Ventilatoren ist an einer Ecke verbogen."
+  }
+ ]
+}

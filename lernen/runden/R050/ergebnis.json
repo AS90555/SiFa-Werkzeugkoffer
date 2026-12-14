@@ -1,0 +1,150 @@
+{
+ "runde": "R050",
+ "blind": true,
+ "regeln": 197,
+ "quote": 82,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 45,
+  "schritte": 29,
+  "maengel": 33
+ },
+ "faelle": [
+  {
+   "id": "R050-01",
+   "arbeitsplatz": "Wartung des Kühlturms auf dem Betriebsgelände",
+   "branche": "Metall, Instandhaltung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R050-02",
+   "arbeitsplatz": "Sortieren von Metallschrott von Hand",
+   "branche": "Metall, Wertstoffhof",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R050-03",
+   "arbeitsplatz": "Mehrspindelautomaten, Spänecontainer",
+   "branche": "Metall, Drehteilefertigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R050-04",
+   "arbeitsplatz": "Farbeindringprüfung und Dunkelkammer",
+   "branche": "Metall, Werkstoffprüfung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R050-05",
+   "arbeitsplatz": "Probelauf einer Sondermaschine auf der Montagefläche mit Kundenabnahme",
+   "branche": "Metall, Sondermaschinen",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R050-06",
+   "arbeitsplatz": "Einbrennofen für Kleinteile in der Werkstatt",
+   "branche": "Metall, Kleinserienlackierung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R050-07",
+   "arbeitsplatz": "Montage von Holzbalkonen im Obergeschoss",
+   "branche": "Holz, Balkonbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R050-08",
+   "arbeitsplatz": "Zählerschrankmontage im Altbaukeller",
+   "branche": "Metall, Betriebselektrik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 10,
+   "verfehlt": 0
+  },
+  "2": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 8,
+   "verfehlt": 1
+  },
+  "4": {
+   "getroffen": 0,
+   "verfehlt": 1
+  },
+  "5": {
+   "getroffen": 0,
+   "verfehlt": 3
+  },
+  "6": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 2,
+   "verfehlt": 1
+  },
+  "8": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "9": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "11": {
+   "getroffen": 4,
+   "verfehlt": 1
+  }
+ },
+ "schiedsrichter": {
+  "quote": 82,
+  "getroffen": 36,
+  "rueckfrage": 2,
+  "verfehlt": 6,
+  "unbegruendet": 0,
+  "zBerechtigt": 30,
+  "zTypisch": 12,
+  "zUnbegruendet": 6
+ }
+}

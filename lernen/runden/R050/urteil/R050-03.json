@@ -1,0 +1,73 @@
+{
+ "id": "R050-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Schalter der Schutztür mit Holz überbrückt, Maßnahme Schutzeinrichtung wirksam machen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Stand auf Trittleiter; Maßnahme Leitern nur kurz und prüfen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "grund": "Kühlschmiermittel-Nebel, Absaugung und Hautschutz passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Brand steht nur als Rückfrage \"Brand oder Explosion durch entzündbare Stoffe oder Gase\"."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Keine Gefährdung zu Lärm in der Systemliste."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Verbrauchte Luft meint nicht Hitzebelastung; keine Maßnahme gegen Wärme."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Werkzeugwechsel und Einstellen an der Maschine mit überbrückter Schutztür."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Späne, teils ölig, rund um den Container auf dem Boden."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Kühlschmiermittel-Nebel liegt in der Halle."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Die Hallenluft ist warm, die Fenster sind zu.\""
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Mehrspindelautomat mit Einrichten und Werkzeugwechsel, Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"beugt er sich über die laufende Spindel\"."
+  }
+ ]
+}

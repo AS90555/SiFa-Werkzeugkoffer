@@ -1,0 +1,78 @@
+{
+ "id": "R050-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lösemitteldämpfe beim Sprühen; Erfassen an der Entstehungsstelle oder Lüften passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "grund": "Abgegangene Etiketten an Reinigern, Maßnahme Kennzeichnung nachholen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Kabel quer über dem Boden, Maßnahme Stolperstellen beseitigen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Teile bis dreißig Kilo von Hand heben, Hebehilfe passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Keine Lüftung im Raum, Mangel-Eintrag Lüftung instand setzen passt (anderer Eintrag als Nr. 1)."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Im Brandfall sind Fluchtweg oder Löschmittel nicht erreichbar",
+   "grund": "Zugang zur Notdusche verstellt, Mangel-Eintrag mit derselben Ursache, Zugang freimachen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Das Licht im Raum ist aus, man arbeitet mit Taschenlampe.\""
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: fensterloser Raum, \"Eine Lüftung gibt es nicht\"."
+  },
+  {
+   "gefaehrdung": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Die Prüfung macht eine Person allein\"."
+  },
+  {
+   "gefaehrdung": "Augen- und Hautschaden durch optische Strahlung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Prüfung mit einer UV-Lampe."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Man sprüht Prüfmittel und Entwickler auf."
+  },
+  {
+   "gefaehrdung": "Elektrischer Schlag, Störlichtbogen",
+   "urteil": "unbegruendet",
+   "grund": "Nur ein Kabel liegt auf dem Boden, kein Schaden oder Spannungskontakt genannt."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Die Sprühdosen stehen offen auf dem Tisch\"."
+  }
+ ]
+}

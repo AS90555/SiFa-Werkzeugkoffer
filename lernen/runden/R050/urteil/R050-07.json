@@ -1,0 +1,82 @@
+{
+ "id": "R050-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Fehlendes Geländer, Maßnahme Absturzsicherung herstellen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Kranlast schwingt, Kollegen darunter; Niemand unter der Last passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Handkreissäge, Schutzhaube und beide Hände passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Holzstaub wird nicht abgesaugt, Absaugung als Maßnahme passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Keine Gefährdung zu Ausrutschen auf nassem Holz in der Systemliste."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Handkreissäge und Schlagbohrmaschine sind laut."
+  },
+  {
+   "gefaehrdung": "Handverletzung durch Splitter und Kanten",
+   "urteil": "typisch",
+   "grund": "Zuschnitt und Montage von Fichtenholz, Splitter typisch."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "typisch",
+   "grund": "Protokoll: Schrauben mit Akkuschrauber, Bohren mit Schlagbohrmaschine."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Kollegen stehen unter dem Kran, Bereich darunter absperren passt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Handkreissäge, Schlagbohrmaschine und Kran, Unterweisung gehört dazu."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "typisch",
+   "grund": "Balkonträger und Bretter werden von Hand ausgerichtet und montiert."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Kollegen stehen dabei unter dem Kran.\""
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"den Staub saugt niemand ab\", Absaugung fehlt."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "unbegruendet",
+   "grund": "Protokoll nennt keine Staubablagerung; Aufräumen ist kein Anlass für Brand."
+  }
+ ]
+}
