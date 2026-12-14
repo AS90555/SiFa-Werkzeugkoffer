@@ -1,0 +1,160 @@
+{
+ "lauf": "B013",
+ "datum": "2026-12-14",
+ "uebernommen": true,
+ "zaehler": {
+  "geprueft": 1,
+  "teilweise": 0,
+  "offen": 1,
+  "strittig": 0,
+  "veraltet": 0,
+  "neue-quelle": 0,
+  "bericht-fehlt": 0
+ },
+ "aussagen": {
+  "alle": 5,
+  "doppelt": 1
+ },
+ "zitateVerworfen": 0,
+ "eintraege": [
+  {
+   "id": "R197",
+   "art": "regel",
+   "name": "Nasser Boden oder nasse Standfläche: Ausrutschen",
+   "aussagen": [
+    {
+     "id": "R197-M1",
+     "text": "Rutschhemmende Beläge oder Roste auf nassen Standflächen vorsehen",
+     "status": "doppelt",
+     "A": {
+      "urteil": "gedeckt",
+      "belege": [
+       {
+        "datei": "ASR/ASR-A1-5.txt",
+        "stelle": "Abschnitt 5 Abs. 1, Hinweis 2",
+        "zitat": "Die ermittelten Teilbereiche sind dann dementsprechend dauerhaft oder temporär (z. B. mit Matten, Roste) auszurüsten."
+       },
+       {
+        "datei": "Gesetze-Verordnungen/ArbStaettV.txt",
+        "stelle": "Anhang Nr. 1.5 Abs. 2",
+        "zitat": "Sie müssen gegen Verrutschen gesichert, tragfähig, trittsicher und rutschhemmend sein."
+       }
+      ],
+      "bemerkung": ""
+     },
+     "B": {
+      "urteil": "gedeckt",
+      "belege": [
+       {
+        "datei": "ASR/ASR-A1-5.txt",
+        "stelle": "Abschnitt 6 Absatz 1, Hinweis 2",
+        "zitat": "Die ermittelten Teilbereiche sind dann dementsprechend dauerhaft oder temporär (z. B. mit Matten, Roste) auszurüsten."
+       },
+       {
+        "datei": "Gesetze-Verordnungen/ArbStaettV.txt",
+        "stelle": "Anhang 1.5 Absatz 2",
+        "zitat": "Sie müssen gegen Verrutschen gesichert, tragfähig, trittsicher und rutschhemmend sein."
+       }
+      ],
+      "bemerkung": ""
+     }
+    },
+    {
+     "id": "R197-M2",
+     "text": "Nasse Stellen beseitigen oder kennzeichnen, Wasser ableiten",
+     "status": "einfach",
+     "A": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in ASR A1.5 und ArbStaettV nach beseitigen, kennzeichnen, Flüssigkeiten, Ablaufrinnen, ableiten. Beseitigen (Verunreinigungen) und Kennzeichnen (ASR A1.5 Abschnitt 4 Abs. 13) sind belegt, aber eine Pflicht, stehendes Wasser abzuleiten, steht nirgends; Ablaufrinnen und Gefälle werden nur als Gestaltung und Erleichterung beschrieben. Der Teil Wasser ableiten fehlt."
+     },
+     "B": {
+      "urteil": "gedeckt",
+      "belege": [
+       {
+        "datei": "ASR/ASR-A1-5.txt",
+        "stelle": "Abschnitt 4 Absatz 13",
+        "zitat": "Fußbodenstellen, an denen sich die Gefahr des Stolperns oder Ausrutschens technisch nicht vermeiden lässt"
+       },
+       {
+        "datei": "ASR/ASR-A1-5.txt",
+        "stelle": "Abschnitt 6 Absatz 4",
+        "zitat": "Fußböden in Arbeitsräumen und -bereichen sind entsprechend der zu erwartenden betrieblichen Beaufschlagung mit gleitfördernden Stoffen erforderlichenfalls mit der Möglichkeit einer Ableitung auszurüsten."
+       }
+      ],
+      "bemerkung": ""
+     }
+    },
+    {
+     "id": "R197-M3",
+     "text": "Rutschhemmende Sicherheitsschuhe",
+     "status": "keiner",
+     "A": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in ASR A1.5, ArbStaettV und im ganzen Textordner nach rutschhemmende Sicherheitsschuhe, Schuhwerk, Fußschutz. ASR A1.5 erwähnt Schuhwerk nur als Einflussgröße bei der Prüfung der Rutschhemmung, verlangt aber keine Schuhe als Schutzmaßnahme."
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in ASR A1.5 und ArbStaettV sowie im ganzen Textordner nach Sicherheitsschuh, Fußschutz, Schuhwerk, rutschhemmende Schuhe. ASR A1.5 nennt Schuhwerk nur bei der Auswahl der Bewertungsgruppe des Bodens. Rutschhemmende Sicherheitsschuhe als Maßnahme werden nicht verlangt. Auch die Rangfolge spricht dagegen: Rutschgefahren sind vorrangig durch geeignete Fußböden zu vermeiden."
+     }
+    }
+   ],
+   "hinweise": [
+    "Vorschlag A: R197-M2 teilen: (a) Verunreinigungen und Nässe, die zu Gefährdungen führen, unverzüglich beseitigen (ArbStaettV Anhang 1.5 Abs. 1 bzw. Nr. 5.1 Abs. 2; ASR A1.5 Reinigung), (b) nicht sofort beseitigbare Rutschstellen kennzeichnen (ASR A1.5 Abschnitt 4 Abs. 13). Wasser ableiten streichen oder als fachliche Empfehlung führen. R197-M3 als fachliche Empfehlung ohne Fundstelle führen.",
+    "Vorschlag B: M3 nur mit einer Quelle zur persönlichen Schutzausrüstung (z. B. DGUV-Regel Fußschutz) als Empfehlung belegen oder streichen.",
+    "Ohne doppelt belegte Fundstelle, gekennzeichnet als fachliche Empfehlung: R197-M2, R197-M3",
+    "Verbindlichkeit von „pflicht“ auf „vermutungswirkung“ gesenkt: Die Belege stammen aus keiner höher eingestuften Quelle."
+   ],
+   "status": "geprueft",
+   "ohneFundstelle": [
+    "R197-M2",
+    "R197-M3"
+   ]
+  },
+  {
+   "id": "R198",
+   "art": "regel",
+   "name": "Brennbarer Abfall im Sammelbehälter neben heißer Anlage",
+   "aussagen": [
+    {
+     "id": "R198-M1",
+     "text": "Abfall in geschlossenen, nicht brennbaren Behältern sammeln und nicht neben heißen Teilen abstellen",
+     "status": "keiner",
+     "A": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in ArbSchG (brennbar, Abfall, Brand, erforderliche Maßnahmen) und im ganzen Textordner nach brennbarem Abfall, Behälter, Späne. ArbSchG enthält nur allgemeine Pflichten. TRGS 500 verlangt nicht brennbare, verschließbare Behälter nur für öl- oder lösemittelgetränkte Putzlappen und Abfälle, nicht für allgemeinen brennbaren Abfall oder Späne neben heißer Anlage. Der Teil nicht neben heißen Teilen abstellen steht nirgends."
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht im Arbeitsschutzgesetz nach Abfall, brennbar, Brand, Behälter, Späne: nichts außer Brandbekämpfung (§ 10). Im Textordner steht die Forderung nach nicht brennbaren, verschließbaren Behältern nur in DGUV-Regel 109-009 (Fahrzeuginstandhaltung) und TRGS 500 (Putzlappen), nicht für Abfall neben heißen Anlagen. Der Teil 'nicht neben heißen Teilen abstellen' wurde nirgends gefunden."
+     }
+    },
+    {
+     "id": "R198-M2",
+     "text": "Behälter regelmäßig leeren, Abfall nicht über Nacht an der Anlage lassen",
+     "status": "keiner",
+     "A": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in ArbSchG und im Textordner nach Abfall, regelmäßig leeren, über Nacht, Arbeitsende. Keine Stelle verlangt, Behälter regelmäßig zu leeren oder Abfall nicht über Nacht an der Anlage zu lassen."
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht im Arbeitsschutzgesetz und im ganzen Textordner nach regelmäßigem Leeren und Abfall über Nacht. Gefunden nur DGUV-Regel 100-500 (brandgefährdende Staubansammlungen in Sammelbehältern an Maschinen mindestens arbeitstäglich beseitigen), das gilt für Staub, nicht für Abfall oder heiße Späne. Das Arbeitsschutzgesetz regelt den Punkt nicht."
+     }
+    }
+   ],
+   "hinweise": [
+    "Vorschlag A: R198-M1 teilen: Abfall nur in nicht brennbaren, verschließbaren Behältern sammeln (nur für ölgetränkte Putzlappen TRGS 500 belegt) und Abstand zu heißen Teilen als fachliche Empfehlung ohne Fundstelle. R198-M2 als fachliche Empfehlung ohne Fundstelle führen.",
+    "Vorschlag B: Quelle ändern: Für M1 teilweise DGUV-Regel 109-009 Nr. 11.10.5 ('für brennbare Abfälle müssen verschließbare, nicht brennbare Behälter vorhanden sein') und für M2 nur nach Prüfung DGUV-Regel 100-500 Abschnitt 3.1 für Staub; 'nicht neben heißen Teilen' ohne Fundstelle belassen oder streichen. M1 teilen."
+   ],
+   "status": "offen",
+   "ohneFundstelle": []
+  }
+ ]
+}

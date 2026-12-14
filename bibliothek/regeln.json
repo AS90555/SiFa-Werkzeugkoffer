@@ -9043,32 +9043,44 @@
    {
     "id": "R197-M1",
     "art": "T",
-    "text": "Rutschhemmende Beläge oder Roste auf nassen Standflächen vorsehen"
+    "text": "Rutschhemmende Beläge oder Roste auf nassen Standflächen vorsehen",
+    "beleg": {
+     "quelle": "asr-a1-5",
+     "stelle": "Abschnitt 5 Abs. 1, Hinweis 2"
+    }
    },
    {
     "id": "R197-M2",
     "art": "O",
-    "text": "Nasse Stellen beseitigen oder kennzeichnen, Wasser ableiten"
+    "text": "Nasse Stellen beseitigen oder kennzeichnen, Wasser ableiten",
+    "fundstelle": "keine"
    },
    {
     "id": "R197-M3",
     "art": "P",
-    "text": "Rutschhemmende Sicherheitsschuhe"
+    "text": "Rutschhemmende Sicherheitsschuhe",
+    "fundstelle": "keine"
    }
   ],
   "quellen": [
    {
-    "id": "arbstaettv",
-    "stelle": null
-   },
-   {
     "id": "asr-a1-5",
-    "stelle": null
+    "stelle": "Abschnitt 5 Abs. 1, Hinweis 2; Abschnitt 6 Absatz 1, Hinweis 2"
    }
   ],
-  "verbindlichkeit": "pflicht",
-  "beleg": "offen",
-  "freigabe": "entwurf"
+  "verbindlichkeit": "vermutungswirkung",
+  "beleg": "geprueft",
+  "freigabe": "entwurf",
+  "belegstand": {
+   "lauf": "B013",
+   "datum": "2026-12-14",
+   "pruefungen": 2,
+   "fingerabdruck": "ed798f57a6eac3e2",
+   "ohneFundstelle": [
+    "R197-M2",
+    "R197-M3"
+   ]
+  }
  },
  {
   "id": "R198",

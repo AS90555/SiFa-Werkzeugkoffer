@@ -1,0 +1,13 @@
+{"paket":"P1","pruefer":"A","eintraege":[
+ {"id":"R197","aussagen":[
+  {"id":"R197-M1","urteil":"gedeckt","belege":[
+   {"datei":"ASR/ASR-A1-5.txt","stelle":"Abschnitt 5 Abs. 1, Hinweis 2","zitat":"Die ermittelten Teilbereiche sind dann dementsprechend dauerhaft oder temporär (z. B. mit Matten, Roste) auszurüsten."},
+   {"datei":"Gesetze-Verordnungen/ArbStaettV.txt","stelle":"Anhang Nr. 1.5 Abs. 2","zitat":"Sie müssen gegen Verrutschen gesichert, tragfähig, trittsicher und rutschhemmend sein."}]},
+  {"id":"R197-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ASR A1.5 und ArbStaettV nach beseitigen, kennzeichnen, Flüssigkeiten, Ablaufrinnen, ableiten. Beseitigen (Verunreinigungen) und Kennzeichnen (ASR A1.5 Abschnitt 4 Abs. 13) sind belegt, aber eine Pflicht, stehendes Wasser abzuleiten, steht nirgends; Ablaufrinnen und Gefälle werden nur als Gestaltung und Erleichterung beschrieben. Der Teil Wasser ableiten fehlt."},
+  {"id":"R197-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ASR A1.5, ArbStaettV und im ganzen Textordner nach rutschhemmende Sicherheitsschuhe, Schuhwerk, Fußschutz. ASR A1.5 erwähnt Schuhwerk nur als Einflussgröße bei der Prüfung der Rutschhemmung, verlangt aber keine Schuhe als Schutzmaßnahme."}],
+  "vorschlag":"R197-M2 teilen: (a) Verunreinigungen und Nässe, die zu Gefährdungen führen, unverzüglich beseitigen (ArbStaettV Anhang 1.5 Abs. 1 bzw. Nr. 5.1 Abs. 2; ASR A1.5 Reinigung), (b) nicht sofort beseitigbare Rutschstellen kennzeichnen (ASR A1.5 Abschnitt 4 Abs. 13). Wasser ableiten streichen oder als fachliche Empfehlung führen. R197-M3 als fachliche Empfehlung ohne Fundstelle führen."},
+ {"id":"R198","aussagen":[
+  {"id":"R198-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ArbSchG (brennbar, Abfall, Brand, erforderliche Maßnahmen) und im ganzen Textordner nach brennbarem Abfall, Behälter, Späne. ArbSchG enthält nur allgemeine Pflichten. TRGS 500 verlangt nicht brennbare, verschließbare Behälter nur für öl- oder lösemittelgetränkte Putzlappen und Abfälle, nicht für allgemeinen brennbaren Abfall oder Späne neben heißer Anlage. Der Teil nicht neben heißen Teilen abstellen steht nirgends."},
+  {"id":"R198-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ArbSchG und im Textordner nach Abfall, regelmäßig leeren, über Nacht, Arbeitsende. Keine Stelle verlangt, Behälter regelmäßig zu leeren oder Abfall nicht über Nacht an der Anlage zu lassen."}],
+  "vorschlag":"R198-M1 teilen: Abfall nur in nicht brennbaren, verschließbaren Behältern sammeln (nur für ölgetränkte Putzlappen TRGS 500 belegt) und Abstand zu heißen Teilen als fachliche Empfehlung ohne Fundstelle. R198-M2 als fachliche Empfehlung ohne Fundstelle führen."}
+]}
