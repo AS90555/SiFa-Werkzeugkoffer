@@ -9069,5 +9069,33 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R198",
+  "name": "Brennbarer Abfall im Sammelbehälter neben heißer Anlage",
+  "wenn": "m.brennbarer_abfall",
+  "entsteht": "Brennbarer Abfall oder heiße Späne sammeln sich in einem Behälter neben einer heißen Anlage und können sich entzünden",
+  "gefaehrdung": "g-brand-ex-stoff",
+  "massnahmen": [
+   {
+    "id": "R198-M1",
+    "art": "T",
+    "text": "Abfall in geschlossenen, nicht brennbaren Behältern sammeln und nicht neben heißen Teilen abstellen"
+   },
+   {
+    "id": "R198-M2",
+    "art": "O",
+    "text": "Behälter regelmäßig leeren, Abfall nicht über Nacht an der Anlage lassen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

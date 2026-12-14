@@ -1211,6 +1211,20 @@
    "merkmale": [
     "m.freigesetzt"
    ]
+  },
+  {
+   "id": "schaum_2k",
+   "name": "Zweikomponenten-Schaum (Dämmschaum), wird gespritzt",
+   "merkmale": [
+    "m.dichtstoff"
+   ]
+  },
+  {
+   "id": "abfallbehaelter_heiss",
+   "name": "Sammelbehälter mit brennbarem Abfall neben heißer Anlage",
+   "merkmale": [
+    "m.brennbarer_abfall"
+   ]
   }
  ],
  "vorgang": [
@@ -2494,6 +2508,13 @@
    "name": "Eis oder Glätte im Freien",
    "merkmale": [
     "u.eis"
+   ]
+  },
+  {
+   "id": "kundendruck",
+   "name": "Kunden oder Abholer warten und drängen auf schnelle Abfertigung",
+   "merkmale": [
+    "u.zeitdruck"
    ]
   }
  ]

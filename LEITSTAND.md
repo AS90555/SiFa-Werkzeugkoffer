@@ -1,6 +1,6 @@
 # Leitstand
 
-Stand nach R050 und Beleg-Lauf B012. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
+Stand nach R051 und Beleg-Lauf B012. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
 
 ## Als Nächstes fällig
 
@@ -20,16 +20,16 @@ Stand nach R050 und Beleg-Lauf B012. Diese Datei schreibt `node lernen/leitstand
 
 | Größe | Wert |
 | --- | --- |
-| Regeln | 198 |
+| Regeln | 199 |
 | Organisationspflichten | 20 |
 | Gefährdungen | 70 |
-| Stammdaten | 336 |
-| Wörterbuch | 343 |
-| Regeln doppelt belegt | 118 von 198 (60 %) |
+| Stammdaten | 339 |
+| Wörterbuch | 347 |
+| Regeln doppelt belegt | 118 von 199 (59 %) |
 | Regeln nur einfach geprüft | 0 |
 | Pflichten doppelt belegt | 20 von 20 |
 | Von Andre freigegeben | 100 Regeln, 20 Pflichten |
-| Freie Aufträge im Abdeckungsplan | 89 von 599 |
+| Freie Aufträge im Abdeckungsplan | 81 von 599 |
 
 ## Runden
 
@@ -85,6 +85,7 @@ Stand nach R050 und Beleg-Lauf B012. Diese Datei schreibt `node lernen/leitstand
 | R048 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 86 % | 31 von 36 | 34 | 16 | 5 | ja |
 | R049 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 88 % | 70 von 80 | 52 | 42 | 15 | ja |
 | R050 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 82 % | 36 von 44 | 30 | 12 | 6 | ja |
+| R051 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 84 % | 32 von 38 | 25 | 7 | 5 | ja |
 
 ## Beleg-Läufe
 

@@ -150,16 +150,6 @@
   ]
  },
  {
-  "thema": "Dämmschaum spritzen: Haut und Atemwege",
-  "seit": "R025",
-  "anlass": [
-   {
-    "kennung": "R025-06",
-    "stelle": "mit einer Mischung aus Schaum auf die Rohre gespritzt"
-   }
-  ]
- },
- {
   "thema": "Verbrennen an warmer Ofentür",
   "seit": "R026",
   "anlass": [
@@ -210,16 +200,6 @@
    {
     "kennung": "R030-07",
     "stelle": "die Decke ist niedrig"
-   }
-  ]
- },
- {
-  "thema": "Brand durch heiße ölgetränkte Späne im Sammelbehälter",
-  "seit": "R031",
-  "anlass": [
-   {
-    "kennung": "R031-07",
-    "stelle": "sie sind heiß und lang und sammeln sich in einem Behälter neben der Maschine"
    }
   ]
  },
@@ -718,6 +698,16 @@
    {
     "kennung": "R050-01",
     "stelle": "kippt ihn von Hand in den Zulauf"
+   }
+  ]
+ },
+ {
+  "thema": "Entzündung von Lösemittel-Reiniger und Schaumresten bei Zündquelle in der Nähe",
+  "seit": "R051",
+  "anlass": [
+   {
+    "kennung": "R051-02",
+    "stelle": "Neben dem Bock steht ein Kanister mit Reiniger"
    }
   ]
  }
