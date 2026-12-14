@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 13.12.2026. 79 von 197 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 14.12.2026. 80 von 199 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -558,3 +558,10 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Gefährdung:** Verätzung, Reizung oder Verkleben von Haut und Augen
 - **Maßnahmen:** Salz so einfüllen und ausbringen, dass es nicht aufstäubt oder aus Kopfhöhe herabfällt · Haut und Kleidung nach dem Streuen vom Salz reinigen, Hautschutz- und Reinigungsplan festlegen · Schutzbrille und geeignete Handschuhe beim Einfüllen und Nachstreuen tragen
 - **Genannte Quellen:** Gefahrstoffverordnung, PSA-Benutzungsverordnung, Arbeitsschutzgesetz
+
+## R198 Brennbarer Abfall im Sammelbehälter neben heißer Anlage
+
+- **Gilt, wenn:** Brennbarer Abfall oder Späne im Sammelbehälter neben einer heißen Anlage
+- **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
+- **Maßnahmen:** Abfall in geschlossenen, nicht brennbaren Behältern sammeln und nicht neben heißen Teilen abstellen · Behälter regelmäßig leeren, Abfall nicht über Nacht an der Anlage lassen
+- **Genannte Quellen:** Arbeitsschutzgesetz

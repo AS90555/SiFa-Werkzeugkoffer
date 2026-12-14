@@ -1,6 +1,6 @@
 # Maßnahmen ohne Fundstelle
 
-Stand 13.12.2026. 91 Maßnahmen. Beide Prüfer haben sie im Regelwerk gesucht und keine wörtliche Fundstelle gefunden. Die Regel selbst ist belegt; diese Maßnahmen stehen im Bericht als „fachliche Empfehlung, ohne Fundstelle“. Sie können trotzdem richtig sein. Je Zeile entscheidest du:
+Stand 14.12.2026. 93 Maßnahmen. Beide Prüfer haben sie im Regelwerk gesucht und keine wörtliche Fundstelle gefunden. Die Regel selbst ist belegt; diese Maßnahmen stehen im Bericht als „fachliche Empfehlung, ohne Fundstelle“. Sie können trotzdem richtig sein. Je Zeile entscheidest du:
 
 - **Erfahrung:** Die Maßnahme bleibt und wird als Empfehlung der Fachkraft gekennzeichnet.
 - **Streichen:** Die Maßnahme entfällt.
@@ -101,3 +101,5 @@ Antwort im Gespräch, zum Beispiel: „alle Erfahrung außer R14-M2 streichen“
 | R193-M3 | Zerbrochene Leuchtstofflampen und Altlampen | Schnittfeste Handschuhe und Schutzbrille beim Umgang mit Glasbruch | B012 |
 | R196-M2 | Drehender Erdbohrer am Traktor | Bohrer nur bei abgestelltem und gegen Wiederanlauf gesichertem Antrieb vom Lehm befreien, Personen außerhalb des Bohrbereichs halten | B012 |
 | R196-M3 | Drehender Erdbohrer am Traktor | Eng anliegende Kleidung tragen, keine losen Teile am Körper | B012 |
+| R197-M2 | Nasser Boden oder nasse Standfläche: Ausrutschen | Nasse Stellen beseitigen oder kennzeichnen, Wasser ableiten | B013 |
+| R197-M3 | Nasser Boden oder nasse Standfläche: Ausrutschen | Rutschhemmende Sicherheitsschuhe | B013 |
