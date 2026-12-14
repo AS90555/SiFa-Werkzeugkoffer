@@ -1,0 +1,18 @@
+{"id":"R050-02","name":"R050-02","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Sortierplatz Metallschrott","bereich":"Sortieren","personen":3,"umgebung":["aussen","witterung","fahrverkehr","laerm_umgebung","nasser_boden","zwangshaltung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["blech","rohr_rundmaterial","fahrzeugrad","druckgasflasche"]}]}],
+ "wuensche":[
+  {"text":"Kabel und Alufelgen in Kisten","fehlt":"Material für Schrottkabel; Alufelgen als Fahrzeugrad erfasst"},
+  {"text":"Zwischen den Stücken liegen manchmal alte Fässer ... bei den Fässern kann man nicht sehen, was drin war","fehlt":"Material für Fässer mit unbekanntem Inhalt (Restinhalt, Gefahrstoff unklar)"},
+  {"text":"Der Radlader kippt das Material auf eine große Betonfläche","fehlt":"Vorgang Abkippen durch Radlader an gemeinsamer Fläche; Fahrzeug nicht als Ausführung vorhanden"},
+  {"text":"Man greift tief in die Mulden und bückt sich ständig","fehlt":"Eigener Schritt für Greifen in Mulden; als Zwangshaltung erfasst"},
+  {"text":"Die Greifer am Container knallen, wenn Eisen auf Eisen fällt","fehlt":"Impulslärm als eigene Umgebung"}],
+ "maengel":[
+  {"text":"Handschuhe hängen an einem Haken, aber kaum jemand trägt sie","art":"psa","gegenstand":"Schutzhandschuhe"},
+  {"text":"bei den Fässern kann man nicht sehen, was drin war","art":"stoff_lagerung","gegenstand":"Fässer mit unbekanntem Inhalt"},
+  {"text":"Der Radlader fährt ständig über die Fläche, und man steht mittendrin.","art":"arbeitsweise","gegenstand":"Aufenthalt im Fahrbereich des Radladers"},
+  {"text":"Wenn es regnet, wird die Betonfläche glatt, die Pfützen stehen.","art":"weg_boden","gegenstand":"glatte Betonfläche bei Regen"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Dort sortiert man von Hand: Blech nach links, Rohre nach rechts, Kabel und Alufelgen in Kisten","sicher":true}]}

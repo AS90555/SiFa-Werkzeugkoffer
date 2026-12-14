@@ -1,0 +1,28 @@
+{"id":"R050-06","name":"R050-06","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Zweikomponenten-Lack auf Lösemittelbasis","material":"lack","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Einbrennofen für Kleinteile","bereich":"Einbrennofen in der Werkstatt","personen":2,"umgebung":["eng"],"angaben":{},
+  "schritte":[
+   {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"einbrennen","ausfuehrung":"halbautomat","material":["lack","daempfe_loesemittel"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["heisses_werkstueck"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"schaber","material":["lackreste"]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Ofen wird auf etwa 180 Grad aufgeheizt, die Temperatur steht am Regler vorne.","fehlt":"Keine Angabe für Ofentemperatur in den Stammdaten"},
+  {"text":"Gerüstet wird am Anfang der Schicht, dann wird der Temperaturschalter eingestellt.","fehlt":"Rüsten am Ofen ist kein Sonderbetrieb an einer Anlage; nur Temperatur einstellen, deshalb kein Schritt"},
+  {"text":"vorne hat er eine Klappe mit Griff","fehlt":"Bauart des Kammerofens (Klappe, Griff) ist keine Ausführung; Halbautomat nur ungefähr gewählt"},
+  {"text":"im Raum nebenan läuft der Kompressor","fehlt":"Kein Lärm ausdrücklich genannt, deshalb keine Umgebung Lärm gewählt"},
+  {"text":"Nach dem Einbrennen zieht der Kollege die Bleche mit Handschuhen heraus","fehlt":"Die Bleche als Ganzes sind kein eigenes Material; heißes Werkstück gewählt"}
+ ],
+ "maengel":[
+  {"text":"Gelüftet wird über einen kleinen Abzug über dem Ofen, der aber nicht immer läuft.","art":"lueftung","gegenstand":"Abzug über dem Ofen"},
+  {"text":"Die Abstellfläche vor dem Ofen ist eng, Kisten stehen im Weg.","art":"weg_boden","gegenstand":"Fläche vor dem Ofen"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"der Kollege schiebt sie mit einem Handwagen an den Ofen","sicher":true},
+  {"schritt":2,"stelle":"legt sie von Hand in die Kammer","sicher":true},
+  {"schritt":3,"stelle":"Der Ofen wird auf etwa 180 Grad aufgeheizt; Der Lack ist ein Zweikomponenten-Lack auf Lösemittelbasis, und der Geruch hängt im ganzen Raum","sicher":false},
+  {"schritt":4,"stelle":"zieht der Kollege die Bleche mit Handschuhen heraus, die sind noch sehr heiß, man sieht den Dampf","sicher":true},
+  {"schritt":5,"stelle":"Gereinigt wird einmal in der Woche, das macht der Lackierer selbst, die Lackreste aus den Kammern kratzt er ab","sicher":true}
+ ]}

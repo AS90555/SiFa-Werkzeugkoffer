@@ -1,0 +1,115 @@
+{
+ "id": "R050-05",
+ "name": "R050-05",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Kühlschmierstoff",
+   "material": "kuehlschmierstoff",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Probelauf mit Kundenabnahme an der Sondermaschine",
+   "bereich": "Probelauf mit Kundenabnahme",
+   "personen": 6,
+   "umgebung": [
+    "betriebsfremde",
+    "laerm_umgebung",
+    "boden"
+   ],
+   "angaben": {
+    "last_kg": 30
+   },
+   "schritte": [
+    {
+     "vorgang": "probelauf",
+     "material": [
+      "nebel_aerosol",
+      "kuehlschmierstoff"
+     ],
+     "ausfuehrung": "halbautomat"
+    },
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": [
+      "metallwerkstueck"
+     ]
+    },
+    {
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler",
+     "material": [
+      "metallspaene"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Linearachsen fahren mit ordentlich Kraft.",
+   "fehlt": "Kein Material oder keine Umgebung für kraftvoll fahrende Achsen (Quetsch- und Stoßgefahr)"
+  },
+  {
+   "text": "Rüsten und Reinigen macht der Maschinenführer",
+   "fehlt": "Das Protokoll sagt nicht, was dabei an der Maschine getan wird; deshalb kein Schritt Sonderbetrieb"
+  },
+  {
+   "text": "für die Einstellarbeiten ist sie oft offen",
+   "fehlt": "Einstellarbeiten bei offener Schutztür: Vorgang mit Maschine in Betrieb und offener Einhausung fehlt"
+  },
+  {
+   "text": "Kabel liegen quer über den Boden zu einem mobilen Schaltschrank",
+   "fehlt": "Material für mobilen Schaltschrank mit Kabeln am Boden passt nur ungefähr (Kabel im Arbeitsbereich)"
+  },
+  {
+   "text": "zwei oder drei Leute vom Kunden dabei, und von uns sind zwei bis drei Leute da",
+   "fehlt": "Personenzahl schwankt zwischen vier und sechs; höchster Wert eingetragen"
+  },
+  {
+   "text": "startet man die Anlage von Hand über das Bedienpanel und fährt mehrere Zyklen nacheinander",
+   "fehlt": "Keine Ausführung für Sondermaschine mit Anlauf von Hand; Halbautomat nur ungefähr gewählt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Schutzeinhausung hat eine Tür mit Verriegelung, aber für die Einstellarbeiten ist sie oft offen",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutztür der Einhausung"
+  },
+  {
+   "text": "Kabel liegen quer über den Boden zu einem mobilen Schaltschrank",
+   "art": "elektrik",
+   "gegenstand": "Kabel zum mobilen Schaltschrank"
+  },
+  {
+   "text": "Die Späne vom Bearbeitungsvorgang liegen teilweise auf dem Boden",
+   "art": "weg_boden",
+   "gegenstand": "Boden an der Maschine"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "startet man die Anlage von Hand über das Bedienpanel und fährt mehrere Zyklen nacheinander; Kühlschmierstoffanlage läuft mit, der Nebel ist zu riechen",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Die Werkstücke aus Stahl, bis etwa dreißig Kilogramm, werden per Hand mit einem Hebezeug eingelegt",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "die Spanwanne wird mit dem Gabelstapler geleert",
+   "sicher": true
+  }
+ ]
+}

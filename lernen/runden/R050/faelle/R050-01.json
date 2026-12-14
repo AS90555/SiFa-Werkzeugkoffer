@@ -1,0 +1,112 @@
+{
+ "id": "R050-01",
+ "name": "R050-01",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Wartung Kühlturm auf dem Hallendach",
+   "bereich": "Instandhaltung",
+   "personen": 2,
+   "umgebung": [
+    "aussen",
+    "witterung",
+    "eis",
+    "treppe"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter",
+     "material": []
+    },
+    {
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "hochdruckreiniger",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "einmal im Monat wird das Becken mit einem Behälter Chemie behandelt, kippt ihn von Hand in den Zulauf",
+   "fehlt": "Material für Wasserbehandlungschemie (Biozid, Algenmittel) fehlt; Art des Stoffs unbekannt"
+  },
+  {
+   "text": "hebt man schwere Kunststoffplatten von Hand heraus, die Platten sind nass und glatt",
+   "fehlt": "Material für Kunststoff-Einbauten (Füllkörper, Platten); Gewicht nicht genannt"
+  },
+  {
+   "text": "Das Wasser im Becken steht offen, man sieht darin Algen und Ablagerungen",
+   "fehlt": "Material für Kühlwasser mit Biofilm und Krankheitserregern (Legionellen)"
+  },
+  {
+   "text": "Gereinigt wird der Turm mit dem Hochdruckreiniger",
+   "fehlt": "Material für Kühlturm als Anlage ist unklar; Reinigen mit Hochdruck mit Nebel aus Kühlwasser"
+  },
+  {
+   "text": "Zum Wechseln von Düsen und Füllkörpern",
+   "fehlt": "Eigener Schritt für Düsen- und Füllkörperwechsel am Kühlturm; hier nur als Handhaben erfasst"
+  },
+  {
+   "text": "einem Behälter Chemie behandelt",
+   "fehlt": "Stoff ohne passendes Material (Art unbekannt), daher nicht unter stoffe eingetragen"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Ventilatoren oben sind mit einem Gitter abgedeckt, eine Ecke davon ist verbogen.",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzgitter am Ventilator"
+  },
+  {
+   "text": "Der Schaltkasten für den Ventilatormotor hängt außen an der Wand, die Tür schließt nicht richtig.",
+   "art": "elektrik",
+   "gegenstand": "Schaltkasten Ventilatormotor"
+  },
+  {
+   "text": "dabei liegt der Schlauch oft auf der Treppe",
+   "art": "weg_boden",
+   "gegenstand": "Hochdruckschlauch auf der Treppe"
+  },
+  {
+   "text": "Eine Absperrung um den Bereich unten gibt es nicht."
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "man steigt über eine Stahltreppe und dann über eine Leiter nach oben",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "kippt ihn von Hand in den Zulauf",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "hebt man schwere Kunststoffplatten von Hand heraus",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Gereinigt wird der Turm mit dem Hochdruckreiniger",
+   "sicher": false
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{"id":"R050-08","name":"R050-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Zählerschrank im Altbaukeller erneuern","bereich":"Altbaukeller","personen":2,"umgebung":["dunkel","boden","treppe","eng"],"angaben":{},
+  "schritte":[
+   {"vorgang":"elektroarbeiten","ausfuehrung":"von_hand","material":["elektrische_anlage"]},
+   {"vorgang":"bohren_stein","ausfuehrung":"handmaschine","material":["stein_komposit"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand"}
+  ]}],
+ "wuensche":[
+  {"text":"Die Kabel sind zum Teil alt, mit Stoffummantelung.","fehlt":"Altes Kabel mit Stoffummantelung ist kein Material; Schaden nicht beschrieben, deshalb nicht als beschädigte Leitung eingetragen"},
+  {"text":"Der Keller ist feucht, an der Wand läuft Wasser herunter, und an der Decke tropft es an einer Stelle.","fehlt":"Feuchte und Tropfwasser im Arbeitsbereich: keine passende Umgebung (nasser Boden ist nicht genannt)"},
+  {"text":"Das Material wird über sie getragen. Der alte Zähler wird ausgebaut und per Hand zum Container getragen.","fehlt":"Kein Material für Zähler und Installationsmaterial; Schritt Tragen ohne Material"},
+  {"text":"der Monteur rüstet und räumt selbst auf","fehlt":"Rüsten und Aufräumen ohne Beschreibung der Tätigkeit; kein Schritt"},
+  {"text":"Der Elektriker schaltet über den Hauptschalter draußen ab","fehlt":"Freischalten, Sichern und Spannungsprüfen als eigene Arbeitsschritte mit Gefährdung durch Rückspannung nicht abgebildet; unter Arbeiten an elektrischen Anlagen zusammengefasst"},
+  {"text":"Die Löcher in die Ziegelwand macht ein Bohrhammer","fehlt":"Ziegelwand: Material Mauerwerk fehlt, Stein oder Beton als Näherung gewählt"}
+ ],
+ "maengel":[
+  {"text":"Der Elektriker schaltet über den Hauptschalter draußen ab, aber nicht alles ist beschriftet.","art":"organisation","gegenstand":"Kennzeichnung der Zuleitungen und Schalter"},
+  {"text":"Das Licht ist eine einzelne Glühbirne an einem Kabel.","art":"beleuchtung","gegenstand":"Beleuchtung im Keller"},
+  {"text":"Werkzeug liegt auf dem Boden, Schraubendreher und Abisolierzangen.","art":"weg_boden","gegenstand":"Boden im Arbeitsbereich"},
+  {"text":"der Staub liegt danach auf dem Boden und in der Luft, Kalk und Mauerstaub","art":"lueftung","gegenstand":"Staubbelastung ohne Absaugung"},
+  {"text":"Der Keller ist feucht, an der Wand läuft Wasser herunter, und an der Decke tropft es an einer Stelle.","gegenstand":"Feuchtigkeit und Tropfwasser im Arbeitsbereich"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Elektriker schaltet über den Hauptschalter draußen ab; Die Zuleitungen werden gesichert und mit dem Spannungsprüfer kontrolliert","sicher":true},
+  {"schritt":2,"stelle":"Die Löcher in die Ziegelwand macht ein Bohrhammer","sicher":false},
+  {"schritt":3,"stelle":"Der alte Zähler wird ausgebaut und per Hand zum Container getragen; das Material wird über die Treppe getragen","sicher":true}
+ ]}

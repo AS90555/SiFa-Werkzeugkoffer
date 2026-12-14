@@ -1,0 +1,139 @@
+{
+ "id": "R050-04",
+ "name": "R050-04",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "rotes Prüfmittel (Eindringmittel)",
+   "material": "spruehdose",
+   "sdb": null,
+   "h": []
+  },
+  {
+   "id": "s2",
+   "name": "Entwickler",
+   "material": "spruehdose",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Labor Farbeindringprüfung und Dunkelkammer",
+   "bereich": "Werkstoffprüfung",
+   "personen": 1,
+   "umgebung": [
+    "alleinarbeit",
+    "dunkel",
+    "stickig",
+    "fluchtweg_verstellt",
+    "boden"
+   ],
+   "angaben": {
+    "last_kg": 30
+   },
+   "schritte": [
+    {
+     "vorgang": "spruehen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "spruehdose",
+      "daempfe_loesemittel"
+     ]
+    },
+    {
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "uv_strahler"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallwerkstueck"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Zum Entwickeln und Abwischen nimmt man Papiertücher, die danach im Eimer neben dem Waschbecken landen",
+   "fehlt": "Material für lösemittelgetränkte Papiertücher; Schritt Abwischen nicht eindeutig zuordenbar"
+  },
+  {
+   "text": "Auf der Ablage stehen Flaschen mit Reinigern",
+   "fehlt": "Reinigerart unbekannt, kein passendes Material"
+  },
+  {
+   "text": "Die Prüfung macht eine Person allein",
+   "fehlt": "Alleinarbeit außer Ruf- und Sichtweite nicht ausdrücklich genannt"
+  },
+  {
+   "text": "Die Teile wiegen zwischen fünf und dreißig Kilo",
+   "fehlt": "Angabe Last je Griff als Höchstwert 30 kg eingetragen; Griffe je Stunde nicht genannt"
+  },
+  {
+   "text": "Man sprüht ein rotes Prüfmittel auf das Teil, lässt es einwirken, wischt ab und sprüht einen Entwickler drauf",
+   "fehlt": "Eigener Vorgang Eindringprüfung; als Aufsprühen und Prüfen erfasst"
+  },
+  {
+   "text": "Flaschen mit Reinigern, die Etiketten sind teilweise abgegangen",
+   "fehlt": "Stoff ohne passendes Material (Reinigerart unbekannt), daher nicht unter stoffe eingetragen"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Sprühdosen stehen offen auf dem Tisch",
+   "art": "stoff_lagerung",
+   "gegenstand": "offene Sprühdosen"
+  },
+  {
+   "text": "Flaschen mit Reinigern, die Etiketten sind teilweise abgegangen",
+   "art": "organisation",
+   "gegenstand": "Kennzeichnung der Reinigerflaschen"
+  },
+  {
+   "text": "Kabel quer über dem Boden",
+   "art": "elektrik",
+   "gegenstand": "Kabel der UV-Lampe auf dem Boden"
+  },
+  {
+   "text": "Das Licht im Raum ist aus, man arbeitet mit Taschenlampe.",
+   "art": "beleuchtung",
+   "gegenstand": "Raumbeleuchtung"
+  },
+  {
+   "text": "Eine Lüftung gibt es nicht, nur die Tür geht auf den Flur.",
+   "art": "lueftung",
+   "gegenstand": "Lüftung im Labor"
+  },
+  {
+   "text": "Eine Notdusche ist ein paar Schritte entfernt, die Zugangsbahn ist mit Kisten verstellt.",
+   "art": "rettung_verstellt",
+   "gegenstand": "Zugang zur Notdusche"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Man sprüht ein rotes Prüfmittel auf das Teil ... sprüht einen Entwickler drauf",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "dort wird mit einer UV-Lampe geprüft",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "werden von Hand auf den Prüftisch gehoben",
+   "sicher": true
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{"id":"R050-03","name":"R050-03","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kühlschmiermittel","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Mehrspindelautomaten mit Spänecontainer","bereich":"Drehteilefertigung","personen":1,"umgebung":["stickig","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"maschine_bedienen","ausfuehrung":"vollautomat","material":["stahlprofil","kuehlschmierstoff","nebel_aerosol"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"leiter","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Stangenmaterial aus Stahl und Messing","fehlt":"Material für Messingstangen; nur Stahlprofil erfasst"},
+  {"text":"Ein Förderband bringt die Teile zur Kiste, der Greifer zieht Stangen nach","fehlt":"Kein eigener Schritt, da niemand am Förderband arbeitet"},
+  {"text":"Die Späne fallen in einen Container neben der Maschine","fehlt":"Schritt Späne abfahren oder Container leeren wird nicht beschrieben"},
+  {"text":"Die Hallenluft ist warm, die Fenster sind zu.","fehlt":"Umgebung warme Halle ohne Lüftung nur als stickig erfasst"},
+  {"text":"dabei hört man das ständige Klappern","fehlt":"Lärm nicht ausdrücklich als laut beschrieben, daher keine Umgebung Lärm"}],
+ "maengel":[
+  {"text":"die Tür ist mit einem Schalter gesichert, den man aber mit einem Stück Holz überbrückt hat","art":"schutzeinrichtung","gegenstand":"Türschalter der Schutzhaube"},
+  {"text":"dafür beugt er sich über die laufende Spindel","art":"arbeitsweise","gegenstand":"Eingriff an der laufenden Spindel"},
+  {"text":"der Container ist bis oben voll, und die Späne liegen rund um den Container auf dem Boden, teils ölig","art":"weg_boden","gegenstand":"Späne und Öl am Boden"},
+  {"text":"Das Kühlschmiermittel spritzt, es riecht stark und liegt als Nebel in der Halle.","art":"lueftung","gegenstand":"Kühlschmierstoffnebel in der Halle"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Ein Mann bedient zwei Maschinen","sicher":true},
+  {"schritt":2,"stelle":"er wechselt die Werkzeuge und stellt die Vorschubeinrichtung ein, dafür beugt er sich über die laufende Spindel","sicher":true},
+  {"schritt":3,"stelle":"Zum Wechseln der Werkzeuge stellt sich der Maschinenführer bei jedem Durchgang auf eine Trittleiter","sicher":true}]}
