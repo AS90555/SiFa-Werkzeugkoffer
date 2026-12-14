@@ -1,0 +1,17 @@
+{"id":"R051-02","name":"R051-02","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Reiniger (Lösemittel) für den Schlauch","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Wandelemente ausschäumen","bereich":"Fertigungshalle, Ausschäumen der Wandelemente","personen":1,"umgebung":["kalt","zwangshaltung","boden"],"angaben":{"griffe_tag":30},
+  "schritte":[
+   {"vorgang":"spruehen","ausfuehrung":"handmaschine","material":[]},
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":[]}]}],
+ "wuensche":[
+  {"text":"Zweikomponenten-Schaum, der nach wenigen Sekunden aufschäumt","fehlt":"Material für Zweikomponenten-Schaum (kein Klebstoff); Stoff nicht eintragbar, da kein Material passt"},
+  {"text":"mit einer Pistole an einem Schlauch, der von einem Dosiergerät kommt","fehlt":"Ausführung Pistole an Dosiergerät; handgeführte Maschine nur nächstliegend"},
+  {"text":"Fertige Elemente schiebt man mit dem Stapler weiter","fehlt":"Material Wandelement (beplankter Holzrahmen, drei Meter)"},
+  {"text":"Ein Kanister mit Reiniger, ein Lösemittel für den Schlauch","fehlt":"Schritt Schlauch reinigen ist nicht beschrieben; Antriebsart des Staplers unbekannt"},
+  {"text":"Rüsten und Reinigen übernimmt der Schichtleiter am Gerät","fehlt":"Kein Vorgang beschrieben, daher kein Schritt"}],
+ "maengel":[
+  {"text":"Abgedeckt ist nichts, die Schaumreste fallen auf den Boden","art":"weg_boden","gegenstand":"Boden mit Schaumresten"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Den Schaum spritzt man von oben in die Hohlräume","sicher":false},
+  {"schritt":2,"stelle":"Fertige Elemente schiebt man mit dem Stapler weiter, etwa dreißig am Tag","sicher":true}]}

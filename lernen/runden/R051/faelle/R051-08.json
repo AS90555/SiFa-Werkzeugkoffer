@@ -1,0 +1,26 @@
+{"id":"R051-08","name":"R051-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Bandtrockner Wartung","bereich":"Trocknung","personen":2,"umgebung":["gefahrbereich","laerm_umgebung","hitze","boden","zeitdruck"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"nachlauf_antrieb","material":["anlage","beheizte_flaeche"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["holzstaub","anlage"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","holzstaub"]}
+  ]}],
+ "wuensche":[
+  {"text":"Gearbeitet wird auf einem Gerüst oder einer Leiter","fehlt":"Unklar ob Gerüst oder Leiter; Schritt Arbeiten in der Höhe nicht angelegt"},
+  {"text":"Zum Werkzeug gehört ein Druckluftschlauch, mit dem der Staub ausgeblasen wird","fehlt":"Ausführung Druckluftschlauch fehlt; von Hand gewählt"},
+  {"text":"wenn die Produktion läuft, muss die Anlage oft nachts gewartet werden","fehlt":"Nachtarbeit mit zwei Personen, keine passende Umgebung (nachtdienst_allein gilt für eine Person)"},
+  {"text":"Der Schaltschrank hängt am Gerüst, die Kabel liegen teils offen über dem Boden","fehlt":"Kein Schritt dazu; Mangel notiert"}
+ ],
+ "maengel":[
+  {"text":"Die Anlage wird nicht stillgesetzt, nur der Hauptschalter am Pult wird heruntergedreht, das Band läuft aber nach","art":"arbeitsweise","gegenstand":"Wartung ohne Stillsetzen, Nachlauf des Bandes"},
+  {"text":"Die Kabel liegen teils offen über dem Boden","art":"elektrik","gegenstand":"Kabel am Schaltschrank"},
+  {"text":"Im Inneren liegt Staub und Spanreste auf dem Boden und an den Walzen","art":"weg_boden","gegenstand":"Staub und Spanreste im Trockner"},
+  {"text":"Zum Werkzeug gehört ein Druckluftschlauch, mit dem der Staub ausgeblasen wird","art":"arbeitsweise","gegenstand":"Staub ausblasen"},
+  {"text":"Eine Absaugung für den Staub gibt es am Auslauf, nicht am Einlauf","art":"lueftung","gegenstand":"Absaugung am Einlauf"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Wartung machen zwei Leute aus der Instandhaltung ... das Band läuft aber nach","sicher":true},
+  {"schritt":2,"stelle":"Druckluftschlauch, mit dem der Staub ausgeblasen wird","sicher":true},
+  {"schritt":3,"stelle":"Die Reinigung macht die Instandhaltung einmal im Monat","sicher":false}
+ ]}

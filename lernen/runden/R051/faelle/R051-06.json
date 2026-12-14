@@ -1,0 +1,23 @@
+{"id":"R051-06","name":"R051-06","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Lager Warenausgabe","bereich":"Lager","personen":2,"umgebung":["lager","fahrverkehr","betriebsfremde","boden"],"angaben":{"last_kg":70},
+  "schritte":[
+   {"vorgang":"lagern_regal","ausfuehrung":"gabelstapler","material":["fensterelement"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["fensterelement"]}
+  ]}],
+ "wuensche":[
+  {"text":"Abholer kommen meist zwei bis drei Personen pro Stunde","fehlt":"Keine Zahl der Griffe je Stunde genannt; griffe_h nicht eingetragen"},
+  {"text":"wer gerade frei ist, übernimmt die Ausgabe am Schalter","fehlt":"Vorgang Ausgabe, Auskunft am Schalter fehlt"},
+  {"text":"Die Abholer ... wollen ihre Ware schnell mitnehmen","fehlt":"Zeitdruck der Beschäftigten nicht ausdrücklich genannt, Umgebung nicht gewählt"},
+  {"text":"Die Ladestation für den Stapler ist im Nebenraum, das Kabel liegt quer über den Boden","fehlt":"Vorgang Stapler laden fehlt"}
+ ],
+ "maengel":[
+  {"text":"Der Stapler fährt durch denselben Gang, in dem die Kunden mit ihren Wagen stehen. Einen Warnhinweis oder eine Absperrung gibt es nicht","art":"arbeitsweise","gegenstand":"Staplerverkehr im Kundengang ohne Absperrung"},
+  {"text":"Die Ware steht teils auf dem Boden, weil das Gestell voll ist","art":"last_ungesichert","gegenstand":"Fenster auf dem Boden abgestellt"},
+  {"text":"das Kabel liegt quer über den Boden","art":"elektrik","gegenstand":"Ladekabel der Staplerladestation"},
+  {"text":"Der Boden ist am Tor feucht, dort liegt oft Schmutz vom Hof","art":"weg_boden","gegenstand":"Boden am Tor"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Ware wird vom Lagerarbeiter mit dem Gabelstapler vom Regal auf eine Bereitstellungsfläche neben dem Tor gesetzt","sicher":true},
+  {"schritt":2,"stelle":"dann von Hand auf die Kundenwagen gehoben; einzelne wiegen über siebzig Kilogramm","sicher":true}
+ ]}

@@ -1,0 +1,27 @@
+{"id":"R051-07","name":"R051-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Heißdrahtstation Schaumstoff","bereich":"Schaumstoffzuschnitt","personen":1,"umgebung":["werkstatt"],"angaben":{"last_kg":20},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"schneiden","ausfuehrung":"stationaer_handvorschub","material":["prozessrauch"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"schneidzange","material":["anlage","heisses_maschinenteil"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Blöcke aus Polyurethan-Schaum, ein Block wiegt um die zwanzig Kilo, wird von Hand auf den Tisch gehoben","fehlt":"Material Schaumstoffblock fehlt"},
+  {"text":"Schneidtisch mit gespanntem Draht, der über einen Trafo heiß wird","fehlt":"Ausführung Heißdraht-Schneidtisch fehlt; stationär mit Handvorschub ersatzweise gewählt, Handführung nicht ausdrücklich genannt"},
+  {"text":"Der Abfall liegt in einer Kiste neben dem Tisch; die Kiste wird einmal am Tag geleert","fehlt":"Vorgang Abfall sammeln und entsorgen fehlt"},
+  {"text":"Das Reinigungsmittel steht im Regal darüber","fehlt":"Reinigungsmittel nicht benannt, kein Gefahrstoff genannt; nicht unter Stoffe"},
+  {"text":"Eine Absaugung gibt es nicht, der Ventilator an der Decke ist ausgefallen. Das Fenster ist im Sommer offen, im Winter zu","fehlt":"Stickige Luft nicht ausdrücklich genannt; Umgebung stickig nicht gewählt"}
+ ],
+ "maengel":[
+  {"text":"Eine Absaugung gibt es nicht","art":"lueftung","gegenstand":"Absaugung am Schneidtisch"},
+  {"text":"der Ventilator an der Decke ist ausgefallen","art":"lueftung","gegenstand":"Deckenventilator"},
+  {"text":"Der Draht wird bei Bedarf mit einer Zange nachgespannt, während er noch warm ist","art":"arbeitsweise","gegenstand":"Nachspannen des warmen Drahts"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"ein Block wiegt um die zwanzig Kilo und wird von Hand auf den Tisch gehoben","sicher":true},
+  {"schritt":2,"stelle":"Beim Schneiden entsteht ein dünner Rauch mit starkem Geruch","sicher":false},
+  {"schritt":3,"stelle":"Der Draht wird bei Bedarf mit einer Zange nachgespannt, während er noch warm ist","sicher":false},
+  {"schritt":4,"stelle":"Der Schneidetisch wird am Ende der Schicht mit einem Lappen abgewischt","sicher":false}
+ ]}

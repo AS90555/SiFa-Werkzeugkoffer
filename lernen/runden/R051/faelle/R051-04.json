@@ -1,0 +1,17 @@
+{"id":"R051-04","name":"R051-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Bereitschaftsdienst Instandhaltung nachts","bereich":"Werkstatt der Instandhaltung","personen":1,"umgebung":["nachtdienst_allein","alleinarbeit","dunkel","kalt","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"elektroarbeiten","ausfuehrung":"von_hand","material":["elektrische_anlage"]}]}],
+ "wuensche":[
+  {"text":"Die Kabeltrommel liegt auf einer Ölpfütze; die Handlampe hängt an einem langen Kabel","fehlt":"Material und Vorgang dazu sind nicht beschrieben"},
+  {"text":"nimmt am Schaltschrank die Spannung weg","fehlt":"Ausführung für Freischalten von Hand nicht eigens vorhanden; von_hand nächstliegend"}],
+ "maengel":[
+  {"text":"Die Kabeltrommel liegt auf einer Ölpfütze neben der Drehmaschine","art":"elektrik","gegenstand":"Kabeltrommel auf Ölpfütze"},
+  {"text":"Die Halle ist zu drei Vierteln dunkel","art":"beleuchtung","gegenstand":"Hallenbeleuchtung"},
+  {"text":"ein Handy hat die Person nicht, und einen festen Rundgang gibt es nicht","art":"notfall","gegenstand":"Notruf und Überwachung bei Alleinarbeit"},
+  {"text":"Die Anleitung für den Notfall hängt an der Tür, ist aber verblasst","art":"organisation","gegenstand":"Notfallanleitung"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"fährt zu einer Störung an einer Anlage, sucht dort allein den Fehler","sicher":true},
+  {"schritt":2,"stelle":"nimmt am Schaltschrank die Spannung weg","sicher":true}]}

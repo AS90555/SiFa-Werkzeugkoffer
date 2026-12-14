@@ -1,0 +1,22 @@
+{"id":"R051-01","name":"R051-01","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Sandfang räumen","bereich":"Sandfang hinter der Halle","personen":2,"umgebung":["aussen","bodenoeffnung"],"angaben":{"einstieg":true,"last_kg":25},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["abwasser","metallspaene","oel_schmierstoff","faulgas"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["abwasser"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"hochdruckreiniger","material":[]}]}],
+ "wuensche":[
+  {"text":"Der Schlamm riecht faulig; ein Gasmessgerät liegt nicht bereit","fehlt":"Ob Faulgas wirklich auftritt, steht nicht im Protokoll; als Material eingetragen, Unsicherheit"},
+  {"text":"einer steht unten im etwa zweieinhalb Meter tiefen Betonschacht","fehlt":"Umgebung für Einstieg in einen Schacht (Behälter ohne Silo); nur Bodenöffnung gewählt"},
+  {"text":"Der volle Eimer wiegt etwa zwanzig bis fünfundzwanzig Kilo","fehlt":"Angabe als Spanne; obere Grenze 25 eingetragen"},
+  {"text":"Nach dem Räumen spritzt man die Schaufeln mit dem Hochdruckreiniger ab","fehlt":"Material für Schaufeln und Schlammreste beim Abspritzen"},
+  {"text":"Die Arbeit macht man etwa zweimal im Jahr, wenn die Anlage steht","fehlt":"Angabe zur Häufigkeit und zum Stillsetzen der Anlage"}],
+ "maengel":[
+  {"text":"Eine Leiter ist fest eingebaut, aber an der Oberkante verbogen und rostig","art":"absturzsicherung","gegenstand":"Einbauleiter im Schacht"},
+  {"text":"Ein Gasmessgerät liegt nicht bereit","gegenstand":"Gasmessgerät"},
+  {"text":"auch eine Belüftung gibt es nicht","art":"lueftung","gegenstand":"Belüftung des Schachts"},
+  {"text":"Ein Warnschild am Deckel fehlt","art":"organisation","gegenstand":"Warnschild am Deckel"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"einer steht unten und schaufelt den grauen, schweren Schlamm in einen Eimer","sicher":false},
+  {"schritt":2,"stelle":"der andere zieht den Eimer am Seil hoch und kippt ihn in eine Mulde","sicher":true},
+  {"schritt":3,"stelle":"spritzt man die Schaufeln mit dem Hochdruckreiniger ab","sicher":false}]}
