@@ -1,0 +1,156 @@
+{
+ "lauf": "B014",
+ "paket": "P1",
+ "pruefer": "B",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R199",
+   "fingerabdruck": "fb41dc7e21676ecb",
+   "name": "Anlage mit Netzspannung im Gehäuse bei nassem Boden",
+   "gilt_wenn": "(Nasser Boden oder stehendes Wasser am Arbeitsplatz) UND (Anlage mit Netzspannung hinter Abdeckung oder im Sockel: Hand im Gehäuse, zum Beispiel Zapfsäule, Verteiler, Schaltschrank)",
+   "entsteht": "Nasser Boden und eine Hand im geöffneten Gehäuse erhöhen die Gefahr eines Stromschlags",
+   "gefaehrdung": "Elektrischer Schlag, Störlichtbogen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R199-M1",
+     "text": "Anlage vor Arbeiten im Gehäuse freischalten, gegen Wiedereinschalten sichern und Spannungsfreiheit feststellen"
+    },
+    {
+     "id": "R199-M2",
+     "text": "Arbeiten an elektrischen Teilen nur durch Elektrofachkräfte oder unterwiesene Personen; bei nassem Boden trockene, isolierende Standfläche schaffen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "dguv-v3",
+     "titel": "DGUV Vorschrift 3 Elektrische Anlagen und Betriebsmittel",
+     "stufe": "pflicht",
+     "textdateien": [
+      "DGUV/DGUV-Vorschrift-3_Elektrische-Anlagen-und-Betriebsmittel.txt"
+     ]
+    },
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R200",
+   "fingerabdruck": "59a01a563e9ffaec",
+   "name": "Knappe oder mündliche Schichtübergabe",
+   "gilt_wenn": "Schichtwechsel mit nur mündlicher oder knapper Übergabe",
+   "entsteht": "Wichtige Hinweise zu Störungen, gesperrten Anlagen oder Gefahren gehen beim Schichtwechsel verloren",
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R200-M1",
+     "text": "Schichtübergabe schriftlich festhalten (Übergabebuch) mit Störungen, gesperrten Anlagen und offenen Arbeiten"
+    },
+    {
+     "id": "R200-M2",
+     "text": "Ausreichend Zeit für die Übergabe einplanen und den Ablauf allen Beschäftigten bekannt machen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    },
+    {
+     "id": "dguv-v1",
+     "titel": "DGUV Vorschrift 1 Grundsätze der Prävention",
+     "stufe": "pflicht",
+     "textdateien": [
+      "DGUV/DGUV-Vorschrift-1_Grundsaetze-der-Praevention.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R201",
+   "fingerabdruck": "4bd491f3609d9c5c",
+   "name": "Handwinde: Last mit Körperkraft hochkurbeln",
+   "gilt_wenn": "Handwinde oder Handkurbel mit Seil: Last wird mit Körperkraft hochgekurbelt",
+   "entsteht": "Wiederholtes Hochkurbeln gefüllter Eimer oder Kübel mit Körperkraft belastet Schultern und Rücken",
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R201-M1",
+     "text": "Motorisierte Winde oder Hebehilfe mit passender Übersetzung einsetzen; Eimer nicht voll füllen"
+    },
+    {
+     "id": "R201-M2",
+     "text": "Zu zweit im Wechsel arbeiten und Pausen einplanen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "lasthandhabv",
+     "titel": "Lastenhandhabungsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/LasthandhabV.txt"
+     ]
+    },
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R202",
+   "fingerabdruck": "b5abe152b2425855",
+   "name": "Kohlenmonoxid aus Abgasen im geschlossenen Raum",
+   "gilt_wenn": "Abgas aus Verbrennung im geschlossenen Raum: Kohlenmonoxid",
+   "entsteht": "Abgase aus Motor oder Feuerung sammeln sich in einem Raum ohne ausreichenden Luftaustausch; Kohlenmonoxid ist nicht zu riechen",
+   "gefaehrdung": "Kohlenmonoxidvergiftung durch Abgase im geschlossenen Raum",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R202-M1",
+     "text": "Abgase an der Austrittsstelle erfassen und sicher ins Freie führen"
+    },
+    {
+     "id": "R202-M2",
+     "text": "Für wirksamen Luftaustausch im Raum sorgen, solange Motor oder Feuerung laufen"
+    },
+    {
+     "id": "R202-M3",
+     "text": "Motor oder Feuerung nur bei laufender Absaugung oder Lüftung betreiben und Beschäftigte über die Gefahr unterweisen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ]
+    }
+   ]
+  }
+ ]
+}
