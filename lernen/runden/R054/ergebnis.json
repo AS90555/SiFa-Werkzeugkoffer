@@ -1,0 +1,150 @@
+{
+ "runde": "R054",
+ "blind": true,
+ "regeln": 202,
+ "quote": 90,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 31,
+  "schritte": 18,
+  "maengel": 25
+ },
+ "faelle": [
+  {
+   "id": "R054-01",
+   "arbeitsplatz": "Lagerung von Lacken und Lösemitteln im Gefahrstoffschrank",
+   "branche": "Holz, Einrichtungshaus-Werkstatt",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R054-02",
+   "arbeitsplatz": "Arbeiten am Gitterrost vor dem Schmelzofen",
+   "branche": "Metall, Schmelzbetrieb Zinn",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R054-03",
+   "arbeitsplatz": "Montage von Regalen im laufenden Verkaufsraum",
+   "branche": "Metall, Ladenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R054-04",
+   "arbeitsplatz": "Arbeiten vom Korb der Hubarbeitsbühne an der Gebäudehülle",
+   "branche": "Metall, Fassadenreinigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R054-05",
+   "arbeitsplatz": "Wartung der Dieselaggregate im Maschinenhaus",
+   "branche": "Metall, Notstromtechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R054-06",
+   "arbeitsplatz": "Späne schaufeln und Container füllen an den Fräsmaschinen",
+   "branche": "Metall, Bohr- und Frästechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R054-07",
+   "arbeitsplatz": "Sprühen der Kokillen und Entnahme der Teile an der Gießstraße",
+   "branche": "Metall, Kokillenguss",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R054-08",
+   "arbeitsplatz": "Montage von Außenjalousien vom Hubsteiger",
+   "branche": "Holz, Sonnenschutzbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 8,
+   "verfehlt": 1
+  },
+  "2": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 8,
+   "verfehlt": 0
+  },
+  "5": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "6": {
+   "getroffen": 2,
+   "verfehlt": 3
+  },
+  "7": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 6,
+   "verfehlt": 0
+  },
+  "10": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "11": {
+   "getroffen": 2,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 90,
+  "getroffen": 37,
+  "rueckfrage": 0,
+  "verfehlt": 4,
+  "unbegruendet": 0,
+  "zBerechtigt": 18,
+  "zTypisch": 12,
+  "zUnbegruendet": 6
+ }
+}

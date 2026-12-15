@@ -1,0 +1,48 @@
+{
+ "id": "R054-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schnitt- und Stichverletzung",
+   "grund": "Scharfkantige Späne; schnittfeste Handschuhe passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Ölschicht auf dem Boden; Verunreinigungen beseitigen und rutschhemmende Schuhe passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "grund": "Hautkontakt mit KSS-Film auf den Spänen; Hautschutzplan und Handschuhe passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Verbrennung an heißen Spänen wird von keinem Eintrag gemeint."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm der Nachbarmaschinen; Lärmminderung und Gehörschutz passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Zwanzig-Kilo-Kübel vierzig Mal pro Schicht; Hebehilfe und Tätigkeitswechsel passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Kein Gehörschutz, dünne Handschuhe, durch die die Späne gehen."
+  }
+ ]
+}

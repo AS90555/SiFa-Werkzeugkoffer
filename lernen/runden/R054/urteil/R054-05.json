@@ -1,0 +1,64 @@
+{
+ "id": "R054-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Schlauch quer über dem Boden; Verkehrswege freihalten passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Fehlende Abdeckungen an der Schalttafel; Betriebsmittel instand setzen und geschlossen halten passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Hautkontakt mit Diesel und Altöl; Handschuhe und Hautschutz passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Lappen in offener Tonne neben dem Kraftstofftank; Behälter geschlossen halten und Zündquellen fernhalten passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Verbrennung an warmen Motorteilen wird von keinem Eintrag gemeint."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lauter Ventilator beim Probelauf; Lärmminderung und Gehörschutz passen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Gebückt und kniend am Motor; Zwangshaltung vermeiden passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Wartung am Dieselaggregat, abgeschaltet und Batterie abgeklemmt, Sicherung gegen Wiedereinschalten gehört dazu."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Das Aggregat ist bei der Wartung abgeschaltet; ein bewegtes Teil wird nicht beschrieben."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Handschuhe in der Tasche, nicht angezogen."
+  }
+ ]
+}

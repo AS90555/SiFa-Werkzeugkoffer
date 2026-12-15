@@ -1,0 +1,61 @@
+{
+ "id": "R054-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Arbeit aus dem Korb ohne angelegten Gurt; Gurt am Anschlagpunkt passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Fahrzeug kippt oder wird falsch bedient",
+   "grund": "Bühne schräg, Abstützung halb ausgefahren; Stützen und Standsicherheit passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Dieselabgase steigen zur Fassade; Erfassen oder Lüften passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Passanten oder Kinder werden im nicht abgesperrten Arbeitsbereich getroffen oder gefährdet",
+   "grund": "Gehweg nicht abgesperrt, Passanten gehen vorbei; Absperren passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Arbeit aus dem Korb über dem Gehweg, Werkzeug und Kanister können herabfallen."
+  },
+  {
+   "gefaehrdung": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "urteil": "berechtigt",
+   "grund": "Gereinigt wird mit einem Hochdruckreiniger an einem Schlauch."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Das Wasser läuft auf den Gehweg herunter."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Der Schlauch liegt quer über dem Gehweg."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Die Hubarbeitsbühne steht schräg am Bordstein, Abstützung nur halb ausgefahren."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Die Gurte liegen im Korb und werden nicht angelegt."
+  }
+ ]
+}
