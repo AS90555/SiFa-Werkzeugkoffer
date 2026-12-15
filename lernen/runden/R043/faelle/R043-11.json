@@ -1,0 +1,24 @@
+{"id":"R043-11","name":"R043-11","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Schichtleitung am Pult","bereich":"Montagelinie Metallfertigung","personen":1,"umgebung":["halle","laerm_umgebung","stoerlaerm","zeitdruck","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"bildschirmarbeit","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Sie bedient zugleich Telefon, Bildschirm und Zuruf.","fehlt":"Bildschirm- und Telefonarbeit im Stehen am Pult (der Vorgang ist für Sitzen angelegt)"},
+  {"text":"Zum Schichtwechsel ist eine Übergabe von fünf Minuten vorgesehen, die meistens zu kurz ist.","fehlt":"Umgebung oder Vorgang Schichtübergabe"},
+  {"text":"Das Band läuft ununterbrochen.","fehlt":"Umgebung Taktbindung ist nicht ausdrücklich genannt; Material laufendes Band mit Teilen"},
+  {"text":"Gereinigt wird nach Schichtende von den Leuten an den Stationen.","fehlt":"Reinigung ist nicht Tätigkeit der Schichtleitung und nicht beschrieben, daher kein Schritt"},
+  {"text":"Druckluft pfeift an mehreren Stellen","fehlt":"Druckluftleck als Lärmquelle oder Mangel"}
+ ],
+ "maengel":[
+  {"text":"Oft greift man dann zwischen zwei Stationen ins laufende Band, um ein klemmendes Teil herauszuholen.","art":"arbeitsweise","gegenstand":"Eingriff ins laufende Band ohne Stillsetzen"},
+  {"text":"Der Boden vor dem Pult ist häufig voll Öl und Verpackungsreste.","art":"weg_boden","gegenstand":"Boden vor dem Pult mit Öl und Verpackungsresten"},
+  {"text":"Einen festen Plan für Störungen gibt es nicht, jede Leitung macht es anders.","art":"organisation","gegenstand":"fehlende Regelung für Störungsbeseitigung"},
+  {"text":"Zum Schichtwechsel ist eine Übergabe von fünf Minuten vorgesehen, die meistens zu kurz ist.","art":"organisation","gegenstand":"zu kurze Schichtübergabe"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Sie bedient zugleich Telefon, Bildschirm und Zuruf.","sicher":false},
+  {"schritt":2,"stelle":"greift man dann zwischen zwei Stationen ins laufende Band, um ein klemmendes Teil herauszuholen","sicher":true}
+ ]}

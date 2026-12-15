@@ -1,0 +1,68 @@
+{
+ "id": "R054-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Glühende Kokillen und Teile; hitzebeständige Handschuhe und Ablageplatz passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Verbrühen durch Spritzwasser: der einzige passende Eintrag ist schon der Wahrheit 1 zugeordnet."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Trennmittelnebel, Absaugung zieht kaum ab; Absaugung instand setzen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Dauerndes Wummern der Presse; Lärmminderung und Gehörschutz passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Über dreißig Grad am Platz; Abschirmung, Lüftung, Trinkpausen passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Bücken auf engem Platz; Zwangshaltung vermeiden passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Trennmittel als feiner Nebel, Haut und Augen können Kontakt bekommen."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Einfache Papiermaske, die beschlägt schnell."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Schweres Heben oder Tragen wird im Protokoll nicht beschrieben."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "unbegruendet",
+   "grund": "Enge ist genannt, aber kein Anstoßen oder Stolpern."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Gießstraße mit Rundtisch ist eine kraftbetriebene Anlage, Unterweisung gehört dazu."
+  }
+ ]
+}

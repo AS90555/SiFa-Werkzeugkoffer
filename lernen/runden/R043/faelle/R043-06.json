@@ -1,0 +1,24 @@
+{"id":"R043-06","name":"R043-06","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"alkalischer Reiniger","material":"beize_saeure","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Reinigung der Dachrinnen und Oberlichter auf dem Flachdach","bereich":"Wartung","personen":2,"umgebung":["aussen","witterung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"hochdruckreiniger","material":["elektro_betriebsmittel"]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["beize_saeure"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["beize_saeure"]}]}],
+ "wuensche":[
+  {"text":"Oberlichter aus Polycarbonat, teilweise gesprungen, man tritt auf die Lichtkuppeln.","fehlt":"Material durchbruchgefährdete Fläche, Lichtkuppel"},
+  {"text":"Flachdach etwa acht Meter hoch, Zugang über fahrbare Steigleiter.","fehlt":"Material oder Angabe für Dachfläche ohne durchgehende Absturzsicherung; Schritt Höhenarbeit ohne Material"}],
+ "maengel":[
+  {"text":"Ein Geländer gibt es am Dachrand nicht durchgehend.","art":"absturzsicherung","gegenstand":"Geländer am Dachrand"},
+  {"text":"Lichtkuppeln teilweise gesprungen, dabei tritt man auf die Lichtkuppeln","art":"arbeitsweise","gegenstand":"Betreten der gesprungenen Lichtkuppeln"},
+  {"text":"eine Schutzbrille gibt es nicht immer","art":"psa","gegenstand":"Schutzbrille beim Reinigen"},
+  {"text":"Das Stromkabel vom Hochdruckreiniger läuft über die Steigleiter nach unten zur Steckdose in der Halle, wo es nass wird.","art":"elektrik","gegenstand":"Kabel des Hochdruckreinigers"},
+  {"text":"bei Regen oder Wind wird nicht verschoben","art":"arbeitsweise","gegenstand":"Dacharbeit bei Regen oder Wind"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Zugang ist eine fahrbare Steigleiter, Flachdach etwa acht Meter hoch","sicher":true},
+  {"schritt":2,"stelle":"zieht Laub und Schlamm mit einem Handschaber aus der Rinne","sicher":true},
+  {"schritt":3,"stelle":"mit einem Hochdruckreiniger nachgespült, der Schlauch läuft über die Dachhaut","sicher":true},
+  {"schritt":4,"stelle":"alkalischer Reiniger aus dem Kanister, der im Eimer angesetzt wird","sicher":true},
+  {"schritt":5,"stelle":"Oberlichter mit einem Schwamm und einer Bürste gereinigt","sicher":true}]}

@@ -1,0 +1,176 @@
+{
+ "lauf": "B012",
+ "paket": "P1",
+ "pruefer": "B",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R193",
+   "fingerabdruck": "0408a61df83581b2",
+   "name": "Zerbrochene Leuchtstofflampen und Altlampen",
+   "gilt_wenn": "Zerbrochene Leuchtstofflampen und Altlampen: Glasbruch, Leuchtstaub, mögliches Quecksilber",
+   "entsteht": "Beim Zerbrechen von Lampen können Leuchtstaub und Quecksilber frei werden und am Arbeitsplatz liegen bleiben",
+   "gefaehrdung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R193-M1",
+     "text": "Lampen bruchsicher in dafür vorgesehene Behälter ablegen, Glasbruch und Staub nicht trocken kehren oder abblasen, sondern aufsaugen oder feucht aufnehmen"
+    },
+    {
+     "id": "R193-M2",
+     "text": "Handhabung zerbrochener Lampen in der Betriebsanweisung regeln und unterweisen"
+    },
+    {
+     "id": "R193-M3",
+     "text": "Schnittfeste Handschuhe und Schutzbrille beim Umgang mit Glasbruch"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R194",
+   "fingerabdruck": "e2d1786da1e6b00a",
+   "name": "Druckimprägniertes Holz: Hautkontakt mit Holzschutzmittel",
+   "gilt_wenn": "Holz mit anhaftendem Holzschutzmittel (druckimprägniert), Hautkontakt beim Anfassen",
+   "entsteht": "Das Holzschutzmittel haftet an der Oberfläche und gelangt beim Anfassen auf Hände und Haut",
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R194-M1",
+     "text": "Holz möglichst mit Hebezeug, Greifer oder Zange statt mit bloßer Hand umsetzen"
+    },
+    {
+     "id": "R194-M2",
+     "text": "Angaben des Herstellers und das Sicherheitsdatenblatt des Holzschutzmittels beachten und die Beschäftigten darüber unterweisen; vor Pausen Hände waschen"
+    },
+    {
+     "id": "R194-M3",
+     "text": "Dichte Schutzhandschuhe, die zum Holzschutzmittel passen, und Kleidung mit langen Ärmeln tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ]
+    },
+    {
+     "id": "trgs-401",
+     "titel": "TRGS 401 Gefährdung durch Hautkontakt",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "TRGS/TRGS-401.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R195",
+   "fingerabdruck": "96e499c9d3f032ae",
+   "name": "Streusalz beim Einfüllen und Streuen",
+   "gilt_wenn": "Streusalz, Sole und Streugut: Reizung von Haut und Augen beim Einfüllen und Streuen",
+   "entsteht": "Salz und Sole stauben oder spritzen beim Einfüllen und Streuen in Augen und auf die Haut",
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R195-M1",
+     "text": "Salz so einfüllen und ausbringen, dass es nicht aufstäubt oder aus Kopfhöhe herabfällt"
+    },
+    {
+     "id": "R195-M2",
+     "text": "Haut und Kleidung nach dem Streuen vom Salz reinigen, Hautschutz- und Reinigungsplan festlegen"
+    },
+    {
+     "id": "R195-M3",
+     "text": "Schutzbrille und geeignete Handschuhe beim Einfüllen und Nachstreuen tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ]
+    },
+    {
+     "id": "psa-bv",
+     "titel": "PSA-Benutzungsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/PSA-BV.txt"
+     ]
+    },
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R196",
+   "fingerabdruck": "db5f9edd62ce9f8d",
+   "name": "Drehender Erdbohrer am Traktor",
+   "gilt_wenn": "Erdbohrer am Traktor oder Zapfwellenantrieb: drehender Bohrer kann Kleidung und Hände erfassen",
+   "entsteht": "Der drehende Bohrer kann beim Bohren und beim Befreien vom Lehm Kleidung und Hände erfassen",
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R196-M1",
+     "text": "Zapfwellenschutz und Bohrerschutz vollständig angebracht und wirksam halten"
+    },
+    {
+     "id": "R196-M2",
+     "text": "Bohrer nur bei abgestelltem und gegen Wiederanlauf gesichertem Antrieb vom Lehm befreien, Personen außerhalb des Bohrbereichs halten"
+    },
+    {
+     "id": "R196-M3",
+     "text": "Eng anliegende Kleidung tragen, keine losen Teile am Körper"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    },
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    }
+   ]
+  }
+ ]
+}

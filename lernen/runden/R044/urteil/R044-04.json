@@ -1,0 +1,68 @@
+{
+ "id": "R044-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "grund": "Schutzbrille liegt ungenutzt am Tisch; Benutzung sicherstellen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "grund": "Verwischte Etiketten; Kennzeichnung nachholen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Gebinde ohne Deckel mit Lösemitteln; geschlossen halten, Zündquellen fernhalten passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hitze unter dem Dach; Lüftung und Trinkpausen passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Leimreste am Boden; Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Gebinde bis 30 kg von Hand ins Regal; Hebehilfe passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Umfüllen von Leim und Lösemittel mit Latexhandschuhen."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Schwere Gebinde im Regal, Lösemittel oben."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "berechtigt",
+   "grund": "Lösemittel werden umgefüllt."
+  },
+  {
+   "gefaehrdung": "Absturz aus der Höhe",
+   "urteil": "berechtigt",
+   "grund": "Holzleiter am Regal zum Greifen nach oben."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "typisch",
+   "grund": "Umfüllen von Lösemitteln ohne Lüftung."
+  }
+ ]
+}

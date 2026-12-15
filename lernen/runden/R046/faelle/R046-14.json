@@ -1,0 +1,98 @@
+{
+ "id": "R046-14",
+ "name": "R046-14",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Späne in die Mulde entleeren",
+   "bereich": "Betriebshof hinter der Halle",
+   "personen": 2,
+   "umgebung": [
+    "aussen",
+    "boden",
+    "nasser_boden",
+    "treppe",
+    "laerm_umgebung",
+    "fahrverkehr"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "entleeren",
+     "ausfuehrung": "gabelstapler",
+     "material": [
+      "holzstaub",
+      "asche_glut"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "holzstaub"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Ein Spänebehälter steht auf Kufen, wird am Haken angehoben und über den Rand der Mulde gekippt",
+   "fehlt": "Eigener Vorgang für Kippen eines Behälters mit Stapler; als Entleeren angesetzt"
+  },
+  {
+   "text": "Der Kollege am Behälter hält eine Klappe am Boden von Hand offen, dabei steht er direkt daneben",
+   "fehlt": "Schritt oder Umgebung für Aufenthalt im Gefahrbereich neben dem gekippten Behälter; nur als Mangel erfasst"
+  },
+  {
+   "text": "Späne fliegen, und ein feiner Staub steht in der Luft",
+   "fehlt": "Staub in der Luft beim Entleeren ist durch Material Holzstaub abgedeckt; keine eigene Umgebung"
+  },
+  {
+   "text": "Die Mulde wird nicht abgedeckt",
+   "fehlt": "Abgedeckte oder nicht abgedeckte Mulde ist in den Stammdaten nicht abbildbar"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Der Boden des Hofs ist Schotter mit Pfützen, auf den Stufen zur Mulde liegt Eis",
+   "art": "weg_boden",
+   "gegenstand": "Hofboden und Stufen"
+  },
+  {
+   "text": "Der Kollege am Behälter hält eine Klappe am Boden von Hand offen, dabei steht er direkt daneben",
+   "art": "arbeitsweise",
+   "gegenstand": "Klappe am Spänebehälter"
+  },
+  {
+   "text": "Die Mulde wird nicht abgedeckt, in den Spänen können Glutnester sein",
+   "art": "stoff_lagerung",
+   "gegenstand": "Mulde mit Spänen"
+  },
+  {
+   "text": "Gereinigt wird mit Druckluft, der Staub wird dabei aufgewirbelt",
+   "art": "arbeitsweise",
+   "gegenstand": "Reinigung mit Druckluft"
+  },
+  {
+   "text": "Die Schlüssel für den Stapler hängen am Haken neben der Tür, jeder kann ihn fahren",
+   "art": "organisation",
+   "gegenstand": "Staplerschlüssel"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "über den Rand der Mulde gekippt",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Gereinigt wird mit Druckluft",
+   "sicher": true
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{"runde": "R045",
+ "merkmale": [],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "dachbahnrolle", "name": "Schwere Dachbahnrolle, Bitumenbahn", "merkmale": ["m.sperrig"],
+   "anlass": [{"kennung": "R045-01", "stelle": "Die Dachbahnen kommen als schwere Rollen, pro Rolle etwa dreißig Kilo"}]},
+  {"typ": "material", "id": "restschuettgut", "name": "Restschüttgut und Ablagerungen im Silo", "merkmale": ["m.staub", "m.staub_ablagerung"],
+   "anlass": [{"kennung": "R045-06", "stelle": "Restschüttgut, das sich an den Wänden angesetzt hat"}]},
+  {"typ": "material", "id": "heisse_platte", "name": "Heiße Platte frisch aus der Presse", "merkmale": ["m.heiss"],
+   "anlass": [{"kennung": "R045-07", "stelle": "Die Platten kommen heiß aus der Presse"}]}
+ ],
+ "woerter": [
+  {"worte": ["dachbahn", "dachbahnen", "bitumenbahn", "bitumenbahnen"], "material": ["dachbahnrolle"]},
+  {"worte": ["restschüttgut"], "material": ["restschuettgut"]},
+  {"worte": ["mehlstaub"], "material": ["getreidestaub"]}
+ ],
+ "regeln": [
+  {"name": "Quetschen von Händen und Füßen beim Ziehen und Schieben schwerer Last von Hand", "wenn": "v.ziehen_schieben",
+   "entsteht": "Hände und Füße geraten beim Schieben oder Ziehen schwerer Last zwischen Last und Hindernis oder unter Rollen und Räder",
+   "gefaehrdung": "g-quetschen",
+   "massnahmen": [
+    {"art": "T", "text": "Fahrwege eben, frei und ausreichend breit halten, damit Hände und Füße nicht zwischen Last und Hindernis geraten"},
+    {"art": "O", "text": "Beschäftigte unterweisen: Hände an den Griffen halten, Füße außerhalb der Fahrspur, Last nur ziehen oder schieben, solange der Weg einsehbar ist"},
+    {"art": "P", "text": "Sicherheitsschuhe mit Zehenschutz und geeignete Handschuhe tragen"}],
+   "quellen": ["lasthandhabv", "arbschg"],
+   "anlass": [{"kennung": "R040-07", "stelle": "werden von Hand heruntergezogen"},
+              {"kennung": "R040-10", "stelle": "Kleine Rollen schiebt man zum Tor auch von Hand über den Hallenboden"},
+              {"kennung": "R045-05", "stelle": "schwere Kisten werden von Hand angehoben und mit einem Hubwagen verschoben"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Fehlende Rettungsausrüstung und Sicherung beim Behältereinstieg", "zu": "Fehlende Rettungsausrüstung beim Behältereinstieg", "grund": "Bedingung und Gefährdung sind durch die Regel zum Einstieg in Silo oder Behälter schon abgedeckt; kein Merkmal für Rettung vorhanden",
+   "anlass": [{"kennung": "R045-06", "stelle": "der Korb dafür ist nicht im Einsatz"}]},
+  {"thema": "Einzelfall: Heizlüfter an Steckdosenleiste auf dem Boden", "grund": "Einzelfall", 
+   "anlass": [{"kennung": "R045-01", "stelle": "Neben dem Tor steht ein Heizlüfter an einer Steckdosenleiste"}]}
+ ],
+ "erledigt": ["Quetschen von Händen und Füßen beim Ziehen oder Schieben schwerer Last von Hand", "Aufwirbelndes feines Restpulver im Silo"]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "R050-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Feuchte Kellerwand und Leitungen, Spannungsfreiheit und Elektrofachkraft passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "grund": "Nicht beschriftete Abschaltung, Mangel-Eintrag mit derselben Ursache; Kennzeichnung nachholen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Lungenerkrankung durch mineralischen Staub mit Quarzanteil",
+   "grund": "Mauerstaub beim Bohren, Staubarm arbeiten passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Steile Kellertreppe mit Last; Handlauf und trittsichere Stufen passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Einzelne Glühbirne, Beleuchtung instand setzen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Bohrhammer in Ziegelwand ist laut."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Material über die Treppe tragen, Zähler per Hand zum Container tragen."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Bohrhammer, Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Mauerstaub liegt \"in der Luft\"."
+  }
+ ]
+}

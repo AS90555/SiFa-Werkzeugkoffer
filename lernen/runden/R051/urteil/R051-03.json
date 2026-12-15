@@ -1,0 +1,61 @@
+{
+ "id": "R051-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Tür mit Kabelbinder überbrückt; Maßnahme verlangt wirksame Schutzeinrichtung."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Warme Teile von Hand entnommen; hitzebeständige Handschuhe passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Drehtisch und Hydraulikpumpe laut; Kapselung und Gehörschutz passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "grund": "Entnahme im Sekundentakt ohne Pause; Bewertung und Arbeitsplatzwechsel passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Weg eng, über eine Schwelle am Hallenboden."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Spritzgießmaschine: Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Kisten auf Rollwagen zur Verpackung gefahren, über eine Schwelle."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Trennmittel wird von Hand mit einer Sprühdose aufgetragen."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Protokoll nennt keine Last oder Engstelle, die Hände oder Füße einklemmt; Zweifel."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Schutzhandschuhe gibt es nicht."
+  }
+ ]
+}

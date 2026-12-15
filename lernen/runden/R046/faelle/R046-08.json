@@ -1,0 +1,121 @@
+{
+ "id": "R046-08",
+ "name": "R046-08",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Gießplatz Messing mit Tiegelofen",
+   "bereich": "Gießerei",
+   "personen": 2,
+   "umgebung": [
+    "hitze"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "formsand"
+     ]
+    },
+    {
+     "vorgang": "giessen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallschmelze",
+      "prozessrauch",
+      "brenngas"
+     ]
+    },
+    {
+     "vorgang": "heben",
+     "ausfuehrung": "hebezeug",
+     "material": [
+      "metallschmelze"
+     ]
+    },
+    {
+     "vorgang": "giessen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "kraetze",
+      "prozessrauch"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Form ist ein Sandkasten, den man von Hand stampft",
+   "fehlt": "Vorgang Formen, Stampfen von Formsand (als Handhaben der Sandformen eingetragen)"
+  },
+  {
+   "text": "Das flüssige Metall wird mit einer Gießpfanne ... geschöpft",
+   "fehlt": "Ausführung Gießpfanne von Hand an der Kette"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "an einer Stelle fehlt ein Stab, dort liegt ein Stück Schamottstein",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Rost unter dem Tiegel"
+  },
+  {
+   "text": "die Abzugshaube über dem Ofen ist verstaubt und hängt schief",
+   "art": "lueftung",
+   "gegenstand": "Abzugshaube über dem Ofen"
+  },
+  {
+   "text": "man trägt eine Schürze, aber keine Handschuhe",
+   "art": "psa",
+   "gegenstand": "Handschuhe beim Gießen"
+  },
+  {
+   "text": "Die Sandformen stehen teilweise noch feucht da.",
+   "art": "arbeitsweise",
+   "gegenstand": "feuchte Sandformen am Gießplatz"
+  },
+  {
+   "text": "die man an einer Kette hängt und mit einem Hebezeug an den Gießplatz fährt ... man geht dabei hinter dem Ofen entlang",
+   "art": "arbeitsweise",
+   "gegenstand": "Weg der vollen Pfanne hinter dem Ofen"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Sandformen werden direkt auf dem Boden am Gießplatz abgestellt",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Das flüssige Metall wird mit einer Gießpfanne aus dem Tiegel geschöpft; Beim Abstich steigt Rauch auf; Ofen mit Gas beheizt",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "mit einem Hebezeug an den Gießplatz fährt",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "die Schlacke mit einem Haken aus dem Tiegel gekratzt",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Gereinigt wird der Platz am Ende der Schicht mit dem Besen",
+   "sicher": true
+  }
+ ]
+}

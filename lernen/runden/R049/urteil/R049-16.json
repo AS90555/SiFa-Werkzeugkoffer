@@ -1,0 +1,88 @@
+{
+ "id": "R049-16",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Maschine nicht geprüft, kein Fehlerstromschutz; Mangelmeldung mit gleichem Anlass."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Sand, Dreck und Kabel auf den Stufen; Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Funken in Richtung gelagertes Material; Brennbares aus dem Funkenbereich entfernen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Lungenerkrankung durch mineralischen Staub mit Quarzanteil",
+   "grund": "Bohrstaub aus der Betonwand; staubarm arbeiten und absaugen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Arbeiten über Kopf mit Armen über Schulterhöhe; Arbeitshöhe gestalten passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Nur eine Baustellenlampe im fensterlosen Treppenhaus; Beleuchtung passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Schlagbohrmaschine und Trennschleifer sind laut."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "typisch",
+   "grund": "Trennschleifer und Bohrschlagmaschine laufen am Arbeitsplatz."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Schnittkanten am Rohr werden geschliffen."
+  },
+  {
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "urteil": "typisch",
+   "grund": "Trennscheibe mit Funken und Splittern (Protokoll: Trennschleifer)."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "typisch",
+   "grund": "Schleifen der Schnittkanten am Rohr erzeugt Metall- und Schleifstaub."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Maschinen; Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Funkenflug beim Trennschleifer trifft Haut oder Kleidung."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Funken fliegen in Richtung Treppenlauf, wo Material lagert (Protokoll)."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Die Maschine ist nicht geprüft (Protokoll)."
+  }
+ ]
+}

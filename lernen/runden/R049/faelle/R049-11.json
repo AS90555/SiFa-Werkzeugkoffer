@@ -1,0 +1,25 @@
+{"id":"R049-11","name":"R049-11","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Reiniger im Kanister","material":"kaltreiniger","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Rohrbiegemaschine, Reinigen und Werkzeugwechsel","bereich":"Rohrbiegen","personen":1,"umgebung":["werkstatt","alleinarbeit","boden"],"angaben":{"last_kg":40},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","oel_schmierstoff"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["anlage","kaltreiniger","oelige_lappen"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["schweres_geraet"]}]}],
+ "wuensche":[
+  {"text":"einem Kanister mit Reiniger","fehlt":"Art des Reinigers ist nicht genannt, Material kaltreiniger nur vorläufig gewählt"},
+  {"text":"Der Biegeschlitten wiegt zusammen mit dem Dorn etwa vierzig Kilo","fehlt":"Material Biegeschlitten und Biegedorn (schweres Maschinenteil aus Stahl)"},
+  {"text":"das Hydraulikaggregat nebenan läuft leise weiter","fehlt":"nichts, nur zur Kenntnis (kein Lärm)"}],
+ "maengel":[
+  {"text":"Die Maschine wird beim Umrüsten nur am Schalter an der Seite abgestellt, der Hauptschalter bleibt an","art":"schutzeinrichtung","gegenstand":"Hauptschalter bleibt beim Umrüsten an, Maschine nicht gegen Anlaufen gesichert"},
+  {"text":"Das Schutzgitter steht beim Wechsel offen","art":"schutzeinrichtung","gegenstand":"Schutzgitter der Rohrbiegemaschine"},
+  {"text":"Der Druckluftschlauch liegt quer über den Boden","art":"weg_boden","gegenstand":"Druckluftschlauch auf dem Boden"},
+  {"text":"wird ohne Hebezeug angehoben","art":"hilfsmittel","gegenstand":"Biegeschlitten mit Dorn, etwa vierzig Kilo"},
+  {"text":"Der Lappen liegt danach zum Trocknen in der Ecke neben der Maschine","art":"stoff_lagerung","gegenstand":"Lappen mit Reiniger"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"der Dorn wird aus der Maschine gezogen, mit Öl und Fett eingeschmiert","sicher":true},
+  {"schritt":2,"stelle":"dann wird mit Druckluft abgeblasen","sicher":true},
+  {"schritt":3,"stelle":"mit einem Lappen nachgewischt, den man vorher in einen Kanister mit Reiniger getaucht hat","sicher":true},
+  {"schritt":4,"stelle":"Die Werkzeuge wechselt man per Hand","sicher":true},
+  {"schritt":5,"stelle":"der Biegeschlitten wiegt etwa vierzig Kilo und wird ohne Hebezeug angehoben","sicher":false}]}

@@ -1,0 +1,146 @@
+{
+ "runde": "R044",
+ "blind": true,
+ "regeln": 189,
+ "quote": 83,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 43,
+  "schritte": 29,
+  "maengel": 31
+ },
+ "faelle": [
+  {
+   "id": "R044-01",
+   "arbeitsplatz": "Spundlöcher fräsen und Fässer ausbrennen",
+   "branche": "Holz, Fassbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R044-02",
+   "arbeitsplatz": "Nachtdienst an der Sägelinie bei Störungen, einzeln besetzt",
+   "branche": "Holz, Sägewerk",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R044-03",
+   "arbeitsplatz": "Verdrahten von Schaltschränken im Prüffeld",
+   "branche": "Metall, Elektromontage",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R044-04",
+   "arbeitsplatz": "Lagerung und Umfüllen von Leimen und Klebstoffen",
+   "branche": "Holz, Möbelbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R044-05",
+   "arbeitsplatz": "Arbeiten an der Brüstung der Kranbahnbühne",
+   "branche": "Metall, Hallenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R044-06",
+   "arbeitsplatz": "Wartung an der Entrindungsmaschine mit Kommunikation",
+   "branche": "Holz, Sägewerk",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R044-07",
+   "arbeitsplatz": "Warten der Abgasanlage am Härteofen",
+   "branche": "Metall, Wärmebehandlung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R044-08",
+   "arbeitsplatz": "Montage im Technikraum bei Kunden",
+   "branche": "Metall, Wärmepumpenmontage",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 9,
+   "verfehlt": 3
+  },
+  "2": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 6,
+   "verfehlt": 2
+  },
+  "5": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "6": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 3,
+   "verfehlt": 2
+  },
+  "10": {
+   "getroffen": 3,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 83,
+  "getroffen": 38,
+  "rueckfrage": 1,
+  "verfehlt": 7,
+  "unbegruendet": 0,
+  "zBerechtigt": 32,
+  "zTypisch": 18,
+  "zUnbegruendet": 4
+ }
+}

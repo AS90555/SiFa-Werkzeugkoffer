@@ -1,0 +1,18 @@
+{"id":"R046-09","name":"R046-09","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Doppelschleifbock im Putzbereich","bereich":"Putzbereich der Gießerei","personen":1,"umgebung":["laerm_umgebung","kalt","boden"],"angaben":{"last_kg":20,"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"schleifen","ausfuehrung":"stationaer_handvorschub","material":["metallwerkstueck","formsand"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["schleifstaub","formsand"]}]}],
+ "wuensche":[
+  {"text":"Die Scheiben wechselt der Schichtführer, der Schleifer selbst nicht.","fehlt":"Kein Schritt angelegt, weil nicht beschrieben ist, was beim Scheibenwechsel getan wird; zudem ist es eine andere Person."},
+  {"text":"etwa hundert Stück am Tag, die schweren hebt er von Hand auf die Ablage","fehlt":"Unklar, wie viele Hebevorgänge es sind (nur die schweren Teile); griffe_tag nicht eingetragen."}],
+ "maengel":[
+  {"text":"Vor der Scheibe ist nur eine Schutzscheibe aus Kunststoff, sie ist milchig und hat einen langen Riss. Eine Haube nach vorn gibt es nicht.","art":"schutzeinrichtung","gegenstand":"Schutzscheibe und fehlende Haube am Doppelschleifbock"},
+  {"text":"Der Staub steht in der Luft. Abgesaugt wird über einen kleinen Stutzen oben am Bock, dessen Klappe offen steht.","art":"lueftung","gegenstand":"Absaugung am Schleifbock"},
+  {"text":"Zum Schichtende wird der Platz mit dem Besen gefegt, nicht abgesaugt, deshalb liegt überall Sand und Staub.","art":"weg_boden","gegenstand":"Boden am Schleifbock"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"er hält sie von Hand gegen die laufende Scheibe und dreht sie hin und her","sicher":true},
+  {"schritt":2,"stelle":"die schweren hebt er von Hand auf die Ablage am Bock","sicher":true},
+  {"schritt":3,"stelle":"Zum Schichtende wird der Platz mit dem Besen gefegt","sicher":true}]}

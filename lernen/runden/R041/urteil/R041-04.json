@@ -1,0 +1,63 @@
+{
+ "id": "R041-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Gabelstapler über den Hof mit Fußgängern, Fahr- und Gehwege trennen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Schnitt- und Stichverletzung",
+   "grund": "Scharfe Späne mit bloßen Händen, schnittfeste Handschuhe passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Glatter, vereister Hof und Ölpfützen, Boden sauber halten und rutschhemmende Schuhe passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schaufeln von Hand in Big-Bags, Hebehilfe und Bewertung passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "grund": "Kühlschmierstoff an bloßen Händen, Hautschutzplan und Handschuhe passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Maschinen laufen ständig, kein Gehörschutz, Gehörschutz nach Stufen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Container auf dem Hof, im Winter ist der Hof glatt."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Gabelstapler fährt über den Hof, wo Fußgänger laufen."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Der Deckel ist meist offen."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: bloße Hände oder Lappen, Gehörschutz wird nicht getragen."
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "lauf": "B009",
+ "paket": "P7",
+ "pruefer": "A",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R164",
+   "fingerabdruck": "9051e5a28cc76cf0",
+   "name": "Feder unter Spannung",
+   "gilt_wenn": "Feder oder Federspeicher unter Spannung, kann beim Lösen oder Spannen unkontrolliert freiwerden",
+   "entsteht": "Eine gespannte Feder wird von Hand oder mit Hebel gelöst oder gespannt und kann wegspringen oder Teile wegschleudern",
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R164-M1",
+     "text": "Vorgesehene Spannvorrichtung benutzen und funktionsfähig halten, nicht mit Hebel nachhelfen"
+    },
+    {
+     "id": "R164-M2",
+     "text": "Arbeitsanweisung des Herstellers beachten, Beschäftigte unterweisen, Unbeteiligte fernhalten"
+    },
+    {
+     "id": "R164-M3",
+     "text": "Gesichtsschutz und Handschuhe tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R151",
+   "fingerabdruck": "26dae7336da45fa5",
+   "name": "Beschädigter oder warmer Akku: Brand",
+   "gilt_wenn": "Beschädigter, verbeulter oder warmer Akku, offene Batteriezelle",
+   "entsteht": "Beschädigte Zellen können sich erhitzen, in Brand geraten oder beim Öffnen und Löten durchgehen",
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R151-M1",
+     "text": "Beschädigte oder warme Akkus getrennt von anderen Akkus in nicht brennbaren Behältern lagern"
+    },
+    {
+     "id": "R151-M2",
+     "text": "Beschädigte Akkus kennzeichnen, nicht neben Heizkörpern lagern und Löschmittel in Reichweit halten"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ],
+     "behauptete_stelle": null
+    },
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R144",
+   "fingerabdruck": "a1a93a4f6d74c9c7",
+   "name": "Brand bei Durchschlag eines Prüflings",
+   "gilt_wenn": "Prüfling, der bei der Spannungsprüfung durchschlagen und dabei verschmoren oder brennen kann",
+   "entsteht": "Schlägt ein Prüfling bei der Spannungsprüfung durch, können Lack, Harz oder Isoliermaterial verschmoren und in Brand geraten; der Raum verqualmt",
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R144-M1",
+     "text": "Prüfstand mit geschlossenem Käfig und geeigneter Löscheinrichtung in Griffweite ausrüsten"
+    },
+    {
+     "id": "R144-M2",
+     "text": "Verhalten bei Durchschlag, Rauch und Brand festlegen, Prüfling erst nach dem Abschalten und Abkühlen anfassen und Löschmittel regelmäßig prüfen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R165",
+   "fingerabdruck": "fabb6b7fdf9ea35f",
+   "name": "Arbeiten auf Holzböcken mit Bohle",
+   "gilt_wenn": "Holzböcke mit Bohle oder Bock als Standplatz über dem Boden",
+   "entsteht": "Behelfsstandplatz auf Böcken mit Bohle ohne Seitenschutz: man kann abstürzen, Bock oder Bohle kann wackeln oder kippen",
+   "gefaehrdung": "Absturz aus der Höhe",
+   "verbindlichkeit": "vermutungswirkung",
+   "aussagen": [
+    {
+     "id": "R165-M1",
+     "text": "Standsicheres Gerüst oder Arbeitsbühne mit Seitenschutz statt Böcken mit Bohle einsetzen"
+    },
+    {
+     "id": "R165-M2",
+     "text": "Standplatz vor Arbeitsbeginn auf Standsicherheit prüfen, nur für kurze Arbeiten dulden"
+    },
+    {
+     "id": "R165-M3",
+     "text": "Unterweisung der Beschäftigten zu sicheren Standplätzen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "trbs-2121-2",
+     "titel": "TRBS 2121 Teil 2 Gefährdung bei der Verwendung von Leitern",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "TRBS/TRBS-2121-Teil-2.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R177",
+   "fingerabdruck": "f3de264e47c2541d",
+   "name": "Quetschen neben absenkender Hebebühne",
+   "gilt_wenn": "Person steht neben einer Hebebühne, die abgesenkt oder bewegt wird",
+   "entsteht": "Wer neben der Hebebühne steht oder anreicht, kann beim Absenken zwischen Fahrzeug und Platz eingeklemmt werden",
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R177-M1",
+     "text": "Absenken nur mit Steuerung, die losgelassen werden kann, und mit freier Sicht auf den Gefahrbereich"
+    },
+    {
+     "id": "R177-M2",
+     "text": "Gefahrbereich um die Hebebühne kennzeichnen; vor dem Absenken prüfen, dass niemand im Bereich steht, und Helfer zurückschicken"
+    },
+    {
+     "id": "R177-M3",
+     "text": "Sicherheitsschuhe tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  }
+ ]
+}

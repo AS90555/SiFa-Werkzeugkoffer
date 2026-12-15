@@ -1,0 +1,27 @@
+{"paket":"P7","pruefer":"B","eintraege":[
+ {"id":"R164","aussagen":[
+  {"id":"R164-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in BetrSichV (Feder, Spannvorrichtung, Hebel, Spannen) und im Textordner nach Federn unter Spannung; keine Stelle zu Spannvorrichtung oder Hebel gefunden. Nur allgemeine Vorgaben zu Arbeitsmitteln."},
+  {"id":"R164-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Nur Teil Unterweisung steht in BetrSichV § 12 Abs. 1. Beachten der Herstellerarbeitsanweisung bei Feder und Fernhalten Unbeteiligter stehen nicht (Herstellerangaben in § 10 nur für Instandhaltung, Unbefugte nur bei Instandhaltung). Aussage in drei Teile teilen."},
+  {"id":"R164-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in BetrSichV nach Gesichtsschutz, Handschuh, Schutzausrüstung. § 4 Abs. 2 verlangt nur PSA auf das Minimum zu beschränken, keine Pflicht zu Gesichtsschutz und Handschuhen bei Federn."}],
+  "vorschlag":"Aussage M2 teilen: Unterweisung nach § 12 BetrSichV gesondert, Rest ohne Beleg lassen. M1 und M3 in BetrSichV nicht belegbar."},
+ {"id":"R151","aussagen":[
+  {"id":"R151-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ArbSchG und GefStoffV (Lagerung, Akku, nicht brennbare Behälter). GefStoffV Anhang I Nr. 1.5 regelt Gefahrstofflagerung allgemein, nicht getrennte Lagerung beschädigter Akkus in nicht brennbaren Behältern. Akkus kommen nicht vor."},
+  {"id":"R151-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht nach Kennzeichnen, Heizkörper, Löschmittel. ArbSchG § 10 Abs. 1 nennt nur allgemein Maßnahmen zur Brandbekämpfung. Kennzeichnung beschädigter Akkus und Abstand zu Heizkörpern stehen nicht im Text."}],
+  "vorschlag":"Als fachliche Empfehlung ohne Fundstelle führen oder Quelle aus DGUV/Herstellerangaben für Akkus suchen."},
+ {"id":"R144","aussagen":[
+  {"id":"R144-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ArbSchG nach Käfig, Prüfstand, Löscheinrichtung, Brandbekämpfung. § 10 Abs. 1 verlangt nur allgemein Maßnahmen zur Brandbekämpfung; geschlossener Käfig und Löscheinrichtung in Griffweite stehen nicht drin."},
+  {"id":"R144-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ArbSchG nach Durchschlag, Abkühlen, Löschmittel prüfen. Nichts Entsprechendes; mehrere Teile (Verhalten festlegen, erst nach Abkühlen anfassen, Löschmittel prüfen) ohne Beleg."}],
+  "vorschlag":"Aussagen mit ArbSchG nicht belegbar; fachliche Empfehlung ohne Fundstelle."},
+ {"id":"R165","aussagen":[
+  {"id":"R165-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"TRBS 2121 Teil 2 gilt für Leitern; Holzböcke mit Bohle kommen nicht vor (grep nach Bock, Böcke, Bohle, Seitenschutz ohne Treffer in der Datei). Nur Hinweis, Gerüste oder Hubarbeitsbühnen seien sicherere Arbeitsmittel als Leitern."},
+  {"id":"R165-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Prüfung der Standsicherheit und Dulden nur für kurze Arbeiten stehen für Böcke nicht in der Quelle; die Zeitgrenzen in Nr. 4.2.4 betreffen Leitern."},
+  {"id":"R165-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Nr. 4.2.1 verlangt Unterweisung nur für die Verwendung von Leitern, nicht zu Standplätzen auf Böcken."}],
+  "vorschlag":"Quelle passt nicht zum Fall; passende Quelle (TRBS 2121 Teil 1 oder DGUV) suchen."},
+ {"id":"R177","aussagen":[
+  {"id":"R177-M1","urteil":"gedeckt","belege":[
+   {"datei":"Gesetze-Verordnungen/BetrSichV.txt","stelle":"Anhang 1 Nr. 2.2 (Heben von Lasten), Absatz zu Befehlseinrichtungen","zitat":"Wenn der Aufenthalt von Beschäftigten im Gefahrenbereich nicht verhindert werden kann, muss gewährleistet sein, dass Befehlseinrichtungen zur Steuerung von Bewegungen nach ihrer Betätigung von selbst in die Nullstellung zurückgehen"},
+   {"datei":"Gesetze-Verordnungen/BetrSichV.txt","stelle":"§ 8 Abs. 6 Satz 3","zitat":"Vom jeweiligen Bedienungsort des Arbeitsmittels aus muss feststellbar sein, ob sich Personen oder Hindernisse im Gefahrenbereich befinden"}]},
+  {"id":"R177-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Nur Teile belegt: Kennzeichnung nach Gefährdungsbeurteilung (§ 9 Abs. 5) und Feststellen von Personen im Gefahrenbereich (§ 8 Abs. 6). Helfer zurückschicken steht nicht; Anhang 1 Nr. 1.6 gilt nur für selbstfahrende Arbeitsmittel."},
+  {"id":"R177-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in BetrSichV nach Sicherheitsschuhe, Fußschutz, Schutzausrüstung. Keine Pflicht zu Sicherheitsschuhen bei Hebebühnen."}],
+  "vorschlag":"M2 teilen: Kennzeichnen (§ 9 Abs. 5) und Prüfen des Gefahrenbereichs (§ 8 Abs. 6) getrennt von Helfer zurückschicken; M3 ohne Beleg."}
+]}

@@ -1,0 +1,46 @@
+{
+ "id": "R052-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Fahrzeug kippt oder wird falsch bedient",
+   "grund": "Fahrzeug auf der Hebebühne, Aufnahmepunkte und Prüfung der Bühne passen zum Verrutschen und Absacken."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Lecksuchspray und Gas, Dämpfe und Hautkontakt, Maßnahmen nach Einstufung passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Zündquellen und Heizgeräte entfernen passt zum Heizlüfter neben dem Flüssiggas."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Mangel vor Ort „keine Lüftung im Prüfbereich“ mit Maßnahme Lüftung."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Lecksuchspray und Bremsenreiniger werden eingesetzt, Haut- und Augenreizung wird dort von sich aus geprüft."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "„der Boden ist mit Öl und Fett verschmutzt“."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "urteil": "typisch",
+   "grund": "Der Prüfer kriecht unter den Wagen, typisch für Zwangshaltung."
+  }
+ ]
+}

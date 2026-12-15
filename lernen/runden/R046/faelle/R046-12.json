@@ -1,0 +1,20 @@
+{"id":"R046-12","name":"R046-12","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Blasfolienanlage, Wartung","bereich":"Blasfolienanlage","personen":2,"umgebung":["halle","laerm_umgebung"],"angaben":{"last_kg":50},
+  "schritte":[
+   {"vorgang":"anschlagen","ausfuehrung":"hebezeug","material":["schweres_geraet"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","heisses_maschinenteil"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","heisses_maschinenteil","prozessrauch"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Im Düsenkopf sitzt Polyethylen-Schmelze, die ausgebrannt und mit einer Reinigungspaste und einer Messingbürste gesäubert wird.","fehlt":"Reinigungspaste nicht bestimmbar (Zusammensetzung unbekannt), daher nicht als Stoff eingetragen; Material Kunststoffschmelze fehlt."},
+  {"text":"Düsenkopf, der etwa fünfzig Kilo wiegt","fehlt":"Material für schweren Anlagenteil (Düsenkopf) fehlt; schweres_geraet nur als Näherung."},
+  {"text":"dabei fliegen die Späne durch den Raum","fehlt":"Material Kunststoffspäne fehlt; Schritt Abblasen ohne Material."}],
+ "maengel":[
+  {"text":"Der Hauptschalter am Schaltschrank ist ausgeschaltet, das Schloss dafür fehlt, ein Zettel hängt daran.","art":"schutzeinrichtung","gegenstand":"Sicherung des Hauptschalters gegen Wiedereinschalten"},
+  {"text":"Gereinigt wird am Ende der Schicht mit dem Druckluftschlauch, dabei fliegen die Späne durch den Raum.","art":"arbeitsweise","gegenstand":"Reinigen mit Druckluft"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Den Kopf lösen sie mit einem Hallenkran, der Helfer hält ihn an einer Schlinge","sicher":false},
+  {"schritt":2,"stelle":"der Mechaniker schraubt die Befestigung mit einem Schlüssel von der Stange","sicher":true},
+  {"schritt":3,"stelle":"Düsenkopf gereinigt, Schneckenzylinder kontrolliert; süßlicher Geruch","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird am Ende der Schicht mit dem Druckluftschlauch","sicher":true}]}

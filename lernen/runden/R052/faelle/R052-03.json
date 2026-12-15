@@ -1,0 +1,23 @@
+{"id":"R052-03","name":"R052-03","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Tränklack (Harzlack)","material":"lack","sdb":null,"h":[]},
+  {"id":"s2","name":"Verdünner","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Tränkstation mit Trockenofen","bereich":"Metallbearbeitung","personen":2,"umgebung":["boden"],"angaben":{"last_kg":80},
+   "schritte":[
+    {"vorgang":"heben","ausfuehrung":"hebezeug","material":["schweres_geraet"]},
+    {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["lack","loesemittel"]},
+    {"vorgang":"lackieren","ausfuehrung":"tauchwanne_offen","material":["lack","daempfe_loesemittel"]},
+    {"vorgang":"einbrennen","ausfuehrung":"von_hand","material":["heisses_werkstueck","heisses_maschinenteil"]},
+    {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["lackreste"]}]}],
+ "wuensche":[
+  {"text":"Der Korb wird in ein Becken mit Tränklack gehängt, das Becken steht offen auf einer Auffangwanne","fehlt":"Kein Vorgang Tränken (Tauchimprägnieren von Wicklungen); lackieren als Näherung"},
+  {"text":"Gerüstet wird der Kran von der Instandhaltung, die Ofenregelung kennt nur der Meister","fehlt":"Nicht beschrieben, was beim Rüsten getan wird; kein Schritt angelegt"}],
+ "maengel":[
+  {"text":"Der Abzug über der Wanne ist abgeschaltet, weil er laut ist, deshalb riecht es nach Lack und Verdünner in der ganzen Halle","art":"lueftung","gegenstand":"Abzug über der Tränkwanne"},
+  {"text":"Auf dem Boden liegen Lackreste","art":"weg_boden","gegenstand":"Boden an der Tränkstation"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"der Wickler hebt sie mit dem Kran auf den Tränkkorb","sicher":true},
+  {"schritt":2,"stelle":"er wird mit Verdünner auf Konsistenz gebracht, den holt der Helfer aus dem Schrank","sicher":true},
+  {"schritt":3,"stelle":"Der Korb wird in ein Becken mit Tränklack gehängt, das Becken steht offen","sicher":false},
+  {"schritt":4,"stelle":"dann geht er in den Trockenofen, ein Umluftofen mit etwa hundertzwanzig Grad ... die Motoren kommen heiß heraus","sicher":true},
+  {"schritt":5,"stelle":"der Helfer wischt sie am Feierabend mit Lappen weg","sicher":true}]}

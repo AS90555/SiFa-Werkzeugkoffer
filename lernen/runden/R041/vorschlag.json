@@ -1,0 +1,35 @@
+{"runde": "R041",
+ "merkmale": [{"id": "v.richten_hand", "name": "Richten oder Nachbiegen von Hand mit Hammer oder Hebel: Hand kann abrutschen oder zwischen Werkstück und Platte geraten"}],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "lamellenregister", "name": "Lamellenregister aus Aluminium, Verdampfer mit scharfkantigen Lamellen", "merkmale": ["m.alu", "m.metall", "m.scharfkantig"],
+   "anlass": [{"kennung": "R041-01", "stelle": "Die Lamellen sind zum Teil scharfkantig eingedrückt"}]},
+  {"typ": "material", "id": "holzmast", "name": "Holzmast, lang und schwer", "merkmale": ["m.holz", "m.langgut", "m.schwer"],
+   "anlass": [{"kennung": "R041-05", "stelle": "etwa zwölf Meter lang, rund zwei Tonnen schwer"}]},
+  {"typ": "vorgang", "id": "richten_hand", "name": "Richten oder Nachbiegen von Hand mit Hammer oder Hebel", "merkmale": ["v.richten_hand"],
+   "anlass": [{"kennung": "R041-08", "stelle": "mit einem Gummihammer und einem Hebel nachgebogen"}]}
+ ],
+ "woerter": [
+  {"worte": ["lamellenregister", "verdampfer", "lamellen"], "material": ["lamellenregister"]},
+  {"worte": ["holzmast", "holzmasten", "masten"], "material": ["holzmast"]},
+  {"worte": ["einweiser"], "vorgang": "last_hand_fuehren", "ausfuehrung": "bagger_heben"},
+  {"worte": ["richtplatte", "nachbiegen", "nachgebogen", "nachschlagen"], "vorgang": "richten_hand", "ausfuehrung": "von_hand"},
+  {"worte": ["gebeugt", "vorgebeugt"], "umgebung": ["zwangshaltung"]}
+ ],
+ "regeln": [
+  {"name": "Richten von Hand mit Hammer oder Hebel", "wenn": "v.richten_hand",
+   "entsteht": "Beim Nachschlagen oder Nachbiegen gibt das Werkstück nach, die Hand rutscht ab oder gerät zwischen Hebel, Werkstück und Platte",
+   "gefaehrdung": "g-quetschen",
+   "massnahmen": [
+    {"art": "T", "text": "Werkstück fest aufspannen und Richthilfen mit Griff oder Anschlag verwenden, damit die Hand nicht zwischen Hebel und Werkstück liegt"},
+    {"art": "O", "text": "Erst nachbiegen oder nachschlagen, wenn das Werkstück sicher gespannt ist; Handhabung unterweisen"},
+    {"art": "P", "text": "Geeignete Schutzhandschuhe und Sicherheitsschuhe tragen"}],
+   "quellen": ["betrsichv", "arbschg"],
+   "anlass": [{"kennung": "R011-07", "stelle": "Zwischendurch muss er Stahl richten, mit dem Hammer nachschlagen."},
+              {"kennung": "R041-08", "stelle": "mit einem Gummihammer und einem Hebel nachgebogen"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Brand durch brennbare Feststoffe am Boden in der Nähe eines warmen Trockners", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R041-03", "stelle": "auf dem Boden liegen Folienreste und Kunststoffstreifen"}]}
+ ],
+ "erledigt": ["Nachschlagen mit dem Hammer in Zwangshaltung beim Richten von Stahl", "Schwingendes Rohr beim Einheben mit dem Bagger in den Graben"]}

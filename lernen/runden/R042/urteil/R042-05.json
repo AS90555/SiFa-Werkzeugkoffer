@@ -1,0 +1,63 @@
+{
+ "id": "R042-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangel-Eintrag zur fehlenden Schutzhaube; Maßnahme passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unerwarteter Anlauf im Sonderbetrieb",
+   "grund": "Nicht gesichert beim Nachschmieren; gegen Wiedereinschalten sichern passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "grund": "Mangel-Eintrag zur durchhängenden Kette; instand setzen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Saugen statt Abblasen passt zur Reinigung mit Druckluft."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hitze im Sommer, Zugluft im Winter; Lüftung, Trinkpausen und Heizen passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Arme erhoben am Trog; Zwangshaltung vermeiden passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Druckluft-Schlagschrauber und Antrieb."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Druckluft-Schlagschrauber, Akkuschrauber, Förderer."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "unbegruendet",
+   "grund": "Nur Fett aus der Tube, kein reizender Stoff genannt."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Förderer steht still, ist aber nicht gesichert."
+  }
+ ]
+}

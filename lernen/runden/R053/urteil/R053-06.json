@@ -1,0 +1,18 @@
+{"id":"R053-06",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel","grund":"Verbogene Zange hält den Korb, Arbeitsmittel mit Mängeln nicht verwenden; gleicher Anlass."},
+  {"nr":2,"urteil":"getroffen","system":"Stolpern, Rutschen, Stürzen","grund":"Ölflecken auf dem Boden, Verunreinigungen beseitigen passt."},
+  {"nr":3,"urteil":"getroffen","system":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","grund":"Defekte Absaugung über der Wanne, Absaugung instand setzen."},
+  {"nr":4,"urteil":"getroffen","system":"Brand oder Explosion durch entzündbare Stoffe oder Gase","grund":"Offenes heißes Ölbad, Bad abdecken und Zündquellen fernhalten passt."},
+  {"nr":5,"urteil":"getroffen","system":"Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf","grund":"Glühende Teile und Spritzer, hitzebeständige Handschuhe und Schutzkleidung."},
+  {"nr":6,"urteil":"getroffen","system":"Belastung durch Kälte, Hitze oder Zugluft","grund":"Warm an der Wanne, Abschirmung der Wärmequelle und Lüftung passt."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","urteil":"typisch","grund":"Ein Drahtkorb mit rund dreißig Stahlteilen wird von Hand gehoben und gekippt."},
+  {"gefaehrdung":"Unfall oder Fehlgriff durch unzureichende Beleuchtung","urteil":"berechtigt","grund":"Die Lampe über der Wanne flackert."},
+  {"gefaehrdung":"Verätzung, Reizung oder Verkleben von Haut und Augen","urteil":"berechtigt","grund":"Das Öl qualmt und spritzt, eine Gesichtsschutzscheibe gibt es nicht."},
+  {"gefaehrdung":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","urteil":"berechtigt","grund":"Der Deckel für die Wanne liegt daneben auf dem Boden."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"Eine Gesichtsschutzscheibe gibt es nicht."},
+  {"gefaehrdung":"Schnitt- und Stichverletzung","urteil":"unbegruendet","grund":"Das Protokoll nennt weder Kanten noch Grate."},
+  {"gefaehrdung":"Quetschen und Scheren an bewegten Teilen","urteil":"unbegruendet","grund":"Es wird kein schweres Teil abgesetzt, nur ein Korb ins Bad gekippt."}
+ ]}

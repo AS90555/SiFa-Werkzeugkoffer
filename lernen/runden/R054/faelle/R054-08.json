@@ -1,0 +1,95 @@
+{
+ "id": "R054-08",
+ "name": "R054-08",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Montage von Außenjalousien am Hubsteiger",
+   "bereich": "Baustelle am Wohnhaus",
+   "personen": 2,
+   "umgebung": [
+    "aussen",
+    "witterung",
+    "zeitdruck",
+    "freileitung",
+    "zwangshaltung"
+   ],
+   "angaben": {
+    "last_kg": 12
+   },
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "hubarbeitsbuehne",
+     "material": []
+    },
+    {
+     "vorgang": "bohren_stein",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "stein_komposit"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Jalousiekästen sind aus Holz mit einer Aluminiumabdeckung, einer wiegt etwa zwölf Kilo und ist knapp drei Meter lang.",
+   "fehlt": "Kein Material für Jalousiekasten aus Holz mit Aluminium; Schritte ohne Material"
+  },
+  {
+   "text": "Eine Stromleitung hängt von der Hauswand schräg über den Steiger, der Abstand ist nicht klar.",
+   "fehlt": "Abstand zur Freileitung unbekannt; nur Umgebung Freileitung gesetzt"
+  },
+  {
+   "text": "bei Beton staubt das Bohrloch, und der Staub weht den Monteuren ins Gesicht",
+   "fehlt": "Atemschutz nicht erwähnt, daher kein Mangel notiert"
+  },
+  {
+   "text": "Der Kasten schlägt an den Ausleger.",
+   "fehlt": "Lastbewegung durch Wind als eigene Umgebung nicht vorhanden; Umgebung Witterung gesetzt"
+  },
+  {
+   "text": "Gereinigt wird hier nichts",
+   "fehlt": "Kein Sonderbetrieb"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Ein Geländer ist vorhanden, aber an einer Seite fehlt eine Zwischenlatte.",
+   "art": "absturzsicherung",
+   "gegenstand": "Geländer des Hubsteigers, Zwischenlatte fehlt"
+  },
+  {
+   "text": "der Auffanggurt hängt jedoch meistens an der Maschine",
+   "art": "psa",
+   "gegenstand": "Auffanggurt wird nicht getragen"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Sie werden auf den Hubsteiger gehoben",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "oben über Kopf an die Wand gesetzt. Der Steiger steht auf einem Hof, die Ausleger reichen bis in sechs Meter Höhe.",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Die Dübel werden mit einem Akkuschrauber gesetzt, bei Beton staubt das Bohrloch",
+   "sicher": false
+  }
+ ]
+}

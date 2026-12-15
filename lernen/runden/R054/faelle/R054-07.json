@@ -1,0 +1,92 @@
+{
+ "id": "R054-07",
+ "name": "R054-07",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Trennmittel aus dem Kanister",
+   "material": "spruehdose",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Gießstraße, Rundtisch mit Kokillen",
+   "bereich": "Gießerei",
+   "personen": 1,
+   "umgebung": [
+    "eng",
+    "zwangshaltung",
+    "sommerwaerme",
+    "laerm_umgebung"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "spruehen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "spruehdose",
+      "nebel_aerosol",
+      "beheizte_flaeche"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallwerkstueck",
+      "heisses_werkstueck",
+      "heisswasser_dampf"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Der Mitarbeiter sprüht mit einer Handpistole ein Trennmittel auf",
+   "fehlt": "Ausführung Druckluft-Handpistole nicht vorhanden; handgeführte Maschine gewählt"
+  },
+  {
+   "text": "Beim Sprühen sind die Kokillen noch glühend, sie haben etwa zweihundertfünfzig Grad.",
+   "fehlt": "Heiße Stahlform (Kokille) ohne eigenes Material; beheizte Form nur als nächstliegende Wahl"
+  },
+  {
+   "text": "Dabei spritzt das Wasser hoch, und es entsteht viel Dampf.",
+   "fehlt": "Wasserbecken zum Abschrecken als eigener Vorgang nicht vorhanden"
+  },
+  {
+   "text": "Gerüstet wird die Anlage vom Meister, gereinigt macht der Mitarbeiter selbst nach jeder Schicht.",
+   "fehlt": "Bloße Aussage zu Rüsten und Reinigen, kein beschriebener Vorgang an der Maschine"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Er trägt eine einfache Papiermaske, die beschlägt schnell.",
+   "art": "psa",
+   "gegenstand": "Papiermaske gegen Sprühnebel ungeeignet"
+  },
+  {
+   "text": "Eine Absaugung gibt es, sie hängt aber an der Decke und zieht kaum etwas ab.",
+   "art": "lueftung",
+   "gegenstand": "Absaugung an der Decke ohne Wirkung"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Der Mitarbeiter sprüht mit einer Handpistole ein Trennmittel auf, das aus einem Kanister neben der Anlage kommt.",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "nimmt er die Teile mit einer langen Zange aus der Kokille und lässt sie in ein Wasserbecken fallen",
+   "sicher": false
+  }
+ ]
+}

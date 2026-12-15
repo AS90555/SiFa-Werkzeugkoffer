@@ -1,0 +1,20 @@
+{"id":"R051-03","name":"R051-03","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Trennmittel in der Sprühdose","material":"spruehdose","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Entnahme an der Mehrkomponenten-Spritzgießmaschine","bereich":"Spritzgießerei","personen":1,"umgebung":["laerm_umgebung","eng","boden"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"spritzgiessen","ausfuehrung":"automat_lichtschranke","material":[]},
+   {"vorgang":"spruehen","ausfuehrung":"von_hand","material":["spruehdose"]},
+   {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Die Teile sind direkt nach dem Auswerfen noch warm","fehlt":"Material warmes Spritzteil; kein heißes Werkstück genannt"},
+  {"text":"Die fertigen Teile landen in Kisten, die die Kollegin auf einem Rollwagen fährt","fehlt":"Material Kisten mit Spritzteilen; Rollwagen als Ausführung fehlt"},
+  {"text":"Die Maschine hat einen Drehtisch mit drei Stationen","fehlt":"Ausführung Mehrstationen-Drehtisch mit Handentnahme"},
+  {"text":"Umrüsten macht der Einrichter, die Form reinigt er am Wochenende","fehlt":"Kein Vorgang beschrieben, daher kein Schritt"}],
+ "maengel":[
+  {"text":"Die Tür ist heute mit einem Kabelbinder überbrückt, damit die Entnahme schneller geht","art":"schutzeinrichtung","gegenstand":"Schutzzaun-Tür mit Lichtschranke"},
+  {"text":"Schutzhandschuhe gibt es nicht","art":"psa","gegenstand":"Schutzhandschuhe"},
+  {"text":"Der Weg dorthin ist eng und führt über eine Schwelle am Hallenboden","art":"weg_boden","gegenstand":"Weg zur Verpackung mit Schwelle"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"An einer Station wird gespritzt, an einer zweiten abgekühlt, an der dritten werden die fertigen Teile von Hand entnommen","sicher":false},
+  {"schritt":2,"stelle":"das Trennmittel wird von Hand mit einer Sprühdose aufgetragen","sicher":true},
+  {"schritt":3,"stelle":"Kisten, die die Kollegin auf einem Rollwagen zur Verpackung fährt","sicher":false}]}

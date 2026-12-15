@@ -1,0 +1,36 @@
+{"id":"R043-03","name":"R043-03","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Kleber","material":"kleber_1k","sdb":null,"h":[]},
+  {"id":"s2","name":"Lack","material":"lack","sdb":null,"h":[]},
+  {"id":"s3","name":"Verdünnung","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[
+  {"nr":1,"name":"Korpusse bereitstellen im Lager","bereich":"Lager","personen":2,"umgebung":["lager"],"angaben":{},
+   "schritte":[
+    {"vorgang":"lagern_regal","ausfuehrung":"von_hand","material":["plattenware"]},
+    {"vorgang":"lagern_regal","ausfuehrung":"leiter","material":["plattenware"]},
+    {"vorgang":"ziehen_schieben","ausfuehrung":"handhubwagen","material":["plattenware"]},
+    {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":["plattenware"]},
+    {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]},
+  {"nr":2,"name":"Montagehalle","bereich":"Montagehalle","personen":1,"umgebung":["laerm_umgebung"],"angaben":{},
+   "schritte":[
+    {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":[]}]}],
+ "wuensche":[
+  {"text":"Korpusse aus beschichteter Spanplatte, ein bis zwei Meter hoch, fast vierzig Kilo schwer","fehlt":"Material Schrankkorpus fehlt, plattenware nur angenähert; Gewicht 'fast vierzig' nicht als genaue Zahl übernommen"},
+  {"text":"Der Akku-Hubwagen lädt im Gang an einer Steckdose, das Kabel liegt auf dem Boden","fehlt":"Laden eines Hubwagens ist kein Vorgang"},
+  {"text":"Neben dem Lager steht die Kreissäge für den Zuschnitt, sie läuft den ganzen Tag","fehlt":"Wer sägt und wie, nicht beschrieben; kein Schritt angelegt"},
+  {"text":"in der Montagehalle wird mit Schlagbohrer und Druckluftschrauber gearbeitet","fehlt":"Material und Personenzahl in der Montagehalle nicht genannt; Schlagbohrer ohne Vorgang"},
+  {"text":"Kartons mit Kleber, Lackdosen und Verdünnung in einem Regal neben der Tür","fehlt":"Art des Klebers nicht genannt; kleber_1k nur angenommen; Lagern von Gefahrstoffen kein Vorgang"},
+  {"text":"Staub liegt auf den Regalböden","fehlt":"Art des Staubs nicht genannt"}],
+ "maengel":[
+  {"text":"Sie liegen gestapelt in Regalen bis unter die Hallendecke, die oberen Fächer holt man mit einer Leiter","art":"arbeitsweise","gegenstand":"hohe Regale"},
+  {"text":"das Kabel liegt auf dem Boden","art":"elektrik","gegenstand":"Ladekabel Akku-Hubwagen"},
+  {"text":"Kartons mit Kleber, Lackdosen und Verdünnung in einem Regal neben der Tür","art":"stoff_lagerung","gegenstand":"Kleber, Lack und Verdünnung"},
+  {"text":"die Regale kontrolliert niemand regelmäßig","art":"organisation","gegenstand":"Regalprüfung"},
+  {"text":"Dort verständigt man sich nur mit Handzeichen","art":"arbeitsweise","gegenstand":"Verständigung in der Montagehalle"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"einer sucht die Ware zusammen","sicher":false},
+  {"schritt":2,"stelle":"die oberen Fächer holt man mit einer Leiter","sicher":true},
+  {"schritt":3,"stelle":"Zum Transport nimmt man einen Handhubwagen","sicher":true},
+  {"schritt":4,"stelle":"schiebt die Ware auf Rollwagen über den Hof","sicher":true},
+  {"schritt":5,"stelle":"Gereinigt wird das Lager nach Bedarf mit dem Besen","sicher":true},
+  {"schritt":6,"stelle":"mit Schlagbohrer und Druckluftschrauber gearbeitet","sicher":false}]}

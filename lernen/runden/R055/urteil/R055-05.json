@@ -1,0 +1,36 @@
+{
+ "id": "R055-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "rueckfrage",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Ansetzen der Entwicklerlösung steht nur unter Rückfragen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Offene Deckel und unlesbares Etikett; Behälter schließen und kennzeichnen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Fehlende Lüftung, Dämpfe und Staub; Lüftung instand setzen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Feuchter Boden vor dem Waschbecken; nasse Stellen beseitigen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine Gefahr durch herabfallende Teile vom Regal."
+  }
+ ]
+}

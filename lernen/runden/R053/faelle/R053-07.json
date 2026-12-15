@@ -1,0 +1,32 @@
+{"id":"R053-07","name":"R053-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Klettergerüst aus Holz aufbauen","bereich":"Spielplatzgelände","personen":3,"umgebung":["aussen","witterung","boden","laerm_umgebung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["konstruktionsvollholz"]},
+   {"vorgang":"auflegen_hand","ausfuehrung":"von_hand","material":["konstruktionsvollholz"]},
+   {"vorgang":"hobeln_fraesen_bohren","ausfuehrung":"handmaschine","material":["konstruktionsvollholz","holzstaub"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["konstruktionsvollholz"]},
+   {"vorgang":"saegen","ausfuehrung":"handmaschine","material":["konstruktionsvollholz","holzstaub"]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Helfer klettern schon auf dem halb fertigen Gerüst","fehlt":"Vorgang Arbeiten auf unfertigem Holzgerüst ohne Absturzsicherung; Bühnenarbeit passt nicht sicher"},
+  {"text":"Gesägt wird mit einer Kettensäge im Freien","fehlt":"Ausführung Kettensäge (Motorsäge) von Hand"},
+  {"text":"Die Balken werden mit einem Kran aus dem Lieferwagen gehoben","fehlt":"Ausführung Kran am Lieferwagen (Ladekran) für Holz; hebezeug gewählt"}
+ ],
+ "maengel":[
+  {"text":"Helme trägt keiner","art":"psa","gegenstand":"Helme"},
+  {"text":"Sicherheitsschuhe haben zwei von drei Leuten.","art":"psa","gegenstand":"Sicherheitsschuhe"},
+  {"text":"Es liegen Späne und Schnittreste herum","art":"weg_boden","gegenstand":"Boden an der Baustelle"},
+  {"text":"ein Stapel Bretter steht unordentlich","art":"last_ungesichert","gegenstand":"Stapel Bretter"},
+  {"text":"einige Nägel ragen aus den Brettern","gegenstand":"Nägel in den Brettern"},
+  {"text":"Gesägt wird mit einer Kettensäge im Freien, teils auf Schulterhöhe über dem Kopf der Helfer.","art":"arbeitsweise","gegenstand":"Sägen über dem Kopf der Helfer"},
+  {"text":"die Stützen stehen nicht fest","art":"last_ungesichert","gegenstand":"Stützen des Gerüsts"},
+  {"text":"Die Helfer klettern schon auf dem halb fertigen Gerüst.","art":"arbeitsweise","gegenstand":"Gerüst im Aufbau"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Balken werden mit einem Kran aus dem Lieferwagen gehoben","sicher":true},
+  {"schritt":2,"stelle":"dann von Hand auf Böcke gelegt","sicher":true},
+  {"schritt":3,"stelle":"Gebohrt wird mit einer Akkuschlagbohrmaschine","sicher":true},
+  {"schritt":4,"stelle":"geschraubt mit einem Akkuschrauber","sicher":true},
+  {"schritt":5,"stelle":"Gesägt wird mit einer Kettensäge im Freien","sicher":false}
+ ]}

@@ -1,0 +1,31 @@
+{"id":"R047-06","name":"R047-06","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Beize aus Salpetersäure mit Flusssäure","material":"beize_saeure","sdb":null,"h":[]},
+  {"id":"s2","name":"saure Passivierlösung","material":"beize_saeure","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Beizen und Passivieren","bereich":"Behälterbau, Beizen und Passivieren","personen":2,
+  "umgebung":["halle","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["stahlbehaelter"]},
+   {"vorgang":"beizen","ausfuehrung":"tauchwanne_offen","material":["beize_saeure","heisses_bad","stahlbehaelter"]},
+   {"vorgang":"beizen","ausfuehrung":"tauchwanne_offen","material":["beize_saeure","stahlbehaelter"]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["beize_saeure"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["stahlbehaelter"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Das Öffnen der Deckel geschieht von Hand, dabei steigen Dämpfe auf.","fehlt":"Kein passender Vorgang für Deckel öffnen; kein passendes Material für Säuredämpfe"},
+  {"text":"man riecht die Dämpfe in der ganzen Halle","fehlt":"Material für Säuredämpfe in der Atemluft fehlt"},
+  {"text":"Es wird an drei Tagen die Woche gearbeitet.","fehlt":"Keine Angabe für Arbeitstage je Woche"}
+ ],
+ "maengel":[
+  {"text":"Eine Absauganlage gibt es über dem Becken, sie ist aber alt, und der Zug ist schwach","art":"lueftung","gegenstand":"Absauganlage über dem Becken"},
+  {"text":"dabei tropft es gelegentlich auf den Boden","art":"weg_boden","gegenstand":"Boden beim Nachfüllen der Beize"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Er wird mit einem Hallenkran gehoben und in ein Becken aus Kunststoff getaucht","sicher":true},
+  {"schritt":2,"stelle":"Im Becken ist eine Beize aus Salpetersäure mit Flusssäure, die Lösung ist warm","sicher":true},
+  {"schritt":3,"stelle":"Nach der Beize kommt der Behälter in ein zweites Bad zum Passivieren","sicher":true},
+  {"schritt":4,"stelle":"Die Beizlösung wird aus Fässern nachgefüllt","sicher":true},
+  {"schritt":5,"stelle":"die andere kontrolliert die Schweißnähte am Behälter","sicher":true},
+  {"schritt":6,"stelle":"Die Anlage reinigt die Person, die sie beschickt, am Schichtende mit Wasser.","sicher":false}
+ ]}

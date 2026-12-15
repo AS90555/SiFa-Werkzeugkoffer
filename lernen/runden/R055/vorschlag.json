@@ -1,0 +1,45 @@
+{"runde": "R055",
+ "merkmale": [{"id": "m.abgas_co", "name": "Abgas aus Verbrennung im geschlossenen Raum: Kohlenmonoxid"}],
+ "gefaehrdungen": [{"id": "g-kohlenmonoxid", "faktor": 3, "name": "Kohlenmonoxidvergiftung durch Abgase im geschlossenen Raum",
+   "anlass": [{"kennung": "R032-04", "stelle": "Der Raum hat nur ein kleines Fenster, die Tür ist geschlossen."}, {"kennung": "R055-04", "stelle": "Es riecht nach Bremsflüssigkeit und Abgas."}]}],
+ "stammdaten": [
+  {"typ": "material", "id": "abgas_geschlossen", "name": "Abgas aus Motor oder Feuerung im geschlossenen Raum, Kohlenmonoxid", "merkmale": ["m.abgas_co", "m.freigesetzt"],
+   "anlass": [{"kennung": "R055-04", "stelle": "Es riecht nach Bremsflüssigkeit und Abgas."}]},
+  {"typ": "material", "id": "rohr_scharfkantig", "name": "Rohre mit unbeschichteten, scharfkantigen Enden", "merkmale": ["m.metall", "m.rollend", "m.scharfkantig"],
+   "anlass": [{"kennung": "R055-08", "stelle": "einige Rohrenden sind unbeschichtet und sehr scharfkantig"}]},
+  {"typ": "material", "id": "holzpellets", "name": "Holzpellets, Schüttgut aus gepresstem Holz", "merkmale": ["m.holzstaub"],
+   "anlass": [{"kennung": "R055-11", "stelle": "Hier werden Holzpellets aus einem Silowagen eingeblasen"}]},
+  {"typ": "ausfuehrung", "id": "silowagen_einblasen", "name": "Einblasen aus dem Silowagen über Druckschlauch", "merkmale": ["a.hochdruck", "a.maschine"],
+   "anlass": [{"kennung": "R055-11", "stelle": "Hier werden Holzpellets aus einem Silowagen eingeblasen"}]},
+  {"typ": "vorgang", "id": "heizelementschweissen", "name": "Heizelementschweißen von Kunststoffrohr, heiße Fläche ohne Lichtbogen", "merkmale": ["v.heiss"],
+   "anlass": [{"kennung": "R055-02", "stelle": "Enden werden mit einem Heizelement verschweißt"}]},
+  {"typ": "material", "id": "kunststoffrohr", "name": "Kunststoffrohr, schwere Stange, zum Beispiel Polyethylen", "merkmale": ["m.langgut", "m.rollend"],
+   "anlass": [{"kennung": "R055-02", "stelle": "schwarzes Polyethylenrohr mit etwa 110 Millimeter Durchmesser"}]},
+  {"typ": "vorgang", "id": "splitterflug", "name": "Splitter und Steine fliegen seitlich weg", "merkmale": ["v.wegfliegend"],
+   "anlass": [{"kennung": "R055-09", "stelle": "fliegen Splitter und kleine Steine zur Seite, Richtung Gehweg"}]},
+  {"typ": "ausfuehrung", "id": "walzenschleifer", "name": "Walzen- oder Trommelschleifmaschine, von Hand geschoben, Schleifband über Walze", "merkmale": ["a.handmaschine", "a.maschine", "a.drehteil_offen"],
+   "anlass": [{"kennung": "R055-06", "stelle": "ein Mann bedient die Walzenschleifmaschine"}]}
+ ],
+ "woerter": [
+  {"worte": ["kohlenmonoxid", "kohlenstoffmonoxid"], "material": ["abgas_geschlossen"]},
+  {"worte": ["rohrenden", "rohrende"], "material": ["rohr_scharfkantig"]},
+  {"worte": ["holzpellets", "pellets"], "material": ["holzpellets"]},
+  {"worte": ["silowagen"], "ausfuehrung": "silowagen_einblasen"},
+  {"worte": ["heizelement", "heizelementschweißen", "heizelementschweissen"], "vorgang": "heizelementschweissen"},
+  {"worte": ["polyethylenrohr", "kunststoffrohr"], "material": ["kunststoffrohr"]},
+  {"worte": ["splitterflug", "steinflug"], "vorgang": "splitterflug"},
+  {"worte": ["gehweg", "gehsteig"], "umgebung": ["passanten_offen"]},
+  {"worte": ["walzenschleifmaschine", "trommelschleifmaschine"], "vorgang": "schleifen", "ausfuehrung": "walzenschleifer"}
+ ],
+ "regeln": [
+  {"name": "Kohlenmonoxid aus Abgasen im geschlossenen Raum", "wenn": "m.abgas_co", "entsteht": "Abgase aus Motor oder Feuerung sammeln sich in einem Raum ohne ausreichenden Luftaustausch; Kohlenmonoxid ist nicht zu riechen",
+   "gefaehrdung": "g-kohlenmonoxid",
+   "massnahmen": [{"art": "T", "text": "Abgase an der Austrittsstelle erfassen und sicher ins Freie führen"}, {"art": "T", "text": "Für wirksamen Luftaustausch im Raum sorgen, solange Motor oder Feuerung laufen"}, {"art": "O", "text": "Motor oder Feuerung nur bei laufender Absaugung oder Lüftung betreiben und Beschäftigte über die Gefahr unterweisen"}],
+   "quellen": ["gefstoffv"],
+   "anlass": [{"kennung": "R032-04", "stelle": "Der Raum hat nur ein kleines Fenster, die Tür ist geschlossen."}, {"kennung": "R055-04", "stelle": "Es riecht nach Bremsflüssigkeit und Abgas."}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Explosionsfähiges Faulgas im Schacht", "zu": "Kraftstoffdämpfe in der Grube", "grund": "Einzelfall: Gas im Schacht, Zündquelle; kein gemeinsames Merkmal der vorhandenen Stoffe", "anlass": [{"kennung": "R055-01", "stelle": "es riecht deutlich nach Faulgas"}]},
+  {"thema": "Einziehen von Fingern beim Wechsel der Schleifbänder", "grund": "Einzelfall", "anlass": [{"kennung": "R055-06", "stelle": "dabei hängen die Bänder über die Kante der Maschine"}]}
+ ],
+ "erledigt": ["Kohlenmonoxid aus Holzfeuerung im geschlossenen Raum"]}

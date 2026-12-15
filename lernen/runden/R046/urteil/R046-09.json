@@ -1,0 +1,72 @@
+{
+ "id": "R046-09",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangel meint dieselbe Gefahr aus demselben Anlass: fehlende Haube, gerissene Schutzscheibe."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Metall- und Schleifstaub mit Absaugung passt zum aufgewirbelten Staub."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm mit Gehörschutz und Lärmminderung."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Heben schwerer Gussteile von Hand."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Zugluft und Kälte am Tor, Maßnahme Heizen/Kleidung."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "urteil": "unbegruendet",
+   "grund": "Kein Band, keine Einzugstelle im Protokoll."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Sand und Staub liegen überall am Boden, nur gefegt."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Hundert Stück am Tag mit wechselnden Bewegungen reicht nicht für einen klaren Anlass."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "unbegruendet",
+   "grund": "Sand- und Metallstaub, nichts Brennbares genannt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebener Schleifbock, Unterweisung und Betriebsanweisung sind zu prüfen."
+  },
+  {
+   "gefaehrdung": "Lungenerkrankung durch mineralischen Staub mit Quarzanteil",
+   "urteil": "berechtigt",
+   "grund": "Formsand und Sandstaub liegen an Teilen und am Boden."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Staub steht in der Luft, Klappe der Absaugung steht offen."
+  }
+ ]
+}

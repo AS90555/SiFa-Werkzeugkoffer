@@ -1,0 +1,19 @@
+{"id":"R043-07","name":"R043-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Entzundern von Kesselblechen mit Nadelpistole","bereich":"Kesselschmiede","personen":1,"umgebung":["halle","laerm_umgebung","funkenflug"],"angaben":{},
+  "schritte":[
+   {"vorgang":"meisseln","ausfuehrung":"handmaschine","material":["blech","metallspaene"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["metallspaene"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"handmaschine","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Die Nadeln schlagen den Zunder ab, dabei fliegen Späne und Staub.","fehlt":"Vorgang Entzundern mit Nadelpistole (Druckluft-Nadelentzunderer); Material Zunder und Zunderstaub"},
+  {"text":"Geschweißt wird an demselben Tisch.","fehlt":"Wer schweißt, ist nicht genannt; kein Schritt für diese Station angelegt"}],
+ "maengel":[
+  {"text":"eine Absaugung gibt es am Platz nicht, nur ein Ventilator an der Hallentür","art":"lueftung","gegenstand":"fehlende Absaugung am Entzunderplatz"},
+  {"text":"der Gehörschutz hängt aber meist am Haken","art":"psa","gegenstand":"Gehörschutz"},
+  {"text":"Der Schlauch ist an der Trennwand geknickt, der Druck schwankt.","art":"arbeitsmittel_defekt","gegenstand":"Druckluftschlauch"},
+  {"text":"Funken fliegen manchmal in Richtung der Kisten mit Lappen und Schleifstaub.","art":"stoff_lagerung","gegenstand":"Kisten mit Lappen und Schleifstaub nahe der Schweißstelle"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Gearbeitet wird mit einer Nadelpistole; die Nadeln schlagen den Zunder ab","sicher":false},
+  {"schritt":2,"stelle":"Gereinigt wird am Schichtende mit dem Besen","sicher":true},
+  {"schritt":3,"stelle":"Die Nadeln wechselt der Kollege, der die Pistole eingerichtet hat.","sicher":false}]}

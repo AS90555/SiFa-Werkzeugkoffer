@@ -1,0 +1,66 @@
+{
+ "id": "R054-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kippender Stiel beim Setzen trifft Personen; die Passanten-Gefährdung ist der Wahrheit 4 zugeordnet, nichts anderes meint das Kippen der Last beim Setzen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Leiter ohne gesicherte Füße; Absturzsicherung herstellen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Dreißig Kilo von Hand heben; Hebehilfe passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Passanten oder Kinder werden im nicht abgesperrten Arbeitsbereich getroffen oder gefährdet",
+   "grund": "Kunden im Arbeitsbereich ohne Absperrung; Absperren passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "typisch",
+   "grund": "Böden werden mit dem Akkuschrauber angeschraubt."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Stahlregalteile haben typischerweise scharfe Kanten."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Werkzeug liegt verstreut auf dem Boden, Palette steht halb im Gang."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Schrauben liegen in den Ecken, Palette halb im Gang."
+  },
+  {
+   "gefaehrdung": "Störender Lärm beeinträchtigt Konzentration und Verständigung",
+   "urteil": "berechtigt",
+   "grund": "Es ist laut durch die Musik aus den Lautsprechern."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Akkuschrauber ist eine kraftbetriebene Maschine, Unterweisung gehört dazu."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Schwere Stiele werden von Hand in Halterungen gesteckt, Hände können eingeklemmt werden."
+  }
+ ]
+}

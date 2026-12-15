@@ -1,0 +1,31 @@
+{"id":"R047-01","name":"R047-01","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Wasserlack","material":"lack","sdb":null,"h":[]},
+  {"id":"s2","name":"Verdünner für die Spritzpistole","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[
+  {"nr":1,"name":"Schleifband","bereich":"Schleifen und Lackieren kleiner Holzteile","personen":1,"umgebung":["dunkel"],"angaben":{},
+   "schritte":[
+    {"vorgang":"schleifen","ausfuehrung":"stationaer_handvorschub","material":["holzstaub"]},
+    {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]},
+  {"nr":2,"name":"Lackierstand","bereich":"Schleifen und Lackieren kleiner Holzteile","personen":1,"umgebung":["hitze"],"angaben":{},
+   "schritte":[
+    {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":[]},
+    {"vorgang":"lackieren","ausfuehrung":"handmaschine","material":["lack","daempfe_loesemittel","loesemittel"]},
+    {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+    {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","lackreste","loesemittel"]}]}],
+ "wuensche":[
+  {"text":"Die Rohlinge kommen vom Fräsen in Kisten, jedes Teil ist etwa so groß wie eine Hand, manche wiegen nur wenige Gramm","fehlt":"Kein Material für kleine Holzteile (Rohlinge, Spielfiguren); kein Vorgang für das Entnehmen aus Kisten"},
+  {"text":"an Drähten gehängt","fehlt":"Material für kleine Holzteile fehlt"},
+  {"text":"mit einer Spritzpistole mit Wasserlack besprüht","fehlt":"Ausführung Spritzpistole fehlt; handmaschine nur als Näherung"},
+  {"text":"Der Verdünner für die Pistole wird ständig gewechselt","fehlt":"Kein sicherer Vorgang für das Wechseln des Verdünners"}],
+ "maengel":[
+  {"text":"Eine Absaugung ist angeschlossen, aber der Schlauch hängt halb herunter und der Sack ist schon ziemlich voll","art":"lueftung","gegenstand":"Absaugung am Schleifband"},
+  {"text":"Die Beleuchtung über dem Tisch ist schwach","art":"beleuchtung","gegenstand":"Beleuchtung über dem Schleiftisch"},
+  {"text":"Die Abluft geht über einen kleinen Filter an der Decke, die Tür ist meist offen","art":"lueftung","gegenstand":"Abluft des Lackierstands"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"hält es von Hand gegen ein Bandschleifgerät, das auf einem Tisch montiert ist","sicher":true},
+  {"schritt":2,"stelle":"Das Wechseln der Schleifbänder macht der Schleifer mit Hand und Schraubendreher","sicher":true},
+  {"schritt":3,"stelle":"an Drähten gehängt","sicher":true},
+  {"schritt":4,"stelle":"mit einer Spritzpistole mit Wasserlack besprüht","sicher":false},
+  {"schritt":5,"stelle":"Gereinigt wird der Lackierstand am Ende der Schicht mit einem Lappen","sicher":true},
+  {"schritt":6,"stelle":"Die Pistole reinigt der Lackierer selbst mit dem Verdünner im Eimer","sicher":true}]}

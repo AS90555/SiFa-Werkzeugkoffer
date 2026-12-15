@@ -1,0 +1,87 @@
+{
+ "id": "R049-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Leiter nicht festgestellt auf dem Gerüst, Absturzmaßnahmen und Leiter-Begrenzung passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Lasur mit Lösemittel, Dämpfe und Haut, Maßnahmen nach Sicherheitsdatenblatt passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Schleifstaub ohne Absaugung, Absaugung als Maßnahme passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Verlängerung über den Rasen, Maßnahmen zu Verlegen und Prüfen passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "grund": "Sonne und Wind ohne Kopfbedeckung, Schutz vor Witterung und PSA passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Exzenterschleifer, Lärm weder genannt noch hier typisch."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "unbegruendet",
+   "grund": "Im Freien, keine Staubablagerung genannt."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "berechtigt",
+   "grund": "Lasur, Lappen und Verdünner im Eimer, Schutzbrillen hängen am Auto."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "berechtigt",
+   "grund": "Lösemittel, Verdünner und Lappen."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Teile werden über das Gerüst auf vier Meter gehoben."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Staub wird mit dem Pinsel weggeblasen, keine Absaugung, Lösemittelgeruch."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Exzenterschleifer und Airless-Gerät."
+  },
+  {
+   "gefaehrdung": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "urteil": "berechtigt",
+   "grund": "Zum Spritzen nimmt man ein Airless-Gerät mit Schlauch."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "typisch",
+   "grund": "Handgeführter Exzenterschleifer."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Schutzbrillen und Atemmasken liegen im Wagen, keine Kopfbedeckung."
+  }
+ ]
+}

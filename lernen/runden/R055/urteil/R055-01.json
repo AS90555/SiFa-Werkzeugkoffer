@@ -1,0 +1,63 @@
+{
+ "id": "R055-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Absturz beim Einstieg über die Steigleiter; Leiter-, Öffnungs- und Einstiegsmaßnahmen passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Last am Kettenzug über der Öffnung; Maßnahmen gegen Aufenthalt unter der Last passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Faulgas im Schacht; Gefahr Einatmen von Gas, Lüften als Maßnahme passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Explosionsfähiges Faulgas-Gemisch wird von keinem Eintrag gemeint."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Infektion durch Krankheitserreger bei Kontakt mit Menschen, Tieren, Abwasser oder Abfall",
+   "grund": "Kontakt mit Abwasser und Schlamm; Waschgelegenheit und Schutzausrüstung passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Verschüttung, Sauerstoffmangel oder Absturz in Silos, Behältern und engen Räumen",
+   "grund": "Bewusstlosigkeit im engen Schacht ohne Rettung; Sicherungsposten und Erlaubnisschein passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Keine feste Beleuchtung im Schacht, nur Stirnlampe."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Es regnet, der Boden um den Schacht ist nass."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Der Boden um den Schacht ist rutschig und nass."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Vor dem Einstieg wird nichts gemessen, kein Messgerät am Eingang."
+  }
+ ]
+}

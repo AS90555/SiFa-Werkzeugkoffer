@@ -1,0 +1,30 @@
+{"paket":"P1","pruefer":"B","eintraege":[
+ {"id":"R185","aussagen":[
+  {"id":"R185-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in BetrSichV und ArbSchG nach Aufspannen, Werkstück, Richthilfe, Griff, Anschlag, Hebel, Quetschen. Gefunden nur allgemein §9 Abs.1 Nr.8 (Schutz gegen bewegliche Teile); Festspannen des Werkstücks und Richthilfen stehen nicht im Text."},
+  {"id":"R185-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Unterweisung steht in BetrSichV §12 Abs.1, aber die Bedingung 'erst nachbiegen oder nachschlagen, wenn das Werkstück sicher gespannt ist' steht in keiner der beiden Quellen. Ein Teil fehlt."},
+  {"id":"R185-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in BetrSichV und ArbSchG nach Schutzhandschuhe, Sicherheitsschuhe, persönliche Schutzausrüstung. BetrSichV §4 Abs.2 verlangt nur PSA auf das erforderliche Minimum nachrangig; keine bestimmte PSA genannt."}],
+  "vorschlag":"M1 und M3 sind in den genannten Quellen nicht belegbar; passende Quelle wäre eine Branchenregel für Metallbau (z. B. DGUV Regel 109-607) oder die Gefährdungsbeurteilung. M2 teilen: Unterweisung (BetrSichV §12 Abs.1) getrennt von der Spannbedingung."},
+ {"id":"R183","aussagen":[
+  {"id":"R183-M1","urteil":"gedeckt","belege":[
+   {"datei":"Gesetze-Verordnungen/BetrSichV.txt","stelle":"§ 9 Abs. 1 Nr. 8","zitat":"Schutzmaßnahmen gegen Gefährdungen durch bewegliche Teile von Arbeitsmitteln und gegen Blockaden solcher Teile getroffen werden; hierzu gehören auch Maßnahmen, die den unbeabsichtigten Zugang zum Gefahrenbereich von beweglichen Teilen von Arbeitsmitteln verhindern"},
+   {"datei":"Gesetze-Verordnungen/BetrSichV.txt","stelle":"§ 8 Abs. 5 Satz 1","zitat":"Vom Standort der Bedienung des Arbeitsmittels aus muss dieses als Ganzes oder in Teilen so stillgesetzt und von jeder einzelnen Energiequelle dauerhaft sicher getrennt werden können, dass ein sicherer Zustand gewährleistet ist."}]},
+  {"id":"R183-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in BetrSichV nach Reinigen, Fremdkörper, Stillstand, Eingriff. Reinigen steht nur im Begriff der Verwendung (§2 Abs.1); §10 Abs.3 regelt Instandhaltung (Energien beseitigen, Arbeitsbereich absichern), nicht Reinigen und Fremdkörper entfernen nur bei Stillstand. Teil 'nur bei Stillstand und gesichertem Antrieb' für Reinigen fehlt."},
+  {"id":"R183-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in BetrSichV nach Kleidung, Handschuh, enganliegend. Keine Treffer zu Kleidung oder Handschuhen."}],
+  "vorschlag":"M2 auf Instandhaltung beschränken (BetrSichV §10 Abs.3 Nr.6 und 7) oder Quelle mit Reinigungsregel (z. B. DGUV Regel 100-500) nennen; M3 braucht eine andere Quelle."},
+ {"id":"R186","aussagen":[
+  {"id":"R186-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ArbSchG und DGUV Vorschrift 1 nach Absperrung, Schutzzaun, Dritte, Passanten, Gefahrenbereich. DGUV V1 §9 verlangt nur, dass Unbefugte Betriebsteile nicht betreten; Absperrung oder Schutzzaun nach außen und Bereich unter der Arbeitsstelle stehen nicht im Text."},
+  {"id":"R186-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht wie bei M1 sowie nach Posten, umleiten, Kinder. Kennzeichnen, Posten und Umleiten von Passanten stehen in keiner der beiden Quellen; Kinder nur im Zusammenhang mit Kindertageseinrichtungen und Erster Hilfe."}],
+  "vorschlag":"Quelle für Verkehrssicherung oder Baustellen (z. B. ASR A5.2, DGUV Regel zu Bauarbeiten) suchen; DGUV V1 §9 deckt höchstens 'Unbefugte nicht in Betriebsteile'."},
+ {"id":"R187","aussagen":[
+  {"id":"R187-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"BetrSichV §8 Abs.6 verlangt eine schnell erreichbare, auffällig gekennzeichnete Notbefehlseinrichtung und §8 Abs.5 vom Standort der Bedienung aus leicht erreichbare Befehlseinrichtungen zum Stillsetzen. Dass sie 'an jeder Stelle, von der aus eingegriffen wird' anzubringen ist, steht nicht im Text; DGUV Regel 100-500 nennt Not-Aus nur bei Sonderfällen (Zeilen zu Lastaufnahmemittel und Spritzeinrichtungen). Teil 'jede Eingriffsstelle' fehlt."},
+  {"id":"R187-M2","urteil":"gedeckt","belege":[
+   {"datei":"Gesetze-Verordnungen/BetrSichV.txt","stelle":"§ 4 Abs. 5 Satz 3","zitat":"einer regelmäßigen Kontrolle ihrer Funktionsfähigkeit unterzogen werden"},
+   {"datei":"Gesetze-Verordnungen/BetrSichV.txt","stelle":"§ 12 Abs. 1 Satz 2","zitat":"Der Arbeitgeber hat die Beschäftigten vor Aufnahme der Verwendung von Arbeitsmitteln tätigkeitsbezogen anhand der Informationen nach Satz 1 zu unterweisen."},
+   {"datei":"Gesetze-Verordnungen/BetrSichV.txt","stelle":"§ 12 Abs. 1 Satz 1 Nr. 3","zitat":"Maßnahmen bei Betriebsstörungen, Unfällen und zur Ersten Hilfe bei Notfällen."}]}],
+  "vorschlag":"M1 umformulieren: Not-Aus-Einrichtung schnell erreichbar und auffällig gekennzeichnet am Arbeitsmittel (BetrSichV §8 Abs.6); 'an jeder Eingriffsstelle' als fachliche Empfehlung kennzeichnen."},
+ {"id":"R188","aussagen":[
+  {"id":"R188-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ASR A2.2 nach Heizgerät, Heizlüfter, Trockner, Trockenplatz, Abstand, brennbar. Keine Treffer zu Heizgeräten oder Trockenplätzen; ASR A2.2 regelt Feuerlöscher, Brandschutzhelfer und Brandgefährdung. Auch im übrigen Textordner keine passende Pflichtstelle gefunden."},
+  {"id":"R188-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ASR A2.2 nach brennbar, Ablagerung, Ansammlung, Abfälle, Wärme. Nichts zum Aufhängen oder Ablegen von Brennbarem an Heizgeräten und zum Entfernen von Resten. Nur Begriffsbestimmung Brandgefährdung (Nr. 3.1)."},
+  {"id":"R188-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ASR A2.2 nach Betriebsanleitung, Abstand. Keine Treffer (Abstand nur im Zusammenhang mit Spannung/Mindestabstand 1 m). Betriebsanleitung des Herstellers steht in BetrSichV §10 Abs.2 für Instandhaltung, nicht für Heizgeräte-Abstände."}],
+  "vorschlag":"Als fachliche Empfehlung ohne Fundstelle führen oder Quelle ergänzen (z. B. TRGS 800 oder DGUV Information zum Brandschutz); ASR A2.2 trägt die Aussagen nicht."}
+]}

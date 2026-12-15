@@ -1,0 +1,210 @@
+{
+ "lauf": "B009",
+ "paket": "P6",
+ "pruefer": "B",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R154",
+   "fingerabdruck": "83d385883c3767c3",
+   "name": "Offene Tauchwanne: Hautkontakt und Dämpfe",
+   "gilt_wenn": "Offene Tauchwanne oder offenes Tauchbecken mit Stoff: Hautkontakt und Dämpfe beim Eintauchen, Ansetzen und Nachfüllen",
+   "entsteht": "Beim Eintauchen, Ansetzen und Nachfüllen aus der offenen Wanne gelangt der Stoff auf Haut und Augen, Dämpfe oder Nebel gelangen in die Raumluft",
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R154-M1",
+     "text": "Wanne außerhalb der Benutzung abdecken, Ansetzen und Nachfüllen so einrichten, dass nichts spritzt"
+    },
+    {
+     "id": "R154-M2",
+     "text": "Betriebsanweisung nach Sicherheitsdatenblatt und Unterweisung zum Ansetzen und Nachfüllen"
+    },
+    {
+     "id": "R154-M3",
+     "text": "Schutzhandschuhe und Augenschutz, die zum Stoff passen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ]
+    },
+    {
+     "id": "trgs-401",
+     "titel": "TRGS 401 Gefährdung durch Hautkontakt",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "TRGS/TRGS-401.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R148",
+   "fingerabdruck": "b945c033ae514ca7",
+   "name": "Ladung sichern mit Zurrgurten",
+   "gilt_wenn": "Ladung sichern, Zurren mit Gurten",
+   "entsteht": "Ungesicherte oder schlecht gezurrte Ladung verrutscht oder kippt, Gurte reißen oder sind verschlissen",
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R148-M1",
+     "text": "Geeignete, unbeschädigte Zurrmittel und Hilfsmittel (Kanthölzer, Antirutschmatten) verwenden"
+    },
+    {
+     "id": "R148-M2",
+     "text": "Zurrmittel regelmäßig prüfen und beschädigte oder verschlissene aussondern"
+    },
+    {
+     "id": "R148-M3",
+     "text": "Beschäftigte in der Ladungssicherung unterweisen; Ladung vor der Abfahrt kontrollieren"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    },
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R182",
+   "fingerabdruck": "7008e3c06a7f7abe",
+   "name": "Enger Gang mit Mitgänger-Hubwagen",
+   "gilt_wenn": "(Beengte oder verstellte Bewegungsfläche) UND Mitgänger-Flurförderzeug",
+   "entsteht": "In engen Gängen und an Ecken werden Personen beim Rangieren angefahren oder zwischen Fahrzeug und Regal eingeklemmt",
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R182-M1",
+     "text": "Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel"
+    },
+    {
+     "id": "R182-M2",
+     "text": "Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht"
+    },
+    {
+     "id": "R182-M3",
+     "text": "Sicherheitsschuhe"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "asr-a1-8",
+     "titel": "ASR A1.8 Verkehrswege",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "ASR/ASR-A1-8.txt"
+     ]
+    },
+    {
+     "id": "dguv-v68",
+     "titel": "DGUV Vorschrift 68 Flurförderzeuge",
+     "stufe": "pflicht",
+     "textdateien": [
+      "DGUV/DGUV-Vorschrift-68_Flurfoerderzeuge.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R161",
+   "fingerabdruck": "fd1147ee5a728625",
+   "name": "Wegfliegende Späne und Splitter",
+   "gilt_wenn": "Vorgang, bei dem Späne, Splitter oder Grate wegfliegen können",
+   "entsteht": "Beim Abschlagen oder Sägen fliegen Späne, Grate oder Splitter weg und können Augen und Gesicht treffen",
+   "gefaehrdung": "Augen- und Gesichtsverletzung durch wegfliegende Späne und Splitter",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R161-M1",
+     "text": "Spritz- oder Splitterschutz an der Arbeitsstelle anbringen"
+    },
+    {
+     "id": "R161-M2",
+     "text": "Tragen der Schutzbrille bereitstellen, anweisen und überwachen"
+    },
+    {
+     "id": "R161-M3",
+     "text": "Schutzbrille oder Gesichtsschutz tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "psa-bv",
+     "titel": "PSA-Benutzungsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/PSA-BV.txt"
+     ]
+    },
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R176",
+   "fingerabdruck": "bb2aee5a4fcf77aa",
+   "name": "Wasserstoff aus Blockbatterien",
+   "gilt_wenn": "Blockbatterie oder Bleibatterie mit Säure: gibt beim Laden Wasserstoff ab",
+   "entsteht": "Beim Laden und bei Störungen entsteht Wasserstoff, der sich im schlecht belüfteten Raum sammelt; ein Funke oder Kurzschluss kann ihn entzünden",
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R176-M1",
+     "text": "Raum wirksam lüften oder absaugen, damit sich kein Wasserstoff sammelt"
+    },
+    {
+     "id": "R176-M2",
+     "text": "Bei Störungen die Ladung abschalten statt unter Last zu messen; Zündquellen fernhalten, Pole und Messleitungen gegen Kurzschluss sichern; Betriebsanweisung"
+    },
+    {
+     "id": "R176-M3",
+     "text": "Isoliertes Werkzeug und Schutzbrille bei Arbeiten an den Polen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ]
+    }
+   ]
+  }
+ ]
+}

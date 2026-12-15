@@ -1,0 +1,133 @@
+{
+ "id": "R042-06",
+ "name": "R042-06",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Holzöl",
+   "material": "holzoel",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Holzterrasse beim Kunden",
+   "bereich": "Garten, Baustelle",
+   "personen": 2,
+   "umgebung": [
+    "aussen",
+    "witterung",
+    "laerm_umgebung",
+    "betriebsfremde"
+   ],
+   "angaben": {
+    "last_kg": 15
+   },
+   "schritte": [
+    {
+     "vorgang": "saegen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "schnittholz"
+     ]
+    },
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "schnittholz"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "schnittholz"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "holzstaub"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "holzstaub"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Gekürzt wird außerdem mit einem Winkelschleifer, die Schutzhaube ist montiert",
+   "fehlt": "Kürzen von Holz mit dem Winkelschleifer: Trennschleifen ist nur für Metall, Schritt weggelassen"
+  },
+  {
+   "text": "Zum Ölen liegt ein Eimer Holzöl bereit, es riecht stark",
+   "fehlt": "Vorgang Holzöl auftragen und Dämpfe; es wird nicht beschrieben, wie geölt wird, Schritt weggelassen"
+  },
+  {
+   "text": "Die Dielen aus Bangkirai",
+   "fehlt": "Das Protokoll nennt Bangkirai, aber nicht ausdrücklich Hartholz; Angabe hartholz nicht gesetzt"
+  },
+  {
+   "text": "Die Unterkonstruktion steht auf Plattenlagern, darunter liegt Splitt",
+   "fehlt": "Schritt Unterkonstruktion bauen nicht beschrieben, kein Vorgang"
+  },
+  {
+   "text": "Die Säge rüstet der Geselle selbst um, wenn das Blatt stumpf ist",
+   "fehlt": "Kein Ablauf beschrieben, daher kein Schritt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Säge hat keinen Absaugstutzen, der Staub fliegt und setzt sich auf die Kleidung",
+   "art": "lueftung",
+   "gegenstand": "Handkreissäge ohne Absaugung"
+  },
+  {
+   "text": "das Wetter ist heute feucht, die Dielen sind rutschig",
+   "art": "weg_boden",
+   "gegenstand": "rutschige Dielen"
+  },
+  {
+   "text": "Auf dem Nachbargrundstück spielen Kinder, der Zaun ist niedrig"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Zugeschnitten wird mit einer Handkreissäge direkt auf dem Gras",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Verlegt wird von Hand, mit Akkuschrauber und Schrauben aus Edelstahl",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Die Dielen werden zu zweit getragen",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Gereinigt wird mit Besen und Laubbläser",
+   "sicher": false
+  },
+  {
+   "schritt": 5,
+   "stelle": "Gereinigt wird mit Besen und Laubbläser, danach liegen Späne im Rasen",
+   "sicher": false
+  }
+ ]
+}

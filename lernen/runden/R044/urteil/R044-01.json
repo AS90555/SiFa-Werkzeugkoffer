@@ -1,0 +1,107 @@
+{
+ "id": "R044-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Hand am Fräser bei Handvorschub; Schutzeinrichtung und Zuführhilfen passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Offene Flamme, Gasflasche und Staub; Zündquellen fernhalten passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Mangel Halle nicht gelüftet; Lüftung instand setzen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Verbrennung am heißen Fass; hitzebeständige Handschuhe passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Heben des 20-kg-Fasses von Hand; Hebehilfe passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Fräse und Druckluft gehören typischerweise zu Lärm, im Protokoll nicht genannt."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Fräserwechsel durch den Vorarbeiter ist genannt."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Holzstaub",
+   "urteil": "berechtigt",
+   "grund": "Holzstaub hängt in der Luft, Ausblasen mit Druckluft, Kehren."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "berechtigt",
+   "grund": "Holzstaub und Späne liegen überall, offene Flamme in der Nähe."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Fräser mit Messern gehört typischerweise dazu."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Späne fliegen und liegen überall am Boden."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Staub geht beim Ausblasen durch die Halle."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "berechtigt",
+   "grund": "Die Halle ist nicht gelüftet, nur ein Tor steht offen."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Maschine mit Handvorschub, Unterweisung ist zu prüfen."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine Quetschstelle."
+  },
+  {
+   "gefaehrdung": "Umfallende Druckgasflasche, abgerissenes Ventil",
+   "urteil": "typisch",
+   "grund": "Gasflasche steht am Hallenboden, Sicherung nicht genannt."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Die Schutzhaube ist aufgeklappt."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Ausblasen der Fräse mit Druckluft."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Gasflasche steht direkt neben dem Brenner am Hallenboden."
+  }
+ ]
+}

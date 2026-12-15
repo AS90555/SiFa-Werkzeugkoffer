@@ -1,0 +1,18 @@
+{"id":"R045-08","name":"R045-08","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Abbeizpaste","material":"beize_saeure","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Schleifen an der Werkbank","bereich":"Möbelrestauration","personen":1,"umgebung":["werkstatt","vibration","laerm_umgebung","brennbares_an_waermequelle","boden"],"angaben":{"hartholz":true},
+  "schritte":[
+   {"vorgang":"schleifen","ausfuehrung":"handmaschine","material":["massivholzteil","holzstaub","elektro_betriebsmittel"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Die Person arbeitet allein, Hilfe gibt es keine","fehlt":"Alleinarbeit ausdrücklich außer Ruf- und Sichtweite nicht genannt"},
+  {"text":"Stücke werden in einen Schraubstock gespannt, Schleifpapier wechselt","fehlt":"Vorgang Spannen oder Schleifpapier wechseln"}],
+ "maengel":[
+  {"text":"An einer Ecke steht eine offene Dose mit Abbeizpaste","art":"stoff_lagerung","gegenstand":"Dose Abbeizpaste"},
+  {"text":"Der Schlauch passt aber nur an den großen Schleifer, nicht an das kleine Gerät","art":"lueftung","gegenstand":"Absaugung am Exzenterschleifer"},
+  {"text":"Im Winter steht ein Heizstrahler neben den Werkbänken, direkt neben einem Stapel Holzabfall","art":"stoff_lagerung","gegenstand":"Heizstrahler neben Holzabfall"},
+  {"text":"Gehörschutz wird nicht getragen, der Schleifer ist laut","art":"psa","gegenstand":"Gehörschutz"},
+  {"text":"das Kabel des Schleifers liegt quer über den Boden","art":"elektrik","gegenstand":"Kabel des Schleifers"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"schleift eine Person den ganzen Tag mit dem Exzenterschleifer, einem Handgerät","sicher":true},
+  {"schritt":2,"stelle":"fegt die Person den Staub mit einem Besen zusammen","sicher":true}]}

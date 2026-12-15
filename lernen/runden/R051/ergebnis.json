@@ -1,0 +1,154 @@
+{
+ "runde": "R051",
+ "blind": true,
+ "regeln": 198,
+ "quote": 84,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 34,
+  "schritte": 21,
+  "maengel": 31
+ },
+ "faelle": [
+  {
+   "id": "R051-01",
+   "arbeitsplatz": "Räumen eines Sandfangs im Betrieb",
+   "branche": "Metall, Sandfangbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R051-02",
+   "arbeitsplatz": "Ausschäumen von Wandelementen",
+   "branche": "Holz, Fertigbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R051-03",
+   "arbeitsplatz": "Mehrkomponenten-Spritzguss, Teileentnahme",
+   "branche": "Kunststoff, Kfz-Zulieferer",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R051-04",
+   "arbeitsplatz": "Nachtbereitschaft der Instandhaltung",
+   "branche": "Metall, Betriebsdienste",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R051-05",
+   "arbeitsplatz": "kleine Werkstatt, beheizt mit Kaminofen",
+   "branche": "Holz, Tischlerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R051-06",
+   "arbeitsplatz": "Lager, Warenausgabe und Bereitstellung",
+   "branche": "Holz, Fensterhandel",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R051-07",
+   "arbeitsplatz": "Heißdrahtschneiden",
+   "branche": "Kunststoff, Schaumstoffzuschnitt",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R051-08",
+   "arbeitsplatz": "Wartung des Bandtrockners",
+   "branche": "Holz, Spanplattenwerk",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 5,
+   "verfehlt": 1
+  },
+  "2": {
+   "getroffen": 3,
+   "verfehlt": 1
+  },
+  "3": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "4": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "5": {
+   "getroffen": 2,
+   "verfehlt": 2
+  },
+  "6": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 5,
+   "verfehlt": 0
+  },
+  "10": {
+   "getroffen": 1,
+   "verfehlt": 1
+  },
+  "11": {
+   "getroffen": 1,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 84,
+  "getroffen": 32,
+  "rueckfrage": 0,
+  "verfehlt": 6,
+  "unbegruendet": 0,
+  "zBerechtigt": 25,
+  "zTypisch": 7,
+  "zUnbegruendet": 5
+ }
+}

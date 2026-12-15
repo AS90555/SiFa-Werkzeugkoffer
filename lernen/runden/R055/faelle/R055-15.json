@@ -1,0 +1,21 @@
+{"id":"R055-15","name":"R055-15","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Montage der Fangleitung auf dem Flachdach","bereich":"Flachdach Lagerhalle","personen":2,
+"umgebung":["aussen","hitze","witterung"],"angaben":{"last_kg":50},
+"schritte":[
+{"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["elektro_betriebsmittel"]},
+{"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"hoehenarbeit","ausfuehrung":"von_hand","material":[]}]}],
+"wuensche":[
+{"text":"Das Seil wird von einer Rolle abgezogen und über das Dach gezogen. Die Rolle wiegt etwa fünfzig Kilogramm","fehlt":"Kein Material für Seilrolle (Aluminiumseil); Gewicht 50 kg eingetragen, getragen wird zu zweit"},
+{"text":"Ein Kollege steht unten am Mast, dort wird der Ausleger gehalten und dort geht öfter jemand durch","fehlt":"Kein Vorgang für das Halten eines Mastes oder Auslegers; keine Umgebung für Durchgang von Personen unter der Arbeitsstelle"},
+{"text":"Die Leitern werden von unten an die Attika gestellt","fehlt":"Unklar, ob Leitern Zugang zum Dach sind; Ausführung Leiter nicht sicher zuzuordnen"},
+{"text":"Die Halter sitzen auf Stützen aus Kunststoff, ... Fangleitung, ein Aluminiumseil","fehlt":"Kein Material für Halter, Stützen und Seil"},
+{"text":"Die Montage dauert drei Tage","fehlt":"Keine Angabe für Dauer"}],
+"maengel":[
+{"text":"Eine Schutzvorrichtung an der Dachkante gibt es nur an der Nordseite, auf der Südseite fehlt sie","art":"absturzsicherung","gegenstand":"Absturzsicherung an der Dachkante Südseite"},
+{"text":"Heute ist es heiß, ... der Helm wird oft abgesetzt","art":"psa","gegenstand":"Helm"},
+{"text":"Die Bohrmaschine läuft an einem Verlängerungskabel, das über die Kante hängt","art":"elektrik","gegenstand":"Verlängerungskabel über der Dachkante"}],
+"zuordnung":[
+{"schritt":1,"stelle":"mit einer Akkubohrmaschine in die Dachabdichtung schrauben ... Verlängerungskabel","sicher":false},
+{"schritt":2,"stelle":"zwei Leute tragen sie zur Dachmitte","sicher":true},
+{"schritt":3,"stelle":"Flachdach ... Attika von rund siebzig Zentimetern, montieren sie die Fangleitung","sicher":false}]}

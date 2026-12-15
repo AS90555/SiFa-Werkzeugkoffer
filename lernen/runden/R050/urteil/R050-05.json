@@ -1,0 +1,67 @@
+{
+ "id": "R050-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Schutztür für Einstellarbeiten oft offen, Mangel-Eintrag mit derselben Gefahr; Maßnahme passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Kabel quer über dem Boden zum mobilen Schaltschrank, Mangel-Eintrag; Maßnahme Betriebsmittel instand setzen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "grund": "Kühlschmierstoff-Nebel, Absaugung und Hautschutz passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laute Maschine, Lärmminderung und Gehörschutz passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Späne auf dem Boden, Maßnahme Verunreinigungen beseitigen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Spanwanne wird mit dem Gabelstapler geleert."
+  },
+  {
+   "gefaehrdung": "Unfall durch fehlende Abstimmung mit Fremden",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: zwei oder drei Leute vom Kunden bei der Abnahme."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"Die Linearachsen fahren mit ordentlich Kraft\", Probelauf bei offener Tür."
+  },
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Werkstücke werden mit einem Hebezeug eingelegt."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: \"der Nebel ist zu riechen\"."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Sondermaschine, die von Hand gestartet und im Probelauf gefahren wird."
+  }
+ ]
+}

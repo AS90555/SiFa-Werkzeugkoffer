@@ -1,0 +1,92 @@
+{
+ "id": "R041-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Einzug von Hand oder Arm",
+   "grund": "Greifen in die noch laufenden Walzen, Reinigen und Entstören nur im Stillstand passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Lackdämpfe und Hautkontakt beim Nachfüllen, Maßnahmen zu Hautkontakt und Einstufung passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Brand durch Folienreste am warmen Trockner: die Brandeinträge nennen nur entzündbare Flüssigkeiten, keine Maßnahme passt zu brennbaren Feststoffen am Boden."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Nur einzelne Lampen, Gang im Schatten, Beleuchtung instand setzen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "grund": "Niemand in Rufweite, Notruf und Personenschutz passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: bei Störungen greift man von Hand ein, während die Walzen weiterlaufen."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Lack und Lösemittel mit Lappen gehören typisch zu Hautreizung."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Auf dem Boden liegen Folienreste und Kunststoffstreifen."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die Halle ist warm durch den Trockner."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Lack, Lösemittel und starker Geruch beim Nachfüllen."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Beim Nachfüllen riecht es stark."
+  },
+  {
+   "gefaehrdung": "Störender Lärm beeinträchtigt Konzentration und Verständigung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die Lüftung im Raum summt laut."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Automatische Anlage mit Eingriff von Hand, Unterweisung und Betriebsanweisung gehören geprüft."
+  },
+  {
+   "gefaehrdung": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: allein in der Nachtschicht, Störungen werden ohne Unterstützung behoben."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Platte wird mit dem Haken gezogen, während die Walzen weiterlaufen."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Lösemittel aus einer Flasche ohne Beschriftung."
+  }
+ ]
+}

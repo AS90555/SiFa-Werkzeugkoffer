@@ -1,0 +1,26 @@
+{"id":"R046-02","name":"R046-02","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Spritzgießmaschine","bereich":"Kunststoffabteilung","personen":1,"umgebung":["laerm_umgebung","boden"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"spritzgiessen","ausfuehrung":"automat_lichtschranke","material":["heisses_maschinenteil","prozessrauch"]},
+   {"vorgang":"schneiden","ausfuehrung":"schneidzange","material":[]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Deckel für Industriebehälter aus Polypropylen, grau, sehr leicht","fehlt":"Material für leichte Kunststoffteile ohne scharfe Grate"},
+  {"text":"Das Werkzeug wechselt der Einrichter, dafür benutzt er einen Hebelwagen","fehlt":"Ausführung für Hebelwagen beim Werkzeugwechsel; welche Handlung am Werkzeug genau, bleibt offen"},
+  {"text":"Er greift etwa alle paar Sekunden hinein, den ganzen Tag","fehlt":"Vorgang für Entnehmen der Teile aus der Form von Hand (Entnahme steht im ersten Schritt mit Lichtschranke)"}
+ ],
+ "maengel":[
+  {"text":"Eine Lichtschranke am Werkzeug ist überbrückt, damit die Maschine nicht stoppt","art":"schutzeinrichtung","gegenstand":"Lichtschranke am Werkzeug"},
+  {"text":"Die Heizzylinder der Maschine sind nicht verkleidet","art":"schutzeinrichtung","gegenstand":"Verkleidung der Heizzylinder"},
+  {"text":"Die Schneide des Seitenschneiders ist stumpf, man drückt deshalb fester","art":"arbeitsmittel_defekt","gegenstand":"Seitenschneider"},
+  {"text":"Vor der Maschine liegt eine Gummimatte, die an einer Ecke hochsteht","art":"weg_boden","gegenstand":"Gummimatte vor der Maschine"},
+  {"text":"Auf dem Boden liegen abgetrennte Angüsse, die unter den Schuhen knacken","art":"weg_boden","gegenstand":"Boden mit Angüssen"},
+  {"text":"durch ein Fenster sieht man den Dampf. Der Geruch ist süßlich und liegt in der Luft","art":"lueftung","gegenstand":"Absaugung an der Maschine"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"danach greift der Mitarbeiter von Hand in den offenen Bereich, nimmt die Teile aus der Form","sicher":false},
+  {"schritt":2,"stelle":"trennt die Angüsse mit einem Seitenschneider ab","sicher":true},
+  {"schritt":3,"stelle":"Das Werkzeug wechselt der Einrichter, dafür benutzt er einen Hebelwagen","sicher":false}
+ ]}

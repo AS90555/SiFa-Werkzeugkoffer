@@ -1,0 +1,88 @@
+{
+ "id": "R049-15",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Gerüstlage an der Traufe fehlt; Absturzsicherung passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Lose Bretter der Dachschalung; Last sichern passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "grund": "Starker Wind und Böen; Schutz gegen Witterung im Freien meint dieselbe Gefahr."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kein Eintrag zu Heben und Tragen von Hand; die Kranlast ist eine andere Gefahr."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Sägemehl wird eingeatmet, keine Absaugung; Absaugung passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lauter Kompressor; Lärm von Aggregaten und Gehörschutz passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Handverletzung durch Splitter und Kanten",
+   "urteil": "typisch",
+   "grund": "Holzarbeiten mit Handkreissäge und Konstruktionsvollholz."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "unbegruendet",
+   "grund": "Staubschicht oder Zündquelle wird nicht beschrieben, offener Dachstuhl."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "typisch",
+   "grund": "Arbeit mit der Handkreissäge (Protokoll)."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Keine gleichförmige Dauerarbeit im Protokoll."
+  },
+  {
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "urteil": "berechtigt",
+   "grund": "Druckluft-Nagelpistole wird eingesetzt (Protokoll)."
+  },
+  {
+   "gefaehrdung": "Unfall durch fehlende Abstimmung mit Fremden",
+   "urteil": "berechtigt",
+   "grund": "Der Kran wird vom Dienstleister gestellt (Protokoll)."
+  },
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "Balken werden mit dem Kran angehängt (Protokoll)."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Geräte wie Kreissäge und Nagelpistole; Unterweisung gehört dazu."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Man atmet Späne und Sägemehl ein, es wird nicht abgesaugt (Protokoll)."
+  }
+ ]
+}

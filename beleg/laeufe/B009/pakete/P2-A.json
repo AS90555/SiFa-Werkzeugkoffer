@@ -1,0 +1,215 @@
+{
+ "lauf": "B009",
+ "paket": "P2",
+ "pruefer": "A",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R167",
+   "fingerabdruck": "4deb3e293accd3ed",
+   "name": "Aufsprühen aus der Sprühdose von Hand",
+   "gilt_wenn": "Sprühdose, Aerosol UND Stoff wird aufgetragen",
+   "entsteht": "Sprühnebel und Rückprall gelangen in Augen und auf die Haut",
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R167-M1",
+     "text": "Schutzbrille, bei starkem Sprühnebel Korbbrille"
+    },
+    {
+     "id": "R167-M2",
+     "text": "Schutzhandschuhe nach Abschnitt 8 des Sicherheitsdatenblatts"
+    },
+    {
+     "id": "R167-M3",
+     "text": "Nur in Richtung Werkstück sprühen, nie gegen Personen; nur Tagesbedarf am Platz"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ],
+     "behauptete_stelle": "§ 7"
+    },
+    {
+     "id": "trgs-401",
+     "titel": "TRGS 401 Gefährdung durch Hautkontakt",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "TRGS/TRGS-401.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R158",
+   "fingerabdruck": "935690b9da13f742",
+   "name": "Schweres Langgut rutscht beim Auflegen",
+   "gilt_wenn": "Schweres Langgut von Hand auf Auflage oder Rollengang legen, kann abrutschen oder herabfallen",
+   "entsteht": "Schweres Langgut, das von Hand auf Auflage oder Rollengang gelegt wird, kann abrutschen oder herabfallen und Füße oder Hände treffen",
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R158-M1",
+     "text": "Auflage mit Anschlag oder Ablaufsicherung, Hebehilfe oder Rollenbock für schwere Teile"
+    },
+    {
+     "id": "R158-M2",
+     "text": "Schwere Teile zu zweit oder mit Hebehilfe legen, Füße aus dem Fallbereich halten"
+    },
+    {
+     "id": "R158-M3",
+     "text": "Sicherheitsschuhe tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ],
+     "behauptete_stelle": null
+    },
+    {
+     "id": "dguv-v1",
+     "titel": "DGUV Vorschrift 1 Grundsätze der Prävention",
+     "stufe": "pflicht",
+     "textdateien": [
+      "DGUV/DGUV-Vorschrift-1_Grundsaetze-der-Praevention.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R163",
+   "fingerabdruck": "09ef84cf0f0d276d",
+   "name": "Bremsbelagstaub",
+   "gilt_wenn": "Bremsbelagstaub, der beim Schleifen oder Ausblasen in der Luft liegt",
+   "entsteht": "Beim Abschleifen oder Ausblasen von Bremsbelägen steht Staub in der Luft und wird eingeatmet",
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R163-M1",
+     "text": "Staub an der Entstehungsstelle absaugen, nicht trocken ausblasen"
+    },
+    {
+     "id": "R163-M2",
+     "text": "Staub feucht oder mit geeignetem Sauger aufnehmen, nicht kehren; Arbeitsbereich abgrenzen"
+    },
+    {
+     "id": "R163-M3",
+     "text": "Atemschutz nach Gefährdungsbeurteilung tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R155",
+   "fingerabdruck": "3b7b676db8b599ca",
+   "name": "Nachlauf nach dem Abschalten",
+   "gilt_wenn": "Antrieb oder Werkzeug läuft nach dem Abschalten noch nach",
+   "entsteht": "Nach dem Abschalten laufen Mahlwerk, Motor oder Werkzeug noch weiter; wer zu früh eingreift oder eine Klappe öffnet, kann erfasst werden",
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R155-M1",
+     "text": "Zuhaltung oder Verriegelung, die Klappen und Abdeckungen erst nach Stillstand freigibt"
+    },
+    {
+     "id": "R155-M2",
+     "text": "Nachlaufzeit ermitteln, an der Maschine kennzeichnen und in der Betriebsanweisung nennen; erst nach sicherem Stillstand eingreifen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ],
+     "behauptete_stelle": null
+    },
+    {
+     "id": "trbs-2111",
+     "titel": "TRBS 2111 Mechanische Gefährdungen",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "TRBS/TRBS-2111.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R171",
+   "fingerabdruck": "7005509e8063b89a",
+   "name": "Schmorstelle oder beschädigte Leitung: Brand",
+   "gilt_wenn": "Beschädigte oder überhitzte elektrische Leitung, Schmorstelle, Brandgeruch am Schrank",
+   "entsteht": "Eine überhitzte oder beschädigte elektrische Leitung oder ein schmorender Schrank kann sich entzünden und einen Brand auslösen",
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R171-M1",
+     "text": "Betroffenes Betriebsmittel oder betroffenen Schrank außer Betrieb nehmen und von einer Elektrofachkraft instand setzen lassen"
+    },
+    {
+     "id": "R171-M2",
+     "text": "Schadhafte Betriebsmittel kennzeichnen und sperren, bis sie instand gesetzt sind; Brandgeruch und Schäden sofort melden"
+    },
+    {
+     "id": "R171-M3",
+     "text": "Elektrische Anlagen und Betriebsmittel regelmäßig durch eine Elektrofachkraft prüfen lassen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ],
+     "behauptete_stelle": null
+    },
+    {
+     "id": "dguv-v3",
+     "titel": "DGUV Vorschrift 3 Elektrische Anlagen und Betriebsmittel",
+     "stufe": "pflicht",
+     "textdateien": [
+      "DGUV/DGUV-Vorschrift-3_Elektrische-Anlagen-und-Betriebsmittel.txt"
+     ],
+     "behauptete_stelle": null
+    }
+   ]
+  }
+ ]
+}

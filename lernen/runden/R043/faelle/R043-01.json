@@ -1,0 +1,186 @@
+{
+ "id": "R043-01",
+ "name": "R043-01",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Transporter be- und entladen am Rampentor",
+   "bereich": "Auslieferung",
+   "personen": 2,
+   "umgebung": [
+    "werkstatt"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "packgut"
+     ]
+    },
+    {
+     "vorgang": "ziehen_schieben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "packgut"
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "name": "Aufbau beim Kunden",
+   "bereich": "Montage beim Kunden",
+   "personen": 2,
+   "umgebung": [
+    "treppe",
+    "zeitdruck",
+    "boden",
+    "nasser_boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "verschrauben",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "packgut"
+     ]
+    },
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "packgut"
+     ]
+    },
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter",
+     "material": []
+    }
+   ]
+  },
+  {
+   "nr": 3,
+   "name": "Transporter reinigen am Abend",
+   "bereich": "Auslieferung",
+   "personen": 1,
+   "umgebung": [
+    "werkstatt"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Beim Ausladen wird alles von Hand getragen, Schrankteile schwer und sperrig",
+   "fehlt": "Kein Gewicht und keine Griffe je Stunde genannt, daher keine Angaben; Material Möbelteile im Karton nur als Pakete (packgut) gefasst"
+  },
+  {
+   "text": "Beim Kunden geht es die Treppe hoch, ohne Aufzug",
+   "fehlt": "Tragen über Treppen ist kein eigener Vorgang; Treppe nur als Umgebung beim Kunden"
+  },
+  {
+   "text": "Der Transporter steht offen am Rampentor",
+   "fehlt": "Keine passende Umgebung für Ladefläche und Rampe; nichts angenommen"
+  },
+  {
+   "text": "Beim Beladen hilft meist der Lagerist",
+   "fehlt": "Beladen als eigener Schritt mit Ladungssicherung nicht beschrieben"
+  },
+  {
+   "text": "Der Transporter wird am Abend mit einem Lappen gereinigt",
+   "fehlt": "Kein Material für Reinigen eines Fahrzeugs"
+  },
+  {
+   "text": "Der Aufbau passiert mit Akkuschrauber und Hammer",
+   "fehlt": "Material Möbelteile (Schrank, Regal, Tisch aus Holz) als Montagegut fehlt, packgut nur angenähert"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Pakete liegen größtenteils ungeschützt auf der Ladefläche, teils übereinander gestapelt",
+   "art": "last_ungesichert",
+   "gegenstand": "Pakete auf der Ladefläche"
+  },
+  {
+   "text": "die Griffe am Karton sind schlecht",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Kartongriffe"
+  },
+  {
+   "text": "Eine Hebebühne ist nicht im Auto",
+   "art": "hilfsmittel",
+   "gegenstand": "Hebebühne"
+  },
+  {
+   "text": "dessen eine Rolle klemmt",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Sackkarre"
+  },
+  {
+   "text": "eine Leiter, die beim Kunden mal wackelt",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Leiter"
+  },
+  {
+   "text": "in der Küche steht Wasser von einem anderen Gewerk",
+   "art": "weg_boden",
+   "gegenstand": "Boden in der Küche"
+  },
+  {
+   "text": "Verpackungsfolie und Reste von Schrauben liegen herum",
+   "art": "weg_boden",
+   "gegenstand": "Boden beim Kunden"
+  },
+  {
+   "text": "Wer die Sackkarre einstellt und repariert, weiß niemand so genau",
+   "art": "organisation",
+   "gegenstand": "Zuständigkeit für Sackkarre"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Beim Ausladen wird alles von Hand getragen",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "dafür steht ein Sackkarren bereit",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Der Aufbau passiert mit Akkuschrauber",
+   "sicher": false
+  },
+  {
+   "schritt": 4,
+   "stelle": "und Hammer",
+   "sicher": false
+  },
+  {
+   "schritt": 5,
+   "stelle": "dazu eine Leiter",
+   "sicher": false
+  },
+  {
+   "schritt": 6,
+   "stelle": "Den Transporter reinigt der Fahrer am Abend mit einem Lappen",
+   "sicher": true
+  }
+ ]
+}

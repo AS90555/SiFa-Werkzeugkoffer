@@ -1,0 +1,103 @@
+{
+ "id": "R053-08",
+ "name": "R053-08",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Schmierdienst an der Fertigungslinie",
+   "bereich": "Montage",
+   "personen": 1,
+   "umgebung": [
+    "gefahrbereich",
+    "laerm_umgebung",
+    "boden",
+    "dunkel"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "oel_schmierstoff"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Er arbeitet allein, die Linie läuft ohne Pause weiter",
+   "fehlt": "Nicht klar, ob außer Ruf- und Sichtweite; Umgebung Alleinarbeit nicht gewählt"
+  },
+  {
+   "text": "Spätschicht, Schichtbetrieb, mündliche Übergabe im Schichtwechsel",
+   "fehlt": "Umgebung oder Angabe für Schichtbetrieb und Übergabe"
+  },
+  {
+   "text": "Förderbänder und Stanzen laufen im Takt",
+   "fehlt": "Kein eigener Schritt; Linie nur als Anlage im Schmierschritt erfasst"
+  },
+  {
+   "text": "Schmierfett und Schmieröl (Stoff)",
+   "fehlt": "Stoff mit Datenblatt: Öl ist in den Stammdaten nur als Material ohne Gefahrstoff geführt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "zwar während des laufenden Betriebs, weil ein Stillstand nicht gewünscht ist",
+   "art": "arbeitsweise",
+   "gegenstand": "Schmieren an laufender Linie"
+  },
+  {
+   "text": "teils greift er über ein Geländer in die Maschine",
+   "art": "arbeitsweise",
+   "gegenstand": "Eingreifen in laufende Maschine"
+  },
+  {
+   "text": "Schutzgitter sind an zwei Stellen offen",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzgitter"
+  },
+  {
+   "text": "eine Tür hängt an einem Bügel und lässt sich nicht schließen",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutztür"
+  },
+  {
+   "text": "Der Boden ist mit Ölspuren überzogen.",
+   "art": "weg_boden",
+   "gegenstand": "Boden an der Linie"
+  },
+  {
+   "text": "Die Beleuchtung über der Linie ist schwach, besonders am Ende.",
+   "art": "beleuchtung",
+   "gegenstand": "Beleuchtung über der Linie"
+  },
+  {
+   "text": "die Fässer stehen in der Gasse",
+   "gegenstand": "Schmierstofffässer"
+  },
+  {
+   "text": "Handschuhe hat er in der Tasche.",
+   "art": "psa",
+   "gegenstand": "Handschuhe"
+  },
+  {
+   "text": "Die Anleitung zum Schmieren hängt nicht aus, und das Schmierintervall ist unklar.",
+   "art": "organisation",
+   "gegenstand": "Anleitung und Schmierintervall"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Mit einer Fettpresse und einer Ölkanne geht er an die Stellen",
+   "sicher": false
+  }
+ ]
+}

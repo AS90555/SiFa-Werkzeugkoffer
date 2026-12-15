@@ -1,0 +1,90 @@
+{
+ "id": "R045-04",
+ "name": "R045-04",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Wartung einer Scherenhebebühne beim Kunden",
+   "bereich": "Montagehalle eines Kunden",
+   "personen": 1,
+   "umgebung": [
+    "fremdfirma",
+    "fahrverkehr",
+    "boden",
+    "zeitdruck"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "oel_schmierstoff"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Zur Wartung wird die Bühne mit der Fernbedienung ganz nach oben gefahren, und ich steige darunter",
+   "fehlt": "Ausführung für Scherenhebebühne (nur Fahrzeug-Hebebühne vorhanden), daher kein Schritt für das Fahren; Arbeiten unter der angehobenen Last als Umgebung fehlt"
+  },
+  {
+   "text": "Die Batterie des Hubgeräts lade ich nebenbei am Ladegerät auf.",
+   "fehlt": "Material und Vorgang für Batterie laden; kein Schritt"
+  },
+  {
+   "text": "Das Hydrauliköl steht in einem Eimer am Boden, und an einem Schlauch tropft es.",
+   "fehlt": "Hydrauliköl nur als Material Öl erfasst, kein Stoffeintrag"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Eine mechanische Sicherungsstütze gibt es nicht, nur der Hydraulikdruck hält sie oben.",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Sicherungsstütze der Scherenhebebühne"
+  },
+  {
+   "text": "ich steige darunter, um die Gelenkbolzen zu schmieren",
+   "art": "arbeitsweise",
+   "gegenstand": "Arbeiten unter der angehobenen Bühne"
+  },
+  {
+   "text": "Das Hydrauliköl steht in einem Eimer am Boden",
+   "art": "stoff_lagerung",
+   "gegenstand": "Eimer mit Hydrauliköl"
+  },
+  {
+   "text": "an einem Schlauch tropft es",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Hydraulikschlauch"
+  },
+  {
+   "text": "Der Boden ist ölig, weil in der Halle gerade niemand aufgeräumt hat.",
+   "art": "weg_boden",
+   "gegenstand": "Hallenboden"
+  },
+  {
+   "text": "Eine Schutzabdeckung an den Scherenarmen fehlt",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzabdeckung an den Scherenarmen"
+  },
+  {
+   "text": "das Kabel der Handlampe liegt quer über den Boden",
+   "art": "elektrik",
+   "gegenstand": "Kabel der Handlampe"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "ich steige darunter, um die Gelenkbolzen zu schmieren ... zum Schmieren nehme ich Fett aus einer Kartusche",
+   "sicher": true
+  }
+ ]
+}

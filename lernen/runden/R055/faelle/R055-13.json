@@ -1,0 +1,22 @@
+{"id":"R055-13","name":"R055-13","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Prüfung der Wägezellen in der Grube einer Brückenwaage","bereich":"Grube Brückenwaage","personen":2,
+"umgebung":["bodenoeffnung","nasser_boden","boden","dunkel","laerm_umgebung","eng","zwangshaltung"],"angaben":{},
+"schritte":[
+{"vorgang":"pruefen","ausfuehrung":"von_hand","material":[]},
+{"vorgang":"heben","ausfuehrung":"hebezeug","material":["pruefgewicht"]},
+{"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]}]}],
+"wuensche":[
+{"text":"Er steigt über eine feste Leiter hinunter, ... trägt einen Werkzeugbeutel über der Schulter","fehlt":"Kein Vorgang für Auf- und Abstieg über eine Leiter in eine Grube mit Last am Körper"},
+{"text":"Zum Reinigen der Wägezellen wird Druckluft benutzt, dabei fliegt Staub auf","fehlt":"Kein Material für allgemeinen, aufgewirbelten Staub aus der Grube"},
+{"text":"Heute prüft ein Monteur ... die Wägezellen und die Hebel unter der Plattform","fehlt":"Kein Material für Wägezellen und Hebel; Prüfen steht deshalb ohne Material"},
+{"text":"Der Kranführer steht oben am Rand und hat keinen direkten Blick nach unten","fehlt":"Keine Umgebung oder Angabe für fehlende Sichtverbindung zwischen Kranführer und Lastaufnahme"}],
+"maengel":[
+{"text":"an einer Stelle fehlt es, weil dort eine Abdeckung abgenommen wurde","art":"absturzsicherung","gegenstand":"Geländer an der Grube"},
+{"text":"eine feste Leiter hinunter, die oben nur an einer Seite befestigt ist","art":"absturzsicherung","gegenstand":"Leiter in die Grube"},
+{"text":"einzelnen Leuchtstoffröhre am Ende, der hintere Bereich liegt im Halbdunkel","art":"beleuchtung","gegenstand":"Beleuchtung der Grube"},
+{"text":"der Boden ist aus Beton und an einigen Stellen feucht und glatt, dazwischen liegt Schlamm","art":"weg_boden","gegenstand":"Boden der Grube"},
+{"text":"Der Kranführer steht oben am Rand und hat keinen direkten Blick nach unten","art":"arbeitsweise","gegenstand":"Kranführung ohne Sicht auf die Last"}],
+"zuordnung":[
+{"schritt":1,"stelle":"prüft ein Monteur mit einem Kollegen die Wägezellen und die Hebel","sicher":true},
+{"schritt":2,"stelle":"Die Prüfgewichte werden mit dem Hallenkran ... durch eine Öffnung in der Platte abgesenkt","sicher":true},
+{"schritt":3,"stelle":"Zum Reinigen der Wägezellen wird Druckluft benutzt","sicher":true}]}

@@ -1,0 +1,33 @@
+{"runde": "R051",
+ "merkmale": [{"id": "m.brennbarer_abfall", "name": "Brennbarer Abfall oder Späne im Sammelbehälter neben einer heißen Anlage"}],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "schaum_2k", "name": "Zweikomponenten-Schaum (Dämmschaum), wird gespritzt", "merkmale": ["m.dichtstoff"],
+   "anlass": [{"kennung": "R051-02", "stelle": "einen Zweikomponenten-Schaum heraus"}, {"kennung": "R025-06", "stelle": "mit einer Mischung aus Schaum auf die Rohre gespritzt"}]},
+  {"typ": "material", "id": "abfallbehaelter_heiss", "name": "Sammelbehälter mit brennbarem Abfall neben heißer Anlage", "merkmale": ["m.brennbarer_abfall"],
+   "anlass": [{"kennung": "R051-07", "stelle": "Der Abfall liegt in einer Kiste neben dem Tisch"}]},
+  {"typ": "umgebung", "id": "kundendruck", "name": "Kunden oder Abholer warten und drängen auf schnelle Abfertigung", "merkmale": ["u.zeitdruck"],
+   "anlass": [{"kennung": "R051-06", "stelle": "wollen ihre Ware schnell mitnehmen"}]}
+ ],
+ "woerter": [
+  {"worte": ["zweikomponenten-schaum", "dämmschaum"], "material": ["schaum_2k"]},
+  {"worte": ["einem gerüst"], "vorgang": "buehnenarbeit"},
+  {"worte": ["netzkabel"], "material": ["elektro_betriebsmittel"]},
+  {"worte": ["schnell mitnehmen"], "umgebung": ["kundendruck"]}
+ ],
+ "regeln": [
+  {"name": "Brennbarer Abfall im Sammelbehälter neben heißer Anlage", "wenn": "m.brennbarer_abfall",
+   "entsteht": "Brennbarer Abfall oder heiße Späne sammeln sich in einem Behälter neben einer heißen Anlage und können sich entzünden",
+   "gefaehrdung": "g-brand-ex-stoff",
+   "massnahmen": [
+    {"art": "T", "text": "Abfall in geschlossenen, nicht brennbaren Behältern sammeln und nicht neben heißen Teilen abstellen"},
+    {"art": "O", "text": "Behälter regelmäßig leeren, Abfall nicht über Nacht an der Anlage lassen"}
+   ],
+   "quellen": ["arbschg"],
+   "anlass": [{"kennung": "R031-07", "stelle": "sammeln sich in einem Behälter neben der Maschine"}, {"kennung": "R051-07", "stelle": "Der Abfall liegt in einer Kiste neben dem Tisch"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Entzündung von Lösemittel-Reiniger und Schaumresten bei Zündquelle in der Nähe", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R051-02", "stelle": "Neben dem Bock steht ein Kanister mit Reiniger"}]}
+ ],
+ "erledigt": ["Brand durch heiße ölgetränkte Späne im Sammelbehälter", "Dämmschaum spritzen: Haut und Atemwege"]}

@@ -1,0 +1,21 @@
+{"id":"R055-05","name":"R055-05","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Entwicklerchemikalien (Konzentrat und Gebrauchslösung)","material":"fotochemikalien","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Chemikalienlager und Ansatzplatz im Nebenraum","bereich":"Fotoatelier","personen":1,"umgebung":["nasser_boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"lagern_regal","ausfuehrung":"von_hand","material":["fotochemikalien"]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["fotochemikalien"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["fotochemikalien"]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["fotochemikalien"]}]}],
+ "wuensche":[
+  {"text":"im gleichen Raum wird Plattenmaterial zugeschnitten, es staubt etwas","fehlt":"Arbeit anderer Personen am Nachbarplatz, nicht dieser Mitarbeiterin; Holzstaub aus Nachbararbeit als Umgebung nicht vorhanden"},
+  {"text":"Eine Lüftung gibt es nur in der Tür zum Atelier","fehlt":"Umgebung 'Lüftung nur über Tür' ist nicht sicher stickig; nur als Mangel notiert"}],
+ "maengel":[
+  {"text":"Die Deckel sind nicht alle fest verschlossen","art":"stoff_lagerung","gegenstand":"Kanister mit Entwicklerchemikalien"},
+  {"text":"an einem Kanister klebt ein handschriftliches Etikett, das kaum noch lesbar ist","art":"stoff_lagerung","gegenstand":"Kanister mit unleserlichem Etikett"},
+  {"text":"Eine Lüftung gibt es nur in der Tür zum Atelier","art":"lueftung","gegenstand":"Nebenraum"},
+  {"text":"Der Boden ist aus Beton, leicht feucht an der Stelle vor dem Waschbecken","art":"weg_boden","gegenstand":"Boden vor dem Waschbecken"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Kanister stehen auf einem einfachen Holzregal an der Wand","sicher":false},
+  {"schritt":2,"stelle":"wird aus dem Konzentrat mit Wasser die Gebrauchslösung hergestellt, mit einem Eimer und einem Messbecher, von Hand","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird der Eimer nach jedem Ansatz am gleichen Becken","sicher":true},
+  {"schritt":4,"stelle":"Die Kanister werden alle paar Wochen nachgefüllt, jeweils aus einem größeren Gebinde","sicher":true}]}

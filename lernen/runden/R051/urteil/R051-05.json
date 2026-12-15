@@ -1,0 +1,66 @@
+{
+ "id": "R051-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Glut und Asche neben Spänen; Aschemaßnahmen und Abstand passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Mangelbeitrag zum selben Anlass: Ofenfront ohne Abdeckung, Glasscheibe ungeschützt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Rauch und Kohlenmonoxid aus undichtem Rohr; Lüften/Erfassen passt zur Ursache."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Morgens kalt, mittags sehr warm; Heizen, Lüftung und Kleidung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "berechtigt",
+   "grund": "Heißer Ofen und heiße Asche, die mit der Schaufel geräumt wird."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Holzspäne auf dem Boden bis unter die Hobelbank."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Die Dichtung am Übergang ist brüchig."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Wer den Ofen nachlegt, wird nicht unterwiesen."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Asche im offenen Blecheimer, Holzkasten einen Meter vom Ofen."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Kein Heben oder Tragen schwerer Lasten im Protokoll."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Kein Absetzen schwerer Teile im Protokoll."
+  }
+ ]
+}

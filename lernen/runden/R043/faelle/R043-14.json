@@ -1,0 +1,21 @@
+{"id":"R043-14","name":"R043-14","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Reinigen der Absaugrohre im Dachstuhl","bereich":"Dachstuhl über der Hobelhalle","personen":1,
+  "umgebung":["dunkel","hitze","bodenoeffnung","alleinarbeit"],
+  "angaben":{},
+  "schritte":[
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Der Monteur steigt auf einen Holzbalken","fehlt":"Ausführung für Arbeiten auf Balken ohne Absturzsicherung; Material für Höhenarbeit fehlt"},
+  {"text":"Das Ganze passiert etwa dreimal im Monat.","fehlt":"Angabe zur Häufigkeit der Tätigkeit"},
+  {"text":"Die Anlage wird zum Reinigen nicht abgeschaltet, sie läuft nebenan weiter.","fehlt":"Umgebung für laufende Anlage neben dem Arbeitsplatz im Sonderbetrieb"}],
+ "maengel":[
+  {"text":"Der Boden besteht nur aus Holzbohlen mit Lücken, darunter sieht man die Halle.","art":"absturzsicherung","gegenstand":"Boden im Dachstuhl"},
+  {"text":"Eine Beleuchtung gibt es nicht","art":"beleuchtung","gegenstand":"Dachstuhl"},
+  {"text":"dazu sitzt die Atemmaske zu eng","art":"psa","gegenstand":"Atemmaske"},
+  {"text":"Die Anlage wird zum Reinigen nicht abgeschaltet, sie läuft nebenan weiter.","art":"arbeitsweise","gegenstand":"Reinigen an laufender Anlage"},
+  {"text":"Die Leiter ist alt, und die Sprossen sind teilweise lose.","art":"arbeitsmittel_defekt","gegenstand":"Holzleiter"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"zu erreichen über eine Ausstiegsluke und eine steile Holzleiter; steigt auf einen Holzbalken","sicher":false},
+  {"schritt":2,"stelle":"öffnet eine Revisionsklappe am Rohr und kratzt mit einem Spachtel die Späne heraus, dabei fällt feiner Staub herunter","sicher":true}]}

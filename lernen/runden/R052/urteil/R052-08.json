@@ -1,0 +1,58 @@
+{
+ "id": "R052-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Einpressen mit Presse, Schutzeinrichtung und Zweihandschaltung passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Mangel „Fußschalter liegt auf dem Boden im Weg“, Verkehrswege freihalten."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Leim riecht stark, Absaugung zieht schwach, Absaugung instand setzen."
+  },
+  {
+   "nr": 4,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Brand durch Holzabfall steht nur unter den Rückfragen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Gasfeder wird über Schulterhöhe gehoben, Hebehilfe und Bewertung passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Fester Takt, Maßnahmen zur Arbeitsgestaltung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "berechtigt",
+   "grund": "„mehrere hundert Stück am Tag, mit immer gleichen Handgriffen“."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "urteil": "typisch",
+   "grund": "Heben über Schulterhöhe und ständig gleiche Handgriffe."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Pneumatische Presse, Unterweisung und Betriebsanweisung."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{"id":"R053-03","name":"R053-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Erstes Anheizen eines gemauerten Holzbackofens","bereich":"Montagehalle","personen":3,"umgebung":["halle","laerm_umgebung","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["restholz"]},
+   {"vorgang":"probelauf","ausfuehrung":"von_hand","material":["druckgasflasche","heisses_maschinenteil","abgase"]}
+ ]}],
+ "wuensche":[
+  {"text":"Holz wird von Hand aus einem Stapel neben dem Ofen eingelegt, die Scheite","fehlt":"Brennholz ist nicht in den Stammdaten, Restholz nur als nächstliegendes Material; Gewicht und Griffe fehlen"},
+  {"text":"Zum Anzünden steht ein Gasbrenner bereit","fehlt":"Anzünden mit Gasbrenner ist kein eigener Vorgang, im Probelauf zusammengefasst"},
+  {"text":"die Auszubildende","fehlt":"Alter nicht genannt, Angabe Jugendliche im Betrieb bleibt offen"},
+  {"text":"Der Boden ist mit Sägespänen bedeckt","fehlt":"Brennbare Späne nahe der Feuerstelle: keine passende Umgebung genannt"}
+ ],
+ "maengel":[
+  {"text":"die Gasflasche steht ungesichert auf dem Hallenboden","art":"last_ungesichert","gegenstand":"Gasflasche"},
+  {"text":"Die Abzugshaube über dem Ofen ist noch nicht angeschlossen, der Rauch zieht in die Halle","art":"lueftung","gegenstand":"Abzugshaube"},
+  {"text":"Die Eisentür wird mit bloßen Händen und einem Haken geöffnet, Handschuhe liegen auf einer Bank","art":"psa","gegenstand":"Handschuhe an der heißen Ofentür"},
+  {"text":"die Scheite liegen teils im Gang","art":"weg_boden","gegenstand":"Holzscheite im Gang"},
+  {"text":"Der Boden ist mit Sägespänen bedeckt, Stahlbleche und Werkzeugkisten stehen herum","art":"weg_boden","gegenstand":"Boden mit Spänen und Kisten"},
+  {"text":"niemand hat geprüft, ob er geladen ist","art":"organisation","gegenstand":"Prüfung des Feuerlöschers"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Holz wird von Hand aus einem Stapel neben dem Ofen eingelegt","sicher":false},
+  {"schritt":2,"stelle":"hier wird ein fertiger Ofen zum ersten Mal angeheizt","sicher":false}
+ ]}

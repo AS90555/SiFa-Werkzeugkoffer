@@ -1,0 +1,47 @@
+{
+ "id": "R042-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "rueckfrage",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Passende Gefährdung steht nur unter Rückfragen."
+  },
+  {
+   "nr": 2,
+   "urteil": "rueckfrage",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Spritzer ins Auge durch Chemikalien; das System fragt nur nach dem Gefahrstoff."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Fensterloser Raum, Lüftung nicht einstellbar; Lüftung instand setzen und Wirksamkeit prüfen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Rutschiger Boden; Verunreinigungen unverzüglich beseitigen passt zum Überlaufen der Wanne."
+  },
+  {
+   "nr": 5,
+   "urteil": "rueckfrage",
+   "system": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "grund": "Bürsten von Hand: das System fragt nur nach."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Es wird nichts Schweres gehoben oder getragen beschrieben."
+  },
+  {
+   "gefaehrdung": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "urteil": "berechtigt",
+   "grund": "Hier arbeitet heute eine Person allein."
+  }
+ ]
+}

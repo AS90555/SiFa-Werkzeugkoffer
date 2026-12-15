@@ -1,0 +1,136 @@
+{
+ "id": "R047-07",
+ "gefaehrdungen": [
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Nur Fahrer einsetzen, die mindestens 18 Jahre alt, geeignet, ausgebildet und schriftlich beauftragt sind",
+    "Fahr- und Gehwege trennen und kennzeichnen",
+    "Sicht schaffen, Spiegel an unübersichtlichen Stellen"
+   ],
+   "entsteht": [
+    "Fahrzeug im Verkehrsraum",
+    "Fahrzeuge kreuzen den Arbeitsplatz"
+   ]
+  },
+  {
+   "gefaehrdung": "Fahrzeug kippt oder wird falsch bedient",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Verkehrswege mit ebener und trittsicherer Oberfläche",
+    "Verkehrswege im Freien sicher benutzbar halten, zum Beispiel durch Winterdienst",
+    "Verkehrswege im Freien für die Dauer der Benutzung beleuchten"
+   ],
+   "entsteht": [
+    "Nässe, Eis, Unebenheit, Mischverkehr"
+   ]
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Belastung mit der Leitmerkmalmethode bewerten",
+    "Hebehilfe oder andere mechanische Ausrüstung einsetzen",
+    "Tätigkeitswechsel"
+   ],
+   "entsteht": [
+    "Körperliche Belastung"
+   ]
+  },
+  {
+   "gefaehrdung": "Stapel, Wagen oder Paket kippt",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Stapelhöhe begrenzen",
+    "Ladung sichern, zum Beispiel mit Folie oder Band",
+    "Stapel auf ebenem, tragfähigem Boden und standsicher aufbauen, gegen Kippen sichern",
+    "Stapelhöhe begrenzen und den Bereich neben dem Stapel von Personen und Verkehr freihalten"
+   ],
+   "entsteht": [
+    "Ladung kann verrutschen",
+    "Ein hoher oder schwerer Stapel kippt und trifft Personen, die daneben arbeiten oder vorbeigehen"
+   ]
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Verunreinigungen, die zu Gefährdungen führen können, unverzüglich beseitigen",
+    "Stolperstellen beseitigen oder kennzeichnen",
+    "Rutschhemmende Sicherheitsschuhe",
+    "Verkehrswege freihalten",
+    "Rutschhemmenden Fußboden vorsehen"
+   ],
+   "entsteht": [
+    "Späne, Öl, Pulver, Kabel, Kanten am Boden"
+   ]
+  },
+  {
+   "gefaehrdung": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Arbeit und Arbeitsabläufe so gestalten, dass eine Gefährdung der psychischen Gesundheit möglichst vermieden wird",
+    "Psychische Belastung in der Gefährdungsbeurteilung erfassen"
+   ],
+   "entsteht": [
+    "Arbeiten in Hektik"
+   ]
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Geeignete, unbeschädigte Zurrmittel und Hilfsmittel (Kanthölzer, Antirutschmatten) verwenden",
+    "Zurrmittel regelmäßig prüfen und beschädigte oder verschlissene aussondern",
+    "Beschäftigte in der Ladungssicherung unterweisen; Ladung vor der Abfahrt kontrollieren"
+   ],
+   "entsteht": [
+    "Ungesicherte oder schlecht gezurrte Ladung verrutscht oder kippt, Gurte reißen oder sind verschlissen"
+   ]
+  },
+  {
+   "gefaehrdung": "Absturz aus der Höhe",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Absturzsicherung herstellen; bis dahin den Bereich sperren"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: Die Ladefläche ist an der Seite offen, eine Rampe führt hoch, und die Kante ist nicht durch ein Geländer gesichert."
+   ]
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Arbeit unterbrechen, sichere Arbeitsweise festlegen und unterweisen"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: Die Helfer gehen daneben her, um die Ladung abzunehmen."
+   ]
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Fehlende Unterweisung, Prüfung, Betriebsanweisung oder Kennzeichnung nachholen"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: das macht man nach Gefühl, eine Kontrolle gibt es nicht"
+   ]
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Verkehrswege freihalten und Verunreinigungen unverzüglich beseitigen"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: Verpackungsreste liegen dann noch herum."
+   ]
+  }
+ ],
+ "rueckfragen": [
+  "Hand-Arm-Beschwerden durch gleichförmige Arbeit"
+ ]
+}

@@ -1,0 +1,17 @@
+{"id":"R053-02",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Person wird von Fahrzeug angefahren oder überrollt","grund":"Fahrzeuge kreuzen den Arbeitsplatz an der Ausfahrt, Maßnahmen zu Wegen und Sicht passen."},
+  {"nr":2,"urteil":"verfehlt","system":null,"grund":"Kein Eintrag zu Stromschlag bei Arbeiten im Gehäuse in nasser Umgebung."},
+  {"nr":3,"urteil":"rueckfrage","system":null,"grund":"Gefahrstoffwirkung steht nur unter den Rückfragen (Gesundheitsschaden durch Gefahrstoff nach Einstufung)."},
+  {"nr":4,"urteil":"getroffen","system":"Brand oder Explosion durch entzündbare Stoffe oder Gase","grund":"Kraftstoffdämpfe und Zündquellen, Maßnahmen passen."},
+  {"nr":5,"urteil":"getroffen","system":"Unfall oder Fehlgriff durch unzureichende Beleuchtung","grund":"Defekte Beleuchtung über der Zapfinsel, Leuchten instand setzen."},
+  {"nr":6,"urteil":"getroffen","system":"Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät","grund":"Telefon liegt im Auto, Notruf sicherstellen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Unerwarteter Anlauf im Sonderbetrieb","urteil":"typisch","grund":"Störungssuche mit geöffnetem Sockel und Hand im Gehäuse: Abschalten und Sichern gehört geprüft."},
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"Der Boden ist nass."},
+  {"gefaehrdung":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","urteil":"berechtigt","grund":"Die Abdeckung liegt daneben auf dem Pflaster."},
+  {"gefaehrdung":"Im Brandfall sind Fluchtweg oder Löschmittel nicht erreichbar","urteil":"berechtigt","grund":"Niemand hat einen Feuerlöscher in Reichweite gesehen."},
+  {"gefaehrdung":"Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe","urteil":"berechtigt","grund":"Ein Behälter mit Kraftstoff steht offen, auf dem Tank liegt ein offener Kanister mit Reinigungsmittel."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"Handschuhe hat der Techniker nicht an."}
+ ]}

@@ -1,0 +1,28 @@
+{"id":"R046-04","name":"R046-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Reinigung Küchenabluftkanäle","bereich":"Baustelle Restaurantküche","personen":2,"umgebung":["eng","dunkel","boden","zeitdruck"],"angaben":{},
+  "schritte":[
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["oel_schmierstoff"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"hochdruckreiniger","material":["oel_schmierstoff"]},
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Das Dach ist im Winter eisig","fehlt":"Keine Tätigkeit auf dem Dach beschrieben, daher keine Umgebung Witterung oder Kälte gewählt"},
+  {"text":"Der Schlauch läuft quer durch die Küche, wo gerade gekocht wird","fehlt":"Umgebung für Arbeit im laufenden Küchenbetrieb mit Betriebsfremden und heißen Flächen"},
+  {"text":"Die Reste werden in Eimern abgeführt","fehlt":"Vorgang und Material für Abtransport von Fett und Wasser in Eimern"},
+  {"text":"einer im Kanal","fehlt":"Material und Umgebung für Arbeit im engen Kanal; die Kanäle aus verzinktem Blech haben kein passendes Material"}
+ ],
+ "maengel":[
+  {"text":"Der Mitarbeiter steht oben auf einer Trittstufe, die nicht festgemacht ist","art":"absturzsicherung","gegenstand":"Trittstufe an der Leiter"},
+  {"text":"Eine Akkuleuchte liegt im Kanal, sie hat nur noch wenig Strom","art":"beleuchtung","gegenstand":"Akkuleuchte im Kanal"},
+  {"text":"Der Schlauch läuft quer durch die Küche","art":"weg_boden","gegenstand":"Schlauch des Hochdruckreinigers in der Küche"},
+  {"text":"das Fett tropft auf den Boden","art":"weg_boden","gegenstand":"Boden unter dem Kanal"},
+  {"text":"Die Schutzbrille liegt im Auto","art":"psa","gegenstand":"Schutzbrille"},
+  {"text":"wer nach oben schaut, bekommt das Fett ins Gesicht","art":"psa","gegenstand":"Gesichtsschutz"},
+  {"text":"deshalb wird ohne Pause durchgearbeitet","art":"organisation","gegenstand":"Pausen"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Gereinigt wird mit einer Bürste an einer Stange, die von Hand in den Kanal geschoben wird","sicher":true},
+  {"schritt":2,"stelle":"Wasser wird mit einem Hochdruckreiniger in den Kanal gesprüht","sicher":true},
+  {"schritt":3,"stelle":"Dazu wird eine Leiter benutzt, die man in den Zwischenraum stellt","sicher":false}
+ ]}

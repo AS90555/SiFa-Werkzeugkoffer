@@ -1,0 +1,66 @@
+{"runde": "R053",
+ "merkmale": [
+  {"id": "m.netzspannung_gehaeuse", "name": "Anlage mit Netzspannung hinter Abdeckung oder im Sockel: Hand im Gehäuse, zum Beispiel Zapfsäule, Verteiler, Schaltschrank"},
+  {"id": "u.uebergabe_muendlich", "name": "Schichtwechsel mit nur mündlicher oder knapper Übergabe"},
+  {"id": "a.handwinde", "name": "Handwinde oder Handkurbel mit Seil: Last wird mit Körperkraft hochgekurbelt"}
+ ],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "brunnenschlamm", "name": "Schlamm und trübes, riechendes Wasser aus Brunnen, Schacht oder Sumpf", "merkmale": ["m.biostoff"],
+   "anlass": [{"kennung": "R053-05", "stelle": "Geschaufelt wird teils mit dem Unterarm im Wasser."}]},
+  {"typ": "material", "id": "filter_verschmutzt", "name": "Verschmutzter, feuchter Filter einer Lüftungsanlage mit Staub, Schimmel oder Keimen", "merkmale": ["m.biostoff", "m.staub_ablagerung"],
+   "anlass": [{"kennung": "R053-04", "stelle": "Die alten Filter sind verschmutzt, grau und feucht"}]},
+  {"typ": "material", "id": "anlage_netzspannung", "name": "Anlage mit Netzspannung hinter Abdeckung oder im Sockel (Zapfsäule, Verteiler, Schaltschrank)", "merkmale": ["m.netzspannung_gehaeuse"],
+   "anlass": [{"kennung": "R053-02", "stelle": "die Hand steckt teilweise im Gehäuse"}]},
+  {"typ": "ausfuehrung", "id": "handwinde", "name": "Handwinde oder Handkurbel mit Seil", "merkmale": ["a.handwinde"],
+   "anlass": [{"kennung": "R053-05", "stelle": "mit einer Handkurbel und einem Eimer"}]},
+  {"typ": "umgebung", "id": "schacht_einstieg", "name": "Brunnen- oder Kanalschacht: Einstieg von oben, Gase und Sauerstoffmangel möglich", "merkmale": ["u.silo", "u.oeffnung"],
+   "anlass": [{"kennung": "R053-05", "stelle": "einer steigt unten in den Schacht"}]},
+  {"typ": "umgebung", "id": "schichtuebergabe", "name": "Schichtwechsel mit nur mündlicher oder knapper Übergabe", "merkmale": ["u.uebergabe_muendlich"],
+   "anlass": [{"kennung": "R053-08", "stelle": "Im Schichtwechsel wird mündlich übergeben."}]}
+ ],
+ "woerter": [
+  {"worte": ["zapfsäule", "zapfsäulenanlage"], "material": ["anlage_netzspannung"]},
+  {"worte": ["nebenherd", "kochfeld"], "material": ["beheizte_flaeche"]},
+  {"worte": ["handkurbel", "handwinde", "seilwinde"], "ausfuehrung": "handwinde"},
+  {"worte": ["schichtwechsel", "schichtübergabe"], "umgebung": ["schichtuebergabe"]},
+  {"worte": ["brunnenschacht", "brunnenschächte"], "umgebung": ["schacht_einstieg"]},
+  {"worte": ["brunnenschlamm"], "material": ["brunnenschlamm"]},
+  {"worte": ["luftfilter", "filterrahmen"], "material": ["filter_verschmutzt"]},
+  {"worte": ["kettensäge"], "vorgang": "saegen", "ausfuehrung": "handmaschine"}
+ ],
+ "regeln": [
+  {"name": "Anlage mit Netzspannung im Gehäuse bei nassem Boden", "wenn": {"alle": ["u.nass", "m.netzspannung_gehaeuse"]},
+   "entsteht": "Nasser Boden und eine Hand im geöffneten Gehäuse erhöhen die Gefahr eines Stromschlags",
+   "gefaehrdung": "g-elektrisch",
+   "massnahmen": [
+    {"art": "T", "text": "Anlage vor Arbeiten im Gehäuse freischalten, gegen Wiedereinschalten sichern und Spannungsfreiheit feststellen"},
+    {"art": "O", "text": "Arbeiten an elektrischen Teilen nur durch Elektrofachkräfte oder unterwiesene Personen; bei nassem Boden trockene, isolierende Standfläche schaffen"}
+   ],
+   "quellen": ["dguv-v3", "betrsichv"],
+   "anlass": [{"kennung": "R046-05", "stelle": "der Hallenboden ist im Bereich des Schaltschranks etwas nass vom Kühlwasser"}, {"kennung": "R053-02", "stelle": "Der Boden ist nass"}]},
+  {"name": "Knappe oder mündliche Schichtübergabe", "wenn": "u.uebergabe_muendlich",
+   "entsteht": "Wichtige Hinweise zu Störungen, gesperrten Anlagen oder Gefahren gehen beim Schichtwechsel verloren",
+   "gefaehrdung": "g-organisation",
+   "massnahmen": [
+    {"art": "O", "text": "Schichtübergabe schriftlich festhalten (Übergabebuch) mit Störungen, gesperrten Anlagen und offenen Arbeiten"},
+    {"art": "O", "text": "Ausreichend Zeit für die Übergabe einplanen und den Ablauf allen Beschäftigten bekannt machen"}
+   ],
+   "quellen": ["arbschg", "dguv-v1"],
+   "anlass": [{"kennung": "R043-11", "stelle": "Zum Schichtwechsel ist eine Übergabe von fünf Minuten vorgesehen"}, {"kennung": "R053-08", "stelle": "Im Schichtwechsel wird mündlich übergeben."}]},
+  {"name": "Handwinde: Last mit Körperkraft hochkurbeln", "wenn": "a.handwinde",
+   "entsteht": "Wiederholtes Hochkurbeln gefüllter Eimer oder Kübel mit Körperkraft belastet Schultern und Rücken",
+   "gefaehrdung": "g-heben-tragen",
+   "massnahmen": [
+    {"art": "T", "text": "Motorisierte Winde oder Hebehilfe mit passender Übersetzung einsetzen; Eimer nicht voll füllen"},
+    {"art": "O", "text": "Zu zweit im Wechsel arbeiten und Pausen einplanen"}
+   ],
+   "quellen": ["lasthandhabv", "arbschg"],
+   "anlass": [{"kennung": "R023-01", "stelle": "mit einer Handkurbel über eine Rolle hoch"}, {"kennung": "R053-05", "stelle": "Gereinigt wird er von Hand, mit einer Handkurbel und einem Eimer"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Psychische Belastung durch Alleinarbeit und Zeitdruck an laufender Linie", "grund": "Einzelfall", "anlass": [{"kennung": "R053-08", "stelle": "die Linie läuft ohne Pause weiter"}]},
+  {"thema": "Absturz vom halb fertigen Holzgerüst ohne Absturzsicherung", "grund": "Einzelfall", "anlass": [{"kennung": "R053-07", "stelle": "Die Helfer klettern schon auf dem halb fertigen Gerüst."}]},
+  {"thema": "Brennbare Späne am Boden nahe der Feuerstelle", "grund": "Einzelfall", "anlass": [{"kennung": "R053-03", "stelle": "Der Boden ist mit Sägespänen bedeckt"}]}
+ ],
+ "erledigt": ["Stromschlag durch nassen Boden am Schaltschrank", "Lückenhafte Informationsweitergabe bei knapper Schichtübergabe", "Handkurbel und Schlammkübel überlasten Schultern und Rücken"]}

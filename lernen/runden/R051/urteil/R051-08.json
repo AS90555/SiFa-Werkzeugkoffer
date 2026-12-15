@@ -1,0 +1,84 @@
+{
+ "id": "R051-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Band läuft nach dem Abschalten nach; Zuhaltung und Nachlaufzeit passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts zu Absturz von Gerüst oder Leiter in der Liste."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Offen liegende Kabel; Maßnahme zu beschädigten Betriebsmitteln passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Staubschicht an heißer Anlage; Reinigungsplan und Zündquellen passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Ausblasen und Staub; Abblasen unzulässig passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Warme Gehäusewand; Schutzkleidung und Handschuhe passen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laute Ventilatoren; Lärmminderung und Gehörschutz passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Wartung bei nicht stillgesetzter Anlage, nur Hauptschalter."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Kabel über dem Boden, Staub und Spanreste am Boden."
+  },
+  {
+   "gefaehrdung": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Nachtwartung, weil der Auftrag drängt."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Staub wird mit Druckluft ausgeblasen."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Im Inneren Hitze."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Anlage nicht stillgesetzt, Staub mit Druckluft ausgeblasen."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Absaugung nur am Auslauf, nicht am Einlauf (Mangel genannt)."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "R046-12",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Düsenkopf mit 50 kg am Kran in der Schlinge."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel aus demselben Anlass: Ausblasen mit Druckluft, Späne fliegen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Unerwarteter Anlauf im Sonderbetrieb",
+   "grund": "Hauptschalter ohne Schloss bei Wartung, Sicherung gegen Wiedereinschalten."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Zylinder noch über 100 Grad."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Dämpfe beim Ausbrennen und Reinigen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lärm vom Nachbarplatz."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Das Schloss am Hauptschalter fehlt."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Späne und Staub fliegen beim Ausblasen durch den Raum."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine Hindernisse oder Verunreinigungen am Boden."
+  }
+ ]
+}

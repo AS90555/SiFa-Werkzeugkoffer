@@ -1,0 +1,72 @@
+{
+ "id": "R041-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lösemitteldämpfe beim Beizen, Absaugung und Lüftung passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Mangeleintrag zum Metalleimer, der nicht schließt, gleicher Anlass, Behälter geschlossen halten passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Lösemitteldampf in der Kabine, Zündquellen fernhalten und Explosionsschutz prüfen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Hand-Arm-Beschwerden durch gleichförmige Arbeit steht nur unter den Rückfragen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Särge von dreißig bis vierzig Kilo, Hebehilfe passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Holzstaub",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Nachschleifen und Polieren von Holz, Absaugung veraltet."
+  },
+  {
+   "gefaehrdung": "Krebs der Nase durch Hartholzstaub",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: einmal im Monat Eiche."
+  },
+  {
+   "gefaehrdung": "Handverletzung durch Splitter und Kanten",
+   "urteil": "typisch",
+   "grund": "Holzrohlinge von Hand bearbeiten, Splitter gehören typisch dazu."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Staub in der Kabine bei schwacher Absaugung, Schleifarbeiten."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "unbegruendet",
+   "grund": "Handgeführter Exzenterschleifer, das Protokoll nennt keine Gefahr durch offenes Werkzeug."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Schwere Särge werden von Hand auf den Bock gelegt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Schleifer und Spritzpistole sind kraftbetriebene Geräte, Unterweisung gehört geprüft."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "R055-14",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Ruß und Staub rieseln, Absaugen und Atemschutz passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Gleicher Anlass: Kabel in Kondenswasser."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Gleicher Anlass: Verblindung der Gasleitung fehlt, Absicherung herstellen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Gleicher Anlass: keine Lüftung im Kessel."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Anstoßen oder Einklemmen beim Durchstieg durch enge Öffnungen",
+   "grund": "Mannloch zum Hineinzwängen, Maßnahmen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Reinigung im Kessel mit Brenner und Gasleitung, Abschalten und sichern typisch."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "unbegruendet",
+   "grund": "Protokoll nennt keine scharfen Kanten."
+  },
+  {
+   "gefaehrdung": "Belastung durch verbrauchte oder stickige Luft",
+   "urteil": "berechtigt",
+   "grund": "Die Luft im Kessel steht."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Kabel über den Boden, Pfütze aus Kondenswasser."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Sauger steht neben dem Brenner."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Staubmaske hängt im Spind."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{"id":"R048-01","name":"R048-01","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Bremsenreiniger in Sprühdose","material":"kaltreiniger","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Fahrwerkswechsel auf der Hebebühne","bereich":"Anhängerwerkstatt, Fahrwerkswechsel","personen":2,"umgebung":["werkstatt"],"angaben":{},
+  "schritte":[
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":[]},
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":["federspeicher"]},
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":[]},
+   {"vorgang":"montieren","ausfuehrung":"hebebuehne","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Radmuttern mit dem Schlagschrauber gelöst","fehlt":"Material Anhängerrad, Radmutter oder Achse fehlt in den Stammdaten (fahrzeugrad passt nur für Pkw-Rad, nicht sicher)"},
+  {"text":"Zum Abziehen der alten Bremstrommel nimmt er einen Gummihammer und einen Abzieher","fehlt":"Material Bremstrommel, Bremsbelag fehlt; Ausführung Handwerkzeug Hammer/Abzieher gibt es nur als von_hand"},
+  {"text":"Die Achsen wiegen einige Zentner, das Heben machen sie zu zweit mit einem Hallenkran","fehlt":"Material Fahrzeugachse, Fahrwerk fehlt; Gewicht nur als einige Zentner genannt, daher keine Angabe last_kg"},
+  {"text":"Der Anhänger steht auf einer zweistempligen Hebebühne, die Arme sind schon ausgefahren, die Achse hängt halb in der Luft","fehlt":"Vorgang Arbeiten an der angehobenen Last auf Hebebühne fehlt; als montieren mit Hebebühne notiert, unsicher"},
+  {"text":"eine Flasche Altöl, der Deckel fehlt","fehlt":"Altöl ist als Material nur oel_schmierstoff ohne Gefahrstoff-Merkmal, daher nicht als Stoff eintragbar"},
+  {"text":"Bremsenreiniger in einer Sprühdose","fehlt":"Bremsenreiniger als eigenes Material fehlt; kaltreiniger gewählt, Sprühdose-Aerosol nicht abgebildet; Verwendung im Schritt nicht beschrieben"},
+  {"text":"Schrauben und Bolzen wirft er in einen Eimer auf dem Boden","fehlt":"kein Vorgang, nur Ablage von Kleinteilen"},
+  {"text":"Gerüstet wird jeweils vom Gesellen selbst","fehlt":"Rüsten nicht beschrieben, daher kein Schritt Sonderbetrieb"},
+  {"text":"Die Feder spannt er mit einer Spannvorrichtung, die er von Hand festschraubt","fehlt":"Ausführung Spannvorrichtung fehlt; von_hand gewählt"}
+ ],
+ "maengel":[
+  {"text":"eine Flasche Altöl, der Deckel fehlt","art":"stoff_lagerung","gegenstand":"Altölflasche ohne Deckel auf dem Boden"},
+  {"text":"Der Lüfter an der Decke läuft nicht","art":"lueftung","gegenstand":"Deckenlüfter"},
+  {"text":"Bremsenreiniger in einer Sprühdose und eine Flasche Altöl liegen auf dem Boden","art":"stoff_lagerung","gegenstand":"Bremsenreiniger und Altöl auf dem Boden"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Geselle hat die Radmuttern mit dem Schlagschrauber gelöst","sicher":true},
+  {"schritt":2,"stelle":"Die Feder spannt er mit einer Spannvorrichtung, die er von Hand festschraubt","sicher":false},
+  {"schritt":3,"stelle":"Zum Abziehen der alten Bremstrommel nimmt er einen Gummihammer und einen Abzieher","sicher":false},
+  {"schritt":4,"stelle":"das Heben machen sie zu zweit mit einem Hallenkran","sicher":true},
+  {"schritt":5,"stelle":"Der Anhänger steht auf einer zweistempligen Hebebühne, die Achse hängt halb in der Luft","sicher":false},
+  {"schritt":6,"stelle":"die Reinigung macht der Auszubildende am Freitag mit einem Lappen und Wasser","sicher":false}
+ ]}

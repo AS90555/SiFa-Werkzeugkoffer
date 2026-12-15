@@ -1,0 +1,146 @@
+{
+ "runde": "R047",
+ "blind": true,
+ "regeln": 193,
+ "quote": 88,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 32,
+  "schritte": 40,
+  "maengel": 29
+ },
+ "faelle": [
+  {
+   "id": "R047-01",
+   "arbeitsplatz": "Schleifen und Lackieren kleiner Holzteile",
+   "branche": "Holz, Spielzeugherstellung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R047-02",
+   "arbeitsplatz": "Lager für Schnittholz und Versand per Lkw",
+   "branche": "Holz, Kistenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R047-03",
+   "arbeitsplatz": "Kaltschäumen von Dachfenstern beim Einbau",
+   "branche": "Metall, Dachdeckerzubehör",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R047-04",
+   "arbeitsplatz": "Zerkleinerer für Verschnitt reinigen",
+   "branche": "Holz, Kunststoffverarbeitung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R047-05",
+   "arbeitsplatz": "Kaltbiegen von Rohren an der Dornbiegemaschine",
+   "branche": "Metall, Rohrbiegerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R047-06",
+   "arbeitsplatz": "Beizen und Passivieren von Edelstahlbehältern",
+   "branche": "Metall, Behälterbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R047-07",
+   "arbeitsplatz": "Versand und Verladen von Möbeln",
+   "branche": "Holz, Möbelfertigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R047-08",
+   "arbeitsplatz": "Demontage von Leuchten und Lampen",
+   "branche": "Metall, Elektroschrott",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 15,
+   "verfehlt": 2
+  },
+  "2": {
+   "getroffen": 0,
+   "verfehlt": 1
+  },
+  "3": {
+   "getroffen": 7,
+   "verfehlt": 2
+  },
+  "5": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "6": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 5,
+   "verfehlt": 0
+  },
+  "10": {
+   "getroffen": 1,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 88,
+  "getroffen": 35,
+  "rueckfrage": 0,
+  "verfehlt": 5,
+  "unbegruendet": 0,
+  "zBerechtigt": 28,
+  "zTypisch": 12,
+  "zUnbegruendet": 9
+ }
+}

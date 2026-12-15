@@ -1,0 +1,95 @@
+{
+ "id": "R052-08",
+ "name": "R052-08",
+ "betrieb": {},
+ "angaben": {
+  "gleichfoermig": true
+ },
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Leim",
+   "material": "leim",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Gasfeder einpressen an der Montagelinie für Bürostühle",
+   "bereich": "Montage",
+   "personen": 1,
+   "umgebung": [
+    "taktarbeit",
+    "zwangshaltung",
+    "boden"
+   ],
+   "angaben": {
+    "gleichfoermig": true
+   },
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "einsetzen",
+     "ausfuehrung": "presse",
+     "material": [
+      "leim",
+      "daempfe_loesemittel"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "die Gasfeder wiegt ein paar Kilo",
+   "fehlt": "Gewicht ohne Zahl; Material Gasfeder fehlt"
+  },
+  {
+   "text": "drückt es mit einer Handpresse oder einer kleinen pneumatischen Presse in das Holzteil",
+   "fehlt": "Material Holzteil des Bürostuhls fehlt; Ausführung Handpresse oder Druckluftpresse nur als Presse genähert"
+  },
+  {
+   "text": "mehrere hundert Stück am Tag",
+   "fehlt": "Zahl der Griffe je Stunde oder je Tag nicht genau genannt"
+  },
+  {
+   "text": "zwei Kollegen stehen links und rechts an der Linie",
+   "fehlt": "Nachbarplätze ohne Umgebung angegeben"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "die Absaugung am Platz ist eingeschaltet, zieht aber nur schwach",
+   "art": "lueftung",
+   "gegenstand": "Absaugung am Leimplatz"
+  },
+  {
+   "text": "Die Presse hat einen Fußschalter, der auf dem Boden liegt und oft im Weg ist",
+   "art": "weg_boden",
+   "gegenstand": "Fußschalter der Presse"
+  },
+  {
+   "text": "Hinter dem Band steht ein Wagen mit Holzabfall, der nicht immer geleert wird",
+   "art": "weg_boden",
+   "gegenstand": "Wagen mit Holzabfall"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "wird oft über Schulterhöhe vom Regal gehoben",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "setzt es auf eine Aufnahme und drückt es mit einer Handpresse ... in das Holzteil, das vorher mit Leim bestrichen wurde; Der Leim riecht stark",
+   "sicher": false
+  }
+ ]
+}

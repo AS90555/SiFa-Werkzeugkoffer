@@ -1,0 +1,28 @@
+{"id":"R053-01","name":"R053-01","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Backofen in Großküche beim Kunden austauschen","bereich":"Montage beim Kunden","personen":2,"umgebung":["eng","hitze","zeitdruck","boden","betriebsfremde"],"angaben":{"last_kg":30},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["schweres_geraet"]},
+   {"vorgang":"einsetzen","ausfuehrung":"von_hand","material":["blech"]},
+   {"vorgang":"saegen","ausfuehrung":"handmaschine","material":["holzstaub","elektro_betriebsmittel"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["brenngas"]}
+ ]}],
+ "wuensche":[
+  {"text":"Der alte Ofen steht halb ausgebaut auf der Edelstahlarbeitsfläche, die Tür hängt nur noch an einem Scharnier","fehlt":"Ausbau des alten Ofens ist nicht als Tätigkeit beschrieben, kein Schritt angelegt"},
+  {"text":"Zum Anpassen läuft die Stichsäge","fehlt":"Was gesägt wird (Holz oder Metall) ist nicht genannt; Ausführung Stichsäge als Handmaschine angenommen, Material nur Späne"},
+  {"text":"es riecht nach Fett und Reinigungsmittel","fehlt":"Reinigungsmittel nur als Geruch genannt, kein Stoff eingetragen"},
+  {"text":"eine Ofentür wiegt gefühlt um die dreißig Kilo","fehlt":"Gewicht ist nur gefühlt; Griffe je Stunde fehlen; Ofentür passt nur ungefähr zu Schweres Gerät oder Bauteil"},
+  {"text":"Der Küchenchef gibt zwischendurch Anweisungen","fehlt":"Küchenchef als Betriebsfremder angenommen, Stammdaten kennen keinen Kunden im Arbeitsbereich"}
+ ],
+ "maengel":[
+  {"text":"die Stichsäge hängt an einer Verlängerungsschnur, das Kabel liegt quer über den Boden","art":"elektrik","gegenstand":"Verlängerungskabel der Stichsäge"},
+  {"text":"Handschuhe trägt niemand","art":"psa","gegenstand":"Handschuhe"},
+  {"text":"Holzspäne liegen auf dem Boden, gereinigt wird nur nebenbei","art":"weg_boden","gegenstand":"Boden mit Holzspänen"},
+  {"text":"Alte Bleche und Schrauben liegen in einer Kiste direkt hinter den beiden Arbeitenden","art":"weg_boden","gegenstand":"Kiste mit Blechen und Schrauben im Arbeitsweg"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"eine Ofentür wiegt gefühlt um die dreißig Kilo, das wird zu zweit angehoben","sicher":false},
+  {"schritt":2,"stelle":"Die neuen Einschübe, Roste und Bleche werden von Hand eingesetzt","sicher":true},
+  {"schritt":3,"stelle":"Zum Anpassen läuft die Stichsäge, sie hängt an einer Verlängerungsschnur","sicher":false},
+  {"schritt":4,"stelle":"Daneben steht ein Gasanschluss, den der Monteur gerade prüft","sicher":true}
+ ]}

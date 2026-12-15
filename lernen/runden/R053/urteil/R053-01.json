@@ -1,0 +1,19 @@
+{"id":"R053-01",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Quetschen und Scheren an bewegten Teilen","grund":"Schweres Teil von Hand abgesetzt, Finger nicht unter die Last: passt zum Anheben der dreißig Kilo schweren Ofentür."},
+  {"nr":2,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Verlängerungsschnur der Stichsäge quer über den Boden, Maßnahmen zu Kabelverlegung und beschädigten Betriebsmitteln passen."},
+  {"nr":3,"urteil":"getroffen","system":"Brand oder Staubexplosion","grund":"Holzspäne als brennbare Schicht, Reinigungsplan und Zündquellen vermeiden passen."},
+  {"nr":4,"urteil":"verfehlt","system":null,"grund":"Keine Gefährdung für Verbrennung an heißen Flächen in der Liste; Hitze/Kälte betrifft das Raumklima, nicht die Berührung."},
+  {"nr":5,"urteil":"getroffen","system":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","grund":"Schwere Einschübe und Bleche von Hand eingesetzt, Hebehilfe und Bewertung passen."},
+  {"nr":6,"urteil":"getroffen","system":"Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge","grund":"Mittagsgeschäft kann nicht warten, Hektik und Arbeitsgestaltung passen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"Das Kabel liegt quer über den Boden, Holzspäne liegen auf dem Boden und die Kiste steht hinter den Arbeitenden."},
+  {"gefaehrdung":"Belastung durch Kälte, Hitze oder Zugluft","urteil":"berechtigt","grund":"Die Hitze vom Nebenherd ist deutlich spürbar."},
+  {"gefaehrdung":"Brand oder Explosion durch entzündbare Stoffe oder Gase","urteil":"berechtigt","grund":"Daneben steht ein Gasanschluss, den der Monteur gerade prüft."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"Handschuhe trägt niemand."},
+  {"gefaehrdung":"Kontakt mit laufendem Werkzeug","urteil":"typisch","grund":"Zum Anpassen läuft die Stichsäge; an einer Säge gehört der Kontakt mit dem Sägeblatt zur Prüfung."},
+  {"gefaehrdung":"Unfall durch falsche Bedienung der Maschine","urteil":"typisch","grund":"Kraftbetriebene Stichsäge: Unterweisung und bestimmungsgemäße Bedienung gehören geprüft."},
+  {"gefaehrdung":"Schnitt- und Stichverletzung","urteil":"typisch","grund":"Alte Bleche und Schrauben in der Kiste sowie Sägearbeit am Ofen: Schnittgefahr beim Hantieren."},
+  {"gefaehrdung":"Gehörschaden durch Lärm","urteil":"unbegruendet","grund":"Das Protokoll nennt keinen Lärm, nur eine laufende Stichsäge kurzzeitig."}
+ ]}

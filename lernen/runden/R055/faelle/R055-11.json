@@ -1,0 +1,25 @@
+{"id":"R055-11","name":"R055-11","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Pelletlager im Keller","bereich":"Lagerraum neben dem Heizungsraum","personen":2,"umgebung":["lager","stickig","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"handmaschine","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Hier werden Holzpellets aus einem Silowagen eingeblasen","fehlt":"Ausführung für Einblasen aus Silowagen fehlt; Schritt weggelassen"},
+  {"text":"Ein Kollege bedient den Wagen, der zweite steht im Raum und schaut durch die Öffnung","fehlt":"Ausführung für Silowagen fehlt; Schritt Bedienen weggelassen"},
+  {"text":"Holzpellets","fehlt":"Material Holzpellets nicht vorhanden; als Holzstaub eingetragen"},
+  {"text":"Der Fahrer des Wagens kippt die Pellets, und dann ist der Kollege allein im Keller","fehlt":"Alleinarbeit außer Ruf- und Sichtweite nicht ausdrücklich genannt; Umgebung nicht gewählt"},
+  {"text":"Der Druck ist hoch, es staubt sehr, die Luft im Raum wird grau","fehlt":"Stark staubige Luft als Umgebung oder Staubexplosion nicht vorhanden"},
+  {"text":"Industriesauger ohne Zündschutz","fehlt":"Explosionsfähige Atmosphäre bei Holzstaub nicht als Umgebung vorhanden"}],
+ "maengel":[
+  {"text":"Industriesauger ohne Zündschutz","art":"schutzeinrichtung","gegenstand":"Zündschutz am Industriesauger"},
+  {"text":"dessen Netzkabel quer über den Boden liegt","art":"elektrik","gegenstand":"Netzkabel des Industriesaugers"},
+  {"text":"Im Raum hängt eine Leuchte ohne Schutzkorb","art":"schutzeinrichtung","gegenstand":"Schutzkorb der Leuchte"},
+  {"text":"Handschuhe hat er keine","art":"psa","gegenstand":"Schutzhandschuhe"},
+  {"text":"Der Lüfter an der Tür ist ausgebaut","art":"lueftung","gegenstand":"Lüfter an der Tür"},
+  {"text":"der Boden ist glatt und rutschig","art":"weg_boden","gegenstand":"Boden mit Pellets"},
+  {"text":"dann ist der Kollege allein im Keller","art":"notfall","gegenstand":"Alleinarbeit im Keller"},
+  {"text":"Der Schlauch läuft über den Bürgersteig zu einem Fenster am Keller","gegenstand":"Schlauch über den Bürgersteig"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Entleert wird mit einem Kehrbesen","sicher":true},
+  {"schritt":2,"stelle":"und einem Industriesauger ohne Zündschutz","sicher":false}]}

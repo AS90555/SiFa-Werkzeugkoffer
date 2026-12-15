@@ -1,0 +1,190 @@
+{
+ "lauf": "B009",
+ "paket": "P5",
+ "pruefer": "B",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R169",
+   "fingerabdruck": "d1add89ea4c059dd",
+   "name": "Elektrisches Betriebsmittel bei Nässe",
+   "gilt_wenn": "(Nasser Boden oder stehendes Wasser am Arbeitsplatz) UND (Elektrisches Betriebsmittel oder Leitung im Arbeitsbereich: Kabel am Boden, Strahler, Verlängerung)",
+   "entsteht": "Nässe am Boden erhöht die Gefahr eines Stromschlags an Leitungen, Handleuchten und Geräten",
+   "gefaehrdung": "Elektrischer Schlag, Störlichtbogen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R169-M1",
+     "text": "Leitungen und Geräte vom nassen Boden fernhalten, Schutzeinrichtung gegen Fehlerstrom verwenden"
+    },
+    {
+     "id": "R169-M2",
+     "text": "Leitungen und Stecker vor Gebrauch auf Schäden prüfen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R147",
+   "fingerabdruck": "ec67cc67424535e3",
+   "name": "Öffnen eines Druckbehälters unter Restdruck",
+   "gilt_wenn": "Druckbehälter mit Tür oder Deckel, Kessel, Autoklav",
+   "entsteht": "Beim Öffnen der Tür oder des Deckels steht noch Druck im Behälter; Teile, Dichtungen oder Medium können herausschleudern",
+   "gefaehrdung": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R147-M1",
+     "text": "Tür oder Deckel nur öffnen können, wenn der Druck nachweislich abgebaut ist (Verriegelung, Druckanzeige)"
+    },
+    {
+     "id": "R147-M2",
+     "text": "Betriebsanweisung: vor dem Öffnen Druckabbau an der Anzeige prüfen, Tür langsam und seitlich stehend öffnen"
+    },
+    {
+     "id": "R147-M3",
+     "text": "Nur unterwiesene Personen bedienen und öffnen die Anlage"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R180",
+   "fingerabdruck": "cf9e31d66308c106",
+   "name": "Grube ohne Verbau oder Böschungssicherung",
+   "gilt_wenn": "Grube oder Graben mit Böschung oder Wand ohne Verbau, loses Material am Rand",
+   "entsteht": "Eine lose Wand oder eine ungesicherte Böschung kann nachrutschen. Wer in oder an der Grube arbeitet, kann verschüttet werden oder abstürzen.",
+   "gefaehrdung": "Verschüttung oder Absturz durch nachrutschende Grubenwand oder Böschung",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R180-M1",
+     "text": "Wand abböschen oder verbauen, Rand von losem Material freihalten"
+    },
+    {
+     "id": "R180-M2",
+     "text": "Grube vor Arbeitsbeginn und nach Regen oder Frost durch eine fachkundige Person prüfen lassen; Arbeitsbereich am Rand begrenzen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    },
+    {
+     "id": "dguv-v1",
+     "titel": "DGUV Vorschrift 1 Grundsätze der Prävention",
+     "stufe": "pflicht",
+     "textdateien": [
+      "DGUV/DGUV-Vorschrift-1_Grundsaetze-der-Praevention.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R160",
+   "fingerabdruck": "507ecb316df69414",
+   "name": "Gebinde mit Flüssigkeit ohne Auffangwanne",
+   "gilt_wenn": "Flüssiger Gefahrstoff in Gebinden ohne Auffangwanne gelagert",
+   "entsteht": "Läuft ein Gebinde aus oder tropft es, gelangt der Stoff auf den Boden und zu Personen, weil nichts ihn auffängt",
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R160-M1",
+     "text": "Gebinde mit flüssigen Gefahrstoffen auf geeignete Auffangwannen stellen"
+    },
+    {
+     "id": "R160-M2",
+     "text": "Stoffe, die miteinander reagieren können, getrennt lagern"
+    },
+    {
+     "id": "R160-M3",
+     "text": "Ausgelaufenen Stoff sofort mit geeignetem Bindemittel aufnehmen und Beschäftigte dazu unterweisen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ]
+    },
+    {
+     "id": "trgs-510",
+     "titel": "TRGS 510 Lagerung von Gefahrstoffen in ortsbeweglichen Behältern",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "TRGS/TRGS-510.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R174",
+   "fingerabdruck": "d9b30a01fd4ec611",
+   "name": "Gärgut im Behälter: Restgase und Zündquellen",
+   "gilt_wenn": "Gärgut oder Gärrest im Behälter: Restgase wie Methan und Schwefelwasserstoff",
+   "entsteht": "Im Behälter können nach dem Entleeren noch explosionsfähige Gase aus dem Gärgut stehen, die sich an einer Zündquelle entzünden",
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R174-M1",
+     "text": "Behälter vor dem Einstieg wirksam lüften und die Gasphase messen"
+    },
+    {
+     "id": "R174-M2",
+     "text": "Zündquellen im Behälter ausschließen und den Einstieg nur mit Freigabe und Sicherungsposten erlauben"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ]
+    },
+    {
+     "id": "dguv-r113-004",
+     "titel": "DGUV Regel 113-004 Behälter, Silos und enge Räume",
+     "stufe": "empfehlung",
+     "textdateien": [
+      "DGUV/DGUV-Regel-113-004_Behaelter-Silos-enge-Raeume.txt"
+     ]
+    }
+   ]
+  }
+ ]
+}

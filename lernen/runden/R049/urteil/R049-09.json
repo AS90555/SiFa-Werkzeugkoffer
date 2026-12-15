@@ -1,0 +1,62 @@
+{
+ "id": "R049-09",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts in der Systemliste meint das Erfassen durch den drehenden Erdbohrer; Fahrzeuge anfahren ist eine andere Gefahr."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Heben und Tragen der schweren Rohre von Hand; Hebehilfe passt zur Ursache."
+  },
+  {
+   "nr": 3,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Zement/Haut nur als Rückfrage zum Gefahrstoff nach Einstufung."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Brandgefahr beim Nachfüllen entzündbarer Flüssigkeit am warmen Motor; Zündquellen fernhalten und Umfüllen passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Unebenes, nasses Gelände mit Aushub; Stolperstellen und Verkehrswege passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine scharfen Kanten oder Grate."
+  },
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "typisch",
+   "grund": "Ein Kollege fährt Lader und Traktor auf dem Gelände, wo zwei weitere zu Fuß arbeiten."
+  },
+  {
+   "gefaehrdung": "Lungenerkrankung durch mineralischen Staub mit Quarzanteil",
+   "urteil": "typisch",
+   "grund": "Bodenaufwirbelung beim Bohren und Zementsack anrühren; Staubentwicklung ist typisch."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Pfosten werden von Hand eingesetzt und ausgerichtet, Rohre verladen; Hände zwischen Last und festem Teil ist typisch."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Der Tank wird nachgefüllt, während der Motor noch warm ist (Protokoll)."
+  }
+ ]
+}

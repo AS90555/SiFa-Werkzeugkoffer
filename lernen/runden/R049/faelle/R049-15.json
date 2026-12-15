@@ -1,0 +1,28 @@
+{"id":"R049-15","name":"R049-15","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Dachstuhl Einfamilienhaus","bereich":"Arbeiten auf dem Dachstuhl bei Wind","personen":3,"umgebung":["aussen","witterung","laerm_umgebung","fremdfirma"],"angaben":{},
+  "schritte":[
+   {"vorgang":"anschlagen","ausfuehrung":"hebezeug","material":["kantel"]},
+   {"vorgang":"einsetzen","ausfuehrung":"von_hand","material":["kantel"]},
+   {"vorgang":"saegen","ausfuehrung":"handmaschine","material":["kantel","holzstaub"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["kantel"]},
+   {"vorgang":"eintreiben","ausfuehrung":"druckluft_klammergeraet","material":["schnittholz"]}
+  ]}],
+ "wuensche":[
+  {"text":"Arbeitsplatz ist das Gebälk in etwa acht Metern Höhe, zwei arbeiten oben auf den Sparren","fehlt":"Ausführung für Arbeiten auf dem Gebälk ohne Gerüst, Leiter oder Bühne"},
+  {"text":"Die Balken sind Konstruktionsvollholz, bis sechs Meter lang und einige Zentner schwer","fehlt":"Material Konstruktionsvollholz; Gewicht nur als Zentner, keine Angabe in Kilogramm"},
+  {"text":"einer reicht Holz nach oben","fehlt":"Vorgang Hochreichen von Hand über Höhenunterschied"},
+  {"text":"die Folie auf dem Dachsparren schlägt im Wind","fehlt":"Material Dachfolie, Windlast"}
+ ],
+ "maengel":[
+  {"text":"die Gerüstlage fehlt an der Traufe","art":"absturzsicherung","gegenstand":"Gerüstlage an der Traufe"},
+  {"text":"Die Bretter der Dachschalung liegen lose auf den Balken","art":"last_ungesichert","gegenstand":"Bretter der Dachschalung"},
+  {"text":"man atmet das ein, es wird nicht abgesaugt","art":"lueftung","gegenstand":"Absaugung bei Sägen"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"sie werden mit dem Kran angehängt","sicher":false},
+  {"schritt":2,"stelle":"oben von Hand eingesetzt","sicher":true},
+  {"schritt":3,"stelle":"Gearbeitet wird mit der Handkreissäge; Die Späne und Sägemehl fliegen beim Sägen","sicher":true},
+  {"schritt":4,"stelle":"Gearbeitet wird mit dem Akkuschrauber","sicher":true},
+  {"schritt":5,"stelle":"mit der Druckluft-Nagelpistole, die am Schlauch vom Kompressor hängt","sicher":false}
+ ]}

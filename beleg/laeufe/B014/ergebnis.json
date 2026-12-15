@@ -1,0 +1,229 @@
+{
+ "lauf": "B014",
+ "datum": "2026-12-15",
+ "uebernommen": true,
+ "zaehler": {
+  "geprueft": 0,
+  "teilweise": 0,
+  "offen": 4,
+  "strittig": 0,
+  "veraltet": 0,
+  "neue-quelle": 0,
+  "bericht-fehlt": 0
+ },
+ "aussagen": {
+  "alle": 9,
+  "doppelt": 0
+ },
+ "zitateVerworfen": 0,
+ "eintraege": [
+  {
+   "id": "R199",
+   "art": "regel",
+   "name": "Anlage mit Netzspannung im Gehäuse bei nassem Boden",
+   "aussagen": [
+    {
+     "id": "R199-M1",
+     "text": "Anlage vor Arbeiten im Gehäuse freischalten, gegen Wiedereinschalten sichern und Spannungsfreiheit feststellen",
+     "status": "einfach",
+     "A": {
+      "urteil": "gedeckt",
+      "belege": [
+       {
+        "datei": "DGUV/DGUV-Vorschrift-3_Elektrische-Anlagen-und-Betriebsmittel.txt",
+        "stelle": "§ 6 Abs. 2",
+        "zitat": "Vor Beginn der Arbeiten an aktiven Teilen elektrischer Anlagen und Betriebsmittel muss der spannungsfreie Zustand hergestellt und für die Dauer der Arbeiten sichergestellt werden."
+       },
+       {
+        "datei": "DGUV/DGUV-Regel-109-608_Branche-Giessereien.txt",
+        "stelle": "Zu 4. Elektrische Gefährdungen, Abs. 1 (die 5 Sicherheitsregeln)",
+        "zitat": "Freischalten, gegen Wiedereinschalten sichern, Spannungsfreiheit feststellen, Erden und Kurzschließen, benachbarte unter Spannung stehende Teile abdecken oder abschranken"
+       }
+      ],
+      "bemerkung": ""
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in DGUV-Vorschrift-3 und BetrSichV nach freischalten, Wiedereinschalten, Spannungsfreiheit. DGUV V3 § 4 Abs. 5 verlangt nur, dass der spannungsfreie Zustand hergestellt und sichergestellt werden kann (Anforderung an die Beschaffenheit der Anlage), nicht die Schritte Freischalten, gegen Wiedereinschalten sichern, Spannungsfreiheit feststellen. Die fünf Sicherheitsregeln stehen nur in anderen Schriften (zum Beispiel DGUV Regel 109-009), nicht in den genannten Quellen."
+     }
+    },
+    {
+     "id": "R199-M2",
+     "text": "Arbeiten an elektrischen Teilen nur durch Elektrofachkräfte oder unterwiesene Personen; bei nassem Boden trockene, isolierende Standfläche schaffen",
+     "status": "keiner",
+     "A": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "DGUV V3 § 3 Abs. 1 verlangt die Elektrofachkraft nur für Errichten, Ändern und Instandhalten; die Wendung unterwiesene Personen und eine trockene, isolierende Standfläche stehen weder in DGUV V3 noch in der BetrSichV (gesucht nach Elektrofachkraft, unterwiesen, Standfläche, isolierend im ganzen Textordner)."
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "DGUV V3 § 3 Abs. 1 verlangt Elektrofachkraft nur für Errichten, Ändern und Instandhalten, nicht für Arbeiten im Gehäuse allgemein. Unterwiesene Personen und trockene, isolierende Standfläche bei nassem Boden stehen weder in DGUV V3 noch in der BetrSichV (gesucht nach nasser Boden, isolierende Standfläche, unterwiesen)."
+     }
+    }
+   ],
+   "hinweise": [
+    "Vorschlag A: Aufteilen: (a) Elektrische Anlagen nur durch Elektrofachkraft oder unter deren Leitung und Aufsicht instandhalten (DGUV V3 § 3 Abs. 1); (b) Standfläche gesondert ohne Fundstelle.",
+    "Vorschlag B: Aussage M1 auf den Text der DGUV V3 § 4 Abs. 5 zuschneiden oder eine andere Quelle (DGUV Regel mit den fünf Sicherheitsregeln) nennen; M2 teilen: Elektrofachkraft für Errichten, Ändern, Instandhalten (DGUV V3 § 3 Abs. 1); Standfläche ohne Beleg streichen."
+   ],
+   "status": "offen",
+   "ohneFundstelle": []
+  },
+  {
+   "id": "R200",
+   "art": "regel",
+   "name": "Knappe oder mündliche Schichtübergabe",
+   "aussagen": [
+    {
+     "id": "R200-M1",
+     "text": "Schichtübergabe schriftlich festhalten (Übergabebuch) mit Störungen, gesperrten Anlagen und offenen Arbeiten",
+     "status": "keiner",
+     "A": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in ArbSchG, DGUV V1 und im ganzen Textordner nach Schichtübergabe, Schichtwechsel, Übergabebuch; keine Pflicht zur schriftlichen Übergabe gefunden. Nur Einzelregelungen (z. B. DGUV V52 Krane, Ablöser unterrichten)."
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in ArbSchG und DGUV Vorschrift 1 nach Schichtübergabe, Schichtwechsel, Übergabebuch, Übergabe. Keine Stelle; im ganzen Textordner nur Schichtwechsel in anderen Regeln (zum Beispiel DGUV Regel 113-004 Erlaubnisschein), nichts zu schriftlicher Übergabe mit Störungen und gesperrten Anlagen."
+     }
+    },
+    {
+     "id": "R200-M2",
+     "text": "Ausreichend Zeit für die Übergabe einplanen und den Ablauf allen Beschäftigten bekannt machen",
+     "status": "keiner",
+     "A": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in ArbSchG, DGUV V1 und im ganzen Textordner nach Übergabe, Schichtwechsel, Zeit einplanen; nichts zur Übergabezeit gefunden."
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in ArbSchG und DGUV V1. Es gibt nur die allgemeinen Pflichten zu Anweisungen und Unterweisung (ArbSchG § 12), nichts zu Zeit für die Übergabe oder Bekanntmachung des Übergabeablaufs."
+     }
+    }
+   ],
+   "hinweise": [
+    "Vorschlag B: Als fachliche Empfehlung ohne Fundstelle führen."
+   ],
+   "status": "offen",
+   "ohneFundstelle": []
+  },
+  {
+   "id": "R201",
+   "art": "regel",
+   "name": "Handwinde: Last mit Körperkraft hochkurbeln",
+   "aussagen": [
+    {
+     "id": "R201-M1",
+     "text": "Motorisierte Winde oder Hebehilfe mit passender Übersetzung einsetzen; Eimer nicht voll füllen",
+     "status": "keiner",
+     "A": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "LasthandhabV § 2 Abs. 1 verlangt nur allgemein mechanische Ausrüstungen; Eimer nicht voll füllen und eine Winde mit passender Übersetzung stehen nirgends. Teil Eimer nicht voll füllen fehlt."
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Teil motorisierte Winde oder Hebehilfe ist durch § 2 Abs. 1 nur allgemein gedeckt (mechanische Ausrüstungen, ohne Winde oder Übersetzung). Der Teil Eimer nicht voll füllen steht nirgends in LasthandhabV oder ArbSchG."
+     }
+    },
+    {
+     "id": "R201-M2",
+     "text": "Zu zweit im Wechsel arbeiten und Pausen einplanen",
+     "status": "keiner",
+     "A": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in LasthandhabV (Anhang nennt nur Erholungs- oder Ruhezeit als Beurteilungsmerkmal) und ArbSchG nach zu zweit, Wechsel, Pausen; keine Maßnahme verlangt."
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Der Anhang nennt Erholungs- oder Ruhezeit nur als Beurteilungsmerkmal, nicht als Maßnahme; Arbeit zu zweit im Wechsel und Pausen einplanen steht nicht im Text (gesucht auch im ArbSchG nach Pause)."
+     }
+    }
+   ],
+   "hinweise": [
+    "Vorschlag A: M1 teilen: Hebehilfe oder mechanische Ausrüstung einsetzen (LasthandhabV § 2 Abs. 1) und Eimer nicht voll füllen ohne Fundstelle.",
+    "Vorschlag B: M1 teilen: mechanische Ausrüstung einsetzen (LasthandhabV § 2 Abs. 1); Eimer nicht voll füllen ohne Beleg. M2 als fachliche Empfehlung ohne Fundstelle."
+   ],
+   "status": "offen",
+   "ohneFundstelle": []
+  },
+  {
+   "id": "R202",
+   "art": "regel",
+   "name": "Kohlenmonoxid aus Abgasen im geschlossenen Raum",
+   "aussagen": [
+    {
+     "id": "R202-M1",
+     "text": "Abgase an der Austrittsstelle erfassen und sicher ins Freie führen",
+     "status": "einfach",
+     "A": {
+      "urteil": "gedeckt",
+      "belege": [
+       {
+        "datei": "DGUV/DGUV-Regel-109-009_Fahrzeuginstandhaltung.txt",
+        "stelle": "Abschnitt 5.13.2",
+        "zitat": "Abgase von Verbrennungsmotoren müssen an der Austrittsstelle, unabhängig von deren Position, sicher erfasst und abgeleitet werden."
+       },
+       {
+        "datei": "TRGS/TRGS-554.txt",
+        "stelle": "Abgasabsaugungen Abs. 1",
+        "zitat": "dass sie die Abgase an der Austrittsstelle möglichst vollständig erfassen und aus dem Arbeitsbereich ins Freie ableiten."
+       }
+      ],
+      "bemerkung": "GefStoffV nennt dies nicht; TRGS 554 gilt für Dieselmotoren, DGUV Regel 109-009 für Verbrennungsmotoren allgemein."
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in GefStoffV nach Abgas, Kohlenmonoxid, Austrittsstelle, Absaugung. § 8 Abs. 4 (Austritts- oder Entstehungsstelle) betrifft nur Brand- und Explosionsgefährdung, § 10 Abs. 5 nur Stäube. Abgase ins Freie führen steht nicht im Text."
+     }
+    },
+    {
+     "id": "R202-M2",
+     "text": "Für wirksamen Luftaustausch im Raum sorgen, solange Motor oder Feuerung laufen",
+     "status": "keiner",
+     "A": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "GefStoffV: nur allgemein angemessene Be- und Entlüftung (§ 7 Abs. 4). Allgemeiner Luftaustausch im Raum solange Motor läuft steht nur in Sonderfällen (Wartungsbereiche, Tunnel), nicht allgemein."
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Be- und Entlüftung wird nur als Beispiel einer technischen Schutzmaßnahme genannt, nicht für Abgase oder Kohlenmonoxid und nicht als Pflicht, solange Motor oder Feuerung laufen. Im Zweifel nicht gedeckt."
+     }
+    },
+    {
+     "id": "R202-M3",
+     "text": "Motor oder Feuerung nur bei laufender Absaugung oder Lüftung betreiben und Beschäftigte über die Gefahr unterweisen",
+     "status": "keiner",
+     "A": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in GefStoffV, TRGS 554, DGUV Regel 109-009 nach nur bei laufender Absaugung betreiben und Unterweisung zur Abgasgefahr. Teil Betrieb nur mit Absaugung oder Lüftung allgemein nicht belegt; Unterweisung nur in TRGS 554 für Diesel."
+     },
+     "B": {
+      "urteil": "nicht-gedeckt",
+      "belege": [],
+      "bemerkung": "Gesucht in GefStoffV nach Betrieb nur bei Absaugung oder Lüftung. Nicht gefunden. Unterweisung steht allgemein in § 14, aber nichts zur Gefahr Abgas oder zum Betriebsverbot ohne Absaugung. Aussage besteht aus zwei Teilen, keiner voll belegt."
+     }
+    }
+   ],
+   "hinweise": [
+    "Vorschlag A: M3 teilen: Beschäftigte unterweisen (GefStoffV § 14) und Betrieb nur mit Absaugung/Lüftung gesondert.",
+    "Vorschlag B: Quelle ergänzen (zum Beispiel TRGS oder DGUV Regel zu Abgasen) oder Aussagen auf § 7 Abs. 4 und § 14 GefStoffV zurückschneiden; M3 teilen in Betriebsverbot ohne Lüftung und Unterweisung."
+   ],
+   "status": "offen",
+   "ohneFundstelle": []
+  }
+ ]
+}

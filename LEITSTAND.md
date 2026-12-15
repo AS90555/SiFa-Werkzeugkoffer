@@ -1,6 +1,6 @@
 # Leitstand
 
-Stand nach R040 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
+Stand nach R055 und Beleg-Lauf B014. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
 
 ## Als Nächstes fällig
 
@@ -8,22 +8,25 @@ Stand nach R040 und Beleg-Lauf B008. Diese Datei schreibt `node lernen/leitstand
 
 ## Wartet auf Andre
 
-Nichts.
+- **Freigabe-Paket F010:** 15 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F010.md`.
+- **Freigabe-Paket F011:** 1 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F011.md`.
+- **Freigabe-Paket F012:** 2 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F012.md`.
+- **Freigabe-Paket F013:** 1 doppelt belegte Einträge warten auf deine Entscheidung. Datei `freigabe/F013.md`.
 
 ## Kennzahlen
 
 | Größe | Wert |
 | --- | --- |
-| Regeln | 185 |
+| Regeln | 203 |
 | Organisationspflichten | 20 |
-| Gefährdungen | 69 |
-| Stammdaten | 307 |
-| Wörterbuch | 296 |
-| Regeln doppelt belegt | 100 von 185 (54 %) |
+| Gefährdungen | 71 |
+| Stammdaten | 357 |
+| Wörterbuch | 369 |
+| Regeln doppelt belegt | 119 von 203 (59 %) |
 | Regeln nur einfach geprüft | 0 |
 | Pflichten doppelt belegt | 20 von 20 |
 | Von Andre freigegeben | 100 Regeln, 20 Pflichten |
-| Freie Aufträge im Abdeckungsplan | 49 von 455 |
+| Freie Aufträge im Abdeckungsplan | 81 von 647 |
 
 ## Runden
 
@@ -69,6 +72,21 @@ Nichts.
 | R038 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 74 % | 40 von 54 | 15 | 17 | 8 | ja |
 | R039 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 95 % | 42 von 44 | 21 | 12 | 4 | ja |
 | R040 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 86 % | 75 von 87 | 46 | 21 | 11 | ja |
+| R041 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 87 % | 39 von 45 | 30 | 14 | 8 | ja |
+| R042 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 82 % | 37 von 45 | 30 | 21 | 9 | ja |
+| R043 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 87 % | 81 von 93 | 52 | 26 | 13 | ja |
+| R044 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 83 % | 38 von 46 | 32 | 18 | 4 | ja |
+| R045 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 92 % | 44 von 48 | 38 | 11 | 4 | ja |
+| R046 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 90 % | 86 von 96 | 48 | 21 | 19 | ja |
+| R047 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 88 % | 35 von 40 | 28 | 12 | 9 | ja |
+| R048 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 86 % | 31 von 36 | 34 | 16 | 5 | ja |
+| R049 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 88 % | 70 von 80 | 52 | 42 | 15 | ja |
+| R050 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 82 % | 36 von 44 | 30 | 12 | 6 | ja |
+| R051 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 84 % | 32 von 38 | 25 | 7 | 5 | ja |
+| R052 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 92 % | 86 von 93 | 39 | 27 | 9 | ja |
+| R053 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 82 % | 40 von 49 | 32 | 8 | 6 | ja |
+| R054 | Lernrunde, bghm | 8 | blind, Schiedsrichter | 90 % | 37 von 41 | 18 | 12 | 6 | ja |
+| R055 | Prüfrunde, bghm | 16 | blind, Schiedsrichter | 92 % | 77 von 84 | 56 | 17 | 12 | ja |
 
 ## Beleg-Läufe
 
@@ -82,3 +100,9 @@ Nichts.
 | B006 | 40 | 25 | 15 | 0 | 0 | übernommen |
 | B007 | 40 | 22 | 17 | 0 | 0 | übernommen |
 | B008 | 7 | 1 | 6 | 0 | 0 | übernommen |
+| B009 | 40 | 15 | 25 | 0 | 0 | übernommen |
+| B010 | 5 | 1 | 4 | 0 | 0 | übernommen |
+| B011 | 4 | 0 | 1 | 2 | 0 | übernommen |
+| B012 | 4 | 2 | 2 | 0 | 0 | übernommen |
+| B013 | 2 | 1 | 1 | 0 | 0 | übernommen |
+| B014 | 4 | 0 | 4 | 0 | 0 | übernommen |

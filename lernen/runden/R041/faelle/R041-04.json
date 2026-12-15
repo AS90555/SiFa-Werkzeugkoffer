@@ -1,0 +1,104 @@
+{
+ "id": "R041-04",
+ "name": "R041-04",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Kühlschmierstoff in den Spänen",
+   "material": "kuehlschmierstoff",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Entsorgung der Späne vom Tieflochbohren",
+   "bereich": "Spänewanne an der Maschine und Containerplatz auf dem Hof",
+   "personen": 1,
+   "umgebung": [
+    "aussen",
+    "fahrverkehr",
+    "laerm_umgebung",
+    "boden",
+    "gefaelle",
+    "treppe",
+    "witterung"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallspaene",
+      "kuehlschmierstoff"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallspaene"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Ein Gabelstapler holt die vollen Big-Bags und fährt dabei über den Hof, wo Fußgänger laufen",
+   "fehlt": "Kein eigener Schritt, da die Person den Stapler nicht fährt; Umgebung Fahrverkehr gesetzt"
+  },
+  {
+   "text": "Die Wanne wird alle paar Stunden von Hand mit einer Schaufel gefüllt",
+   "fehlt": "Genaue Zahl Griffe je Stunde und Last je Griff fehlen; Schaufeln als Vorgang nicht eigens vorhanden"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Der Deckel ist meist offen (Container mit Spänen und Kühlschmierstoff)",
+   "art": "stoff_lagerung",
+   "gegenstand": "Container mit Spänen"
+  },
+  {
+   "text": "Auf dem Hof stehen Pfützen mit Öl",
+   "art": "weg_boden",
+   "gegenstand": "Hof mit Ölpfützen"
+  },
+  {
+   "text": "Im Winter ist der Hof glatt, Eis liegt in der Ecke",
+   "art": "weg_boden",
+   "gegenstand": "Hof mit Eis"
+  },
+  {
+   "text": "Die Späne sind scharf, man greift sie mit bloßen Händen oder Lappen",
+   "art": "psa",
+   "gegenstand": "Handschutz beim Greifen der Späne"
+  },
+  {
+   "text": "ein Gehörschutz wird nicht getragen",
+   "art": "psa",
+   "gegenstand": "Gehörschutz an den laufenden Maschinen"
+  },
+  {
+   "text": "Ein Gabelstapler ... fährt dabei über den Hof, wo Fußgänger laufen",
+   "art": "arbeitsweise",
+   "gegenstand": "Staplerverkehr über den Hof"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Wanne wird alle paar Stunden von Hand mit einer Schaufel in Big-Bags oder in Container gefüllt",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Am Ende der Schicht wird der Platz mit einem Besen gefegt",
+   "sicher": true
+  }
+ ]
+}

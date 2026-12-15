@@ -1,0 +1,24 @@
+{"id":"R047-02","name":"R047-02","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[
+  {"nr":1,"name":"Lager Schnittholz und Verladung","bereich":"Lager neben der Kistenbauhalle","personen":3,"umgebung":["lager","fahrverkehr","kalt","nasser_boden","boden","fremdfirma"],"angaben":{},
+   "schritte":[
+    {"vorgang":"lagern_regal","ausfuehrung":"gabelstapler","material":["schnittholz"]},
+    {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":["schnittholz"]},
+    {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["transportkiste"]},
+    {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Die Pakete liegen teils übereinander auf dem Boden des Lagers","fehlt":"Keine Ausführung für das Stapeln; Schritt Lagern gestapelt weggelassen"},
+  {"text":"Auf dem Hof fährt der Lkw rückwärts an die Rampe, der Fahrer bleibt meist im Führerhaus","fehlt":"Kein Vorgang oder keine Umgebung für Lkw-Rangieren an der Rampe"},
+  {"text":"Der Stapler wird einmal am Tag von der Schicht abgestellt, die Wartung macht eine Fremdfirma","fehlt":"Kein Schritt, da die Schicht nichts an der Maschine tut; Fremdfirma als Umgebung eingetragen"},
+  {"text":"Die fertigen Kisten sind verschnürt und werden von Hand auf die Ladefläche gestellt","fehlt":"Gewicht der Kisten nicht genannt, keine Angabe eingetragen"}],
+ "maengel":[
+  {"text":"Die Rampe ist an einer Seite nicht gesichert, dort liegt ein Gitter, das schon verbogen ist","art":"absturzsicherung","gegenstand":"Rampe, Gitter verbogen"},
+  {"text":"Die Pakete liegen teils übereinander auf dem Boden des Lagers, wo auch Leute zu Fuß laufen"},
+  {"text":"Den Boden kehrt die Schicht am Ende selbst mit einem Besen, Späne liegen überall herum","art":"weg_boden","gegenstand":"Boden im Lager"},
+  {"text":"im Winter steht das Wasser auf dem Boden","art":"weg_boden","gegenstand":"Boden im Lager"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Staplerfahrer holt sie aus den Regalen","sicher":true},
+  {"schritt":2,"stelle":"und fährt sie zur Rampe","sicher":true},
+  {"schritt":3,"stelle":"werden von Hand auf die Ladefläche gestellt","sicher":true},
+  {"schritt":4,"stelle":"Den Boden kehrt die Schicht am Ende selbst mit einem Besen","sicher":true}]}

@@ -1,0 +1,15 @@
+{"id":"R053-04",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Absturz aus der Höhe","grund":"Leiter, die nicht ganz gerade steht, Leiter nur für kurze Arbeiten und Absturzsicherung passen."},
+  {"nr":2,"urteil":"verfehlt","system":null,"grund":"Nichts zu Staub aus Filtern in der Liste, auch keine Rückfrage."},
+  {"nr":3,"urteil":"verfehlt","system":null,"grund":"Nichts zu Keimen oder Schimmel aus feuchten Filtern in der Liste."},
+  {"nr":4,"urteil":"getroffen","system":"Gehörschaden durch Lärm","grund":"Lauter Ventilator, Lärmminderung und Gehörschutz passen."},
+  {"nr":5,"urteil":"getroffen","system":"Unfall oder Fehlgriff durch unzureichende Beleuchtung","grund":"Dunkel hinter der Klappe, Beleuchtung herstellen passt."},
+  {"nr":6,"urteil":"getroffen","system":"Muskel-Skelett-Beschwerden durch Zwangshaltung","grund":"Mit dem Arm im Schacht in verdrehter Haltung, Zwangshaltung bewerten und vermeiden."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Unerwarteter Anlauf im Sonderbetrieb","urteil":"typisch","grund":"Filterwechsel an einer Lüftungsanlage mit laufendem Ventilator ist Instandhaltung; Abschalten und Sichern gehört geprüft."},
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"Die Werkzeugkiste steht halb im Gang, das Werkzeug liegt auf dem Boden, ein Kabel liegt quer über den Raum."},
+  {"gefaehrdung":"Elektrischer Schlag, Störlichtbogen","urteil":"berechtigt","grund":"Ein Kabel vom Schaltschrank liegt quer über den Raum."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"Schutzbrille trägt niemand."}
+ ]}

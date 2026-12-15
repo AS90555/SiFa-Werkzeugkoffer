@@ -1,0 +1,146 @@
+{
+ "runde": "R041",
+ "blind": true,
+ "regeln": 185,
+ "quote": 87,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 32,
+  "schritte": 31,
+  "maengel": 37
+ },
+ "faelle": [
+  {
+   "id": "R041-01",
+   "arbeitsplatz": "Reinigung von Verdampfern in Werkhallen",
+   "branche": "Metall, Klimageräteservice",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R041-02",
+   "arbeitsplatz": "Einbau von Saunaöfen",
+   "branche": "Holz, Sauna-Heizungsbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R041-03",
+   "arbeitsplatz": "Nachtschicht an der Beschichtungsanlage, einzeln besetzt",
+   "branche": "Holz, Holzwerkstoffe",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R041-04",
+   "arbeitsplatz": "Späneentsorgung und Container",
+   "branche": "Metall, Tieflochbohren",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R041-05",
+   "arbeitsplatz": "Einheben von Masten mit dem Bagger in die Baugrube",
+   "branche": "Holz, Leitungsmastbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R041-06",
+   "arbeitsplatz": "Beizen und Polieren von Särgen",
+   "branche": "Holz, Bestattungsholzbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R041-07",
+   "arbeitsplatz": "Sackabfüllanlage am Ende der Linie",
+   "branche": "Holz, Pelletverpackung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R041-08",
+   "arbeitsplatz": "Hartlöten und Richten von Rahmen",
+   "branche": "Metall, Fahrradrahmenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 12,
+   "verfehlt": 3
+  },
+  "2": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 7,
+   "verfehlt": 0
+  },
+  "5": {
+   "getroffen": 5,
+   "verfehlt": 1
+  },
+  "6": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 2,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 5,
+   "verfehlt": 2
+  },
+  "10": {
+   "getroffen": 1,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 87,
+  "getroffen": 39,
+  "rueckfrage": 1,
+  "verfehlt": 5,
+  "unbegruendet": 2,
+  "zBerechtigt": 30,
+  "zTypisch": 14,
+  "zUnbegruendet": 8
+ }
+}

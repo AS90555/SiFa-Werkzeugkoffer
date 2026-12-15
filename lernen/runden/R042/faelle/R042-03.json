@@ -1,0 +1,25 @@
+{"id":"R042-03","name":"R042-03","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Entwickler","material":"fotochemikalien","sdb":null,"h":[]},
+  {"id":"s2","name":"Fixierer","material":"fotochemikalien","sdb":null,"h":[]},
+  {"id":"s3","name":"Lösungsmittel in Flaschen hinter dem Behälter","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Entwicklerbank und Fixierwanne","bereich":"Nebenraum der Druckformenherstellung, Entwickler und Fixierer","personen":1,"umgebung":["alleinarbeit","nasser_boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["fotochemikalien"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["fotochemikalien"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Die belichteten Platten werden in eine flache Wanne gelegt ... von Hand mit einer Bürste durchgezogen und danach unter Wasser abgespült.","fehlt":"Vorgang Entwickeln und Fixieren in der Wanne fehlt in den Stammdaten; Schritt weggelassen"},
+  {"text":"Die Platten werden von Hand mit einer Bürste durchgezogen","fehlt":"Material Druckplatte fehlt"},
+  {"text":"Es riecht leicht säuerlich.","fehlt":"Material oder Umgebung für Geruch von Fotochemikalien in der Atemluft passt nicht sicher"},
+  {"text":"Der Raum hat kein Fenster, nur eine Deckenlüftung, die man nicht einstellen kann.","fehlt":"Kein Wort für Raum ohne Fenster; stickige Luft nicht ausdrücklich genannt"},
+  {"text":"Auf dem Tisch liegt viel Papier","fehlt":"Brandlast durch Papier nicht erfassbar"}],
+ "maengel":[
+  {"text":"nur eine Deckenlüftung, die man nicht einstellen kann","art":"lueftung","gegenstand":"Deckenlüftung im Nebenraum"},
+  {"text":"der Boden ist rutschig","art":"weg_boden","gegenstand":"Boden im Nebenraum"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Umgefüllt wird mit einem Schöpfbecher, es spritzt manchmal.","sicher":true},
+  {"schritt":2,"stelle":"die Platten holt die Person über eine Tür","sicher":false},
+  {"schritt":3,"stelle":"Ab und zu läuft etwas am Boden der Wanne über, dann wischt die Person mit einem Lappen nach.","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird der Nebenraum am Ende des Tages von der Person selbst","sicher":true}]}

@@ -1,0 +1,61 @@
+{
+ "id": "R047-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Elektrischer Schlag durch Kondensator: Kein Eintrag zu Strom; der Typenschild-Eintrag meint fehlende Kennzeichnung."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Einatmen von Leuchtstoffstaub: Kein Eintrag zu Staub oder Gefahrstoff; Stolpern meint den Boden."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Schnitt- und Stichverletzung",
+   "grund": "Scharfe Kanten der Bleche; schnittfeste Handschuhe, Kanten gestalten passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Tisch zu niedrig, gebeugt; Arbeitshöhe gestalten passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "typisch",
+   "grund": "Viele Leuchten und Blechteile werden gehandhabt."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "berechtigt",
+   "grund": "Schrauben mit Akkuschrauber, viele Leuchten in einer Schicht."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Am Arbeitsplatz liegt Glas und Staub, Boden nicht ganz sauber."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Nichts im Protokoll zu abgesetzten Lasten."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Akkuschrauber ist ein kraftbetriebenes Gerät, Unterweisung gehört dazu."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Ein Teil der Vorschaltgeräte hat kein Typenschild mehr."
+  }
+ ]
+}

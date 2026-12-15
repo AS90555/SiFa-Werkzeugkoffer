@@ -1,0 +1,24 @@
+{"runde": "R054",
+ "merkmale": [],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "heisse_metallspaene", "name": "Heiße Metallspäne, frisch von der Zerspanung", "merkmale": ["m.heiss", "m.metall", "m.scharfkantig"],
+   "anlass": [{"kennung": "R054-06", "stelle": "Die Späne sind noch heiß vom Fräsen"}]},
+  {"typ": "material", "id": "warmer_motor", "name": "Warmer Motor oder Aggregat nach dem Betrieb", "merkmale": ["m.heiss"],
+   "anlass": [{"kennung": "R054-05", "stelle": "der Motor ist noch warm vom letzten Probelauf"}]},
+  {"typ": "material", "id": "heisse_kokille", "name": "Heiße Gießform aus Stahl (Kokille)", "merkmale": ["m.heiss"],
+   "anlass": [{"kennung": "R054-07", "stelle": "Beim Sprühen sind die Kokillen noch glühend"}]}
+ ],
+ "woerter": [
+  {"worte": ["heiße späne", "heißspäne"], "material": ["heisse_metallspaene"]},
+  {"worte": ["warmer motor", "heißer motor"], "material": ["warmer_motor"]},
+  {"worte": ["kokille", "kokillen"], "material": ["heisse_kokille"]}
+ ],
+ "regeln": [],
+ "nicht_aufgenommen": [
+  {"thema": "Wasserbecken zum Abschrecken heißer Teile: Spritzer und Dampf", "grund": "Einzelfall; Heißwasser und Dampf sind schon als Material und Regel vorhanden",
+   "anlass": [{"kennung": "R054-07", "stelle": "Dabei spritzt das Wasser hoch"}]},
+  {"thema": "Druckluft-Handpistole zum Sprühen von Trennmittel", "grund": "Einzelfall",
+   "anlass": [{"kennung": "R054-07", "stelle": "Der Mitarbeiter sprüht mit einer Handpistole ein Trennmittel auf"}]}
+ ],
+ "erledigt": []}

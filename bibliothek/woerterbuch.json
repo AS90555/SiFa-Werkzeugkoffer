@@ -2858,5 +2858,635 @@
   "material": [
    "palette_gestapelt"
   ]
+ },
+ {
+  "worte": [
+   "lamellenregister",
+   "verdampfer",
+   "lamellen"
+  ],
+  "material": [
+   "lamellenregister"
+  ]
+ },
+ {
+  "worte": [
+   "holzmast",
+   "holzmasten",
+   "masten"
+  ],
+  "material": [
+   "holzmast"
+  ]
+ },
+ {
+  "worte": [
+   "einweiser"
+  ],
+  "vorgang": "last_hand_fuehren",
+  "ausfuehrung": "bagger_heben"
+ },
+ {
+  "worte": [
+   "richtplatte",
+   "nachbiegen",
+   "nachgebogen",
+   "nachschlagen"
+  ],
+  "vorgang": "richten_hand",
+  "ausfuehrung": "von_hand"
+ },
+ {
+  "worte": [
+   "gebeugt",
+   "vorgebeugt"
+  ],
+  "umgebung": [
+   "zwangshaltung"
+  ]
+ },
+ {
+  "worte": [
+   "hubsteiger"
+  ],
+  "vorgang": "hoehenarbeit",
+  "ausfuehrung": "hubarbeitsbuehne"
+ },
+ {
+  "worte": [
+   "lötstation",
+   "lötkolben"
+  ],
+  "vorgang": "loeten_brennschneiden"
+ },
+ {
+  "worte": [
+   "getreidestaub",
+   "getreideschrot",
+   "futtermittelstaub"
+  ],
+  "material": [
+   "getreidestaub"
+  ]
+ },
+ {
+  "worte": [
+   "leuchtbuchstaben",
+   "leuchtbuchstabe"
+  ],
+  "material": [
+   "schild_alu"
+  ]
+ },
+ {
+  "worte": [
+   "glasreiniger"
+  ],
+  "material": [
+   "glasreiniger"
+  ]
+ },
+ {
+  "worte": [
+   "dielen",
+   "terrassendielen"
+  ],
+  "material": [
+   "schnittholz"
+  ]
+ },
+ {
+  "worte": [
+   "förderschnecke",
+   "schneckenförderer"
+  ],
+  "ausfuehrung": "stetigfoerderer"
+ },
+ {
+  "worte": [
+   "schlagschrauber"
+  ],
+  "vorgang": "verschrauben",
+  "ausfuehrung": "handmaschine"
+ },
+ {
+  "worte": [
+   "handkreissäge"
+  ],
+  "vorgang": "saegen",
+  "ausfuehrung": "handmaschine"
+ },
+ {
+  "worte": [
+   "isopropanol"
+  ],
+  "material": [
+   "loesemittel"
+  ]
+ },
+ {
+  "worte": [
+   "einölen",
+   "nachölen"
+  ],
+  "vorgang": "auftragen_hand"
+ },
+ {
+  "worte": [
+   "passanten"
+  ],
+  "umgebung": [
+   "passanten_offen"
+  ]
+ },
+ {
+  "worte": [
+   "notaus-taster",
+   "not-aus-taste",
+   "notaus-taste"
+  ],
+  "umgebung": [
+   "notaus_fern"
+  ]
+ },
+ {
+  "worte": [
+   "arbeitshosen",
+   "nasse kleidung"
+  ],
+  "umgebung": [
+   "brennbares_an_waermequelle"
+  ]
+ },
+ {
+  "worte": [
+   "heißdraht"
+  ],
+  "material": [
+   "heissdraht"
+  ]
+ },
+ {
+  "worte": [
+   "läuft quer"
+  ],
+  "umgebung": [
+   "boden"
+  ]
+ },
+ {
+  "worte": [
+   "gerüstbühne",
+   "kranbahnbühne",
+   "kranbahn",
+   "gitterrost"
+  ],
+  "vorgang": "buehnenarbeit"
+ },
+ {
+  "worte": [
+   "ablagerungen",
+   "rußablagerungen"
+  ],
+  "material": [
+   "russ_ablagerung"
+  ]
+ },
+ {
+  "worte": [
+   "wärmepumpe",
+   "wärmepumpen"
+  ],
+  "material": [
+   "schweres_geraet"
+  ]
+ },
+ {
+  "worte": [
+   "dachbahn",
+   "dachbahnen",
+   "bitumenbahn",
+   "bitumenbahnen"
+  ],
+  "material": [
+   "dachbahnrolle"
+  ]
+ },
+ {
+  "worte": [
+   "restschüttgut"
+  ],
+  "material": [
+   "restschuettgut"
+  ]
+ },
+ {
+  "worte": [
+   "mehlstaub"
+  ],
+  "material": [
+   "getreidestaub"
+  ]
+ },
+ {
+  "worte": [
+   "glatteis",
+   "eisglätte",
+   "eisig"
+  ],
+  "umgebung": [
+   "eis"
+  ]
+ },
+ {
+  "worte": [
+   "rohlinge",
+   "spielfiguren",
+   "bausteine"
+  ],
+  "material": [
+   "holzkleinteil"
+  ]
+ },
+ {
+  "worte": [
+   "leuchtstoffröhre",
+   "leuchtstoffröhren",
+   "leuchtstofflampe",
+   "altlampen"
+  ],
+  "material": [
+   "leuchtstoffroehre"
+  ]
+ },
+ {
+  "worte": [
+   "vorschaltgerät",
+   "vorschaltgeräte"
+  ],
+  "material": [
+   "vorschaltgeraet"
+  ]
+ },
+ {
+  "worte": [
+   "kommode",
+   "kommoden",
+   "schränke"
+  ],
+  "material": [
+   "moebel"
+  ]
+ },
+ {
+  "worte": [
+   "dachfenster"
+  ],
+  "material": [
+   "dachfenster"
+  ]
+ },
+ {
+  "worte": [
+   "schaber",
+   "abgeschabt",
+   "abschaben"
+  ],
+  "ausfuehrung": "schaber"
+ },
+ {
+  "worte": [
+   "trittleiter",
+   "klappleiter"
+  ],
+  "ausfuehrung": "leiter"
+ },
+ {
+  "worte": [
+   "kunststoffstaub",
+   "mahlgutstaub",
+   "staubreste"
+  ],
+  "material": [
+   "kunststoffstaub"
+  ]
+ },
+ {
+  "worte": [
+   "druckimprägniert",
+   "kesseldruckimprägniert",
+   "druckimprägnierte"
+  ],
+  "material": [
+   "holz_impraegniert"
+  ]
+ },
+ {
+  "worte": [
+   "chlorlösung",
+   "chlorreiniger"
+  ],
+  "material": [
+   "chlorloesung"
+  ]
+ },
+ {
+  "worte": [
+   "sägemehl"
+  ],
+  "material": [
+   "holzstaub"
+  ]
+ },
+ {
+  "worte": [
+   "streusalz",
+   "streugut",
+   "auftausalz"
+  ],
+  "material": [
+   "streusalz"
+  ]
+ },
+ {
+  "worte": [
+   "zapfwellenbohrer",
+   "traktorbohrer"
+  ],
+  "ausfuehrung": "erdbohrer_traktor"
+ },
+ {
+  "worte": [
+   "konstruktionsvollholz",
+   "vollholzbalken"
+  ],
+  "material": [
+   "konstruktionsvollholz"
+  ]
+ },
+ {
+  "worte": [
+   "gitterkorb",
+   "drahtkorb",
+   "gabionenkorb",
+   "gitterbleche"
+  ],
+  "material": [
+   "gitterkorb"
+  ]
+ },
+ {
+  "worte": [
+   "weichmacher",
+   "weichmacherdämpfe"
+  ],
+  "material": [
+   "daempfe_weichmacher"
+  ]
+ },
+ {
+  "worte": [
+   "abgasrohr",
+   "abgasanlage"
+  ],
+  "material": [
+   "heisses_maschinenteil"
+  ]
+ },
+ {
+  "worte": [
+   "schweißkabel",
+   "schweisskabel",
+   "schweißleitung"
+  ],
+  "material": [
+   "elektro_betriebsmittel"
+  ]
+ },
+ {
+  "worte": [
+   "pfützen",
+   "teils nass"
+  ],
+  "umgebung": [
+   "nasser_boden"
+  ]
+ },
+ {
+  "worte": [
+   "zweikomponenten-schaum",
+   "dämmschaum"
+  ],
+  "material": [
+   "schaum_2k"
+  ]
+ },
+ {
+  "worte": [
+   "einem gerüst"
+  ],
+  "vorgang": "buehnenarbeit"
+ },
+ {
+  "worte": [
+   "netzkabel"
+  ],
+  "material": [
+   "elektro_betriebsmittel"
+  ]
+ },
+ {
+  "worte": [
+   "schnell mitnehmen"
+  ],
+  "umgebung": [
+   "kundendruck"
+  ]
+ },
+ {
+  "worte": [
+   "abzugskanal"
+  ],
+  "material": [
+   "heisses_maschinenteil"
+  ]
+ },
+ {
+  "worte": [
+   "schleifschlamm",
+   "schlamm"
+  ],
+  "material": [
+   "schleifschlamm"
+  ]
+ },
+ {
+  "worte": [
+   "zapfsäule",
+   "zapfsäulenanlage"
+  ],
+  "material": [
+   "anlage_netzspannung"
+  ]
+ },
+ {
+  "worte": [
+   "nebenherd",
+   "kochfeld"
+  ],
+  "material": [
+   "beheizte_flaeche"
+  ]
+ },
+ {
+  "worte": [
+   "handkurbel",
+   "handwinde",
+   "seilwinde"
+  ],
+  "ausfuehrung": "handwinde"
+ },
+ {
+  "worte": [
+   "schichtwechsel",
+   "schichtübergabe"
+  ],
+  "umgebung": [
+   "schichtuebergabe"
+  ]
+ },
+ {
+  "worte": [
+   "brunnenschacht",
+   "brunnenschächte"
+  ],
+  "umgebung": [
+   "schacht_einstieg"
+  ]
+ },
+ {
+  "worte": [
+   "brunnenschlamm"
+  ],
+  "material": [
+   "brunnenschlamm"
+  ]
+ },
+ {
+  "worte": [
+   "luftfilter",
+   "filterrahmen"
+  ],
+  "material": [
+   "filter_verschmutzt"
+  ]
+ },
+ {
+  "worte": [
+   "kettensäge"
+  ],
+  "vorgang": "saegen",
+  "ausfuehrung": "handmaschine"
+ },
+ {
+  "worte": [
+   "heiße späne",
+   "heißspäne"
+  ],
+  "material": [
+   "heisse_metallspaene"
+  ]
+ },
+ {
+  "worte": [
+   "warmer motor",
+   "heißer motor"
+  ],
+  "material": [
+   "warmer_motor"
+  ]
+ },
+ {
+  "worte": [
+   "kokille",
+   "kokillen"
+  ],
+  "material": [
+   "heisse_kokille"
+  ]
+ },
+ {
+  "worte": [
+   "kohlenmonoxid",
+   "kohlenstoffmonoxid"
+  ],
+  "material": [
+   "abgas_geschlossen"
+  ]
+ },
+ {
+  "worte": [
+   "rohrenden",
+   "rohrende"
+  ],
+  "material": [
+   "rohr_scharfkantig"
+  ]
+ },
+ {
+  "worte": [
+   "holzpellets",
+   "pellets"
+  ],
+  "material": [
+   "holzpellets"
+  ]
+ },
+ {
+  "worte": [
+   "silowagen"
+  ],
+  "ausfuehrung": "silowagen_einblasen"
+ },
+ {
+  "worte": [
+   "heizelement",
+   "heizelementschweißen",
+   "heizelementschweissen"
+  ],
+  "vorgang": "heizelementschweissen"
+ },
+ {
+  "worte": [
+   "polyethylenrohr",
+   "kunststoffrohr"
+  ],
+  "material": [
+   "kunststoffrohr"
+  ]
+ },
+ {
+  "worte": [
+   "splitterflug",
+   "steinflug"
+  ],
+  "vorgang": "splitterflug"
+ },
+ {
+  "worte": [
+   "gehweg",
+   "gehsteig"
+  ],
+  "umgebung": [
+   "passanten_offen"
+  ]
+ },
+ {
+  "worte": [
+   "walzenschleifmaschine",
+   "trommelschleifmaschine"
+  ],
+  "vorgang": "schleifen",
+  "ausfuehrung": "walzenschleifer"
  }
 ]

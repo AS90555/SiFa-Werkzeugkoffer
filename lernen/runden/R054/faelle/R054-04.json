@@ -1,0 +1,18 @@
+{"id":"R054-04","name":"R054-04","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Reinigungsmittel aus dem Kanister","material":"kaltreiniger","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Fassadenreinigung aus der Hubarbeitsbühne","bereich":"Gebäudefassade, Bühne auf dem Gehweg","personen":2,"umgebung":["aussen","betriebsfremde","passanten_offen","nasser_boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"hoehenarbeit","ausfuehrung":"hubarbeitsbuehne","material":["abgase"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"hochdruckreiniger","material":["kaltreiniger"]}]}],
+ "wuensche":[
+  {"text":"Gereinigt wird mit einem Hochdruckreiniger und Reinigungsmittel aus einem Kanister","fehlt":"Art des Reinigungsmittels unbekannt; Material Kaltreiniger nur als Annahme, Datenblatt fehlt"},
+  {"text":"Die Abgase steigen zur Fassade","fehlt":"Dieselabgase gewählt; Einwirkung auf die Arbeiter im Korb nicht belegt"},
+  {"text":"unten steht eine Person am Fahrzeug und ruft nur zu","fehlt":"Keine passende Umgebung oder Mangelart für fehlende Notabsenkung und Überwachung durch die Bodenperson"}],
+ "maengel":[
+  {"text":"Eine Gurtpflicht gibt es, die Gurte liegen aber im Korb und werden nicht angelegt","art":"psa","gegenstand":"Auffanggurte im Korb"},
+  {"text":"Die Hubarbeitsbühne steht schräg am Bordstein, die Abstützung ist nur halb ausgefahren","art":"arbeitsweise","gegenstand":"Standsicherheit der Hubarbeitsbühne"},
+  {"text":"Der Gehweg ist nicht abgesperrt, Passanten gehen am Fahrzeug vorbei","gegenstand":"Absperrung des Gehwegs"},
+  {"text":"Der Schlauch liegt quer über dem Gehweg","art":"weg_boden","gegenstand":"Schlauch auf dem Gehweg"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Zwei Leute arbeiten aus dem Korb einer Hubarbeitsbühne; Der Motor läuft mit Diesel, die Abgase steigen zur Fassade","sicher":true},
+  {"schritt":2,"stelle":"Gereinigt wird mit einem Hochdruckreiniger ... und mit Reinigungsmittel","sicher":false}]}

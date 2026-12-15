@@ -1,0 +1,32 @@
+{"id":"R055-02","name":"R055-02","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Reinigungsalkohol","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Rohrgraben Trinkwasserleitung","bereich":"Baustelle, Rohrgraben","personen":2,
+  "umgebung":["aussen","baugrube_ungesichert","nasser_boden","witterung"],
+  "angaben":{"last_kg":80},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"bagger_heben","material":[]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"fraesen","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["heisses_maschinenteil","elektro_betriebsmittel"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["heisses_maschinenteil"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["loesemittel"]}]}],
+ "wuensche":[
+  {"text":"schwarzes Polyethylenrohr mit etwa 110 Millimeter Durchmesser, rund 80 Kilogramm pro Stange","fehlt":"Material Kunststoffrohr fehlt (Rohr-Material nur Metall)"},
+  {"text":"mit einem Planhobel für Kunststoff gefräst","fehlt":"Ob Handgerät oder Maschine, ist nicht genannt; Ausführung von Hand unsicher"},
+  {"text":"Enden werden mit einem Heizelement verschweißt","fehlt":"Ausführung Heizelementschweißen fehlt (nur Brenner von Hand geführt); Material Heizelement als heißes Maschinenteil behelfsmäßig"},
+  {"text":"hydraulische Spannvorrichtung","fehlt":"Kein Vorgang für Spannen und Halten"},
+  {"text":"Gerüstet wird am Morgen vom Vorarbeiter","fehlt":"Nicht beschrieben, was beim Rüsten getan wird"},
+  {"text":"der Stromerzeuger wird vorher getankt","fehlt":"Kraftstoff nicht genannt, kein Schritt Tanken"},
+  {"text":"Wer schweißt, steht im Graben auf einer Leiter, der Helfer hält die Rohre von oben","fehlt":"Arbeit im Graben auf der Leiter ist kein eigener Vorgang"},
+  {"text":"Es ist Hochsommer, die Sonne steht direkt über dem Graben, Schatten gibt es keinen","fehlt":"Hitze nicht ausdrücklich genannt, nur als Witterung erfasst"}],
+ "maengel":[
+  {"text":"Verbau aus Stahl versehen, aber nur auf einer Seite vollständig","art":"arbeitsweise","gegenstand":"Grabenverbau"},
+  {"text":"Die Kabel vom Heizelement laufen durch eine Pfütze am Grabenboden","art":"elektrik","gegenstand":"Kabel des Heizelements"},
+  {"text":"Ein Feuerlöscher steht oben am Bagger, nicht im Graben","art":"rettung_verstellt","gegenstand":"Feuerlöscher"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Stangen werden mit einem Minibagger eingehoben","sicher":true},
+  {"schritt":2,"stelle":"von Hand auf die Bohlen gelegt","sicher":true},
+  {"schritt":3,"stelle":"von Hand mit einem Planhobel für Kunststoff gefräst","sicher":false},
+  {"schritt":4,"stelle":"Die Enden werden mit einem Heizelement verschweißt","sicher":false},
+  {"schritt":5,"stelle":"Gereinigt wird das Heizelement vom Schweißer selbst mit einem Lappen","sicher":true},
+  {"schritt":6,"stelle":"die Rohrenden werden mit Reinigungsalkohol abgewischt","sicher":true}]}

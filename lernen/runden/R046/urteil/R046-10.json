@@ -1,0 +1,52 @@
+{
+ "id": "R046-10",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Leiter ohne Geländer und ungebremste Rollen, Maßnahmen zu Leiter und Absturzsicherung."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schwere Kartons über Kopf und Tragen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Offener Eimer, Mangel aus demselben Anlass, Behälter schließen."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Brand durch Lack und Verdünnung im Schrank: der einzige passende Eintrag ist schon dem offenen Eimer zugeordnet, ein eigener Brandeintrag fehlt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Flackernde Röhre und dunkler Raumteil, Leuchte instand setzen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "berechtigt",
+   "grund": "Schwere Kartons oben, werden über Kopf herausgezogen."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Boden mit Holzspänen übersät."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "urteil": "berechtigt",
+   "grund": "Arbeiten über Kopf an den oberen Fächern."
+  }
+ ]
+}

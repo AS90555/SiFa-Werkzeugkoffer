@@ -1,0 +1,24 @@
+{"id":"R042-01","name":"R042-01","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Isopropanol (Reinigungstuch in offener Dose)","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Handmontage im Sitzen und Feinarbeit","bereich":"Montageraum für Kleingeräte, Handmontage im Sitzen und Feinarbeit","personen":8,"umgebung":["fahrverkehr","taktarbeit","monotone_arbeit","zwangshaltung","sommerwaerme","dunkel","boden"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"loeten_brennschneiden","ausfuehrung":"von_hand","material":["prozessrauch"]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["loesemittel"]}]}],
+ "wuensche":[
+  {"text":"Die Leute setzen Platinen, kleine Schalter und Gehäuseteile von Hand zusammen.","fehlt":"Material für Elektronik-Kleinteile (Platinen, Schalter, Gehäuseteile) fehlt in den Stammdaten"},
+  {"text":"Die Lötstation hinten am Fenster hat keine Absaugung, man riecht das Flussmittel.","fehlt":"Stoff Flussmittel hat kein passendes Material mit Datenblatt, daher nicht unter Stoffe; Material für Lötdämpfe nur näherungsweise; Ausführung Handlöten fehlt; unklar, wer dort löten arbeitet"},
+  {"text":"hinter den Tischen fährt ein Gabelstapler mit Gasantrieb vorbei","fehlt":"Material oder Umgebung für Abgase von Staplern am Arbeitsplatz fehlt; Gabelstapler mit Gasantrieb nicht vorhanden"},
+  {"text":"Umgerüstet und nachgestellt wird am Ende der Schicht durch den Schichtführer, der auch die Lupenleuchten reinigt.","fehlt":"Kein Maschinenbezug erkennbar, daher kein Sonderbetrieb angelegt"},
+  {"text":"das Band wird nicht angehalten","fehlt":"Vorgang für Arbeit am laufenden Band nur als Umgebung Taktarbeit erfasst; keine Angabe, was am Band getan wird"}],
+ "maengel":[
+  {"text":"Die Lötstation hinten am Fenster hat keine Absaugung","art":"lueftung","gegenstand":"Absaugung an der Lötstation"},
+  {"text":"Zum Reinigen gibt es ein Tuch mit Isopropanol, das in einer offenen Dose auf dem Tisch steht.","art":"stoff_lagerung","gegenstand":"Dose mit Isopropanol"},
+  {"text":"an einer Stelle flackert eine Röhre","art":"beleuchtung","gegenstand":"Leuchtröhre"},
+  {"text":"einzelne Schrauben kullern schon mal auf den Boden","art":"weg_boden","gegenstand":"Boden am Arbeitsplatz"},
+  {"text":"jede auf einem eigenen Platz mit einem Stuhl ohne Armlehnen","art":"einrichtung","gegenstand":"Stuhl ohne Armlehnen"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Leute setzen Platinen, kleine Schalter und Gehäuseteile von Hand zusammen.","sicher":true},
+  {"schritt":2,"stelle":"Die Lötstation hinten am Fenster hat keine Absaugung, man riecht beim Vorbeigehen das Flussmittel.","sicher":false},
+  {"schritt":3,"stelle":"Zum Reinigen gibt es ein Tuch mit Isopropanol","sicher":false}]}

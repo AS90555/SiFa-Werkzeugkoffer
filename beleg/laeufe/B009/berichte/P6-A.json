@@ -1,0 +1,42 @@
+{"paket":"P6","pruefer":"A","eintraege":[
+ {"id":"R154","aussagen":[
+  {"id":"R154-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in GefStoffV (§ 8, § 9, Anhang I) und TRGS 401 nach Abdecken, Deckel, Tauchen, Tauchbecken, Spritzen, Ansetzen, Nachfüllen. Nur TRGS 401 Anhang 2 (Befüllen von Behältern: wieder verschließbare Behälter, nach Gebrauch dicht schließen) und GefStoffV § 8 Abs. 4 (verschließbare Behälter) gehen in diese Richtung. Beide betreffen Behälter, nicht eine offene Wanne, und sagen nichts zu spritzfreiem Ansetzen oder Nachfüllen."},
+  {"id":"R154-M2","urteil":"gedeckt","belege":[
+    {"datei":"Gesetze-Verordnungen/GefStoffV.txt","stelle":"§ 14 Abs. 1 Satz 1","zitat":"Der Arbeitgeber hat sicherzustellen, dass den Beschäftigten eine schriftliche Betriebsanweisung, die der Gefährdungsbeurteilung nach § 6 Rechnung trägt, in einer für die Beschäftigten verständlichen Form und Sprache zugänglich gemacht wird."},
+    {"datei":"Gesetze-Verordnungen/GefStoffV.txt","stelle":"§ 14 Abs. 2 Satz 1","zitat":"Der Arbeitgeber hat sicherzustellen, dass die Beschäftigten anhand der Betriebsanweisung nach Absatz 1 über alle auftretenden Gefährdungen und entsprechende Schutzmaßnahmen mündlich unterwiesen werden."},
+    {"datei":"Gesetze-Verordnungen/GefStoffV.txt","stelle":"§ 14 Abs. 1 Satz 4 Nr. 1","zitat":"Zugang haben zu allen Informationen nach Artikel 35 der Verordnung (EG) Nr. 1907/2006 über die Stoffe und Gemische, mit denen sie Tätigkeiten ausüben, insbesondere zu Sicherheitsdatenblättern"}]},
+  {"id":"R154-M3","urteil":"gedeckt","belege":[
+    {"datei":"Gesetze-Verordnungen/GefStoffV.txt","stelle":"§ 9 Abs. 4","zitat":"Besteht trotz Ausschöpfung aller technischen und organisatorischen Schutzmaßnahmen bei hautresorptiven, haut- oder augenschädigenden Gefahrstoffen eine Gefährdung durch Haut- oder Augenkontakt, hat der Arbeitgeber unverzüglich persönliche Schutzausrüstung bereitzustellen."},
+    {"datei":"TRGS/TRGS-401.txt","stelle":"Abschnitt 5.5.1 Abs. 2 Satz 1","zitat":"Entsprechend dem Ergebnis der Gefährdungsbeurteilung hat der Arbeitgeber geeignete Schutzausrüstung und Hautmittel auszuwählen und in ausreichender Menge bereitzustellen."}]}
+ ]},
+ {"id":"R148","aussagen":[
+  {"id":"R148-M1","urteil":"gedeckt","belege":[
+    {"datei":"Gesetze-Verordnungen/BetrSichV.txt","stelle":"§ 5 Abs. 1 Satz 1 und Satz 2 Nr. 1","zitat":"Der Arbeitgeber darf nur solche Arbeitsmittel zur Verfügung stellen und verwenden lassen, die unter Berücksichtigung der vorgesehenen Einsatzbedingungen bei der Verwendung sicher sind."},
+    {"datei":"Gesetze-Verordnungen/BetrSichV.txt","stelle":"§ 5 Abs. 2","zitat":"Der Arbeitgeber darf Arbeitsmittel nicht zur Verfügung stellen und verwenden lassen, wenn sie Mängel aufweisen, welche die sichere Verwendung beeinträchtigen."}],
+   "bemerkung":"Gedeckt als allgemeine Pflicht für Arbeitsmittel (geeignet, ohne Mängel). Die Beispiele Kanthölzer und Antirutschmatten werden in den geprüften Quellen nicht genannt."},
+  {"id":"R148-M2","urteil":"gedeckt","belege":[
+    {"datei":"Gesetze-Verordnungen/BetrSichV.txt","stelle":"§ 4 Abs. 5 Satz 3","zitat":"Der Arbeitgeber hat weiterhin dafür zu sorgen, dass Arbeitsmittel vor ihrer jeweiligen Verwendung auf offensichtliche Mängel, die die sichere Verwendung beeinträchtigen können, kontrolliert werden"},
+    {"datei":"Gesetze-Verordnungen/BetrSichV.txt","stelle":"§ 5 Abs. 2","zitat":"Der Arbeitgeber darf Arbeitsmittel nicht zur Verfügung stellen und verwenden lassen, wenn sie Mängel aufweisen, welche die sichere Verwendung beeinträchtigen."}]},
+  {"id":"R148-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Teil Unterweisung ist gedeckt (BetrSichV § 12 Abs. 1, ArbSchG § 12 Abs. 1). Teil Kontrolle der Ladung vor der Abfahrt steht weder in ArbSchG noch in BetrSichV (gesucht nach Ladung, Abfahrt, Fahrt, Ladungssicherung, Zurr; nur Anschlagmittel und Lasten beim Heben; keine Kontrolle der Ladung vor Fahrtantritt)."}
+ ],"vorschlag":"R148-M3 teilen: (a) Beschäftigte in der Ladungssicherung unterweisen (belegt durch BetrSichV § 12 Abs. 1 Satz 2 und ArbSchG § 12 Abs. 1); (b) Ladung vor der Abfahrt kontrollieren als fachliche Empfehlung ohne Fundstelle (Quellen für Ladungssicherung z. B. VDI 2700 oder DGUV-Schrift nötig)."},
+ {"id":"R182","aussagen":[
+  {"id":"R182-M1","urteil":"gedeckt","belege":[
+    {"datei":"ASR/ASR-A1-8.txt","stelle":"Nummer 5 Abs. 3","zitat":"Die erforderliche Mindestbreite der Verkehrswege (siehe Tabellen 2 und 3, Abbildung 3) muss ständig freigehalten werden, damit sie jederzeit benutzt werden können."},
+    {"datei":"ASR/ASR-A1-8.txt","stelle":"Nummer 4.1 Abs. 7","zitat":"Verkehrswegkreuzungen und -einmündungen müssen übersichtlich gestaltet und einsehbar sein. Ist dies nicht möglich, sind verkehrssichernde Maßnahmen zu ergreifen, z. B. Drehkreuze, Schranken, Ampeln, Blinkleuchten, Spiegel, Hinweisschilder."}]},
+  {"id":"R182-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ASR A1.8 und DGUV Vorschrift 68 nach Ecke, Gegenverkehr, anhalten, rückwärts, Sicht, freihalten. Gedeckt sind nur: Wege freihalten (ASR A1.8 Nr. 5 Abs. 3) und Fahren nur mit ausreichender Sicht oder Einweisung (DGUV Vorschrift 68 § 12 Abs. 1). Anhalten an Ecken und bei Gegenverkehr sowie die Regel zum Rückwärtsfahren stehen nirgends."}
+ ,
+  {"id":"R182-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in DGUV Vorschrift 68 und ASR A1.8 nach Sicherheitsschuh, Schutzschuh, Fußschutz, Schutzausrüstung. Nichts gefunden."}
+ ],"vorschlag":"R182-M2 teilen: (a) Gänge und Fahrwege freihalten (ASR A1.8 Nr. 5 Abs. 3); (b) nur mit ausreichender Sicht auf die Fahrbahn oder mit Einweisung fahren (DGUV Vorschrift 68 § 12 Abs. 1); (c) an Ecken und bei Gegenverkehr anhalten als fachliche Empfehlung ohne Fundstelle."},
+ {"id":"R161","aussagen":[
+  {"id":"R161-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in PSA-BV und ArbSchG nach Splitter, Späne, Spritzschutz, Schutz an der Arbeitsstelle. Nur der allgemeine Grundsatz Gefahren an der Quelle bekämpfen (ArbSchG § 4 Nr. 2), der keine bestimmte Maßnahme deckt."},
+  {"id":"R161-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in PSA-BV und ArbSchG nach Brille, Augen, Gesichtsschutz, überwachen. PSA-BV § 2 (Bereitstellen) und § 3 (Unterweisung in der Benutzung) sind nur allgemein für PSA formuliert; Schutzbrille und Überwachen des Tragens stehen nicht im Text."},
+  {"id":"R161-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in PSA-BV und ArbSchG nach Brille, Augen, Gesichtsschutz. Weder Schutzbrille noch Gesichtsschutz werden genannt; die allgemeine Pflicht der Beschäftigten, bereitgestellte PSA zu benutzen, deckt diese bestimmte Maßnahme nicht."}
+ ],"vorschlag":"Für Augen- und Gesichtsschutz bei wegfliegenden Teilen eine Quelle mit dieser Aussage suchen (z. B. DGUV Regel 112-192 Benutzung von Augen- und Gesichtsschutz), PSA-BV und ArbSchG tragen nur die allgemeine Pflicht."},
+ {"id":"R176","aussagen":[
+  {"id":"R176-M1","urteil":"gedeckt","belege":[
+    {"datei":"Gesetze-Verordnungen/GefStoffV.txt","stelle":"§ 7 Abs. 4 Satz 3 Nr. 2","zitat":"Anwendung kollektiver Schutzmaßnahmen technischer Art an der Gefahrenquelle, wie angemessene Beund Entlüftung, und Anwendung geeigneter organisatorischer Maßnahmen"},
+    {"datei":"Gesetze-Verordnungen/GefStoffV.txt","stelle":"§ 12 Abs. 2 Nr. 1","zitat":"gefährliche Mengen oder Konzentrationen von Gefahrstoffen, die zu Brand- oder Explosionsgefährdungen führen können, sind zu vermeiden"}]},
+  {"id":"R176-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in GefStoffV nach Batterie, Wasserstoff, Kurzschluss, Zündquelle, Betriebsanweisung. Gedeckt sind nur Zündquellen vermeiden (§ 12 Abs. 2 Nr. 2) und Betriebsanweisung (§ 14 Abs. 1). Ladung abschalten statt unter Last messen und Pole sowie Messleitungen gegen Kurzschluss sichern stehen nicht im Text."},
+  {"id":"R176-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in GefStoffV nach isoliert, Werkzeug, Brille, Batterie. Nichts gefunden; die Fundstelle zu isoliert in Anhang I Nr. 1.3 Abs. 4 betrifft gespeicherte Energien in Schutzsystemen, nicht Werkzeug an Batteriepolen."}
+ ],"vorschlag":"R176-M2 teilen: (a) Zündquellen vermeiden (GefStoffV § 12 Abs. 2 Nr. 2); (b) Betriebsanweisung (GefStoffV § 14 Abs. 1); (c) Ladung abschalten und Kurzschlussschutz an Polen und Messleitungen als Maßnahmen, die eine andere Quelle brauchen (z. B. DGUV-Information zu Batterieladen oder DIN EN 50272-3)."}
+]}

@@ -1,0 +1,36 @@
+{"id":"R044-03","name":"R044-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[
+  {"nr":1,"name":"Prüffeld Schaltschränke","bereich":"Elektromontage, Prüffeld","personen":2,"umgebung":["dunkel","kalt"],"angaben":{"gleichfoermig":true},
+   "schritte":[
+    {"vorgang":"elektroarbeiten","ausfuehrung":"von_hand","material":["elektrische_anlage"]},
+    {"vorgang":"schneiden","ausfuehrung":"schneidzange","material":[]},
+    {"vorgang":"elektroarbeiten","ausfuehrung":"von_hand","material":["elektrische_anlage"]},
+    {"vorgang":"verschrauben","ausfuehrung":"von_hand","material":[]},
+    {"vorgang":"loeten_brennschneiden","ausfuehrung":"von_hand","material":["prozessrauch"]},
+    {"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]}
+   ]}
+ ],
+ "wuensche":[
+  {"text":"Zum Abisolieren gibt es eine Handabisolierzange","fehlt":"Vorgang Abisolieren; als Schneiden mit Abisolierzange angenähert"},
+  {"text":"zum Crimpen eine Handpresse ... Die Kabelenden werden von Hand gecrimpt.","fehlt":"Vorgang Crimpen mit Handpresse; im Schritt Verdrahten mit enthalten"},
+  {"text":"Zum Prüfen wird der Schrank unter Spannung gesetzt, dreiphasig, mit einem Schalter am Prüfstand.","fehlt":"Vorgang Prüfen unter Spannung (Spannung und Prüfstand); als Arbeiten an elektrischen Anlagen angenähert"},
+  {"text":"Zum Löten wird ein Lötkolben mit Lötzinn benutzt","fehlt":"Material Lötzinn oder Lötdämpfe (Weichlöten mit Lötkolben), Ausführung Lötkolben"},
+  {"text":"Schrauben werden per Hand angezogen ... der Schraubendreher ist ein Akkugerät","fehlt":"Unklar, ob von Hand oder mit Akkugerät; Material Schrauben, Hülsen fehlt"},
+  {"text":"Gereinigt wird am Ende der Schicht mit Druckluft, von der Person selbst.","fehlt":"Material beim Abblasen (Staub, Kabelreste) nicht genannt"},
+  {"text":"Die Adern kommen von Ringen","fehlt":"Material Kabel, Adern von der Rolle"}
+ ],
+ "maengel":[
+  {"text":"Die Abdeckung ist am Schrank offen, weil man die Klemmen sehen muss. (Schrank steht beim Prüfen unter Spannung)","art":"elektrik","gegenstand":"Abdeckung am Schaltschrank unter Spannung"},
+  {"text":"der Anschluss am Prüfstand liegt auf dem Boden","art":"elektrik","gegenstand":"Anschluss am Prüfstand"},
+  {"text":"Das Licht ist eine Leuchtstoffleiste über dem Tisch, sie flackert.","art":"beleuchtung","gegenstand":"Leuchtstoffleiste über dem Tisch"},
+  {"text":"der Rauch steigt auf, es gibt keine Absaugung","art":"lueftung","gegenstand":"Absaugung beim Löten"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"eine verdrahtet ... Die Kabelenden werden von Hand gecrimpt","sicher":true},
+  {"schritt":2,"stelle":"Zum Abisolieren gibt es eine Handabisolierzange","sicher":false},
+  {"schritt":3,"stelle":"Zum Prüfen wird der Schrank unter Spannung gesetzt","sicher":false},
+  {"schritt":4,"stelle":"Schrauben werden per Hand angezogen, pro Schrank sind es mehrere hundert","sicher":false},
+  {"schritt":5,"stelle":"Zum Löten wird ein Lötkolben mit Lötzinn benutzt, der Rauch steigt auf","sicher":true},
+  {"schritt":6,"stelle":"Gereinigt wird am Ende der Schicht mit Druckluft","sicher":true}
+ ]}

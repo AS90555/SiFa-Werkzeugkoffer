@@ -1,0 +1,46 @@
+{
+ "id": "Z013",
+ "begonnen": "2026-12-13",
+ "plan": [
+  "lern",
+  "lern",
+  "pruef"
+ ],
+ "modelle": {
+  "hinweis": "Welches Modell welche Rolle übernimmt. Immer das kleinste, das die Eichprobe besteht (docs/05_Lernkreislauf.md). haiku ist das kleinste, sonnet das mittlere.",
+  "sprecher": "haiku",
+  "uebersetzer": "sonnet",
+  "schiedsrichter": "sonnet",
+  "lueckenschliesser": "sonnet",
+  "stichprobe": "sonnet",
+  "vorratsplaner": "sonnet",
+  "belegpruefer": "sonnet"
+ },
+ "runden": [
+  "R047",
+  "R048",
+  "R049"
+ ],
+ "versuche": {
+  "R047:sprecher": 1,
+  "R047:uebersetzer": 1,
+  "R047:schiedsrichter": 1,
+  "R047:lueckenschliesser": 1,
+  "R048:sprecher": 1,
+  "R048:uebersetzer": 1,
+  "R048:schiedsrichter": 1,
+  "R048:lueckenschliesser": 1,
+  "R049:sprecher": 1,
+  "R049:uebersetzer": 1,
+  "R049:schiedsrichter": 1,
+  "R049:stichprobe": 1,
+  "R049:lueckenschliesser": 1
+ },
+ "hinweise": [
+  "Vor Runde 3: Nur noch 32 freie Arbeitsplätze im Vorrat. Für den nächsten Zyklus braucht es 32; Vorrat auffüllen.",
+  "Stopp-Regel: Die Quote ist von 90 % (R046) auf 88 % (R049) gefallen. Vor dem nächsten Zyklus die Ursache klären."
+ ],
+ "belegquoteZuBeginn": 60,
+ "fertig": true,
+ "beendet": "2026-12-13"
+}

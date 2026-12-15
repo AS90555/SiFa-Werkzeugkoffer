@@ -1,0 +1,149 @@
+{
+ "id": "R042-08",
+ "name": "R042-08",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Schneidöl",
+   "material": "kuehlschmierstoff",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Rohrverlegung im Keller",
+   "bereich": "Keller Altbau",
+   "personen": 2,
+   "umgebung": [
+    "dunkel",
+    "stickig",
+    "laerm_umgebung",
+    "funkenflug",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "schneiden",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "stahlprofil",
+      "kuehlschmierstoff"
+     ]
+    },
+    {
+     "vorgang": "pressen_verschrauben",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "stahlprofil"
+     ]
+    },
+    {
+     "vorgang": "schweissen",
+     "ausfuehrung": "schweissgeraet",
+     "material": [
+      "stahlprofil",
+      "prozessrauch"
+     ]
+    },
+    {
+     "vorgang": "bohren_stein",
+     "ausfuehrung": "handmaschine",
+     "material": []
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "blechabfall"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "An den Kellerwänden sind schwarze Flecken, es riecht muffig",
+   "fehlt": "Material Schimmel an Wänden (vorhanden ist nur Schimmel auf Hackschnitzeln)"
+  },
+  {
+   "text": "Die Funken fliegen gegen die Holzbalken der Decke, Holz ist hier überall",
+   "fehlt": "Brandgefahr durch Funken auf brennbarem Bauteil: nur als Umgebung Funkenflug erfasst"
+  },
+  {
+   "text": "Dabei läuft Schneidöl aus einer Flasche",
+   "fehlt": "Schneidöl ist nur als Kühlschmierstoff angenähert; Gewindeschneiden ohne eigenen Vorgang"
+  },
+  {
+   "text": "Gerüstet wird das Schweißgerät vom Schweißer selbst, die Presszange lädt der Helfer auf",
+   "fehlt": "Kein Ablauf beschrieben, daher kein Schritt"
+  },
+  {
+   "text": "Der Bohrhammer dröhnt im Keller",
+   "fehlt": "Wo und in welchem Material gebohrt wird, nennt das Protokoll nicht"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Lüftung gibt es keine, die Tür steht offen zur Treppe",
+   "art": "lueftung",
+   "gegenstand": "fehlende Lüftung beim Schweißen"
+  },
+  {
+   "text": "Beim Schweißen steigt dichter Rauch auf, der unter der Decke hängen bleibt",
+   "art": "lueftung",
+   "gegenstand": "Schweißrauch ohne Absaugung"
+  },
+  {
+   "text": "Die Beleuchtung ist eine einzige Lampe an einer Verlängerung",
+   "art": "beleuchtung",
+   "gegenstand": "Beleuchtung"
+  },
+  {
+   "text": "Kabel und Schläuche liegen kreuz und quer über den Boden",
+   "art": "weg_boden",
+   "gegenstand": "Kabel und Schläuche am Boden"
+  },
+  {
+   "text": "Ein Feuerlöscher hängt zwei Treppen weiter oben",
+   "art": "rettung_verstellt",
+   "gegenstand": "Feuerlöscher nicht in der Nähe"
+  },
+  {
+   "text": "Die Funken fliegen gegen die Holzbalken der Decke",
+   "art": "arbeitsweise",
+   "gegenstand": "Schweißen neben brennbarer Holzdecke"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Stahlrohre werden mit einem Rohrschneider abgelängt, dabei läuft Schneidöl",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Die Verbindungen werden mit einer Akku-Presszange gepresst",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Der Schweißer arbeitet mit einem Schweißgerät und einem Brenner",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Der Bohrhammer dröhnt im Keller",
+   "sicher": false
+  },
+  {
+   "schritt": 5,
+   "stelle": "Gereinigt wird am Ende mit dem Besen, der Schrott wird in eine Tonne gelegt",
+   "sicher": false
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{"id":"R044-06","name":"R044-06","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Entrindungsmaschine, Wartung","bereich":"Holzhalle im Sägewerk","personen":2,"umgebung":["laerm_umgebung","boden","zeitdruck","fahrverkehr"],"angaben":{},
+  "schritte":[
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage","schneidwerkzeug"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"nachlauf_antrieb","material":["anlage"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Rundhölzer rollen auf einer Kette heran, dahinter stapeln sich Stämme, und mit dem Radlader werden sie nachgeschoben","fehlt":"Radlader-Arbeit und Stämme auf der Zuführkette sind kein Schritt der Wartung; Vorgang und Ausführung unklar, weggelassen"},
+  {"text":"Am Schlauch der Hydraulik tropft Öl","fehlt":"Material Hydrauliköl am Schlauch im Schritt nicht sicher zuzuordnen"},
+  {"text":"Gerüstet und gereinigt wird durch die Schichtführung","fehlt":"Kein Vorgang beschrieben, kein Schritt"}
+ ],
+ "maengel":[
+  {"text":"Der Kollege hat die Schutzverkleidung oben abgenommen, um an die Messerwelle zu kommen","art":"schutzeinrichtung","gegenstand":"Schutzverkleidung der Messerwelle"},
+  {"text":"Am Schlauch der Hydraulik tropft Öl","art":"arbeitsmittel_defekt","gegenstand":"Hydraulikschlauch"},
+  {"text":"Die Maschine läuft nach dem Abschalten noch einige Sekunden im Auslauf weiter","art":"arbeitsweise","gegenstand":"Nachlauf der Messerwelle beim Messerwechsel"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"er wechselt die Messer von Hand mit einem Schlüssel","sicher":true},
+  {"schritt":2,"stelle":"zwei Personen arbeiten daran, und einer davon bedient die Steuerung; Die Maschine läuft nach dem Abschalten noch einige Sekunden im Auslauf weiter","sicher":false},
+  {"schritt":3,"stelle":"die Späne fegt man am Ende mit dem Besen","sicher":true}
+ ]}

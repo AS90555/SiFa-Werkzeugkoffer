@@ -1,0 +1,81 @@
+{
+ "id": "R048-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Verstopfung wird gelöst, während der Motor ausläuft; Maßnahme Nachlaufzeit beachten, erst nach Stillstand eingreifen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Rotorschneidwerk lauter als alles in der Halle; Gehörschutz und Kapselung passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Kein Eintrag zu Staubexplosion oder Brand durch Kunststoffstaub in der Systemliste."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Mangel vor Ort zum seit Wochen nicht gewechselten Filter; Maßnahme Absaugung instand setzen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "berechtigt",
+   "grund": "\"Befüllt wird mit dem Gabelstapler\"."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Beseitigen einer Verstopfung ist typischer Sonderbetrieb."
+  },
+  {
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "urteil": "berechtigt",
+   "grund": "\"die Mühle hat einen offenen Einzug\"."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "\"Der Boden ist mit Mahlgut bedeckt\"."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "\"dazu kommen Staubreste\" und Reinigung mit Druckluftschlauch."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "\"Die Beleuchtung über der Mühle ist schwach\"."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Schneidmühle; Unterweisung und Betriebsanweisung zu prüfen."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "\"offenen Einzug mit einem Rüttelförderer davor\"."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Verstopfung mit einem Stab von oben lösen, während der Motor ausläuft."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "\"die Sicherheitsschilder sind vergilbt\"."
+  }
+ ]
+}

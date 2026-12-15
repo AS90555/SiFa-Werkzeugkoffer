@@ -1,0 +1,18 @@
+{"id":"R049-12","name":"R049-12","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Prüfstand für Hubgerüste","bereich":"Prüfbereich","personen":1,"umgebung":["werkstatt","alleinarbeit","laerm_umgebung","kalt","dunkel","zeitdruck","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":[]},
+   {"vorgang":"druckpruefen","ausfuehrung":"hochdruckgeraet","material":["stahlgestell","oel_schmierstoff"]}]}],
+ "wuensche":[
+  {"text":"mit Gewichten belastet, die mit dem Kran aufgelegt werden, etwa zwei Tonnen pro Lauf","fehlt":"Material Prüfgewichte von etwa zwei Tonnen (vorhanden nur Prüfgewicht von fünfzig Kilo); Gewicht je Griff nicht angegeben"},
+  {"text":"Der Mast ist bis gut sechs Meter hoch","fehlt":"Material Hubgerüst, Stahlgestell nur vorläufig gewählt"},
+  {"text":"Der Schaltschrank hängt an der Wand, das Kabel dorthin liegt über den Hallenboden","fehlt":"Schritt, dem Schaltschrank und Kabel zugeordnet werden"},
+  {"text":"Gerüstet und gereinigt wird der Prüfstand vom Prüfer selbst","fehlt":"Es wird nicht beschrieben, was an der Maschine getan wird, daher kein Schritt Sonderbetrieb"}],
+ "maengel":[
+  {"text":"an einer Verschraubung hat sich Hydrauliköl am Boden gesammelt, das noch nicht aufgewischt ist","art":"weg_boden","gegenstand":"Hydrauliköl am Boden"},
+  {"text":"das Kabel dorthin liegt über den Hallenboden","art":"elektrik","gegenstand":"Kabel zum Schaltschrank auf dem Hallenboden"},
+  {"text":"In der Ecke ist die Beleuchtung schwach","art":"beleuchtung","gegenstand":"Beleuchtung in der Ecke"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"mit Gewichten belastet, die mit dem Kran aufgelegt werden","sicher":false},
+  {"schritt":2,"stelle":"Die Schläuche führen unter Druck zum Zylinder, Prüfung des Hubgerüsts","sicher":false}]}

@@ -1,0 +1,28 @@
+{"id":"R052-11","name":"R052-11","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Lösemittel zum Reinigen der Gurtenden","material":"loesemittel","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Gurtverbindung vulkanisieren an der Förderanlage","bereich":"Außengelände Förderanlage","personen":2,"umgebung":["aussen","witterung","nasser_boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["loesemittel"]},
+   {"vorgang":"maschine_bedienen","ausfuehrung":"presse","material":["heisses_maschinenteil","elektro_betriebsmittel"]}
+  ]}],
+ "wuensche":[
+  {"text":"dann wird der Kleber aufgetragen und die Platte aufgelegt","fehlt":"Kleber ohne Angabe der Art (Einkomponenten oder Zweikomponenten): Schritt Kleben weggelassen"},
+  {"text":"beide Gurtenden mit einem Winkelschleifer aufgeraut","fehlt":"Kein Material für Fördergurt (Gummi)"},
+  {"text":"Die Heizpresse ist ein Gerät mit Stromkabel, das über einen Generator läuft","fehlt":"Keine Ausführung Heizpresse zum Vulkanisieren und kein Vorgang Vulkanisieren; Stromversorgung über Generator fehlt"},
+  {"text":"Aufgestellt und gerüstet wird am Morgen vom Vorarbeiter","fehlt":"Kein Schritt: es steht nicht da, was getan wird"}
+ ],
+ "maengel":[
+  {"text":"Die Presse hat keine feste Abdeckung","art":"schutzeinrichtung","gegenstand":"Abdeckung der Heizpresse"},
+  {"text":"das Kabel liegt über der nassen Wiese","art":"elektrik","gegenstand":"Stromkabel der Heizpresse auf nasser Wiese"},
+  {"text":"ein Zelt aufgebaut, das aber im Wind flattert","gegenstand":"Zelt über dem Arbeitsplatz"},
+  {"text":"Die Lösemittel-Dosen stehen teils ungedeckelt neben dem Gurt.","art":"stoff_lagerung","gegenstand":"offene Lösemittel-Dosen"},
+  {"text":"Zur Reinigung kommt niemand, die Reste bleiben liegen","gegenstand":"Reste am Arbeitsplatz"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Zuerst wird der Gurt gesperrt und der Antrieb abgeschaltet","sicher":false},
+  {"schritt":2,"stelle":"beide Gurtenden mit einem Winkelschleifer aufgeraut","sicher":false},
+  {"schritt":3,"stelle":"Die Enden werden mit Lösemittel gereinigt","sicher":true},
+  {"schritt":4,"stelle":"Die Heizpresse ... die Platten werden auf ungefähr 150 Grad aufgeheizt und zwei Stunden gehalten","sicher":false}
+ ]}

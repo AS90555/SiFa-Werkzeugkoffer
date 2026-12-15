@@ -1,0 +1,27 @@
+{"id":"R051-05","name":"R051-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Kleine Werkstatt mit Kaminofen","bereich":"Werkstatt","personen":2,"umgebung":["werkstatt","boden","kalt","hitze"],"angaben":{},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["restholz","plattenware","abgase"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["asche_glut"]}
+  ]}],
+ "wuensche":[
+  {"text":"Morgens wird der Ofen von Hand angefeuert, Holzabfall (Spanplattenreste, Eichenreste) wird verbrannt","fehlt":"Kein Vorgang für Feuerstelle betreiben, Ofen anfeuern oder nachlegen; ersatzweise Handhaben"},
+  {"text":"Eichenreste im Holzkasten neben dem Ofen","fehlt":"Angabe Hartholz bezieht sich auf Bearbeitung, hier wird nur verbrannt; nicht eingetragen"},
+  {"text":"Der Raum wird nur über ein kleines Fenster gelüftet, eine Lüftungsanlage gibt es nicht","fehlt":"Protokoll sagt nicht ausdrücklich stickige Luft; Umgebung stickig nicht gewählt"},
+  {"text":"Holzkasten einen Meter vom Ofen, Holzspäne auf dem Boden bis unter die Hobelbank","fehlt":"Umgebung Brennbares an Wärmequelle nur bei Brennbarem an oder unter der Quelle; hier Abstand, nicht gewählt"},
+  {"text":"Rohr führt schräg durch die Decke, Dichtung am Übergang ist brüchig; Schornstein einmal im Jahr durch Fremdfirma gereinigt","fehlt":"Material oder Vorgang für Abgasanlage und Schornsteinreinigung fehlt"}
+ ],
+ "maengel":[
+  {"text":"Der Ofen hat an der Vorderseite keine Abdeckung, und die Glasscheibe ist nicht vor Berührung geschützt","art":"schutzeinrichtung","gegenstand":"Abdeckung und Berührschutz am Kaminofen"},
+  {"text":"die Dichtung am Übergang ist brüchig","art":"arbeitsmittel_defekt","gegenstand":"Dichtung am Ofenrohr"},
+  {"text":"Im Raum liegen auf dem Boden Holzspäne, teils bis unter die Hobelbank","art":"weg_boden","gegenstand":"Holzspäne am Boden"},
+  {"text":"Der Raum wird nur über ein kleines Fenster gelüftet, eine Lüftungsanlage gibt es nicht","art":"lueftung","gegenstand":"Raumlüftung"},
+  {"text":"Wer den Ofen nachlegt, wird nicht unterwiesen","art":"organisation","gegenstand":"Unterweisung Ofenbetrieb"},
+  {"text":"Asche ... in einen offenen Blecheimer geräumt, der neben der Tür steht","art":"stoff_lagerung","gegenstand":"Asche im offenen Blecheimer"},
+  {"text":"Holzkasten steht direkt an der Wand, etwa einen Meter vom Ofen entfernt","art":"stoff_lagerung","gegenstand":"Holzvorrat nahe am Ofen"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Morgens wird der Ofen von Hand angefeuert; Holzabfall ... Spanplattenreste und Eichenreste","sicher":false},
+  {"schritt":2,"stelle":"die Asche wird am Abend mit einer Metallschaufel in einen offenen Blecheimer geräumt","sicher":false}
+ ]}

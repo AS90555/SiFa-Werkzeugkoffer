@@ -1,0 +1,121 @@
+{
+ "id": "R046-16",
+ "name": "R046-16",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "alkalischer Fassadenreiniger",
+   "material": "beize_saeure",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Fassadenreinigung mit Hochdruckreiniger",
+   "bereich": "Außenfassade eines Bürogebäudes",
+   "personen": 2,
+   "umgebung": [
+    "aussen",
+    "witterung",
+    "nasser_boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "beize_saeure"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "hochdruckreiniger",
+     "material": [
+      "beize_saeure",
+      "nebel_aerosol",
+      "elektro_betriebsmittel"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "hochdruckreiniger",
+     "material": [
+      "nebel_aerosol",
+      "elektro_betriebsmittel"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Gearbeitet wird von einer fahrbaren Arbeitsbühne, sie steht auf Rädern",
+   "fehlt": "Ausführung fahrbare Arbeitsbühne (Fahrgerüst) fehlt; Schritt Arbeiten auf Bühne mit offener Kante nicht angelegt"
+  },
+  {
+   "text": "alkalischer Fassadenreiniger, der dünn einwirkt",
+   "fehlt": "Material Fassadenreiniger; als Säure/Lauge/ätzender Reiniger angenähert, Einstufung unbekannt"
+  },
+  {
+   "text": "Das Wasser läuft direkt in den Gully an der Straße",
+   "fehlt": "Umweltschutz, Abwasser mit Reiniger; keine Zuordnung in den Stammdaten"
+  },
+  {
+   "text": "Der Strahl kommt mit hohem Druck aus der Lanze",
+   "fehlt": "Vorgang Hochdruckstrahlen; als Reinigen von Hand angesetzt"
+  },
+  {
+   "text": "Der Reiniger wird aus einem Kanister in den Ansaugschlauch gegeben",
+   "fehlt": "Vorgang Umfüllen ist als Anmischen angesetzt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "An einer Seite fehlt das Geländer, dort steht der Kollege mit der Lanze am Rand",
+   "art": "absturzsicherung",
+   "gegenstand": "Geländer der Arbeitsbühne"
+  },
+  {
+   "text": "Der Boden der Bühne ist nass und glatt",
+   "art": "weg_boden",
+   "gegenstand": "Bühnenboden"
+  },
+  {
+   "text": "Das Kabel des Reinigers liegt in einer Pfütze auf dem Gehweg, es läuft über den Fuß der Bühne",
+   "art": "elektrik",
+   "gegenstand": "Kabel des Hochdruckreinigers"
+  },
+  {
+   "text": "Die Schutzbrille liegt im Auto",
+   "art": "psa",
+   "gegenstand": "Schutzbrille"
+  },
+  {
+   "text": "der Wasserstrahl kommt zurück und sprüht auf den Gehweg und in die Gesichter",
+   "art": "arbeitsweise",
+   "gegenstand": "Rückspritzen des Strahls bei Wind"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Der Reiniger wird aus einem Kanister in den Ansaugschlauch gegeben",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Reinigung ... mit einem Hochdruckreiniger",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Nach jedem Abschnitt wird der Reiniger mit klarem Wasser nachgespült",
+   "sicher": false
+  }
+ ]
+}

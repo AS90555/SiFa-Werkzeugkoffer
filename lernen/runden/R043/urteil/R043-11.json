@@ -1,0 +1,57 @@
+{
+ "id": "R043-11",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel-Eintrag zum Eingreifen ins laufende Band, gleicher Anlass; Maßnahme sichere Arbeitsweise festlegen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laute Maschinen und pfeifende Druckluft; Lärmminderung und Gehörschutz passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Telefon, Termindruck, Störungen; Arbeitsgestaltung passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Lückenhafte Informationsweitergabe bei der Übergabe ist von keinem Eintrag gemeint; Nachholen von Unterweisung passt nicht zur Ursache."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Öl und Verpackungsreste vor dem Pult, Verunreinigungen beseitigen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Eingriff ins laufende Band bei Störungen."
+  },
+  {
+   "gefaehrdung": "Störender Lärm beeinträchtigt Konzentration und Verständigung",
+   "urteil": "berechtigt",
+   "grund": "Man spricht viel mit Zeichen, Maschinen sind laut."
+  },
+  {
+   "gefaehrdung": "Beschwerden durch Bildschirmarbeit und langes Sitzen",
+   "urteil": "unbegruendet",
+   "grund": "Bildschirm wird nur nebenbei bedient, die Leitung steht am Pult, langes Sitzen nicht genannt."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Kein fester Plan für Störungen, Übergabe von fünf Minuten zu kurz."
+  }
+ ]
+}

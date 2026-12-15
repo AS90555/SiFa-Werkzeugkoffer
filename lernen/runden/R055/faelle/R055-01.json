@@ -1,0 +1,27 @@
+{"id":"R055-01","name":"R055-01","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Pumpenschacht Vorklärung","bereich":"Kläranlage, Vorklärung","personen":2,
+  "umgebung":["aussen","schacht_einstieg","bodenoeffnung","witterung","nasser_boden","dunkel"],
+  "angaben":{"einstieg":true},
+  "schritte":[
+   {"vorgang":"pruefen","ausfuehrung":"leiter","material":["abwasser","faulgas"]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":["abwasser"]}]}],
+ "wuensche":[
+  {"text":"Zum Anheben hängt ein Kettenzug an einem Dreibein über der Öffnung","fehlt":"Was angehoben wird (Pumpe, Abdeckung) ist nicht genannt; kein passendes Material, Schritt ohne Material"},
+  {"text":"Im Schacht steht eine Tauchpumpe, daneben laufen Rohrleitungen aus Stahl","fehlt":"Material für fest eingebaute Pumpe und Rohrleitung"},
+  {"text":"die Pumpe wartet die Werkstatt","fehlt":"Nicht beschrieben, was bei der Wartung getan wird, daher kein Sonderbetrieb-Schritt"},
+  {"text":"nach der Inspektion wird der Schacht abgespritzt","fehlt":"Kein Gerät zum Abspritzen genannt (Hochdruckreiniger nicht ausdrücklich)"},
+  {"text":"Eingestiegen wird über eine feste Steigleiter aus Edelstahl","fehlt":"Einstieg über feste Steigleiter ist kein eigener Vorgang"}],
+ "maengel":[
+  {"text":"Die Abdeckung aus Gusseisen liegt seitlich auf dem Boden","art":"absturzsicherung","gegenstand":"offene Schachtöffnung ohne Abdeckung"},
+  {"text":"Steigleiter aus Edelstahl, die unten leicht angerostet ist","art":"absturzsicherung","gegenstand":"Steigleiter"},
+  {"text":"Leine liegt lose über dem Rand und ist nicht am Dreibein befestigt","art":"absturzsicherung","gegenstand":"Sicherungsleine des Einsteigers"},
+  {"text":"Vor dem Einstieg wird nichts gemessen, es hängt kein Messgerät am Eingang","art":"arbeitsweise","gegenstand":"Gasmessung vor Einstieg"},
+  {"text":"Beleuchtung gibt es im Schacht nicht fest, der Einsteiger hat eine Stirnlampe auf","art":"beleuchtung","gegenstand":"Schachtbeleuchtung"},
+  {"text":"ein Stück Schlauch liegt halb im Schacht","gegenstand":"Druckluftschlauch am Schachtrand"},
+  {"text":"der Boden um den Schacht ist rutschig und nass","art":"weg_boden","gegenstand":"Boden am Schacht"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Eingestiegen wird über eine feste Steigleiter ... Einsteiger ... nach der Inspektion","sicher":false},
+  {"schritt":2,"stelle":"Zum Anheben hängt ein Kettenzug an einem Dreibein","sicher":true},
+  {"schritt":3,"stelle":"Gereinigt wird der Schacht vom Wartungstrupp selbst","sicher":false}]}

@@ -1,0 +1,56 @@
+{
+ "id": "R050-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heiße Bleche, Maßnahme hitzebeständige Handschuhe passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lösemitteldämpfe, Abzug läuft nicht immer; Lüftung instand setzen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "rueckfrage",
+   "system": null,
+   "grund": "Brand steht nur als Rückfrage \"Brand oder Explosion durch entzündbare Stoffe oder Gase\"."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Enge Fläche mit Kisten im Weg, Maßnahme Verkehrswege freihalten passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Nur kleine Metallteile auf Blechen, keine schwere Last genannt."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "unbegruendet",
+   "grund": "Protokoll nennt keine offene Klinge; Kratzen ist kein Anlass."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "unbegruendet",
+   "grund": "Nur Ofenklappe und leichter Handwagen, kein Quetschanlass genannt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Einbrennofen mit Reglereinstellung, Unterweisung und Betriebsanweisung gehören dazu."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "typisch",
+   "grund": "Protokoll: Kollege schiebt die Bleche mit einem Handwagen an den Ofen."
+  }
+ ]
+}

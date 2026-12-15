@@ -1,0 +1,112 @@
+{
+ "id": "R054-05",
+ "name": "R054-05",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Wartung Notstromaggregat",
+   "bereich": "Maschinenhaus",
+   "personen": 1,
+   "umgebung": [
+    "zwangshaltung",
+    "eng",
+    "quetschstelle_wand",
+    "laerm_umgebung",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "oel_schmierstoff"
+     ]
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Zuerst wird das Aggregat abgeschaltet und die Batterie abgeklemmt.",
+   "fehlt": "Kein eigener Vorgang für Abschalten und Abklemmen; als Wartung im Sonderbetrieb geführt"
+  },
+  {
+   "text": "Der Motor ist noch warm vom letzten Probelauf.",
+   "fehlt": "Warmer Motor ohne Temperaturangabe, kein sicheres Material für heißes Maschinenteil gewählt"
+  },
+  {
+   "text": "Der Kraftstofftank steht im Nebenraum, daneben liegen Lappen in einer offenen Tonne.",
+   "fehlt": "Kein Arbeitsschritt mit Kraftstoff; Kraftstoff nicht ausdrücklich als Diesel genannt, daher kein Stoff eingetragen"
+  },
+  {
+   "text": "Die Lüftung ist ein Ventilator in der Wand, der beim Probelauf so laut läuft, dass man sich kaum verständigen kann.",
+   "fehlt": "Probelauf wird nicht als Schritt des Monteurs beschrieben; Abgase beim Probelauf nicht erwähnt"
+  },
+  {
+   "text": "Wartung von einem Monteur allein",
+   "fehlt": "Alleinarbeit außer Ruf- und Sichtweite ist nicht ausdrücklich gesagt, daher keine Umgebung Alleinarbeit"
+  },
+  {
+   "text": "Gerüstet wird der Platz vom Schichtleiter, gereinigt macht der Monteur selbst.",
+   "fehlt": "Bloße Aussage zu Rüsten und Reinigen, kein beschriebener Vorgang an der Maschine"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Beim Arbeiten hat er Handschuhe in der Tasche, angezogen hat er sie nicht.",
+   "art": "psa",
+   "gegenstand": "Handschuhe beim Ölwechsel und Filterwechsel"
+  },
+  {
+   "text": "Die Schalttafel hängt an der Wand, die Kabel laufen auf dem Boden über Kabelkanäle, und einige Abdeckungen fehlen.",
+   "art": "elektrik",
+   "gegenstand": "Schalttafel mit fehlenden Abdeckungen"
+  },
+  {
+   "text": "Der Schlauch vom Hochdruckreiniger liegt quer über den Boden.",
+   "art": "weg_boden",
+   "gegenstand": "Schlauch quer über dem Boden"
+  },
+  {
+   "text": "daneben liegen Lappen in einer offenen Tonne",
+   "art": "stoff_lagerung",
+   "gegenstand": "Lappen in offener Tonne neben dem Kraftstofftank"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Zuerst wird das Aggregat abgeschaltet und die Batterie abgeklemmt. Dann öffnet er die Motorhaube.",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "Den Ölwechsel macht er mit einer Handpumpe, das Altöl läuft in einen Kanister",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Die Filter wechselt er von Hand mit einem Filterschlüssel.",
+   "sicher": true
+  }
+ ]
+}

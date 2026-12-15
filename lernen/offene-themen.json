@@ -1,15 +1,5 @@
 [
  {
-  "thema": "Nachschlagen mit dem Hammer in Zwangshaltung beim Richten von Stahl",
-  "seit": "R011",
-  "anlass": [
-   {
-    "kennung": "R011-07",
-    "stelle": "Zwischendurch muss er Stahl richten, mit dem Hammer nachschlagen."
-   }
-  ]
- },
- {
   "thema": "Abtrennen des Angussrests mit dem Stanzwerkzeug: Schneiden oder Quetschen der Hände",
   "seit": "R011",
   "anlass": [
@@ -26,20 +16,6 @@
    {
     "kennung": "R016-06",
     "stelle": "Der Draht läuft durch eine Führung in ein Werkzeug"
-   }
-  ]
- },
- {
-  "thema": "Schwingendes Rohr beim Einheben mit dem Bagger in den Graben",
-  "seit": "R016",
-  "anlass": [
-   {
-    "kennung": "R016-07",
-    "stelle": "werden vom Bagger am Rand eingehoben"
-   },
-   {
-    "kennung": "R039-01",
-    "stelle": "über die Grube schwenken"
    }
   ]
  },
@@ -84,6 +60,14 @@
    {
     "kennung": "R020-07",
     "stelle": "Das Batteriepaket kommt auf einem Gabelhubwagen herein"
+   },
+   {
+    "kennung": "R043-10",
+    "stelle": "Die Böcke werden mit dem Hubwagen umgestellt"
+   },
+   {
+    "kennung": "R049-01",
+    "stelle": "mit dem Hubwagen an"
    }
   ]
  },
@@ -94,48 +78,10 @@
    {
     "kennung": "R022-11",
     "stelle": "Es gibt keine Rettungsausrüstung"
-   }
-  ]
- },
- {
-  "thema": "Aufwirbelndes feines Restpulver im Silo",
-  "seit": "R022",
-  "anlass": [
-   {
-    "kennung": "R022-11",
-    "stelle": "ein weißes, feines Pulver"
-   }
-  ]
- },
- {
-  "thema": "Absturz auf steiler Leiter im Behälter",
-  "seit": "R022",
-  "anlass": [
-   {
-    "kennung": "R022-11",
-    "stelle": "Innen geht es über eine steile Leiter zwei Stockwerke nach unten"
    },
    {
-    "kennung": "R026-06",
-    "stelle": "steigt eine Person mit einer Leiter in den Tank"
-   },
-   {
-    "kennung": "R036-07",
-    "stelle": "sie ist rutschig, wenn Reinigungswasser darauf steht"
-   },
-   {
-    "kennung": "R038-01",
-    "stelle": "die Plattform erreicht man über eine steile Stahlleiter mit Rückenschutz"
-   }
-  ]
- },
- {
-  "thema": "Handkurbel und Schlammkübel überlasten Schultern und Rücken",
-  "seit": "R023",
-  "anlass": [
-   {
-    "kennung": "R023-01",
-    "stelle": "mit einer Handkurbel über eine Rolle hoch"
+    "kennung": "R045-06",
+    "stelle": "der Korb dafür ist nicht im Einsatz"
    }
   ]
  },
@@ -156,6 +102,10 @@
    {
     "kennung": "R024-04",
     "stelle": "Chemikalien stehen in Kanistern am Waschbecken"
+   },
+   {
+    "kennung": "R042-03",
+    "stelle": "Umgefüllt wird mit einem Schöpfbecher, es spritzt manchmal"
    }
   ]
  },
@@ -190,16 +140,6 @@
   ]
  },
  {
-  "thema": "Dämmschaum spritzen: Haut und Atemwege",
-  "seit": "R025",
-  "anlass": [
-   {
-    "kennung": "R025-06",
-    "stelle": "mit einer Mischung aus Schaum auf die Rohre gespritzt"
-   }
-  ]
- },
- {
   "thema": "Verbrennen an warmer Ofentür",
   "seit": "R026",
   "anlass": [
@@ -220,16 +160,6 @@
    {
     "kennung": "R027-07",
     "stelle": "der Mann muss sich mit dem ganzen Körper dagegenstemmen"
-   }
-  ]
- },
- {
-  "thema": "Notaus sitzt seitlich und wird im Störfall nicht genutzt",
-  "seit": "R028",
-  "anlass": [
-   {
-    "kennung": "R028-01",
-    "stelle": "dorthin greife man im Eifer selten"
    }
   ]
  },
@@ -264,26 +194,6 @@
   ]
  },
  {
-  "thema": "Brand durch heiße ölgetränkte Späne im Sammelbehälter",
-  "seit": "R031",
-  "anlass": [
-   {
-    "kennung": "R031-07",
-    "stelle": "sie sind heiß und lang und sammeln sich in einem Behälter neben der Maschine"
-   }
-  ]
- },
- {
-  "thema": "Hautkontakt mit kesseldruckimprägniertem Holz",
-  "seit": "R031",
-  "anlass": [
-   {
-    "kennung": "R031-11",
-    "stelle": "an den Händen bleibt es kleben"
-   }
-  ]
- },
- {
   "thema": "Schleifen mit Handvorschub: Werkzeug wird ohne dichte Auflage weggerissen",
   "seit": "R031",
   "anlass": [
@@ -304,16 +214,6 @@
    {
     "kennung": "R032-06",
     "stelle": "Der Schlosser steigt auf das Geländer und greift zum Kettenspanner"
-   }
-  ]
- },
- {
-  "thema": "Kohlenmonoxid aus Holzfeuerung im geschlossenen Raum",
-  "seit": "R032",
-  "anlass": [
-   {
-    "kennung": "R032-04",
-    "stelle": "Der Raum hat nur ein kleines Fenster, die Tür ist geschlossen."
    }
   ]
  },
@@ -358,26 +258,6 @@
   ]
  },
  {
-  "thema": "Hautkontakt mit Farbe beim Auftragen von Hand",
-  "seit": "R034",
-  "anlass": [
-   {
-    "kennung": "R034-06",
-    "stelle": "trägt die Tusche, eine rote Farbe, mit der Hand auf die Auflage auf"
-   }
-  ]
- },
- {
-  "thema": "Streusalz in Augen und auf der Haut",
-  "seit": "R034",
-  "anlass": [
-   {
-    "kennung": "R034-16",
-    "stelle": "Gestreut wird Salz aus dem Silo"
-   }
-  ]
- },
- {
   "thema": "Wegfliegende Kunststoffstücke beim Ausstanzen",
   "seit": "R034",
   "anlass": [
@@ -394,16 +274,6 @@
    {
     "kennung": "R035-01",
     "stelle": "sie werden über Kopfhöhe auf den Schachtrand gehoben"
-   }
-  ]
- },
- {
-  "thema": "Quecksilber aus gebrochenen Altlampen",
-  "seit": "R035",
-  "anlass": [
-   {
-    "kennung": "R035-07",
-    "stelle": "die alten Lampen, die etwas Quecksilber enthalten können"
    }
   ]
  },
@@ -442,16 +312,18 @@
    {
     "kennung": "R038-06",
     "stelle": "Die Honleisten sind schwer, sie werden von Hand eingesetzt."
-   }
-  ]
- },
- {
-  "thema": "Erfassen von Kleidung und Händen am drehenden Erdbohrer beim Befreien vom Lehm",
-  "seit": "R036",
-  "anlass": [
+   },
    {
-    "kennung": "R036-08",
-    "stelle": "Der Boden ist lehmig und hängt nach dem Regen fest am Bohrer"
+    "kennung": "R043-08",
+    "stelle": "Die Rohre werden dann von Hand gelagert"
+   },
+   {
+    "kennung": "R044-08",
+    "stelle": "die wir über die Kellertreppe mit einer Sackkarre hereingeholt haben"
+   },
+   {
+    "kennung": "R046-05",
+    "stelle": "werden von Hand auf die Abspulgestelle gesetzt"
    }
   ]
  },
@@ -462,20 +334,6 @@
    {
     "kennung": "R036-04",
     "stelle": "Es ist ziemlich kühl an der Tür, aber an der Presse eher warm"
-   }
-  ]
- },
- {
-  "thema": "Passanten und Kinder im nicht abgesperrten Arbeitsbereich",
-  "seit": "R036",
-  "anlass": [
-   {
-    "kennung": "R018-08",
-    "stelle": "Der Platz ist nicht abgesperrt, Passanten gehen am Zaun entlang"
-   },
-   {
-    "kennung": "R036-08",
-    "stelle": "nach Schulschluss sind hier oft Kinder unterwegs"
    }
   ]
  },
@@ -526,6 +384,10 @@
    {
     "kennung": "R038-03",
     "stelle": "In der Nähe riecht es nach Kraftstoff"
+   },
+   {
+    "kennung": "R055-01",
+    "stelle": "es riecht deutlich nach Faulgas"
    }
   ]
  },
@@ -570,16 +432,336 @@
   ]
  },
  {
-  "thema": "Quetschen von Händen und Füßen beim Ziehen oder Schieben schwerer Last von Hand",
-  "seit": "R040",
+  "thema": "Windlast auf große Tafeln im Hubsteigerkorb",
+  "seit": "R042",
   "anlass": [
    {
-    "kennung": "R040-07",
-    "stelle": "werden von Hand heruntergezogen"
+    "kennung": "R042-07",
+    "stelle": "Der Wind ist böig, die Tafeln wirken wie Segel"
+   }
+  ]
+ },
+ {
+  "thema": "Funken auf brennbaren Holzbauteilen",
+  "seit": "R042",
+  "anlass": [
+   {
+    "kennung": "R042-08",
+    "stelle": "Die Funken fliegen gegen die Holzbalken der Decke"
+   }
+  ]
+ },
+ {
+  "thema": "Schimmel an Kellerwänden",
+  "seit": "R042",
+  "anlass": [
+   {
+    "kennung": "R042-08",
+    "stelle": "An den Kellerwänden sind schwarze Flecken"
+   }
+  ]
+ },
+ {
+  "thema": "Rückschlag eines gerissenen oder abgerutschten gespannten Drahtes",
+  "seit": "R043",
+  "anlass": [
+   {
+    "kennung": "R043-09",
+    "stelle": "bis der Draht straff ist"
+   }
+  ]
+ },
+ {
+  "thema": "Stromschlag durch Handmaschine im leitfähigen engen Behälter",
+  "seit": "R043",
+  "anlass": [
+   {
+    "kennung": "R043-13",
+    "stelle": "Die Dichtflächen müssen mit einer elektrischen Flex gereinigt werden"
+   }
+  ]
+ },
+ {
+  "thema": "Keime und Schädlinge durch offenen Abfall im Aufenthaltsraum",
+  "seit": "R043",
+  "anlass": [
+   {
+    "kennung": "R043-02",
+    "stelle": "Der Mülleimer steht offen neben dem Tisch"
+   }
+  ]
+ },
+ {
+  "thema": "Quetschen beim Anschlagen durch wechselnde, nicht eingewiesene Anschläger",
+  "seit": "R043",
+  "anlass": [
+   {
+    "kennung": "R043-08",
+    "stelle": "die Anschläger sind beim Kran nicht immer dieselben Leute"
+   }
+  ]
+ },
+ {
+  "thema": "Einklemmen durch rollende und nachgeschobene Stämme an der Zuführkette",
+  "seit": "R044",
+  "anlass": [
+   {
+    "kennung": "R044-06",
+    "stelle": "Die Rundhölzer rollen auf einer Kette heran"
+   }
+  ]
+ },
+ {
+  "thema": "Brand am Gasschlauch, der über Boden neben Ölresten liegt",
+  "seit": "R044",
+  "anlass": [
+   {
+    "kennung": "R044-07",
+    "stelle": "Der Gasschlauch führt quer über den Boden"
+   }
+  ]
+ },
+ {
+  "thema": "Einzelfall: Heizlüfter an Steckdosenleiste auf dem Boden",
+  "seit": "R045",
+  "anlass": [
+   {
+    "kennung": "R045-01",
+    "stelle": "Neben dem Tor steht ein Heizlüfter an einer Steckdosenleiste"
+   }
+  ]
+ },
+ {
+  "thema": "Brand durch Fettablagerung im Abluftkanal",
+  "seit": "R046",
+  "anlass": [
+   {
+    "kennung": "R046-04",
+    "stelle": "Das Fett, das sich in den Kanälen abgesetzt hat, ist dick und schwarz"
+   }
+  ]
+ },
+ {
+  "thema": "Brand durch Lack und Holzleim im Blechschrank",
+  "seit": "R046",
+  "anlass": [
+   {
+    "kennung": "R046-10",
+    "stelle": "ein Blechschrank mit Holzleim-Kanistern und zwei Gebinden Lack"
+   }
+  ]
+ },
+ {
+  "thema": "Schwelbrand von Hackgut im Silo",
+  "seit": "R046",
+  "anlass": [
+   {
+    "kennung": "R046-11",
+    "stelle": "dunkel verfärbtes Material, es riecht leicht nach Rauch"
+   }
+  ]
+ },
+ {
+  "thema": "Wärme unter dem Dach ohne Hitzeangabe",
+  "seit": "R046",
+  "anlass": [
+   {
+    "kennung": "R046-13",
+    "stelle": "ansonsten ist es warm unter dem Dach"
    },
    {
-    "kennung": "R040-10",
-    "stelle": "Kleine Rollen schiebt man zum Tor auch von Hand über den Hallenboden"
+    "kennung": "R050-03",
+    "stelle": "Die Hallenluft ist warm, die Fenster sind zu."
+   }
+  ]
+ },
+ {
+  "thema": "Wechsel des Verdünners an der Spritzpistole",
+  "seit": "R047",
+  "anlass": [
+   {
+    "kennung": "R047-01",
+    "stelle": "weil der Verdünner für die Pistole ständig gewechselt wird"
+   }
+  ]
+ },
+ {
+  "thema": "Lkw rangiert rückwärts an die Rampe",
+  "seit": "R047",
+  "anlass": [
+   {
+    "kennung": "R047-02",
+    "stelle": "fährt der Lkw rückwärts an die Rampe"
+   }
+  ]
+ },
+ {
+  "thema": "Absturz von der feuchten, glatten Ladefläche beim Verladen",
+  "seit": "R048",
+  "anlass": [
+   {
+    "kennung": "R048-08",
+    "stelle": "sie sind feucht und glatt"
+   }
+  ]
+ },
+ {
+  "thema": "Absturz beim Auf- und Absteigen auf der Steigleiter in den unterirdischen Behälterraum",
+  "seit": "R048",
+  "anlass": [
+   {
+    "kennung": "R048-06",
+    "stelle": "über eine Steigleiter zu erreichen"
+   }
+  ]
+ },
+ {
+  "thema": "Verrutschender Pfostenstapel auf der Ladefläche, Holzkeile fehlen",
+  "seit": "R048",
+  "anlass": [
+   {
+    "kennung": "R048-08",
+    "stelle": "Keile fehlen aber teils"
+   }
+  ]
+ },
+ {
+  "thema": "Verständigung per Handzeichen ohne Funk beim Kranbetrieb",
+  "seit": "R049",
+  "anlass": [
+   {
+    "kennung": "R049-06",
+    "stelle": "Der Kranführer arbeitet nach Handzeichen, Funk gibt es nicht."
+   }
+  ]
+ },
+ {
+  "thema": "Alte Nägel im Sand zwischen Palettenstapeln",
+  "seit": "R049",
+  "anlass": [
+   {
+    "kennung": "R049-04",
+    "stelle": "Die alten Nägel liegen im Sand zwischen den Stapeln auf dem Boden"
+   }
+  ]
+ },
+ {
+  "thema": "Brand und Restinhalt in alten Fässern und Gasflaschen im Schrott",
+  "seit": "R050",
+  "anlass": [
+   {
+    "kennung": "R050-02",
+    "stelle": "alte Fässer und Gasflaschen"
+   }
+  ]
+ },
+ {
+  "thema": "Hautkontakt beim Umfüllen von Wasserbehandlungschemie von Hand",
+  "seit": "R050",
+  "anlass": [
+   {
+    "kennung": "R050-01",
+    "stelle": "kippt ihn von Hand in den Zulauf"
+   }
+  ]
+ },
+ {
+  "thema": "Entzündung von Lösemittel-Reiniger und Schaumresten bei Zündquelle in der Nähe",
+  "seit": "R051",
+  "anlass": [
+   {
+    "kennung": "R051-02",
+    "stelle": "Neben dem Bock steht ein Kanister mit Reiniger"
+   }
+  ]
+ },
+ {
+  "thema": "Drahtende von Hand durch die Führung ziehen belastet Rücken, Schultern und Arme",
+  "seit": "R052",
+  "anlass": [
+   {
+    "kennung": "R052-04",
+    "stelle": "dann zieht er das Drahtende von Hand durch die Führung"
+   }
+  ]
+ },
+ {
+  "thema": "Einklemmen zwischen handgeführtem Hubwagen und Rampe oder Regal beim Nebenherlaufen",
+  "seit": "R052",
+  "anlass": [
+   {
+    "kennung": "R052-09",
+    "stelle": "die Deichsel wird von Hand geführt, und der Mann läuft nebenher"
+   }
+  ]
+ },
+ {
+  "thema": "Zelt im Wind umgestürzt oder flatternd am Arbeitsplatz im Freien",
+  "seit": "R052",
+  "anlass": [
+   {
+    "kennung": "R052-11",
+    "stelle": "Wegen des Regens wird ein Zelt aufgebaut, das aber im Wind flattert"
+   }
+  ]
+ },
+ {
+  "thema": "Psychische Belastung durch Alleinarbeit und Zeitdruck an laufender Linie",
+  "seit": "R053",
+  "anlass": [
+   {
+    "kennung": "R053-08",
+    "stelle": "die Linie läuft ohne Pause weiter"
+   }
+  ]
+ },
+ {
+  "thema": "Absturz vom halb fertigen Holzgerüst ohne Absturzsicherung",
+  "seit": "R053",
+  "anlass": [
+   {
+    "kennung": "R053-07",
+    "stelle": "Die Helfer klettern schon auf dem halb fertigen Gerüst."
+   }
+  ]
+ },
+ {
+  "thema": "Brennbare Späne am Boden nahe der Feuerstelle",
+  "seit": "R053",
+  "anlass": [
+   {
+    "kennung": "R053-03",
+    "stelle": "Der Boden ist mit Sägespänen bedeckt"
+   }
+  ]
+ },
+ {
+  "thema": "Wasserbecken zum Abschrecken heißer Teile: Spritzer und Dampf",
+  "seit": "R054",
+  "anlass": [
+   {
+    "kennung": "R054-07",
+    "stelle": "Dabei spritzt das Wasser hoch"
+   }
+  ]
+ },
+ {
+  "thema": "Druckluft-Handpistole zum Sprühen von Trennmittel",
+  "seit": "R054",
+  "anlass": [
+   {
+    "kennung": "R054-07",
+    "stelle": "Der Mitarbeiter sprüht mit einer Handpistole ein Trennmittel auf"
+   }
+  ]
+ },
+ {
+  "thema": "Einziehen von Fingern beim Wechsel der Schleifbänder",
+  "seit": "R055",
+  "anlass": [
+   {
+    "kennung": "R055-06",
+    "stelle": "dabei hängen die Bänder über die Kante der Maschine"
    }
   ]
  }

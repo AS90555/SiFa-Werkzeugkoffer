@@ -1,0 +1,79 @@
+{
+ "id": "R046-05",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Kontakt mit laufendem Werkzeug",
+   "grund": "Nachlaufender Rotorkorb, Nachlaufzeit und Eingreifen erst nach Stillstand."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Schutzgitter mit Kabelbindern befestigt, Mangel genau dieser Anlass."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Verseilkopf am Hallenkran, niemand unter der Last."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Fett auf dem Boden, Verunreinigungen beseitigen."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Stromschlag durch nassen Boden ist nirgends genannt."
+  },
+  {
+   "nr": 6,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Keine Gefährdung zum Heben schwerer Spulen von Hand in der Liste."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Schwache Beleuchtung, Beleuchtung instand setzen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "typisch",
+   "grund": "Spulen kommen mit dem Stapler an den Spulenbock."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Große Rotorverseilmaschine im Dreischichtbetrieb."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Wartung und Rüsten, Abschalten am Hauptschalter."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Gereinigt wird mit Druckluft."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "typisch",
+   "grund": "Geschmiert wird mit Fett aus Kartuschen."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Spulen werden von Hand auf die Abspulgestelle gesetzt, Lager werden nachgestellt."
+  }
+ ]
+}

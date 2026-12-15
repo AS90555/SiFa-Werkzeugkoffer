@@ -1,0 +1,28 @@
+{"id":"R042-02","name":"R042-02","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Lösemittel aus dem Kanister (Reinigung durch den Kunden)","material":"loesemittel","sdb":null,"h":[]},
+  {"id":"s2","name":"Lackrückstand als Staub aus den Filtern","material":"lackreste","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Wartung Umluft-Trockenofen","bereich":"Wartung von Umluftöfen beim Kunden","personen":1,"umgebung":["fremdfirma","alleinarbeit","laerm_umgebung","eng","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"nachlauf_antrieb","material":["anlage","heisses_maschinenteil"]},
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":["anlage"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"handmaschine","material":["anlage","lackreste"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["brenngas"]},
+   {"vorgang":"elektroarbeiten","ausfuehrung":"von_hand","material":["elektrische_anlage"]}]}],
+ "wuensche":[
+  {"text":"die Brennerkammer ist warm, der Nachlauf sitzt noch im Gehäuse","fehlt":"Ausführung Ofen mit Nachlauf nur ungefähr passend; Gebläse- oder Brennernachlauf nicht eigens benannt"},
+  {"text":"Die Filter werden ausgebaut, dabei stäubt es, der Staub ist Lackrückstand aus der Beschichtung.","fehlt":"Material für lackhaltigen Filterstaub fehlt; Lackreste nur näherungsweise"},
+  {"text":"Den Ofen reinigt der Kunde selbst, am Feierabend mit einem Lösemittel aus einem Kanister.","fehlt":"Tätigkeit des Kunden, nicht des Technikers; kein Schritt angelegt"},
+  {"text":"Der Techniker arbeitet heute allein, zu zweit wäre es im Team","fehlt":"Unklar, ob außer Ruf- und Sichtweite; Umgebung Alleinarbeit nach Wortlaut gewählt"},
+  {"text":"Das Werkzeug des Technikers steht in einer Kiste auf dem Hallenboden.","fehlt":"Kein Mangel erkennbar, keine Zuordnung nötig"}],
+ "maengel":[
+  {"text":"der Schlauch ist an einer Stelle geknickt","art":"arbeitsmittel_defekt","gegenstand":"Schlauch der Gasleitung"},
+  {"text":"Der Schaltschrank ist offen, weil die Steuerung nachgemessen wird","art":"elektrik","gegenstand":"Schaltschrank"},
+  {"text":"daneben liegt ein Kabelrest auf dem Boden","art":"weg_boden","gegenstand":"Kabelrest am Schaltschrank"},
+  {"text":"Der Techniker arbeitet heute allein, zu zweit wäre es im Team, der Kollege ist aber krank.","art":"notfall","gegenstand":"Alleinarbeit des Technikers"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Gewartet wird am ausgeschalteten Ofen, aber der Nachlauf sitzt noch im Gehäuse, und die Kammer ist warm","sicher":false},
+  {"schritt":2,"stelle":"Der Techniker steigt auf die Leiter, um die Düsen oben zu prüfen.","sicher":false},
+  {"schritt":3,"stelle":"Die Filter werden ausgebaut, dabei stäubt es, der Staub ist Lackrückstand","sicher":false},
+  {"schritt":4,"stelle":"Die Leitung zum Gasbrenner wird auf Dichtheit mit Seifenwasser geprüft","sicher":true},
+  {"schritt":5,"stelle":"Der Schaltschrank ist offen, weil die Steuerung nachgemessen wird","sicher":true}]}

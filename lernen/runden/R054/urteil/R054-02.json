@@ -1,0 +1,51 @@
+{
+ "id": "R054-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Glatter Boden durch Schlackenreste und Wasser; Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Rauch beim Nachschieben; Erfassen oder Lüften passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Strahlungshitze am Rost; Abschirmung der Wärmequelle passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Häufiges Beugen über den Ofen; Arbeitshöhe und Erreichbarkeit passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Arbeit mit heißem Zinn, Tiegel und Schmelzofen; Verbrennung gehört typischerweise dazu."
+  },
+  {
+   "gefaehrdung": "Verbrennung durch flüssiges Metall, Auswurf von Schmelze bei Feuchtigkeit",
+   "urteil": "typisch",
+   "grund": "Zinnschmelze mit Wasserwanne unter dem Rost, Schlacke wird abgehoben."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "unbegruendet",
+   "grund": "Im Protokoll ist kein Staub genannt."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "unbegruendet",
+   "grund": "Im Protokoll gibt es keinen brennbaren Staub."
+  }
+ ]
+}

@@ -8,16 +8,16 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 
 ## Gruppen und bisherige Zahl der Aufträge
 
-- t01: 32
-- t02: 32
-- t03: 32
-- t04: 32
-- t05: 32
-- t06: 32
-- t07: 32
-- t08: 32
-- t09: 32
-- t10: 32
+- t01: 51
+- t02: 53
+- t03: 53
+- t04: 51
+- t05: 51
+- t06: 51
+- t07: 50
+- t08: 51
+- t09: 51
+- t10: 50
 
 ## Die elf Gefährdungsfaktoren
 
@@ -33,52 +33,77 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 10. Psychische Belastung
 11. Sonstige Gefährdungen
 
-## Vorgemerkte Themen, die einen zweiten Fall brauchen (44)
+## Vorgemerkte Themen, die einen zweiten Fall brauchen (69)
 
-- Nachschlagen mit dem Hammer in Zwangshaltung beim Richten von Stahl
 - Abtrennen des Angussrests mit dem Stanzwerkzeug: Schneiden oder Quetschen der Hände
-- Wasserstoff und Kurzschluss bei Altbatterien ohne Lüftung
-- Unbeteiligte am Durchgang im Gefahrenbereich einer Säge
 - Erfassen der Hände an Drahtführung und Werkzeug eines Federwindeautomaten
-- Schwingendes Rohr beim Einheben mit dem Bagger in den Graben
 - Wegrollen eines Fahrzeugs auf dem Rollenprüfstand bei versagender Gurtsicherung
 - Herabfallendes Werkzeug aus dem Korb auf Passanten
 - Kippende schwere Drahtrolle quetscht Füße oder Hände
 - Gabelhubwagen ohne Angabe zum Antrieb
-- Kippen eines schweren Stapels beim Schichten
-- Laserstrahlung im Schutzgehäuse
-- Quetschen eines Helfers beim Absenken der Hebebühne
 - Fehlende Rettungsausrüstung beim Behältereinstieg
-- Aufwirbelndes feines Restpulver im Silo
-- Absturz auf steiler Leiter im Behälter
 - Handkurbel und Schlammkübel überlasten Schultern und Rücken
 - Seitenschneider von Hand: Schnitt an Drahtenden
 - Chemikalien in Kanistern an der Dunkelkammer
 - Quetschen der Hand beim Entnehmen von Angüssen am Spritzgießwerkzeug
 - Kippen eines Behälters auf Böcken
 - Alleinarbeit bei Nacht und Störung: psychischer Druck
-- Dämmschaum spritzen: Haut und Atemwege
 - Verbrennen an warmer Ofentür
 - Rückschlag eines motorbetriebenen Erdbohrers
-- Notaus sitzt seitlich und wird im Störfall nicht genutzt
 - Revisionsklappe nur mit Schrauben gehalten, ohne Zuhaltung
-- Lose Grubenwand ohne Verbau: Verschütten
 - In den Durchgang ragende Palette mit Rohren: Anstoßen und Herabfallen
 - Anstoßen des Kopfes an niedriger Decke im Keller
-- Erfassen durch laufenden Kühlerventilator am Prüfstand
-- Brand durch heiße ölgetränkte Späne im Sammelbehälter
-- Hautkontakt mit kesseldruckimprägniertem Holz
 - Schleifen mit Handvorschub: Werkzeug wird ohne dichte Auflage weggerissen
-- Brand durch beschädigte Verlängerungsleitung
 - Absturz beim Stehen auf dem Geländer
 - Kohlenmonoxid aus Holzfeuerung im geschlossenen Raum
 - Schaufeln nasser Späne belastet Rücken und Schultern
 - Ausrutschen auf dem Gitterrost dicht vor dem heißen Ofen
 - Schieben eines schweren Behälters von Hand über den Hallenboden belastet Rücken und Gelenke
 - Schlechte Sicht im Behälter bei nur einer Handlampe
-- Hautkontakt mit Farbe beim Auftragen von Hand
-- Streusalz in Augen und auf der Haut
 - Wegfliegende Kunststoffstücke beim Ausstanzen
+- Schwere Gestängestücke über Kopfhöhe von Hand heben
+- Lärm erschwert Verständigung und Warnrufe
+- Pumpe läuft unbemerkt an, während jemand im Tank arbeitet
+- Schwere Last von Hand heben oder hebeln: Rücken und Schultern überlastet
+- Wechsel zwischen kalter Tür und warmer Presse
+- Herabfallendes Federbein ohne Halterung
+- Wiederholtes Halten schwerer Federn
+- Absturz von fester Leiter mit Last in der Hand
+- Fahrzeuge dicht an der Grubenkante
+- Kraftstoffdämpfe in der Grube
+- Hanffasern und Schmierfett an der Seilwinde
+- Verdecktes Sicherheitsventil am Druckluftbehälter
+- Zeitdruck durch Zählung pro Auftrag
+- Wegrollen oder Kippen einer Maschine auf schrägem Boden
+- Windlast auf große Tafeln im Hubsteigerkorb
+- Funken auf brennbaren Holzbauteilen
+- Schimmel an Kellerwänden
+- Rückschlag eines gerissenen oder abgerutschten gespannten Drahtes
+- Lückenhafte Informationsweitergabe bei knapper Schichtübergabe
+- Stromschlag durch Handmaschine im leitfähigen engen Behälter
+- Keime und Schädlinge durch offenen Abfall im Aufenthaltsraum
+- Quetschen beim Anschlagen durch wechselnde, nicht eingewiesene Anschläger
+- Einklemmen durch rollende und nachgeschobene Stämme an der Zuführkette
+- Brand am Gasschlauch, der über Boden neben Ölresten liegt
+- Einzelfall: Heizlüfter an Steckdosenleiste auf dem Boden
+- Brand durch Fettablagerung im Abluftkanal
+- Brand durch Lack und Holzleim im Blechschrank
+- Schwelbrand von Hackgut im Silo
+- Stromschlag durch nassen Boden am Schaltschrank
+- Wärme unter dem Dach ohne Hitzeangabe
+- Wechsel des Verdünners an der Spritzpistole
+- Lkw rangiert rückwärts an die Rampe
+- Absturz von der feuchten, glatten Ladefläche beim Verladen
+- Absturz beim Auf- und Absteigen auf der Steigleiter in den unterirdischen Behälterraum
+- Verrutschender Pfostenstapel auf der Ladefläche, Holzkeile fehlen
+- Verständigung per Handzeichen ohne Funk beim Kranbetrieb
+- Alte Nägel im Sand zwischen Palettenstapeln
+- Brand und Restinhalt in alten Fässern und Gasflaschen im Schrott
+- Hautkontakt beim Umfüllen von Wasserbehandlungschemie von Hand
+- Entzündung von Lösemittel-Reiniger und Schaumresten bei Zündquelle in der Nähe
+- Drahtende von Hand durch die Führung ziehen belastet Rücken, Schultern und Arme
+- Einklemmen zwischen handgeführtem Hubwagen und Rampe oder Regal beim Nebenherlaufen
+- Zelt im Wind umgestürzt oder flatternd am Arbeitsplatz im Freien
 
 ## Schon vorhanden (Branche: Bereich), nicht wiederholen
 
@@ -434,5 +459,197 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Holz, Möbelfertigung: Schichtübergabe und Zeitdruck in der Montagelinie
 - Metall, Kantenschutzfertigung: Fräsen und Absaugen von Aluminiumspänen
 - Metall, Verzinkerei: Verladen und Transport verzinkter Teile auf dem Hof
+- Metall, Notstromtechnik: Batterieraum der Notstromanlage warten
+- Holz, Dachzubehör: Zuschnitt von Dachlatten an der Kappsäge im Lagergang
+- Metall, Gasleitungsbau: Einheben von Stahlrohren mit dem Bagger
+- Metall, Straßenbeleuchtung: Leuchtenwartung vom Korb in der Fußgängerzone
+- Metall, Schweißdrahtherstellung: Umsetzen von Drahtrollen im Versand
+- Metall, Werkzeugkennzeichnung: Gravieren von Bohrern in der Gravierzelle
+- Kfz, Anhängerwerkstatt: Fahrwerkswechsel auf der Hebebühne
+- Metall, Biogasanlagenbau: Inspektion der Rührwerke im Fermenter
+- Holz, Holzkohleherstellung: Entleeren des Staubsilos der Mahlanlage
+- Metall, Siloanlagenbau: Prüfen der Schweißnähte im Getreidesilo
+- Metall, Brunnenbau: Spülen und Entschlammen am Brunnenschacht
+- Metall, Gabionenfertigung: Binden und Zuschneiden von Drahtkörben
+- Metall, Schweißnahtprüfung: Filmentwicklung im Prüflabor
+- Holz, Holz-Kunststoff-Verbund: Spritzgießen von Griffleisten
+- Metall, Tankwagenbau: Armaturenmontage am Tankmantel in der Halle
+- Metall, Kühlraumbau: Ausschäumen von Paneelen
+- Metall, Kaminofenbau: Prüfen und Einstellen am Ofenprüfstand
+- Holz, Spielplatzbau: Bohren der Pfostenlöcher im Gelände
+- Metall, Verpackungsmaschinenbau: Störungsbeseitigung an der Palettieranlage
+- Metall, Fördertechnik: Wartung eines Becherwerks
+- Metall, Tankstellenbau: Leitungsverlegung in der Baugrube
+- Metall, Installationsgroßhandel: Warenausgabe und Bereitstellung von Rohrbündeln
+- Metall, Heizungswartung: Brennerwartung im Heizungskeller
+- Metall, Baumaschinenservice: Motorprobelauf auf dem Hof
+- Metall, Silberwarenfertigung: Walzen und Ziehen von Silberblech
+- Holz, Instrumentenbau: Zuschnitt und Hobeln von Resonanzholz
+- Metall, Betriebsdienste: Reinigung der Werkstatthalle mit Kehrmaschine
+- Metall, Maschinenbau: Rüsten einer Honmaschine
+- Holz, Möbelfertigung: Versand und Verladen von Möbeln
+- Metall, Wartung: Kompressorstation und Druckluftbehälter prüfen
+- Kunststoff, Folienverarbeitung: Schweißen und Konfektionieren von Planen
+- Metall, Werkzeugbau: Härten im Vakuumofen
+- Holz, Tischlerei: Heizraum und Hackschnitzellager
+- Metall, Rohrleitungsbau: Prüfen der Rohre mit Druckluft vor Ort
+- Holz, Möbelfertigung: Lager für Beschläge und Kleinteile
+- Metall, Schlosserei: Außenmontage von Fluchttreppen
+- Metall, Fahrzeugbau: Instandhaltung der Förderanlagen im Lackierbereich
+- Metall, Schweißerei: Reinigen der Schweißrauch-Absauganlage
+- Holz, Palettenbau: Reparatur gebrauchter Paletten
+- Metall, Stahlhandel: Brennschneiden am Lagerplatz im Freien
+- Metall, Hydraulikbau: Prüfstand für Zylinder mit hohem Druck
+- Metall, Drahtverarbeitung: Reinigung und Wechsel der Ziehsteine
+- Kfz, Lackierwerkstatt: Reinigung der Spritzpistolen und Entsorgung von Lackresten
+- Metall, Elektroinstallation im Werk: Arbeiten im Schaltraum der Halle
+- Holz, Fensterbau: Schichtbetrieb mit Zeitdruck in der Endkontrolle
+- Metall, Behälterbau: Isolieren von Behältern mit Mineralwolle
+- Metall, Wartung: Reinigung von Dachrinnen und Oberlichtern der Halle
+- Metall, Montagebetrieb: Alleinarbeit im Außendienst mit Servicefahrzeug
+- Metall, Containerbau: Richten verzogener Stahlrahmen unter dem Container
+- Metall, Matratzenfederkernfertigung: Drahtrollen wechseln am Federkernautomaten
+- Holz, Leitungsmastbau: Einheben von Masten mit dem Bagger in die Baugrube
+- Metall, Werbetechnik: Montage von Leuchtbuchstaben vom Hubsteiger an der Straße
+- Metall, Chemieanlagenbau: Montage im Inneren eines Reaktorbehälters
+- Metall, Futtermittelanlagenbau: Nachrüsten der Fördertechnik im Silo
+- Metall, Weidezaunbau: Spannen und Ablängen von Draht von Hand
+- Metall, Druckformenbau: Entwickler und Fixierer im Nebenraum
+- Metall, Silobau: Zusammenbau der Schüsse auf Böcken in der Halle
+- Holz, Holzwerkstoffe: Nachtschicht an der Beschichtungsanlage, einzeln besetzt
+- Holz, Dachausbau: Zwischensparrendämmung mit Schaum
+- Metall, Trockenofenservice: Wartung von Umluftöfen bei Kunden
+- Metall, Verkehrsschilderbau: Setzen der Fundamente für Schilder im Gelände
+- Holz, Pelletverpackung: Sackabfüllanlage am Ende der Linie
+- Metall, Mühlenbau: Wartung am Schneckenförderer
+- Holz, Küchenstudio-Lager: Bereitstellung von Küchenkorpussen für die Montage
+- Metall, Sanitärinstallation: Rohrmontage im Altbaukeller
+- Metall, Tieflochbohren: Späneentsorgung und Container
+- Holz, Terrassenbau: Zuschnitt und Verlegen von Dielen beim Kunden
+- Metall, Treppenhausmontage: Anbringen von Handläufen
+- Holz, Zimmerei: Aufenthaltsraum im Baucontainer, Trocknen von Kleidung
+- Metall, Hausmeisterdienste im Gewerbepark: Streuen und Räumen auf Verkehrsflächen
+- Metall, Elektroschrott: Demontage von Leuchten und Lampen
+- Metall, Kesselschmiede: Entzundern mit Nadelpistolen
+- Metall, Abwasserbehälterbau: Montage im Pumpensumpf
+- Holz, Hobelwerk: Reinigen der Späneabsaugung im Dachstuhl
+- Metall, Wellblechfertigung: Profilieranlage, Coilwechsel
+- Metall, Gabelstaplerbau: Prüfstand für Hubgerüste
+- Holz, Kunststoffverarbeitung: Zerkleinerer für Verschnitt reinigen
+- Metall, Fahrradrahmenbau: Hartlöten und Richten von Rahmen
+- Metall, Schlüsseldienst: Fertigung von Schlüsseln, Fräsen und Entgraten
+- Holz, Bestattungsholzbau: Beizen und Polieren von Särgen
+- Metall, Tresorbau: Verladen schwerer Tresore mit dem Ameise-Hubwagen
+- Metall, Rasenmäherreparatur: Kraftstoffwechsel und Messerschärfen
+- Holz, Bürostuhlmontage: Montage an der Linie, Gasfedern einpressen
+- Metall, Kleingerätebau: Handmontage im Sitzen, Feinarbeit
+- Holz, Spielzeugherstellung: Schleifen und Lackieren kleiner Teile
+- Metall, Klimageräteservice: Reinigung von Verdampfern in Werkhallen
+- Holz, Möbelrestauration: Schleifen mit Exzenterschleifer, Dauerbetrieb
+- Metall, Wärmepumpenmontage: Montage im Technikraum bei Kunden
+- Holz, Dachstuhlbau: Abbund und Aufrichten im Betrieb
+- Metall, Fassadenreinigung: Reinigung von Metallfassaden mit Hochdruck
+- Holz, Möbelhandel: Auslieferung und Aufbau beim Kunden unter Zeitdruck
+- Metall, Fertigungssteuerung: Schichtleitung an der Montagelinie, Störungen
+- Holz, Sauna-Heizungsbau: Einbau von Saunaöfen
+- Metall, Laborausstattung: Kommissionierung und Verpackung von Glas und Stahl
+- Holz, Blockhausbau: Rundholz schälen mit dem Schälmesser
+- Metall, Trinkwasserbehälter: Reinigung von Behältern mit Chlor
+- Metall, Schraubenfedern: Federwindeautomat für Ventilfedern, Drahtwechsel
+- Kunststoff, Behälterbau: Entnahme von Teilen und Trennen der Angüsse am Spritzgießwerkzeug
+- Metall, Hochregallager: Gabelhubwagen im Palettenlager, Wareneingang
+- Metall, Siloreinigung: Einstieg in einen Lagerbehälter zur Inspektion
+- Holz, Spielgerätebau: Pfostenlöcher bohren mit dem Erdbohrer
+- Metall, Kunststoffrecycling: Zerkleinern von Mahlgut in der Schneidmühle, Reinigung
+- Holz, Sägewerk: Nachtdienst an der Sägelinie bei Störungen, einzeln besetzt
+- Metall, Dachdeckerzubehör: Kaltschäumen von Dachfenstern beim Einbau
+- Metall, Bäckereitechnik: Reinigung und Wartung des Backofens im Betrieb
+- Holz, Messebau: Montage von Wandelementen auf dem Hallenboden
+- Metall, Späneaufbereitung: Späne sammeln und Behälter leeren am Bearbeitungszentrum
+- Holz, Zaunbau: Verladen von Pfosten aus druckimprägniertem Holz
+- Metall, Kunststoffwerkzeugbau: Schleifen von Formeinsätzen am Bandschleifer
+- Metall, Hallenbau: Arbeiten an der Brüstung der Kranbahnbühne
+- Holz, Brennstoffhandel: Heizraum mit Holzkessel im Betrieb, Kontrolle
+- Holz, Zimmerei: Entleeren von Spänebehältern auf dem Betriebshof
+- Metall, Kupferverarbeitung: Gießplatz und Schmelzofen für Messingteile, Roste am Ofen
+- Metall, Maschinenbau: Verfahren schwerer Gestelle im Versandbereich
+- Metall, Wassertechnik: Inspektion eines Druckkessels von innen
+- Metall, Landtechnik: Wartung und Streuen mit Winterdienstgeräten
+- Kunststoff, Dichtungsfertigung: Ausstanzen von Dichtungsscheiben an der Handpresse
+- Metall, Brunnenbau: Ziehen von Bohrgestänge aus dem Bohrloch
+- Metall, Lampenhandel: Rückbau und Sammeln von Leuchtstofflampen im Lager
+- Holz, Sägewerk: Wartung an der Entrindungsmaschine mit Kommunikation
+- Metall, Rohrbiegerei: Reinigung der Biegedorne und Werkzeugwechsel
+- Holz, Fertighausbau: Nagelbrücke und Wandfertigung, Rüsten
+- Metall, Fassadenbau: Zuschnitt von Aluminiumblechen an der Tafelschere
+- Metall, Behälterbau: Beizen und Passivieren von Edelstahlbehältern
+- Holz, Dachdeckerbetrieb: Lager für Dachbahnen und Dämmstoffe
+- Kunststoff, Folientechnik: Wartung der Blasfolienanlage am Extruder
+- Metall, Hubtechnik: Wartung von Scherenhebebühnen beim Kunden
+- Metall, Lüftungstechnik: Reinigung von Küchenabluftkanälen
+- Holz, Holzbau: Schleifen und Streichen von Fassadenteilen im Freien
+- Metall, Maschinenbau: Rüsten der Vertikaldrehmaschine für große Flansche
+- Metall, Stahlhandel: Kommissionieren von Stabstahl im Außenlager
+- Holz, Treppenbau: Verpacken und Versand von Treppenwangen
+- Holz, Möbelbau: Lagerung und Umfüllen von Leimen und Klebstoffen
+- Holz, Dachstuhlbau: Arbeiten auf dem Dachstuhl bei Wind
+- Metall, Zerspanung: Absaugung und Nebelabscheider warten
+- Metall, Elektromontage: Verdrahten von Schaltschränken im Prüffeld
+- Metall, Freileitungsbau: Rüsten von Werkzeugen und Material im Werkstattlager
+- Metall, Wärmebehandlung: Warten der Abgasanlage am Härteofen
+- Holz, Möbelfertigung: Reinigung der Lackieranlage und Wechsel der Filter
+- Holz, Spanplattenwerk: Reinigung der Kühlwender und Besäumung
+- Metall, Gießerei: Putzen von Gussteilen an Schleifböcken
+- Metall, Kupferverarbeitung: Warenannahme und Wiegen von Altmetall
+- Holz, Fassbau: Spundlöcher fräsen und Fässer ausbrennen
+- Metall, Kabelbau: Wartung der Kabelverseilmaschine
+- Metall, Aluminiumguss: Entgraten von Druckgussteilen an der Beschneidepresse
+- Metall, Haushaltswaren: Drahtbügelautomat, Drahtwechsel und Einstellen
+- Kfz, Prüfstelle: Bremsenprüfung vor der Hauptuntersuchung
+- Holz, Sonnenschutzbau: Montage von Außenjalousien vom Hubsteiger
+- Metall, Elektrodenfertigung: Einlagern von Drahtrollen am Wickelplatz
+- Holz, Fensterhandel: Warenausgabe und Bereitstellung im Lager
+- Metall, Tankcontainerservice: Innenreinigung von Tankcontainern
+- Metall, Sandfangbau: Räumen eines Sandfangs im Betrieb
+- Metall, Kabelkonfektion: Ablängen und Abisolieren von Leitungen von Hand
+- Metall, Werkstoffprüfung: Farbeindringprüfung und Dunkelkammer
+- Kunststoff, Kfz-Zulieferer: Mehrkomponenten-Spritzguss, Teileentnahme
+- Metall, Pufferspeicherbau: Zusammenbau von Speichern auf Böcken
+- Metall, Betriebsdienste: Nachtbereitschaft der Instandhaltung
+- Holz, Fertigbau: Ausschäumen von Wandelementen
+- Metall, Kleinserienlackierung: Einbrennofen für Kleinteile in der Werkstatt
+- Holz, Carportbau: Fundamentlöcher bohren im Gelände
+- Holz, Spanplattenwerk: Wartung des Bandtrockners
+- Holz, Bauelementehandel: Lagergang für Profile und Rohre
+- Metall, Betriebselektrik: Zählerschrankmontage im Altbaukeller
+- Metall, Drehteilefertigung: Mehrspindelautomaten, Spänecontainer
+- Metall, Gartengerätefertigung: Schleifen von Spaten am Bandschleifer
+- Holz, Balkonbau: Montage von Holzbalkonen im Obergeschoss
+- Holz, Tischlerei: Beheizung der kleinen Werkstatt mit Kaminofen
+- Metall, Schleifschlammentsorgung: Räumen der Schlammgrube der Nassschleiferei
+- Metall, Pressluftwerkzeugbau: Prüfen von Druckluftwerkzeugen am Prüfstand
+- Metall, Rohrbogenfertigung: Warmbiegen mit Induktion
+- Holz, Bilderrahmenfertigung: Gehrungsschnitt und Heften
+- Metall, Regalbau: Rüsten der Rollformanlage
+- Metall, Gießerei: Reinigung des Becherwerks der Sandrückgewinnung
+- Metall, Schmelzbetrieb: Filterwechsel an der Ofenabsaugung
+- Metall, Kokillenguss: Sprühen der Kokillen und Entnahme der Teile
+- Metall, Sandguss: Wenden von Formkästen mit dem Kran
+- Holz, Sägewerk: Entladen am Hacker für Hackschnitzel
+- Holz, Holzspielzeug: Sägen an der Dekupiersäge
+- Holz, Besenfertigung: Bohren und Einziehen von Borsten
+- Metall, Betriebsdienste: Pflege der Außenanlagen mit dem Freischneider
+- Metall, Instandhaltung: Wartung des Kühlturms auf dem Betriebsgelände
+- Metall, Wartung: Gasflaschenwechsel an Staplern im Hof
+- Kfz, Wohnwagenwerkstatt: Prüfung der Gasanlage
+- Metall, Fördergurtservice: Vulkanisieren von Gurtverbindungen vor Ort
+- Holz, Bootsbau: Kranen von Rümpfen auf dem Werftgelände
+- Kunststoff, Schaumstoffzuschnitt: Heißdrahtschneiden
+- Metall, Wertstoffhof: Sortieren von Metallschrott von Hand
+- Holz, Altholzaufbereitung: Brecheranlage und Beschickung
+- Metall, Elektromotorenwicklerei: Tränken und Trocknen von Wicklungen
+- Holz, Schaukelbau: Handarbeit an der Hobelbank mit Ziehmesser
+- Metall, Betonfertigteile: Rüsten der Schalung
+- Metall, Sondermaschinen: Probelauf mit Kundenabnahme
 
 Ändere nichts außer deiner Vorschlagsdatei. Antworte am Ende nur mit einer Zeile: Zahl der Aufträge, davon zu vorgemerkten Themen.

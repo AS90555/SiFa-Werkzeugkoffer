@@ -1,0 +1,22 @@
+{"id":"R055-08","name":"R055-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Rohrpaletten bereitstellen im Durchgang","bereich":"Lager, Durchgang zur Versandrampe","personen":2,"umgebung":["lager","eng","dunkel","kalt"],"angaben":{},
+  "schritte":[
+   {"vorgang":"ziehen_schieben","ausfuehrung":"handhubwagen","material":["stahlprofil","rohr_rundmaterial","palette_gestapelt"]},
+   {"vorgang":"band_loesen","ausfuehrung":"von_hand","material":["packmittel"]},
+   {"vorgang":"lagern_gestapelt","ausfuehrung":"von_hand","material":["palette_gestapelt"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Das Umreifungsband wird mit einer Handschere gelöst","fehlt":"Ausführung 'Handschere' fehlt; von_hand angenähert"},
+  {"text":"die Rohre rollen dabei über den Boden","fehlt":"Rohre ziehen und rollen lassen ist kein eigener Vorgang"}],
+ "maengel":[
+  {"text":"Die Paletten stehen im Durchgang, der nur etwa einen Meter breit ist, und ragen teilweise über die Markierung hinaus","art":"weg_boden","gegenstand":"Durchgang mit Paletten"},
+  {"text":"Die Rohrenden stehen seitlich ab, einige Rohrenden sind unbeschichtet und sehr scharfkantig","gegenstand":"Rohrenden an den Paletten"},
+  {"text":"die Paletten sind nicht immer gesichert","art":"last_ungesichert","gegenstand":"Rohrpaletten bis zwei Meter Stapelhöhe"},
+  {"text":"das Schneidwerkzeug liegt am Boden","gegenstand":"Handschere am Boden"},
+  {"text":"Die Beleuchtung ist eine Neonröhre, die flackert","art":"beleuchtung","gegenstand":"Neonröhre im Durchgang"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Bündel werden von zwei Leuten mit einem Hubwagen auf die Palette gezogen","sicher":true},
+  {"schritt":2,"stelle":"Das Umreifungsband wird mit einer Handschere gelöst","sicher":true},
+  {"schritt":3,"stelle":"Die Stapelhöhe beträgt bis zu zwei Meter","sicher":false},
+  {"schritt":4,"stelle":"Gereinigt wird der Durchgang einmal täglich mit dem Besen","sicher":true}]}

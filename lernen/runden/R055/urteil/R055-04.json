@@ -1,0 +1,42 @@
+{
+ "id": "R055-04",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Einweiser steht zwischen Fahrzeug und Rolle; sichere Arbeitsweise festlegen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Last fällt, rutscht oder trifft Personen",
+   "grund": "Gurt sichert das Fahrzeug; Zurrmittel prüfen und unterweisen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Ölfleckiger Boden; Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Abgase und Kohlenmonoxid werden von keinem Eintrag gemeint."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lauter Kompressor; Gehörschutz und Lärmminderung passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Bremsstaub wird täglich mit Druckluft abgeblasen."
+  }
+ ]
+}

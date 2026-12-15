@@ -1,0 +1,58 @@
+{
+ "id": "R052-15",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Mangel eingedrückter Rost, Absturzsicherung herstellen und sperren passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "grund": "Mangel Leiter selten geprüft, Prüfung nachholen passt zur Ursache."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel Schaufel schwingt über den Rand, sichere Arbeitsweise festlegen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Hautkontakt und Dämpfe aus dem Schlamm werden nicht als Gefahrstoff erfasst, nur Rückfrage zu Hand-Arm."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Defekte Lampe, Beleuchtung instand setzen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Glatter Rand durch Schlamm, nasse Stellen beseitigen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "typisch",
+   "grund": "Schlamm mit der Schaufel schieben, körperliche Belastung typisch."
+  },
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Greifschaufel hängt an einer Kette am Kranarm."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: die Handschuhe liegen im Spind."
+  }
+ ]
+}

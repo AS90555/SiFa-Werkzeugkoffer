@@ -1,0 +1,152 @@
+{
+ "id": "R041-03",
+ "name": "R041-03",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Lack für die Beschichtung",
+   "material": "lack",
+   "sdb": null,
+   "h": []
+  },
+  {
+   "id": "s2",
+   "name": "Lösemittel aus unbeschrifteter Flasche",
+   "material": "loesemittel",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Beschichtungsanlage für Holzwerkstoffplatten, Nachtschicht",
+   "bereich": "Beschichtung",
+   "personen": 1,
+   "umgebung": [
+    "nachtdienst_allein",
+    "alleinarbeit",
+    "dunkel",
+    "hitze",
+    "boden",
+    "stoerlaerm"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "foerdern",
+     "ausfuehrung": "stetigfoerderer",
+     "material": [
+      "plattenware"
+     ]
+    },
+    {
+     "vorgang": "maschine_bedienen",
+     "ausfuehrung": "vollautomat",
+     "material": [
+      "plattenware",
+      "lack"
+     ]
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "lack",
+      "daempfe_loesemittel"
+     ]
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "loesemittel"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Platten kommen vom Stapler",
+   "fehlt": "Kein Schritt für das Anliefern; Stapler wird nicht von der Person gefahren"
+  },
+  {
+   "text": "Die Lüftung im Raum summt laut, das Fenster ist zu",
+   "fehlt": "Umgebung Lärm durch Raumlüftung ohne eigene Maschine; stoerlaerm nur als Näherung"
+  },
+  {
+   "text": "Die Halle ist warm durch den Trockner",
+   "fehlt": "Umgebung Wärme durch Trockner ohne Hitze-Angabe; hitze als Näherung"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Gereinigt wird die Anlage am Schichtende mit einem Lappen und einem Lösemittel aus einer Flasche ohne Beschriftung",
+   "art": "stoff_lagerung",
+   "gegenstand": "Flasche mit Lösemittel"
+  },
+  {
+   "text": "Wenn eine Platte klemmt, zieht man sie mit einem Haken heraus, während die Walzen noch langsam weiterlaufen",
+   "art": "arbeitsweise",
+   "gegenstand": "Eingreifen an laufenden Walzen"
+  },
+  {
+   "text": "Bei Dunkelheit leuchten nur einzelne Lampen über der Anlage, der Gang ist im Schatten",
+   "art": "beleuchtung",
+   "gegenstand": "Beleuchtung an der Anlage"
+  },
+  {
+   "text": "auf dem Boden liegen Folienreste und Kunststoffstreifen",
+   "art": "weg_boden",
+   "gegenstand": "Boden an der Anlage"
+  },
+  {
+   "text": "Über ein Funkgerät ist die Leitstelle erreichbar, es rauscht oft; niemand ist in Rufweite, wenn etwas passiert",
+   "art": "notfall",
+   "gegenstand": "Notruf bei Alleinarbeit in der Nacht"
+  },
+  {
+   "text": "Beim Nachfüllen riecht es stark",
+   "art": "lueftung",
+   "gegenstand": "Nebenraum beim Lack-Nachfüllen"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Platten ... werden auf ein Förderband gelegt",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "dann laufen sie durch eine Walzenstation und durch einen Trockner. Die Anlage läuft automatisch",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "bei Störungen greift man von Hand ein: Wenn eine Platte klemmt, zieht man sie mit einem Haken heraus",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Der Lack kommt aus Gebinden, die im Nebenraum stehen, beim Nachfüllen riecht es stark",
+   "sicher": false
+  },
+  {
+   "schritt": 5,
+   "stelle": "Gereinigt wird die Anlage am Schichtende mit einem Lappen und einem Lösemittel",
+   "sicher": true
+  }
+ ]
+}

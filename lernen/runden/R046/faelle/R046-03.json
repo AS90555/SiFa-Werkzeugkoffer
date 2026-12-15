@@ -1,0 +1,28 @@
+{"id":"R046-03","name":"R046-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Verpacken und Verladen der Treppenwangen","bereich":"Versandbereich Treppenbau","personen":2,"umgebung":["halle","fahrverkehr","kalt","nasser_boden","boden","zeitdruck","zwangshaltung"],"angaben":{"hartholz":true},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["treppenteil"]},
+   {"vorgang":"verpacken","ausfuehrung":"von_hand","material":["treppenteil","packmittel"]},
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":["palette_gestapelt"]},
+   {"vorgang":"ladung_sichern","ausfuehrung":"von_hand","material":["treppenteil"]}
+  ]}],
+ "wuensche":[
+  {"text":"je Stück bis gut dreißig Kilo","fehlt":"genaue Last je Griff und Griffe je Stunde nicht genannt, deshalb keine Angabe eingetragen"},
+  {"text":"Die Wangen sind aus Buche oder Fichte","fehlt":"Angabe Hartholz gilt nur teilweise (Buche ja, Fichte nein); als wahr eingetragen, bitte prüfen"},
+  {"text":"Ein Stapler bringt die Paletten","fehlt":"Antrieb des Staplers nicht genannt; Inhalt der Paletten unklar"}
+ ],
+ "maengel":[
+  {"text":"Die Fahrwege sind mit gelber Farbe auf dem Boden markiert, die Farbe ist aber stark abgetreten","art":"organisation","gegenstand":"Kennzeichnung der Fahrwege"},
+  {"text":"Der Hallenboden ist an der Rampe nass und mit Sägemehl bedeckt","art":"weg_boden","gegenstand":"Hallenboden an der Rampe"},
+  {"text":"Die Holzstaubabsaugung hat einen Schlauch, der nur zur Hälfte angeschlossen ist","art":"lueftung","gegenstand":"Holzstaubabsaugung"},
+  {"text":"jetzt entscheidet jeder selbst, wie die Ladung gesichert wird","art":"organisation","gegenstand":"Ladungssicherung ohne Zuständigen"},
+  {"text":"Die Gurte liegen lose auf der Rampe","art":"weg_boden","gegenstand":"Gurte auf der Rampe"},
+  {"text":"er fährt dabei sehr nah an den Arbeitsplätzen vorbei","art":"arbeitsweise","gegenstand":"Stapler nahe an den Arbeitsplätzen"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Teile werden von Hand vom Tisch gehoben","sicher":true},
+  {"schritt":2,"stelle":"mit Stretchfolie umwickelt und mit Kantenschutz aus Pappe versehen","sicher":true},
+  {"schritt":3,"stelle":"Ein Stapler bringt die Paletten","sicher":false},
+  {"schritt":4,"stelle":"jeder selbst, wie die Ladung gesichert wird. Die Gurte","sicher":false}
+ ]}

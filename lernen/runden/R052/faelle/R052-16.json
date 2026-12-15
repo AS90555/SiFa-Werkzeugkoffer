@@ -1,0 +1,19 @@
+{"id":"R052-16","name":"R052-16","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Brecheranlage Altholz","bereich":"Altholzaufbereitung, Brecheranlage","personen":1,
+  "umgebung":["laerm_umgebung","fahrverkehr"],"angaben":{},
+  "schritte":[
+   {"vorgang":"zerkleinern","ausfuehrung":"zerkleinerer","material":["restholz","holzstaub"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Eine Person beschickt die Anlage mit dem Radlader, der Altholz in den Einzugstrichter schiebt","fehlt":"Ausführung Radlader; Schritt Beschicken weggelassen"},
+  {"text":"Holz mit Nägeln, Schrauben, Farbe und Lack","fehlt":"Material Altholz mit Fremdteilen und Beschichtung"},
+  {"text":"Der Staub ist überall, er hängt in der Halle wie Nebel","fehlt":"Umgebung Staub in der Halle"}],
+ "maengel":[
+  {"text":"Der Einzugstrichter hat an der Seite keine Abdeckung, dort kann man hinfassen","art":"schutzeinrichtung","gegenstand":"Einzugstrichter"},
+  {"text":"die Not-Aus-Taste ist mit einem Kabelbinder überbrückt","art":"schutzeinrichtung","gegenstand":"Not-Aus-Taste"},
+  {"text":"Der Radlader fährt rückwärts zwischen Lagerbereich und Anlage, dort ist Verkehr mit Fußgängern","art":"arbeitsweise","gegenstand":"Radlader rückwärts bei Fußgängern"},
+  {"text":"Ein Kollege hat eine Staubmaske um, die nicht richtig sitzt","art":"psa","gegenstand":"Staubmaske"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Brecher ist ein großer Kasten mit rotierender Walze und läuft den ganzen Schichtbetrieb durch","sicher":true},
+  {"schritt":2,"stelle":"Gereinigt wird der Boden am Ende der Schicht mit dem Schieber","sicher":true}]}

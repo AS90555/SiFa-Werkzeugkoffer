@@ -1,0 +1,16 @@
+{"paket":"P1","pruefer":"B","eintraege":[
+ {"id":"R197","aussagen":[
+  {"id":"R197-M1","urteil":"gedeckt","belege":[
+   {"datei":"ASR/ASR-A1-5.txt","stelle":"Abschnitt 6 Absatz 1, Hinweis 2","zitat":"Die ermittelten Teilbereiche sind dann dementsprechend dauerhaft oder temporär (z. B. mit Matten, Roste) auszurüsten."},
+   {"datei":"Gesetze-Verordnungen/ArbStaettV.txt","stelle":"Anhang 1.5 Absatz 2","zitat":"Sie müssen gegen Verrutschen gesichert, tragfähig, trittsicher und rutschhemmend sein."}]},
+  {"id":"R197-M2","urteil":"gedeckt","belege":[
+   {"datei":"ASR/ASR-A1-5.txt","stelle":"Abschnitt 4 Absatz 13","zitat":"Fußbodenstellen, an denen sich die Gefahr des Stolperns oder Ausrutschens technisch nicht vermeiden lässt"},
+   {"datei":"ASR/ASR-A1-5.txt","stelle":"Abschnitt 6 Absatz 4","zitat":"Fußböden in Arbeitsräumen und -bereichen sind entsprechend der zu erwartenden betrieblichen Beaufschlagung mit gleitfördernden Stoffen erforderlichenfalls mit der Möglichkeit einer Ableitung auszurüsten."}]},
+  {"id":"R197-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ASR A1.5 und ArbStaettV sowie im ganzen Textordner nach Sicherheitsschuh, Fußschutz, Schuhwerk, rutschhemmende Schuhe. ASR A1.5 nennt Schuhwerk nur bei der Auswahl der Bewertungsgruppe des Bodens. Rutschhemmende Sicherheitsschuhe als Maßnahme werden nicht verlangt. Auch die Rangfolge spricht dagegen: Rutschgefahren sind vorrangig durch geeignete Fußböden zu vermeiden."}],
+  "vorschlag":"M3 nur mit einer Quelle zur persönlichen Schutzausrüstung (z. B. DGUV-Regel Fußschutz) als Empfehlung belegen oder streichen."}
+ ,
+ {"id":"R198","aussagen":[
+  {"id":"R198-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht im Arbeitsschutzgesetz nach Abfall, brennbar, Brand, Behälter, Späne: nichts außer Brandbekämpfung (§ 10). Im Textordner steht die Forderung nach nicht brennbaren, verschließbaren Behältern nur in DGUV-Regel 109-009 (Fahrzeuginstandhaltung) und TRGS 500 (Putzlappen), nicht für Abfall neben heißen Anlagen. Der Teil 'nicht neben heißen Teilen abstellen' wurde nirgends gefunden."},
+  {"id":"R198-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht im Arbeitsschutzgesetz und im ganzen Textordner nach regelmäßigem Leeren und Abfall über Nacht. Gefunden nur DGUV-Regel 100-500 (brandgefährdende Staubansammlungen in Sammelbehältern an Maschinen mindestens arbeitstäglich beseitigen), das gilt für Staub, nicht für Abfall oder heiße Späne. Das Arbeitsschutzgesetz regelt den Punkt nicht."}],
+  "vorschlag":"Quelle ändern: Für M1 teilweise DGUV-Regel 109-009 Nr. 11.10.5 ('für brennbare Abfälle müssen verschließbare, nicht brennbare Behälter vorhanden sein') und für M2 nur nach Prüfung DGUV-Regel 100-500 Abschnitt 3.1 für Staub; 'nicht neben heißen Teilen' ohne Fundstelle belassen oder streichen. M1 teilen."}
+]}

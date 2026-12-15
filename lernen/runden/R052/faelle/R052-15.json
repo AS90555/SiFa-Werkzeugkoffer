@@ -1,0 +1,23 @@
+{"id":"R052-15","name":"R052-15","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Schlammgrube","bereich":"Schlammgrube neben der Nassschleiferei","personen":2,
+  "umgebung":["bodenoeffnung","dunkel","nasser_boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Der Schlamm ist grau, dickflüssig und riecht nach Öl und Kühlmittel","fehlt":"Material Schlamm aus Schleifbetrieb, Stoff nicht sicher benannt"},
+  {"text":"Zum Räumen steigt einer über eine Leiter an den Rand","fehlt":"Unklar, ob jemand in die Grube einsteigt; Angabe Einstieg nicht gesetzt"},
+  {"text":"Nach dem Räumen wird das Wasser abgepumpt","fehlt":"Vorgang Abpumpen"}],
+ "maengel":[
+  {"text":"Der Rost ist an zwei Stellen eingedrückt und mit einer Holzplatte abgedeckt","art":"absturzsicherung","gegenstand":"Gitterrost über der Grube"},
+  {"text":"Die Schaufel hängt an einer Kette und schwingt über den Rand","art":"arbeitsweise","gegenstand":"schwingende Greifschaufel"},
+  {"text":"Am Rand ist es glatt, weil überall Schlamm tropft","art":"weg_boden","gegenstand":"Rand der Grube"},
+  {"text":"Die Lampe über der Grube ist defekt, deshalb ist es dunkel","art":"beleuchtung","gegenstand":"Lampe über der Grube"},
+  {"text":"die Handschuhe liegen im Spind, weil sie zu schnell durchweichen","art":"psa","gegenstand":"Handschuhe"},
+  {"text":"die Leiter wird selten geprüft","art":"organisation","gegenstand":"Leiter"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"schiebt den Schlamm mit einer Schaufel zur Mitte","sicher":true},
+  {"schritt":2,"stelle":"bedient von oben eine Greifschaufel am Kranarm, die den Schlamm aus der Grube zieht","sicher":false},
+  {"schritt":3,"stelle":"der Boden wird mit dem Schlauch gereinigt","sicher":true}]}

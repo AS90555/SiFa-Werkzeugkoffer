@@ -1,0 +1,88 @@
+{
+ "id": "R055-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heißes Heizelement mit 220 Grad; hitzebeständige Handschuhe passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Kabel in der Pfütze; Maßnahmen gegen Nässe und beschädigte Leitungen passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Verschüttung oder Absturz durch nachrutschende Grubenwand oder Böschung",
+   "grund": "Verbau nur einseitig vollständig; Verbau und Prüfung der Grube passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Einheben der Rohrstangen mit dem Minibagger; Maßnahmen zur Last passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Reinigungsalkohol nahe dem heißen Element; Zündquellen fernhalten, Feuerlöscher passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "grund": "Sonne ohne Schatten im Hochsommer; Schutz gegen Witterung passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "80 kg schwere Stangen werden von Hand auf die Bohlen gelegt."
+  },
+  {
+   "gefaehrdung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "urteil": "berechtigt",
+   "grund": "Rohrenden werden mit Reinigungsalkohol abgewischt."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Pfütze am Grabenboden, Arbeit auf einer Leiter im Graben."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Verbau nur auf einer Seite vollständig."
+  },
+  {
+   "gefaehrdung": "Im Brandfall sind Fluchtweg oder Löschmittel nicht erreichbar",
+   "urteil": "berechtigt",
+   "grund": "Feuerlöscher steht oben am Bagger, nicht im Graben."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keinen Lärm."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Schweißrauch",
+   "urteil": "unbegruendet",
+   "grund": "Heizelementschweißen ohne Lichtbogen, kein Rauch genannt."
+  },
+  {
+   "gefaehrdung": "Augen- und Hautschaden durch optische Strahlung",
+   "urteil": "unbegruendet",
+   "grund": "Kein Lichtbogen im Protokoll."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "unbegruendet",
+   "grund": "Kein Anlass im Protokoll."
+  }
+ ]
+}

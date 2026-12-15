@@ -1,0 +1,33 @@
+{"runde": "R048",
+ "merkmale": [{"id": "m.holz_impraegniert", "name": "Holz mit anhaftendem Holzschutzmittel (druckimprägniert), Hautkontakt beim Anfassen"}],
+ "gefaehrdungen": [],
+ "stammdaten": [
+  {"typ": "material", "id": "kunststoffstaub", "name": "Kunststoffstaub, Staubreste und Staubablagerungen von zerkleinertem Kunststoff", "merkmale": ["m.staub", "m.staub_ablagerung"],
+   "anlass": [{"kennung": "R048-03", "stelle": "auf den Trägern liegt Staub"}]},
+  {"typ": "material", "id": "holz_impraegniert", "name": "Druckimprägniertes Holz, Pfosten oder Kantel mit anhaftendem Holzschutzmittel", "merkmale": ["m.holz", "m.langgut", "m.splitternd", "m.holz_impraegniert"],
+   "anlass": [{"kennung": "R048-08", "stelle": "an den Händen bleibt es hängen"}]},
+  {"typ": "material", "id": "chlorloesung", "name": "Chlorlösung, Chlorreiniger zum Desinfizieren von Behältern", "merkmale": ["m.gefahrstoff", "m.reiniger"],
+   "anlass": [{"kennung": "R048-06", "stelle": "die Lösung steht in einem Kanister"}]}
+ ],
+ "woerter": [
+  {"worte": ["kunststoffstaub", "mahlgutstaub", "staubreste"], "material": ["kunststoffstaub"]},
+  {"worte": ["druckimprägniert", "kesseldruckimprägniert", "druckimprägnierte"], "material": ["holz_impraegniert"]},
+  {"worte": ["chlorlösung", "chlorreiniger"], "material": ["chlorloesung"]},
+  {"worte": ["sägemehl"], "material": ["holzstaub"]}
+ ],
+ "regeln": [
+  {"name": "Druckimprägniertes Holz: Hautkontakt mit Holzschutzmittel", "wenn": "m.holz_impraegniert", "entsteht": "Das Holzschutzmittel haftet an der Oberfläche und gelangt beim Anfassen auf Hände und Haut",
+   "gefaehrdung": "g-haut-augen",
+   "massnahmen": [
+    {"art": "T", "text": "Holz möglichst mit Hebezeug, Greifer oder Zange statt mit bloßer Hand umsetzen"},
+    {"art": "O", "text": "Angaben des Herstellers und das Sicherheitsdatenblatt des Holzschutzmittels beachten und die Beschäftigten darüber unterweisen; vor Pausen Hände waschen"},
+    {"art": "P", "text": "Dichte Schutzhandschuhe, die zum Holzschutzmittel passen, und Kleidung mit langen Ärmeln tragen"}],
+   "quellen": ["gefstoffv", "trgs-401"],
+   "anlass": [{"kennung": "R031-11", "stelle": "an den Händen bleibt es kleben"}, {"kennung": "R048-08", "stelle": "an den Händen bleibt es hängen"}]}
+ ],
+ "nicht_aufgenommen": [
+  {"thema": "Absturz von der feuchten, glatten Ladefläche beim Verladen", "grund": "Einzelfall", "anlass": [{"kennung": "R048-08", "stelle": "sie sind feucht und glatt"}]},
+  {"thema": "Absturz beim Auf- und Absteigen auf der Steigleiter in den unterirdischen Behälterraum", "grund": "Wort und Regel für Leiter und Behälter sind vorhanden; Lücke liegt im Maßnahmentext, nicht in den Stammdaten", "anlass": [{"kennung": "R048-06", "stelle": "über eine Steigleiter zu erreichen"}]},
+  {"thema": "Verrutschender Pfostenstapel auf der Ladefläche, Holzkeile fehlen", "grund": "Einzelfall", "anlass": [{"kennung": "R048-08", "stelle": "Keile fehlen aber teils"}]}
+ ],
+ "erledigt": ["Hautkontakt mit kesseldruckimprägniertem Holz"]}

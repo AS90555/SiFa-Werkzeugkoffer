@@ -1,0 +1,21 @@
+{"id":"R055-07","name":"R055-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Profilieranlage, Coilwechsel","bereich":"Halle, Profilieranlage","personen":2,"umgebung":["halle","laerm_umgebung","boden"],"angaben":{"last_kg":1500},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["bandstahl"]},
+   {"vorgang":"band_loesen","ausfuehrung":"von_hand","material":["bandstahl"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","bandstahl"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Das Coil liegt auf einem Haspel, der mit einem Hallenkran angeliefert wird","fehlt":"Haspel als Material oder Ausführung fehlt; Coil als Bandstahl angenähert"},
+  {"text":"mit einer Schere, die am Bügel hängt","fehlt":"Ausführung 'Schere am Bügel' fehlt; von_hand angenähert"},
+  {"text":"die Anlage läuft dabei auf Schleichgang","fehlt":"Angabe oder Umgebung 'Eingriff in laufende Walzen im Schleichgang' fehlt"},
+  {"text":"Der Kranführer ist per Funk verbunden","fehlt":"Verständigung per Funk als Umgebung oder Angabe nicht vorhanden"}],
+ "maengel":[
+  {"text":"Die Abdeckung der Walzen ist an einer Stelle abgenommen und liegt daneben auf dem Boden","art":"schutzeinrichtung","gegenstand":"Abdeckung der Walzen der Profilieranlage"},
+  {"text":"der Boden ist ölig an der Stelle, wo das Coil abgelegt wird","art":"weg_boden","gegenstand":"Boden an der Coil-Ablage"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"liegt auf einem Haspel, der mit einem Hallenkran angeliefert wird","sicher":false},
+  {"schritt":2,"stelle":"Das alte Coil wird abgebunden, mit einer Schere, die am Bügel hängt","sicher":false},
+  {"schritt":3,"stelle":"das Blechende wird mit der Hand in die Einlaufführung eingefädelt, man muss zwischen die Walzen greifen","sicher":false},
+  {"schritt":4,"stelle":"gereinigt wird mit Druckluft und Besen","sicher":false}]}

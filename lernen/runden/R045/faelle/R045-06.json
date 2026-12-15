@@ -1,0 +1,23 @@
+{"id":"R045-06","name":"R045-06","betrieb":{},"angaben":{},"stoffe":[],
+ "stationen":[{"nr":1,"name":"Silo, Inspektion innen","bereich":"Lagerbehälter","personen":2,"umgebung":["silo","enger_durchstieg","stickig"],"angaben":{"einstieg":true},
+  "schritte":[
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":[]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Restschüttgut, das sich an den Wänden angesetzt hat","fehlt":"Material Schüttgut oder Staub aus Silo"},
+  {"text":"Der Korb für das Hebezeug ist nicht im Einsatz; eine Person bleibt oben","fehlt":"Vorgang Sichern oder Retten bei Behältereinstieg"}],
+ "maengel":[
+  {"text":"die Sprossen sind rostig und der Rückenschutz fehlt ganz","art":"absturzsicherung","gegenstand":"Steigleiter"},
+  {"text":"Eine Funkverbindung gibt es nicht","art":"notfall","gegenstand":"Verbindung zur Person im Behälter"},
+  {"text":"Eine Lampe hängt an einem Kabel, das über den Deckel läuft","art":"elektrik","gegenstand":"Lampe und Kabel"},
+  {"text":"Eine Lüftung gibt es nicht, der Deckel wird mit einem Holzkeil offen gehalten","art":"lueftung","gegenstand":"Silo"},
+  {"text":"Vor dem Einstieg wird nicht gemessen","art":"arbeitsweise","gegenstand":"Einstieg ohne Messung der Atmosphäre"},
+  {"text":"Der Atemschutz liegt im Auto auf dem Parkplatz","art":"psa","gegenstand":"Atemschutz"},
+  {"text":"Zum Abblasen der Wände liegt eine Druckluftpistole am Eingang, die benutzt man, wenn man etwas Staub sieht","art":"arbeitsweise","gegenstand":"Abblasen mit Druckluftpistole"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Einstieg führt über eine Steigleiter an der Außenseite nach oben","sicher":true},
+  {"schritt":2,"stelle":"Der Behälter soll heute zur Inspektion innen angesehen werden","sicher":true},
+  {"schritt":3,"stelle":"Zum Abblasen der Wände liegt eine Druckluftpistole am Eingang","sicher":true},
+  {"schritt":4,"stelle":"nur die Leiter wird abgewischt","sicher":false}]}

@@ -1,0 +1,32 @@
+{"id":"R047-05","name":"R047-05","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Kühlschmiermittel","material":"kuehlschmierstoff","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Dornbiegemaschine","bereich":"Rohrbiegerei, Kaltbiegen","personen":2,
+  "umgebung":["halle","taktarbeit","boden","kalt","dunkel"],"angaben":{"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["stahlprofil"]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["stahlprofil"]},
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["stahlprofil"]},
+   {"vorgang":"umformen","ausfuehrung":"halbautomat","material":["stahlprofil","metallspaene"]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["kuehlschmierstoff"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage"]}
+  ]}],
+ "wuensche":[
+  {"text":"Der Biegearm drückt mit einer Kraft, die man an der Anzeige kaum ablesen kann.","fehlt":"Keine Angabe zur Biegekraft; hydraulischer Antrieb nicht als eigene Ausführung vorhanden"},
+  {"text":"Der Geruch ist deutlich.","fehlt":"Material für Geruch oder Dämpfe von Kühlschmiermittel ist nicht eindeutig genannt"},
+  {"text":"Gereinigt wird am Wochenende durch die Instandhaltung.","fehlt":"Kein Vorgang beschrieben, was beim Reinigen getan wird; kein Schritt angelegt"},
+  {"text":"Rüsten macht der Meister, wenn sich das Werkzeug ändert.","fehlt":"Nur der Werkzeugwechsel ist genannt, keine Einzelheiten; Zuordnung unsicher"}
+ ],
+ "maengel":[
+  {"text":"An der Austragseite fehlt eine Schutzhaube","art":"schutzeinrichtung","gegenstand":"Schutzhaube an der Austragseite der Dornbiegemaschine"},
+  {"text":"dort greift man zwischendurch hin, um Späne vom Rohr zu nehmen","art":"arbeitsweise","gegenstand":"Eingreifen an der Austragseite"},
+  {"text":"Auf dem Boden liegen Späne und Kühlschmiermittel","art":"weg_boden","gegenstand":"Boden an der Maschine"},
+  {"text":"Die Beleuchtung an der Maschine ist eher schwach.","art":"beleuchtung","gegenstand":"Beleuchtung an der Maschine"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"eine Helferin, die das Material anreicht und die fertigen Bögen abnimmt","sicher":true},
+  {"schritt":2,"stelle":"Schwere Stangen hebt man mit einem Kran über dem Platz an","sicher":true},
+  {"schritt":3,"stelle":"legt das Rohr zwischen Biegeform und Dorn ein, spannt es ein","sicher":true},
+  {"schritt":4,"stelle":"startet den Biegevorgang über eine hydraulische Anlage","sicher":false},
+  {"schritt":5,"stelle":"Das Schmiermittel wird im Tank nachgefüllt.","sicher":true},
+  {"schritt":6,"stelle":"Rüsten macht der Meister, wenn sich das Werkzeug ändert.","sicher":false}
+ ]}

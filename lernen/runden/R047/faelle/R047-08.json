@@ -1,0 +1,31 @@
+{"id":"R047-08","name":"R047-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Demontagetisch Leuchten","bereich":"Elektroschrott, Demontage von Leuchten und Lampen","personen":2,
+  "umgebung":["werkstatt","zwangshaltung","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"verschrauben","ausfuehrung":"von_hand","material":["blech"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["blech"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["blech"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"zieht sie die Kabel aus den Klemmen und trennt das Vorschaltgerät vom Blechgehäuse","fehlt":"Kein Vorgang Demontieren; Schritt nicht angelegt"},
+  {"text":"Leuchtstoffröhren ... dabei bricht gelegentlich Glas","fehlt":"Kein Material für Leuchtstoffröhren, Glasbruch und mögliche Inhaltsstoffe"},
+  {"text":"man weiß dann nicht, ob ein Kondensator noch geladen ist","fehlt":"Kein Material für Vorschaltgerät mit Kondensator, Restladung"},
+  {"text":"Am Arbeitsplatz liegt Glas und Staub.","fehlt":"Kein Material für Glasscherben und Staub aus der Demontage"},
+  {"text":"In einer Schicht sind es viele Leuchten.","fehlt":"Keine genaue Zahl, deshalb keine Angabe eingetragen"}
+ ],
+ "maengel":[
+  {"text":"Ein Teil der Vorschaltgeräte hat kein Typenschild mehr","art":"organisation","gegenstand":"Kennzeichnung der Vorschaltgeräte"},
+  {"text":"Der Tisch ist zu niedrig, man arbeitet gebeugt.","art":"einrichtung","gegenstand":"Tischhöhe"},
+  {"text":"Am Arbeitsplatz liegt Glas und Staub.","art":"weg_boden","gegenstand":"Arbeitsplatz"},
+  {"text":"der Boden ist dann nicht ganz sauber","art":"weg_boden","gegenstand":"Boden nach dem Kehren"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"schraubt mit der Hand ... die Abdeckungen ab","sicher":true},
+  {"schritt":2,"stelle":"mit einem Akkuschrauber die Abdeckungen ab","sicher":true},
+  {"schritt":3,"stelle":"Die Röhren werden von Hand aus den Fassungen gedreht und in einen Behälter gelegt","sicher":true},
+  {"schritt":4,"stelle":"Die Blechteile werden zum Container gebracht, sie haben scharfe Kanten.","sicher":true},
+  {"schritt":5,"stelle":"Gereinigt wird mit dem Besen am Schichtende","sicher":true}
+ ]}

@@ -1,0 +1,25 @@
+{"id":"R044-05","name":"R044-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Kranbahnbühne an der Brüstung","bereich":"Stahlbauhalle","personen":2,"umgebung":["halle","funkenflug","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["stahlprofil","prozessrauch"]},
+   {"vorgang":"trennschleifen","ausfuehrung":"handmaschine","material":["stahlprofil"]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Bühne liegt rund acht Meter über dem Hallenboden, gearbeitet wird an der Brüstung","fehlt":"Arbeiten in der Höhe an einer Bühne mit Gitterrost; der Vorgang „Arbeiten in der Höhe“ meint Decke, Dach oder Tor"},
+  {"text":"Am Haken hängt ein Hebezeug, eine Schlinge mit Last liegt auf dem Rost, und er wartet, bis der Kranführer sie abnimmt","fehlt":"Kranarbeit durch Dritte neben dem Arbeitsplatz; Last und eigener Vorgang des Kollegen unklar, Schritt weggelassen"},
+  {"text":"Das Material wird mit einem Hubwagen angeliefert","fehlt":"Material der Lieferung unbekannt; Schritt Ziehen und Schieben ohne Material weggelassen"},
+  {"text":"Gerüstet und gereinigt wird von den Mitarbeitern selbst","fehlt":"Kein Vorgang beschrieben, kein Schritt"},
+  {"text":"Unter dem Gitterrost steht ein Stapel Stahlträger, daneben liegen Paletten; Funken fliegen über den Rost","fehlt":"Gefährdung von Personen und Lagergut unter der Bühne durch herabfallende Teile und Funken"},
+  {"text":"Der Kran fährt über uns, man hört das Rattern der Laufkatze","fehlt":"Kran über dem Arbeitsplatz, kein Lärm ausdrücklich genannt"}
+ ],
+ "maengel":[
+  {"text":"an einigen Stellen fehlen die Fußleisten","art":"absturzsicherung","gegenstand":"Fußleisten am Geländer der Kranbahnbühne"},
+  {"text":"Die Leiter von unten hat keinen Sicherungskorb","art":"absturzsicherung","gegenstand":"Leiter zur Bühne"},
+  {"text":"Die Schweißerei passiert ohne Absaugung, der Rauch zieht nach oben in die Halle","art":"lueftung","gegenstand":"Absaugung beim Schweißen"},
+  {"text":"die Stiefel stehen im Öl am Rand","art":"weg_boden","gegenstand":"Öl auf der Bühne"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Kollege schweißt eine neue Halterung an das Geländer. Er arbeitet mit einem Handschweißgerät, Elektrode und Lichtbogen","sicher":true},
+  {"schritt":2,"stelle":"Nach dem Schweißen wird mit einer Schleifmaschine nachgearbeitet, dabei fliegen die Funken über den Rost","sicher":false}
+ ]}

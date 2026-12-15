@@ -1,0 +1,98 @@
+{
+ "id": "R046-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schnitt- und Stichverletzung",
+   "grund": "Scharfe Späne und Schnittschutzhandschuhe passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Mangel Kopf unter der Kippkante ist derselbe Anlass; sichere Arbeitsweise festlegen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Öl auf den Stufen, Maßnahmen zum Beseitigen von Verunreinigungen passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "grund": "Ölnebel beim Nachblasen mit Absaugung und Hautschutz abgedeckt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "grund": "Wagen über ansteigenden Boden schieben, Maßnahmen passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Ausgefallenes Leuchtmittel, Leuchten instand setzen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "typisch",
+   "grund": "Bearbeitungszentrum, Bediener rüstet die Werkzeuge selbst."
+  },
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Lärm wird im Protokoll nicht genannt."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Instandhaltung reinigt die Förderschnecke, Bediener rüstet."
+  },
+  {
+   "gefaehrdung": "Schwebende Last fällt herab",
+   "urteil": "unbegruendet",
+   "grund": "Kein Hebezeug im Protokoll, nur ein Rollwagen."
+  },
+  {
+   "gefaehrdung": "Einzug von Hand oder Arm",
+   "urteil": "typisch",
+   "grund": "Förderschnecke wird gereinigt, typische Einzugsstelle."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "typisch",
+   "grund": "Nachblasen mit Druckluft wirbelt Späne und Nebel auf."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "unbegruendet",
+   "grund": "Kein Rauch oder Dampf aus einem Verfahren genannt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Maschine, Unterweisung und Betriebsanweisung sind zu prüfen."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Rollwagen wird von Hand über zehn Meter geschoben."
+  },
+  {
+   "gefaehrdung": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "urteil": "berechtigt",
+   "grund": "Der Deckel ist nicht gesichert und hängt schief."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Schutzhandschuhe hängen am Eingang, werden aber nicht getragen."
+  }
+ ]
+}

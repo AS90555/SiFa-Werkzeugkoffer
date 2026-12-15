@@ -1,0 +1,74 @@
+{
+ "id": "R045-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Leiterarbeit am Regal, Maßnahmen zur Leiter passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Folienreste am Boden, Maßnahme Verunreinigungen beseitigen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Steckdosenleiste am Boden, Mangel gleicher Anlass."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Fasern der Mineralwolle auf Haut und Augen, Hautschutz und Handschuhe passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Bitumengeruch bei nur Rolltor-Lüftung, Mangel gleicher Anlass."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Ausgefallene Lampen, Instandsetzung passt."
+  },
+  {
+   "nr": 7,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Heben und Tragen der 30-kg-Rollen wird nicht genannt, nur Ziehen und Schieben."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "berechtigt",
+   "grund": "Mineralwolle wird mit Cuttermesser zugeschnitten."
+  },
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "unbegruendet",
+   "grund": "Nur Handhubwagen genannt, kein Fahrzeugverkehr."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "berechtigt",
+   "grund": "Schwere Rollen auf Paletten bis fast unter die Decke gestapelt."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "urteil": "typisch",
+   "grund": "Rollen werden mit dem Hubwagen bewegt."
+  },
+  {
+   "gefaehrdung": "Stapel, Wagen oder Paket kippt",
+   "urteil": "berechtigt",
+   "grund": "Paletten sind bis fast unter die Decke gestapelt."
+  }
+ ]
+}

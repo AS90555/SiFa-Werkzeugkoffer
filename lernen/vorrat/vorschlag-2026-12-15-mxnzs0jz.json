@@ -1,0 +1,486 @@
+{
+ "auftraege": [
+  {
+   "gruppe": "t07",
+   "branche": "Kunststoff, Elektroteile",
+   "bereich": "Trennen der Angussreste an der Stanzvorrichtung neben der Spritzgießmaschine",
+   "faktoren": [
+    1
+   ],
+   "thema": "Abtrennen des Angussrests mit dem Stanzwerkzeug: Schneiden oder Quetschen der Hände"
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Spiralfederfertigung",
+   "bereich": "Drahtführung und Werkzeugeinstellung am Torsionsfederautomaten",
+   "faktoren": [
+    1
+   ],
+   "thema": "Erfassen der Hände an Drahtführung und Werkzeug eines Federwindeautomaten"
+  },
+  {
+   "gruppe": "t04",
+   "branche": "Kfz, Prüfdienst",
+   "bereich": "Bremsenprüfung auf dem Rollenprüfstand mit Gurtsicherung",
+   "faktoren": [
+    1,
+    11
+   ],
+   "thema": "Wegrollen eines Fahrzeugs auf dem Rollenprüfstand bei versagender Gurtsicherung"
+  },
+  {
+   "gruppe": "t01",
+   "branche": "Metall, Fassadenreinigung",
+   "bereich": "Arbeiten vom Korb der Hubarbeitsbühne an der Gebäudehülle",
+   "faktoren": [
+    1,
+    11
+   ],
+   "thema": "Herabfallendes Werkzeug aus dem Korb auf Passanten"
+  },
+  {
+   "gruppe": "t08",
+   "branche": "Metall, Seilbahntechnik",
+   "bereich": "Umsetzen von Drahtseilrollen im Lager",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": "Kippende schwere Drahtrolle quetscht Füße oder Hände"
+  },
+  {
+   "gruppe": "t02",
+   "branche": "Holz, Gartenmöbelhandel",
+   "bereich": "Umsetzen von Palettenware im Hof mit dem Gabelhubwagen",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": "Gabelhubwagen ohne Angabe zum Antrieb"
+  },
+  {
+   "gruppe": "t05",
+   "branche": "Metall, Kläranlagenwartung",
+   "bereich": "Einstieg in den Pumpenschacht zur Inspektion",
+   "faktoren": [
+    3,
+    11
+   ],
+   "thema": "Fehlende Rettungsausrüstung beim Behältereinstieg"
+  },
+  {
+   "gruppe": "t06",
+   "branche": "Metall, Brunnenbau",
+   "bereich": "Reinigen von Schächten mit Handkurbel und Eimer",
+   "faktoren": [
+    9
+   ],
+   "thema": "Handkurbel und Schlammkübel überlasten Schultern und Rücken"
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Metall, Elektroinstallation",
+   "bereich": "Kabelkonfektion mit dem Seitenschneider an der Werkbank",
+   "faktoren": [
+    1
+   ],
+   "thema": "Seitenschneider von Hand: Schnitt an Drahtenden"
+  },
+  {
+   "gruppe": "t03",
+   "branche": "Holz, Fotoatelier-Ausbau",
+   "bereich": "Lager der Entwicklerchemikalien in Kanistern am Nebenraum",
+   "faktoren": [
+    3
+   ],
+   "thema": "Chemikalien in Kanistern an der Dunkelkammer"
+  },
+  {
+   "gruppe": "t07",
+   "branche": "Kunststoff, Autoinnenraum",
+   "bereich": "Entnahme von Spritzlingen am Werkzeug mit Greifzange",
+   "faktoren": [
+    1
+   ],
+   "thema": "Quetschen der Hand beim Entnehmen von Angüssen am Spritzgießwerkzeug"
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Tankbau",
+   "bereich": "Drehen und Abstützen von Zylinderschüssen auf Böcken",
+   "faktoren": [
+    1
+   ],
+   "thema": "Kippen eines Behälters auf Böcken"
+  },
+  {
+   "gruppe": "t04",
+   "branche": "Metall, Tankstellenwartung",
+   "bereich": "Notdienst bei Nacht an einer Zapfanlage",
+   "faktoren": [
+    10,
+    11
+   ],
+   "thema": "Alleinarbeit bei Nacht und Störung: psychischer Druck"
+  },
+  {
+   "gruppe": "t01",
+   "branche": "Holz, Gastronomieausbau",
+   "bereich": "Austausch von Backofenteilen in der Küche des Kunden",
+   "faktoren": [
+    6
+   ],
+   "thema": "Verbrennen an warmer Ofentür"
+  },
+  {
+   "gruppe": "t08",
+   "branche": "Holz, Gartenbau-Zubehör",
+   "bereich": "Pfostenlöcher setzen mit dem Motorbohrer im Hang",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": "Rückschlag eines motorbetriebenen Erdbohrers"
+  },
+  {
+   "gruppe": "t05",
+   "branche": "Metall, Lüftungswartung",
+   "bereich": "Filterwechsel hinter der Revisionsklappe im Technikraum",
+   "faktoren": [
+    1,
+    2
+   ],
+   "thema": "Revisionsklappe nur mit Schrauben gehalten, ohne Zuhaltung"
+  },
+  {
+   "gruppe": "t06",
+   "branche": "Metall, Rohrgroßhandel",
+   "bereich": "Bereitstellen von Rohrpaletten im Durchgang des Lagers",
+   "faktoren": [
+    1,
+    8
+   ],
+   "thema": "In den Durchgang ragende Palette mit Rohren: Anstoßen und Herabfallen"
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Metall, Haustechnik",
+   "bereich": "Leitungsmontage unter der Kellerdecke",
+   "faktoren": [
+    1,
+    8
+   ],
+   "thema": "Anstoßen des Kopfes an niedriger Decke im Keller"
+  },
+  {
+   "gruppe": "t02",
+   "branche": "Metall, Messerfertigung",
+   "bereich": "Schleifen von Klingen am Schleifbock mit Handvorschub",
+   "faktoren": [
+    1,
+    7
+   ],
+   "thema": "Schleifen mit Handvorschub: Werkzeug wird ohne dichte Auflage weggerissen"
+  },
+  {
+   "gruppe": "t03",
+   "branche": "Metall, Treppenbau im Freien",
+   "bereich": "Montage von Geländern am Podest",
+   "faktoren": [
+    1,
+    11
+   ],
+   "thema": "Absturz beim Stehen auf dem Geländer"
+  },
+  {
+   "gruppe": "t07",
+   "branche": "Holz, Backofenbau",
+   "bereich": "Einbrennprobe eines holzbefeuerten Ofens in der Halle",
+   "faktoren": [
+    3,
+    5
+   ],
+   "thema": "Kohlenmonoxid aus Holzfeuerung im geschlossenen Raum"
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Bohr- und Frästechnik",
+   "bereich": "Späne schaufeln und Container füllen",
+   "faktoren": [
+    9
+   ],
+   "thema": "Schaufeln nasser Späne belastet Rücken und Schultern"
+  },
+  {
+   "gruppe": "t04",
+   "branche": "Metall, Schmelzbetrieb Zinn",
+   "bereich": "Arbeiten am Gitterrost vor dem Schmelzofen",
+   "faktoren": [
+    6,
+    1
+   ],
+   "thema": "Ausrutschen auf dem Gitterrost dicht vor dem heißen Ofen"
+  },
+  {
+   "gruppe": "t01",
+   "branche": "Holz, Möbelspedition",
+   "bereich": "Verschieben schwerer Behälter im Lager von Hand",
+   "faktoren": [
+    9
+   ],
+   "thema": "Schieben eines schweren Behälters von Hand über den Hallenboden belastet Rücken und Gelenke"
+  },
+  {
+   "gruppe": "t07",
+   "branche": "Metall, Notstromtechnik",
+   "bereich": "Wartung der Dieselaggregate im Maschinenhaus",
+   "faktoren": [
+    3,
+    7,
+    5
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Holz, Fassadenbau",
+   "bereich": "Zuschnitt von Lamellen an der Gehrungssäge im Hof",
+   "faktoren": [
+    1,
+    7
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t01",
+   "branche": "Metall, Wasserwerkstechnik",
+   "bereich": "Wechsel von Pumpenlagern in der Werkstatt",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t02",
+   "branche": "Holz, Küchenbau",
+   "bereich": "Verpacken und Bereitstellen von Arbeitsplatten",
+   "faktoren": [
+    9,
+    1
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t03",
+   "branche": "Metall, Gussputzerei",
+   "bereich": "Reinigung des Strahlraums und Wechsel der Strahlmittelfilter",
+   "faktoren": [
+    3,
+    7,
+    8
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t04",
+   "branche": "Metall, Fahrzeugbau Sonderaufbauten",
+   "bereich": "Rüsten der Kantbank für Blechverkleidungen",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t05",
+   "branche": "Holz, Pelletheizungsbau",
+   "bereich": "Befüllen und Entleeren der Lagerräume für Pellets",
+   "faktoren": [
+    3,
+    5,
+    8
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t06",
+   "branche": "Metall, Ladenbau",
+   "bereich": "Montage von Regalen im laufenden Verkaufsraum",
+   "faktoren": [
+    1,
+    10,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t07",
+   "branche": "Kunststoff, Rohrleitungsbau",
+   "bereich": "Schweißen von Rohren mit dem Heizelement im Graben",
+   "faktoren": [
+    6,
+    8,
+    1
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t08",
+   "branche": "Metall, Fahrzeugbergung",
+   "bereich": "Aufbau und Wartung der Seilwinden am Bergefahrzeug",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Holz, Parkettservice",
+   "bereich": "Abschleifen alter Böden mit der Walzenmaschine in Wohnräumen",
+   "faktoren": [
+    7,
+    3,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Mähwerkreparatur",
+   "bereich": "Messerwechsel und Schärfen an Mähwerken auf dem Hof",
+   "faktoren": [
+    1,
+    7
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t01",
+   "branche": "Metall, Waagenservice",
+   "bereich": "Prüfen von Brückenwaagen in der Grube",
+   "faktoren": [
+    1,
+    8,
+    11
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t02",
+   "branche": "Holz, Bühnenbau",
+   "bereich": "Aufbau von Podesten und Traversen in Hallen",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t03",
+   "branche": "Metall, Schleiftechnik",
+   "bereich": "Reinigung der Nassentstaubung an der Schleiferei",
+   "faktoren": [
+    3,
+    8
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t04",
+   "branche": "Metall, Lüftungsbau",
+   "bereich": "Falzen und Bördeln von Blechen an der Rollenmaschine",
+   "faktoren": [
+    1,
+    7
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t05",
+   "branche": "Holz, Einrichtungshaus-Werkstatt",
+   "bereich": "Lagerung von Lacken und Lösemitteln im Gefahrstoffschrank",
+   "faktoren": [
+    3,
+    5
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t06",
+   "branche": "Metall, Hochbauzulieferer",
+   "bereich": "Verladen von Gerüstteilen auf Lkw im Hof",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t07",
+   "branche": "Metall, Blitzschutzbau",
+   "bereich": "Montage von Fangleitungen auf dem Flachdach",
+   "faktoren": [
+    1,
+    11,
+    8
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t08",
+   "branche": "Holz, Freizeitanlagenbau",
+   "bereich": "Aufbau von Klettergerüsten auf dem Gelände",
+   "faktoren": [
+    1,
+    9,
+    11
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Metall, Kesselwartung",
+   "bereich": "Reinigen von Rauchgaszügen bei kaltem Kessel",
+   "faktoren": [
+    3,
+    8,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Maschinenpflege",
+   "bereich": "Schmierdienst an Fertigungslinien im Schichtbetrieb",
+   "faktoren": [
+    1,
+    3,
+    10
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t06",
+   "branche": "Kunststoff, Gerätegehäuse",
+   "bereich": "Montage von Gehäusehälften an der Pressvorrichtung",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t03",
+   "branche": "Metall, Wärmebehandlung",
+   "bereich": "Abschrecken in Ölbädern bei kleinen Chargen",
+   "faktoren": [
+    6,
+    5,
+    3
+   ],
+   "thema": null
+  }
+ ]
+}

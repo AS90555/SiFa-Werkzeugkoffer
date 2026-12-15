@@ -1,0 +1,19 @@
+{"id":"R041-05","name":"R041-05","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Imprägnierung am Holzmast","material":"impraegnierung","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Einheben der Holzmasten in die Baugrube","bereich":"Einheben der Holzmasten in die Baugrube","personen":3,
+  "umgebung":["aussen","boden","bodenoeffnung","baugrube_ungesichert"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"bagger_heben","material":["rundholz","impraegnierung"],"stoffe":["s1"]},
+   {"vorgang":"last_hand_fuehren","ausfuehrung":"von_hand","material":["rundholz","impraegnierung"],"stoffe":["s1"]}]}],
+ "wuensche":[
+  {"text":"Gerüstet wird der Bagger jeden Morgen vom Fahrer selbst","fehlt":"Nicht beschrieben, was beim Rüsten am Bagger getan wird; deshalb kein Schritt"},
+  {"text":"Der Bagger fasst den Mast mit einer Kette, die oben um den Stamm gelegt ist","fehlt":"Anschlagen der Kette am Mast ist als eigener Schritt nicht beschrieben; Holzmast (12 m, etwa 2 t) hat kein eigenes Material, Rundholz ist nur das nächste"},
+  {"text":"Die Grube ist an einer Seite offen, der Boden ist lehmig und nach dem Regen rutschig","fehlt":"Aktuelles Wetter nicht genannt, deshalb keine Witterung; Freileitung in der Nähe nicht ausdrücklich genannt"}],
+ "maengel":[
+  {"text":"Abgesperrt ist nichts, nur ein Flatterband, das halb am Boden liegt","art":"absturzsicherung","gegenstand":"Absperrung der offenen Baugrube"},
+  {"text":"Der Einweiser trägt einen Helm, der Vorarbeiter keinen","art":"psa","gegenstand":"Schutzhelm des Vorarbeiters"},
+  {"text":"der Boden ist lehmig und nach dem Regen rutschig","art":"weg_boden","gegenstand":"Boden an der Baugrube"},
+  {"text":"eine Reinigung gibt es nicht, die Ketten liegen dreckig im Matsch","gegenstand":"Anschlagketten"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Bagger fasst den Mast mit einer Kette ... schwenkt ihn über die vorbereitete Grube ... lässt der Fahrer den Mast langsam ins Loch hinab","sicher":true},
+  {"schritt":2,"stelle":"der Einweiser schiebt ihn mit einer Stange von Hand in die richtige Lage","sicher":true}]}

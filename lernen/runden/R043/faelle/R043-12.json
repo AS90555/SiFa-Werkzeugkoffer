@@ -1,0 +1,152 @@
+{
+ "id": "R043-12",
+ "name": "R043-12",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Benzin, alter Sprit",
+   "material": "benzin",
+   "sdb": null,
+   "h": []
+  },
+  {
+   "id": "s3",
+   "name": "Reiniger",
+   "material": "kaltreiniger",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Werkbank mit Schleifbock",
+   "bereich": "Werkstatt für Rasenmäher und Gartengeräte",
+   "personen": 1,
+   "umgebung": [
+    "werkstatt",
+    "laerm_umgebung",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "benzin"
+     ]
+    },
+    {
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "oel_schmierstoff",
+      "heisses_maschinenteil"
+     ]
+    },
+    {
+     "vorgang": "schleifen",
+     "ausfuehrung": "stationaer_handvorschub",
+     "material": [
+      "metallwerkstueck"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "oelige_lappen"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Probelauf macht man direkt an der Werkbank, die Motoren sind dann sehr laut.",
+   "fehlt": "Ausführung für Probelauf eines Kleinmotors von Hand; Abgase als Material nicht ausdrücklich genannt"
+  },
+  {
+   "text": "Der alte Sprit wird aus dem Tank gesaugt oder abgelassen",
+   "fehlt": "Absaugen von Kraftstoff, mit dem Mund oder Pumpe nicht gesagt"
+  },
+  {
+   "text": "Metallstaub fliegt in die Luft.",
+   "fehlt": "Metallstaub aus Schleifen als freigesetzter Stoff in der Luft"
+  },
+  {
+   "text": "am Ende des Tages kommt manchmal eine zweite dazu",
+   "fehlt": "Wechselnde Personenzahl"
+  },
+  {
+   "text": "Gelagert wird im selben Raum, zwischen Ölflaschen und Reinigern.",
+   "fehlt": "Lagerung als eigener Schritt; Reiniger ohne genaue Bezeichnung (als Kaltreiniger eingetragen, nicht gesichert)"
+  },
+  {
+   "text": "Beim Ölwechsel läuft Altöl in eine Wanne",
+   "fehlt": "Altöl als Gefahrstoff mit Datenblatt (Öl ist nur als Material ohne Gefahrstoff-Merkmal vorhanden)"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Kanister stehen offen in der Ecke, neben dem Schleifbock.",
+   "art": "stoff_lagerung",
+   "gegenstand": "offene Kanister mit Kraftstoff neben dem Schleifbock"
+  },
+  {
+   "text": "Gelagert wird im selben Raum, zwischen Ölflaschen und Reinigern.",
+   "art": "stoff_lagerung",
+   "gegenstand": "Kraftstoff im selben Raum zwischen Ölflaschen und Reinigern"
+  },
+  {
+   "text": "Beim Ölwechsel läuft Altöl in eine Wanne, die manchmal überläuft.",
+   "art": "weg_boden",
+   "gegenstand": "überlaufende Altölwanne"
+  },
+  {
+   "text": "die Scheibe steht ohne Schutzhaube",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzhaube am Schleifbock"
+  },
+  {
+   "text": "Die Lüftung ist ein kleiner Ventilator am Fenster, der die Dämpfe kaum abzieht.",
+   "art": "lueftung",
+   "gegenstand": "Ventilator am Fenster als Lüftung"
+  },
+  {
+   "text": "Das Stromkabel vom Schleifbock läuft über eine Mehrfachsteckdose am Boden.",
+   "art": "elektrik",
+   "gegenstand": "Kabel und Mehrfachsteckdose am Boden"
+  },
+  {
+   "text": "Aufgeräumt wird am Ende mit einem Lappen, Ölreste bleiben am Boden.",
+   "art": "weg_boden",
+   "gegenstand": "Ölreste am Boden"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Beim Kraftstoffwechsel wird der alte Sprit ... in einen Kanister gefüllt und der Tank neu befüllt.",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Beim Ölwechsel läuft Altöl in eine Wanne ... Auspuff und Zylinderkopf sind noch heiß",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Das Messer wird am Schleifbock geschärft",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Aufgeräumt wird am Ende mit einem Lappen",
+   "sicher": true
+  }
+ ]
+}

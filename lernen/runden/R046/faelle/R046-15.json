@@ -1,0 +1,116 @@
+{
+ "id": "R046-15",
+ "name": "R046-15",
+ "betrieb": {},
+ "angaben": {
+  "hartholz": false
+ },
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Kappsäge",
+   "bereich": "Halle der Zimmerei",
+   "personen": 2,
+   "umgebung": [
+    "halle",
+    "laerm_umgebung",
+    "zeitdruck",
+    "dunkel"
+   ],
+   "angaben": {
+    "hartholz": false
+   },
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "kantel"
+     ]
+    },
+    {
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub",
+     "material": [
+      "kantel",
+      "holzstaub"
+     ]
+    },
+    {
+     "vorgang": "werkzeug_wechseln",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "holzstaub"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Nadelholzsparren, rund vier Meter lang",
+   "fehlt": "Material Sparren; als Kantel angesetzt"
+  },
+  {
+   "text": "Bis Mittag müssen achtzig Sparren fertig sein",
+   "fehlt": "Keine Angabe zu Gewicht je Griff; Zahl der Griffe nicht eindeutig; nicht eingetragen"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die Schutzhaube ist hochgeklappt, weil der Sparren sonst nicht unter sie passt",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzhaube der Kappsäge"
+  },
+  {
+   "text": "Der Holzstaub hängt in der Halle, weil die Absaugung abgehängt ist",
+   "art": "lueftung",
+   "gegenstand": "Absaugung der Kappsäge"
+  },
+  {
+   "text": "dafür zieht er den Stecker nicht, er schaltet nur am Schalter ab",
+   "art": "arbeitsweise",
+   "gegenstand": "Blattwechsel an der Kappsäge"
+  },
+  {
+   "text": "Die Beleuchtung über der Säge ist schwach, man sieht die Anreißlinie kaum",
+   "art": "beleuchtung",
+   "gegenstand": "Beleuchtung über der Säge"
+  },
+  {
+   "text": "Zum Schluss wird mit dem Besen gefegt, die Späne bleiben am Boden liegen",
+   "art": "weg_boden",
+   "gegenstand": "Boden mit Spänen"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "einer zieht die Sparren vom Stapel und legt sie an den Anschlag",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Der Schneider drückt den Sparren von Hand gegen den Anschlag und schiebt das Blatt herunter",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Das Blatt wechselt der Chef selbst",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Zum Schluss wird mit dem Besen gefegt",
+   "sicher": true
+  }
+ ]
+}

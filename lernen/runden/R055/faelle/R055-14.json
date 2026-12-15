@@ -1,0 +1,17 @@
+{"id":"R055-14","name":"R055-14","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Reinigung der Rauchgaszüge im Dampfkessel","bereich":"Heizhaus","personen":2,
+"umgebung":["enger_durchstieg","eng","stickig","nasser_boden"],"angaben":{},
+"schritte":[
+{"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","russ_ablagerung","buerste_draht"]}]}],
+"wuensche":[
+{"text":"Der Sauger ... steht draußen auf dem Gitterrost, direkt neben dem Brenner","fehlt":"Kein Vorgang für Absaugen mit einem Sauger; hier im Schritt Reinigen mit enthalten"},
+{"text":"Die Gasleitung ist nur am Wandhahn abgesperrt, eine Verblindung gibt es nicht","fehlt":"Keine Umgebung oder Angabe für nicht gegen Gaszutritt gesicherte Leitung bei Arbeiten im Kessel"},
+{"text":"Licht kommt von einer Lampe, deren Kabel über den Boden des Kessels läuft","fehlt":"Keine Umgebung für Arbeiten im Behälter mit Beleuchtung über Kabel (Einstieg mit Gefahr durch Gas und Sauerstoffmangel nicht abgedeckt)"}],
+"maengel":[
+{"text":"Eine Atemschutzmaske tragen sie nicht, es gibt nur eine Staubmaske, die im Spind hängt","art":"psa","gegenstand":"Atemschutz bei Staub im Kessel"},
+{"text":"Kabel über den Boden des Kessels läuft und in einer Pfütze aus Kondenswasser liegt","art":"elektrik","gegenstand":"Kabel der Lampe im Kessel"},
+{"text":"Es gibt keine Lüftung, die Luft im Kessel steht","art":"lueftung","gegenstand":"Lüftung im Kessel"},
+{"text":"Die Gasleitung ist nur am Wandhahn abgesperrt, eine Verblindung gibt es nicht","art":"schutzeinrichtung","gegenstand":"Absperrung der Gasleitung zum Brenner"},
+{"text":"Der Sauger ... steht draußen auf dem Gitterrost, direkt neben dem Brenner","art":"arbeitsweise","gegenstand":"Sauger neben dem Brenner"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Zwei Männer reinigen die Rauchgaszüge ... mit Drahtbürsten an langen Stangen, die von Hand bewegt werden","sicher":true}]}

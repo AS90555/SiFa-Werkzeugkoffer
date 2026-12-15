@@ -1,0 +1,123 @@
+{
+ "id": "R049-04",
+ "name": "R049-04",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Reparatur gebrauchter Paletten",
+   "bereich": "Hof neben der Halle",
+   "personen": 2,
+   "umgebung": [
+    "aussen",
+    "fahrverkehr",
+    "laerm_umgebung",
+    "boden"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "bewegen",
+     "ausfuehrung": "gabelstapler",
+     "material": [
+      "palette_gestapelt"
+     ]
+    },
+    {
+     "vorgang": "montieren",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "saegen",
+     "ausfuehrung": "stationaer_handvorschub",
+     "material": [
+      "restholz",
+      "holzstaub"
+     ]
+    },
+    {
+     "vorgang": "eintreiben",
+     "ausfuehrung": "druckluft_klammergeraet",
+     "material": []
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "holzstaub"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Bretter sind verschmutzt, teils feucht und mit Schimmel",
+   "fehlt": "Material Schimmel auf Paletten fehlt (nur Hackschnitzel, Rinde, Sägemehl)"
+  },
+  {
+   "text": "manche riechen nach der Ladung, die sie vorher transportiert hat",
+   "fehlt": "Unbekannte Stoffreste an gebrauchten Paletten, kein Stoff zuordenbar"
+  },
+  {
+   "text": "Zuerst sortiert man die Paletten nach Zustand",
+   "fehlt": "Sortieren von Hand nicht als eigener Schritt; Material Palette (leer, Holz) fehlt"
+  },
+  {
+   "text": "Das Nageln geschieht mit einem Druckluftnagler",
+   "fehlt": "Ausführung Druckluftnagler fehlt, hilfsweise Klammergerät"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "die Schutzhaube ist hochgeklappt, weil sie beim Schneiden stört",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Schutzhaube der Tischkreissäge"
+  },
+  {
+   "text": "die Schläuche liegen im Weg",
+   "art": "weg_boden",
+   "gegenstand": "Druckluftschläuche im Weg"
+  },
+  {
+   "text": "Die alten Nägel liegen im Sand zwischen den Stapeln auf dem Boden",
+   "art": "weg_boden",
+   "gegenstand": "Nägel am Boden"
+  },
+  {
+   "text": "die Späne bleiben liegen",
+   "art": "weg_boden",
+   "gegenstand": "liegengelassene Späne"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "der Gabelstapler bringt sie bis zu eineinhalb Tonnen auf dem Stapel an die Stelle",
+   "sicher": false
+  },
+  {
+   "schritt": 2,
+   "stelle": "zieht man die lockeren Bretter mit dem Nagelzieher heraus",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Zum Ablängen der Bretter steht eine Tischkreissäge unter dem Vordach",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Das Nageln geschieht mit einem Druckluftnagler",
+   "sicher": false
+  },
+  {
+   "schritt": 5,
+   "stelle": "der Helfer kehrt am Ende der Schicht den Platz",
+   "sicher": true
+  }
+ ]
+}

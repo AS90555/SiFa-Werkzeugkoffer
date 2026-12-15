@@ -1,0 +1,66 @@
+{
+ "id": "R048-02",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Hochgeklappte Schutzhaube über der Fräse; Maßnahme Schutzeinrichtung wirksam machen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Abpusten mit Druckluft; Maßnahmen Saugen statt Abblasen und Schutzbrille passen zu Späneflug in die Augen, auch wenn der Titel den Staub nennt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Haut- und Atemwegserkrankung durch Kühlschmierstoff",
+   "grund": "Öl-Emulsion aus undichtem Schlauch; Hautschutzplan und Hautkontakt vermeiden passen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "grund": "Etwa zweihundert Schlüssel am Tag; Leitmerkmalmethode und Arbeitsplatzwechsel passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Winkelschleifer, Bürstenscheibe und Fräse sind typische Lärmquellen."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Hand im Bereich der Fräse beim Einlegen des Rohlings."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "berechtigt",
+   "grund": "\"Zum Entgraten nimmt er eine Feile ...\" und \"Die Späne fliegen ab\"."
+  },
+  {
+   "gefaehrdung": "Infektion oder Allergie durch Keime, zum Beispiel im Kühlschmierstoff",
+   "urteil": "typisch",
+   "grund": "Behälter mit Öl-Emulsion gehört typischerweise zur Keimprüfung."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "\"auf dem Boden liegt eine nasse Stelle\"."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Fräse und Tischbohrer; Unterweisung und Betriebsanweisung zu prüfen."
+  },
+  {
+   "gefaehrdung": "Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel",
+   "urteil": "berechtigt",
+   "grund": "\"der Schlauch ist zum Teil undicht\"."
+  }
+ ]
+}

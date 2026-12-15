@@ -1,0 +1,61 @@
+{
+ "id": "R049-10",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Gestänge wird mit der Winde gehoben; Niemand unter der Last und Anschlagmittel prüfen passen zum Pendeln und Abrutschen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Mangelmeldung zum Stromkabel im Schlamm, gleicher Anlass und passende Maßnahme."
+  },
+  {
+   "nr": 3,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Keine Gefährdung der Systemliste meint Verbrennung an heißen Teilen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Dauerlärm des Dieselmotors; Lärm von Aggregaten, Kapselung und Gehörschutz passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "typisch",
+   "grund": "Rohre von drei Metern werden von Hand abgekuppelt und zur Seite gelegt."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine scharfen Kanten."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Es ist kalt und nass, der Wind zieht über den Hof (Protokoll)."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Der Boden um das Loch ist nass und matschig, das Kabel liegt im Schlamm (Protokoll)."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Arbeit auf dem offenen Hof bei Nässe und Wind (Protokoll)."
+  },
+  {
+   "gefaehrdung": "Verletzung durch Flüssigkeit oder Gas unter hohem Druck: Strahl dringt in die Haut, Leitung platzt, Schlauch schlägt weg",
+   "urteil": "berechtigt",
+   "grund": "Die Rohre werden mit einem Hochdruckreiniger abgespritzt (Protokoll)."
+  }
+ ]
+}

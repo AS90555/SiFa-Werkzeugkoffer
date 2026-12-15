@@ -1,0 +1,82 @@
+{
+ "id": "R042-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Mangel-Eintrag zum niedrigen Geländer; Absturzsicherung herstellen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Nichts in der Systemliste meint herabfallende Teile auf Passanten."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Kabel quer über den Gehweg; Leitungen nicht im Gehweg verlegen und beschädigte Betriebsmittel entziehen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Witterungseintrag nennt Wind, aber seine Maßnahme (Schutz oder Schutzausrüstung) passt nicht zu Windlast und schwankendem Korb."
+  },
+  {
+   "nr": 5,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Eintrag zu fehlender Unterweisung oder Kennzeichnung meint nicht Dritte im Gefahrenbereich; Maßnahme passt nicht zur fehlenden Absperrung."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "typisch",
+   "grund": "Bohrmaschine, Dübel in die Fassade."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "Buchstaben von gut 20 kg werden hochgereicht."
+  },
+  {
+   "gefaehrdung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "urteil": "typisch",
+   "grund": "Glasreiniger und Bohrstaub beim Reinigen."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "unbegruendet",
+   "grund": "Nur Anschrauben, keine Dauerbelastung beschrieben."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "typisch",
+   "grund": "Aluminium-Profile und Acrylglas."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Der Wind ist böig."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Hubsteiger, jeden Morgen vom Monteur aufgestellt."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Auffanggurt hängt am Haken, wird nicht eingehängt."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Passanten gehen vorbei, es gibt keine Absperrung."
+  }
+ ]
+}

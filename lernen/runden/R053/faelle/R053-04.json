@@ -1,0 +1,22 @@
+{"id":"R053-04","name":"R053-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Filterwechsel an Lüftungsanlage im Technikraum","bereich":"Technikraum beim Kunden","personen":1,"umgebung":["dunkel","laerm_umgebung","zwangshaltung","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"leiter","material":["anlage","elektro_betriebsmittel"]}
+ ]}],
+ "wuensche":[
+  {"text":"Die alten Filter sind verschmutzt, grau und feucht, sie werden von Hand herausgezogen und in einen Müllsack gesteckt","fehlt":"Material für verschmutzte Filter und Staub fehlt (Krankheitserreger nicht genannt)"},
+  {"text":"steht dafür auf einer Leiter, die nicht ganz gerade steht, und muss sich mit einem Arm in den Schacht lehnen","fehlt":"Höhe der Leiter nicht genannt, daher kein Vorgang Arbeiten in der Höhe"},
+  {"text":"Es riecht muffig und die Luft ist staubig","fehlt":"Muffiger Geruch und Staub ohne passendes Material; ob die Luft stickig ist, steht nicht da"},
+  {"text":"eine Kollegin wartet unten an der Tür","fehlt":"Keine Alleinarbeit, aber die Kollegin sieht den Monteur im Raum nicht"}
+ ],
+ "maengel":[
+  {"text":"auf einer Leiter, die nicht ganz gerade steht","art":"absturzsicherung","gegenstand":"Leiter steht schief"},
+  {"text":"Ein Kabel vom Schaltschrank liegt quer über den Raum","art":"elektrik","gegenstand":"Kabel vom Schaltschrank"},
+  {"text":"Schutzbrille trägt niemand","art":"psa","gegenstand":"Schutzbrille"},
+  {"text":"Hinter der Klappe ist es dunkel, nur die Stirnlampe leuchtet","art":"beleuchtung","gegenstand":"Beleuchtung hinter der Revisionsklappe"},
+  {"text":"Die Werkzeugkiste steht halb im Gang, das Werkzeug liegt auf dem Boden","art":"weg_boden","gegenstand":"Werkzeugkiste im Gang"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"dort wird der Filter einer Lüftungsanlage gewechselt","sicher":false}
+ ]}

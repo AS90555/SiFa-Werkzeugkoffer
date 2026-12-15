@@ -1,0 +1,21 @@
+{"id":"R043-08","name":"R043-08","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Schichten von Rohrbündeln im Freilager","bereich":"Freilager","personen":2,"umgebung":["aussen","lager","boden","nasser_boden","hitze","eng","fahrverkehr","gefahrbereich"],"angaben":{},
+  "schritte":[
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["rohr_rundmaterial"]},
+   {"vorgang":"anschlagen","ausfuehrung":"hebezeug","material":["rohr_rundmaterial"]},
+   {"vorgang":"lagern_gestapelt","ausfuehrung":"von_hand","material":["rohr_rundmaterial"]},
+   {"vorgang":"pruefen","ausfuehrung":"von_hand","material":["rohr_rundmaterial"]}]}],
+ "wuensche":[
+  {"text":"Im Sommer wird es auf dem Hof sehr heiß, Wasser gibt es nur im Büro.","fehlt":"Material oder Mangelart für fehlende Trinkwasserversorgung bei Hitze"},
+  {"text":"Mobilkran hebt die Bündel vom Lkw; Anschläger sind nicht immer dieselben Leute.","fehlt":"Ausführung Mobilkran (nur Ladekran, Kran allgemein); Angabe zur Qualifikation der Anschläger"},
+  {"text":"Die Rohre werden mit Keilen gegen Wegrollen gesichert.","fehlt":"Vorgang Sichern von Lagergut mit Keilen (ladung_sichern gilt für Fahrzeuge)"}],
+ "maengel":[
+  {"text":"die Kollegen steigen auf die Bündel, um die Lagen zu kontrollieren","art":"arbeitsweise","gegenstand":"Steigen auf Rohrbündel"},
+  {"text":"man ist meist ohne Handschuhe unterwegs","art":"psa","gegenstand":"Handschuhe gegen scharfe Stahlbänder"},
+  {"text":"der Kranführer schwenkt die Last über den ganzen Platz, während die Kollegen unten stehen","art":"arbeitsweise","gegenstand":"Kranlast über Personen"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Ein Mobilkran hebt die Bündel vom Lkw auf Holzstapel","sicher":true},
+  {"schritt":2,"stelle":"die Anschläger sind beim Kran nicht immer dieselben Leute","sicher":false},
+  {"schritt":3,"stelle":"Die Rohre werden dann von Hand gelagert und mit Keilen gesichert","sicher":false},
+  {"schritt":4,"stelle":"steigen auf die Bündel, um die Lagen zu kontrollieren","sicher":true}]}

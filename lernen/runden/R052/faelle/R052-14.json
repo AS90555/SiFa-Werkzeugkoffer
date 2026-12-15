@@ -1,0 +1,24 @@
+{"id":"R052-14","name":"R052-14","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Warmbiegen mit Induktion","bereich":"Rohrbogenfertigung, Warmbiegen mit Induktion","personen":2,
+  "umgebung":["laerm_umgebung","hitze","nasser_boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["stahlprofil","induktionsanlage"]},
+   {"vorgang":"umformen","ausfuehrung":"halbautomat","material":["stahlprofil","heisses_werkstueck"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["heisses_werkstueck"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":[]}]}],
+ "wuensche":[
+  {"text":"Die Spule wird eingeschaltet, dann glüht das Rohr orange bis hellgelb","fehlt":"Vorgang Induktionserwärmen"},
+  {"text":"hydraulische Biegemaschine zieht den Bogen, Bedienperson drückt nur den Startknopf","fehlt":"Ausführung Biegemaschine, hydraulisch, mit Start per Knopf; Halbautomat nur näherungsweise"},
+  {"text":"Der Lärm der Hydraulik kommt aus dem Keller unter der Halle","fehlt":"Lärm aus anderem Raum; als Lärm am Arbeitsplatz gewählt"}],
+ "maengel":[
+  {"text":"Das Kabel zur Spule läuft quer über den Boden, ein Teil ist aufgescheuert und mit Klebeband umwickelt","art":"elektrik","gegenstand":"Kabel zur Induktionsspule"},
+  {"text":"Die Zangen am Pult sind verbogen, man greift mit einer Hand daneben","art":"arbeitsmittel_defekt","gegenstand":"Zangen am Pult"},
+  {"text":"Gegen die Maschinenwand ist eine Schalldämmung montiert, sie ist aber schon lose","art":"arbeitsmittel_defekt","gegenstand":"Schalldämmung"},
+  {"text":"Dort ist die Fläche nass und rutschig, die Kollegen laufen mit den heißen Bögen dazwischen durch","art":"weg_boden","gegenstand":"Boden neben der Anlage"},
+  {"text":"Die Schutzschürze hängt am Haken, wird aber selten getragen","art":"psa","gegenstand":"Schutzschürze"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Das Rohr, meist Stahl ..., wird von Hand in die Induktionsspule gelegt","sicher":true},
+  {"schritt":2,"stelle":"Danach zieht eine hydraulische Biegemaschine den Bogen","sicher":false},
+  {"schritt":3,"stelle":"ein zweiter Kollege steht am Stapel und nimmt die fertigen Bögen ab","sicher":true},
+  {"schritt":4,"stelle":"Am Ende der Schicht wird der Boden mit dem Schieber abgezogen","sicher":true}]}

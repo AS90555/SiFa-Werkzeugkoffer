@@ -1,0 +1,28 @@
+{"id":"R047-07","name":"R047-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Verladung","bereich":"Versand der Möbelfertigung","personen":4,
+  "umgebung":["werkstatt","fahrverkehr","gefaelle","zeitdruck","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":["palette_gestapelt"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"ladung_sichern","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["packmittel"]}
+  ]}],
+ "wuensche":[
+  {"text":"Schränke sind bis zu zwei Meter hoch und oft schwer, Kommoden und Schrankteile wiegen teils über fünfzig Kilo.","fehlt":"Kein Material für Möbel und Schränke; Gewicht nur als Untergrenze genannt, daher keine Angabe eingetragen"},
+  {"text":"Die Möbel kommen von den Montageplätzen auf Rollwagen.","fehlt":"Material Möbel fehlt, deshalb Schritt Rollwagen schieben nicht angelegt"},
+  {"text":"Die Helfer gehen daneben her, um die Ladung abzunehmen.","fehlt":"Material Möbel auf Palette fehlt"},
+  {"text":"Das Ladegut wird mit Gurten und Keilen gesichert","fehlt":"Material Ladegut, Gurte und Keile fehlt"}
+ ],
+ "maengel":[
+  {"text":"Die Ladefläche ist an der Seite offen, eine Rampe führt hoch, und die Kante ist nicht durch ein Geländer gesichert.","art":"absturzsicherung","gegenstand":"Kante der Ladefläche"},
+  {"text":"das macht man nach Gefühl, eine Kontrolle gibt es nicht","art":"organisation","gegenstand":"Ladungssicherung"},
+  {"text":"Die Helfer gehen daneben her, um die Ladung abzunehmen.","art":"arbeitsweise","gegenstand":"Helfer neben dem fahrenden Stapler"},
+  {"text":"Verpackungsreste liegen dann noch herum.","art":"weg_boden","gegenstand":"Boden im Verladebereich"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Gabelstapler, der die Paletten mit den verpackten Teilen auf die Ladefläche fährt","sicher":true},
+  {"schritt":2,"stelle":"um die Ladung abzunehmen","sicher":false},
+  {"schritt":3,"stelle":"Das Ladegut wird mit Gurten und Keilen gesichert","sicher":true},
+  {"schritt":4,"stelle":"Gereinigt wird am Schichtende mit dem Besen, Verpackungsreste liegen dann noch herum.","sicher":true}
+ ]}

@@ -1,0 +1,123 @@
+{
+ "id": "R049-09",
+ "name": "R049-09",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Kraftstoff im Tank des Erdbohrers",
+   "material": "benzin",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Fundamente für Verkehrsschilder setzen",
+   "bereich": "Außengelände hinter der Halle",
+   "personen": 3,
+   "umgebung": [
+    "aussen",
+    "boden",
+    "nasser_boden",
+    "fahrverkehr"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "positionieren_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "stahlprofil"
+     ]
+    },
+    {
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "stein_komposit"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "stahlprofil"
+     ]
+    },
+    {
+     "vorgang": "anmischen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "benzin"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Das Loch wird mit einem Erdbohrer gebohrt, der an einem kleinen Traktor hängt, der Boden wird aufgewirbelt",
+   "fehlt": "Ausführung für einen am Traktor hängenden Erdbohrer (nur von Hand geführter Erdbohrer vorhanden); Material Erdreich und aufgewirbelter Staub"
+  },
+  {
+   "text": "Die Rohre sind etwa drei Meter lang und einige Dutzend Kilo schwer",
+   "fehlt": "keine genaue Zahl für das Gewicht, daher keine Angabe last_kg"
+  },
+  {
+   "text": "Die Reste vom Beton werden einfach auf dem Gelände abgekippt",
+   "fehlt": "Vorgang und Material für Entsorgung von Betonresten"
+  },
+  {
+   "text": "Gerüstet und gereinigt wird das Gerät am Ende des Tages",
+   "fehlt": "Es wird nicht beschrieben, was an der Maschine getan wird, daher kein Schritt Sonderbetrieb"
+  },
+  {
+   "text": "der dritte fährt den Lader",
+   "fehlt": "Vorgang Lader fahren auf dem Gelände"
+  },
+  {
+   "text": "mit Beton aus dem Sack vergossen, den man von Hand im Eimer anrührt",
+   "fehlt": "Beton (Zement) als Gefahrstoff mit Datenblatt; nur Material Stein, Beton vorhanden"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "der Tank wird auf dem Gelände nachgefüllt, während der Motor noch warm ist",
+   "art": "arbeitsweise",
+   "gegenstand": "Nachfüllen des Kraftstofftanks am warmen Motor"
+  },
+  {
+   "text": "Das Gelände ist uneben, es liegt Aushub herum, und bei Regen steht hier Wasser in den Senken",
+   "art": "weg_boden",
+   "gegenstand": "Gelände mit Aushub und Wasser in den Senken"
+  },
+  {
+   "text": "Die Reste vom Beton werden einfach auf dem Gelände abgekippt"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Schildpfosten aus verzinktem Stahlrohr eingesetzt, ausgerichtet",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "mit Beton aus dem Sack vergossen, den man von Hand im Eimer anrührt",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "die werden von Hand verladen und über den Schotter getragen",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "der Tank wird auf dem Gelände nachgefüllt",
+   "sicher": false
+  }
+ ]
+}

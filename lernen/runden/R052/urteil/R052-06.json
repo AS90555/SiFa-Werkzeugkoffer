@@ -1,0 +1,52 @@
+{
+ "id": "R052-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Keine Gefährdung für Berührung heißer Teile, die Hitzebelastung meint etwas anderes."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hitze und Strahlung vom Ofen, Abschirmung und Trinkpausen passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Mangel „Absaugung gibt es nicht“ beim Kehren des Filterstaubs, Luft trüb; Maßnahme Absaugung passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Leiter auf unebenem Boden und Gerüst, Absturzsicherung und Arbeitsmittelwahl passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laute Gebläse, Lärmminderung und Gehörschutz passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Wartung an der Absaugung des Ofens, gegen Wiedereinschalten sichern."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "„auf dem Gerüst liegen Reste von Filterstaub“ und enge Stelle."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "typisch",
+   "grund": "Eine Person oben reicht an, die andere steht unten; Werkzeug und Taschen können fallen."
+  }
+ ]
+}

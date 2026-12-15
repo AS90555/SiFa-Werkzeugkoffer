@@ -1,0 +1,492 @@
+{
+ "auftraege": [
+  {
+   "gruppe": "t09",
+   "branche": "Metall, Containerbau",
+   "bereich": "Richten verzogener Stahlrahmen unter dem Container",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": "Nachschlagen mit dem Hammer in Zwangshaltung beim Richten von Stahl"
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Matratzenfederkernfertigung",
+   "bereich": "Drahtrollen wechseln am Federkernautomaten",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": "Kippende schwere Drahtrolle quetscht Füße oder Hände"
+  },
+  {
+   "gruppe": "t01",
+   "branche": "Holz, Leitungsmastbau",
+   "bereich": "Einheben von Masten mit dem Bagger in die Baugrube",
+   "faktoren": [
+    1,
+    11
+   ],
+   "thema": "Schwingendes Rohr beim Einheben mit dem Bagger in den Graben"
+  },
+  {
+   "gruppe": "t02",
+   "branche": "Metall, Werbetechnik",
+   "bereich": "Montage von Leuchtbuchstaben vom Hubsteiger an der Straße",
+   "faktoren": [
+    1,
+    11
+   ],
+   "thema": "Herabfallendes Werkzeug aus dem Korb auf Passanten"
+  },
+  {
+   "gruppe": "t03",
+   "branche": "Metall, Chemieanlagenbau",
+   "bereich": "Montage im Inneren eines Reaktorbehälters",
+   "faktoren": [
+    3,
+    11,
+    1
+   ],
+   "thema": "Fehlende Rettungsausrüstung beim Behältereinstieg"
+  },
+  {
+   "gruppe": "t04",
+   "branche": "Metall, Futtermittelanlagenbau",
+   "bereich": "Nachrüsten der Fördertechnik im Silo",
+   "faktoren": [
+    3,
+    5,
+    1
+   ],
+   "thema": "Aufwirbelndes feines Restpulver im Silo"
+  },
+  {
+   "gruppe": "t05",
+   "branche": "Metall, Weidezaunbau",
+   "bereich": "Spannen und Ablängen von Draht von Hand",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": "Seitenschneider von Hand: Schnitt an Drahtenden"
+  },
+  {
+   "gruppe": "t06",
+   "branche": "Metall, Druckformenbau",
+   "bereich": "Entwickler und Fixierer im Nebenraum",
+   "faktoren": [
+    3,
+    11
+   ],
+   "thema": "Chemikalien in Kanistern an der Dunkelkammer"
+  },
+  {
+   "gruppe": "t07",
+   "branche": "Metall, Silobau",
+   "bereich": "Zusammenbau der Schüsse auf Böcken in der Halle",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": "Kippen eines Behälters auf Böcken"
+  },
+  {
+   "gruppe": "t08",
+   "branche": "Holz, Holzwerkstoffe",
+   "bereich": "Nachtschicht an der Beschichtungsanlage, einzeln besetzt",
+   "faktoren": [
+    10,
+    1
+   ],
+   "thema": "Alleinarbeit bei Nacht und Störung: psychischer Druck"
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Holz, Dachausbau",
+   "bereich": "Zwischensparrendämmung mit Schaum",
+   "faktoren": [
+    3,
+    9
+   ],
+   "thema": "Dämmschaum spritzen: Haut und Atemwege"
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Trockenofenservice",
+   "bereich": "Wartung von Umluftöfen bei Kunden",
+   "faktoren": [
+    6,
+    1
+   ],
+   "thema": "Verbrennen an warmer Ofentür"
+  },
+  {
+   "gruppe": "t01",
+   "branche": "Metall, Verkehrsschilderbau",
+   "bereich": "Setzen der Fundamente für Schilder im Gelände",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": "Rückschlag eines motorbetriebenen Erdbohrers"
+  },
+  {
+   "gruppe": "t02",
+   "branche": "Holz, Pelletverpackung",
+   "bereich": "Sackabfüllanlage am Ende der Linie",
+   "faktoren": [
+    1,
+    10
+   ],
+   "thema": "Notaus sitzt seitlich und wird im Störfall nicht genutzt"
+  },
+  {
+   "gruppe": "t03",
+   "branche": "Metall, Mühlenbau",
+   "bereich": "Wartung am Schneckenförderer",
+   "faktoren": [
+    1,
+    2
+   ],
+   "thema": "Revisionsklappe nur mit Schrauben gehalten, ohne Zuhaltung"
+  },
+  {
+   "gruppe": "t04",
+   "branche": "Holz, Küchenstudio-Lager",
+   "bereich": "Bereitstellung von Küchenkorpussen für die Montage",
+   "faktoren": [
+    1,
+    11
+   ],
+   "thema": "In den Durchgang ragende Palette mit Rohren: Anstoßen und Herabfallen"
+  },
+  {
+   "gruppe": "t05",
+   "branche": "Metall, Sanitärinstallation",
+   "bereich": "Rohrmontage im Altbaukeller",
+   "faktoren": [
+    1,
+    9,
+    8
+   ],
+   "thema": "Anstoßen des Kopfes an niedriger Decke im Keller"
+  },
+  {
+   "gruppe": "t06",
+   "branche": "Metall, Tieflochbohren",
+   "bereich": "Späneentsorgung und Container",
+   "faktoren": [
+    5,
+    3
+   ],
+   "thema": "Brand durch heiße ölgetränkte Späne im Sammelbehälter"
+  },
+  {
+   "gruppe": "t07",
+   "branche": "Holz, Terrassenbau",
+   "bereich": "Zuschnitt und Verlegen von Dielen beim Kunden",
+   "faktoren": [
+    3,
+    9
+   ],
+   "thema": "Hautkontakt mit kesseldruckimprägniertem Holz"
+  },
+  {
+   "gruppe": "t08",
+   "branche": "Metall, Treppenhausmontage",
+   "bereich": "Anbringen von Handläufen",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": "Absturz beim Stehen auf dem Geländer"
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Holz, Zimmerei",
+   "bereich": "Aufenthaltsraum im Baucontainer, Trocknen von Kleidung",
+   "faktoren": [
+    3,
+    5
+   ],
+   "thema": "Kohlenmonoxid aus Holzfeuerung im geschlossenen Raum"
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Hausmeisterdienste im Gewerbepark",
+   "bereich": "Streuen und Räumen auf Verkehrsflächen",
+   "faktoren": [
+    3,
+    8,
+    1
+   ],
+   "thema": "Streusalz in Augen und auf der Haut"
+  },
+  {
+   "gruppe": "t01",
+   "branche": "Metall, Elektroschrott",
+   "bereich": "Demontage von Leuchten und Lampen",
+   "faktoren": [
+    3,
+    1
+   ],
+   "thema": "Quecksilber aus gebrochenen Altlampen"
+  },
+  {
+   "gruppe": "t02",
+   "branche": "Metall, Kesselschmiede",
+   "bereich": "Entzundern mit Nadelpistolen",
+   "faktoren": [
+    7,
+    1
+   ],
+   "thema": "Lärm erschwert Verständigung und Warnrufe"
+  },
+  {
+   "gruppe": "t03",
+   "branche": "Metall, Abwasserbehälterbau",
+   "bereich": "Montage im Pumpensumpf",
+   "faktoren": [
+    2,
+    1,
+    3
+   ],
+   "thema": "Pumpe läuft unbemerkt an, während jemand im Tank arbeitet"
+  },
+  {
+   "gruppe": "t01",
+   "branche": "Holz, Hobelwerk",
+   "bereich": "Reinigen der Späneabsaugung im Dachstuhl",
+   "faktoren": [
+    1,
+    3,
+    8
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t02",
+   "branche": "Metall, Wellblechfertigung",
+   "bereich": "Profilieranlage, Coilwechsel",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t03",
+   "branche": "Metall, Gabelstaplerbau",
+   "bereich": "Prüfstand für Hubgerüste",
+   "faktoren": [
+    1,
+    7
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t04",
+   "branche": "Holz, Kunststoffverarbeitung",
+   "bereich": "Zerkleinerer für Verschnitt reinigen",
+   "faktoren": [
+    1,
+    7
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t05",
+   "branche": "Metall, Fahrradrahmenbau",
+   "bereich": "Hartlöten und Richten von Rahmen",
+   "faktoren": [
+    3,
+    6
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t06",
+   "branche": "Metall, Schlüsseldienst",
+   "bereich": "Fertigung von Schlüsseln, Fräsen und Entgraten",
+   "faktoren": [
+    1,
+    3
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t07",
+   "branche": "Holz, Bestattungsholzbau",
+   "bereich": "Beizen und Polieren von Särgen",
+   "faktoren": [
+    3,
+    5
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t08",
+   "branche": "Metall, Tresorbau",
+   "bereich": "Verladen schwerer Tresore mit dem Ameise-Hubwagen",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Metall, Rasenmäherreparatur",
+   "bereich": "Kraftstoffwechsel und Messerschärfen",
+   "faktoren": [
+    3,
+    5,
+    1
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Holz, Bürostuhlmontage",
+   "bereich": "Montage an der Linie, Gasfedern einpressen",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Metall, Kleingerätebau",
+   "bereich": "Handmontage im Sitzen, Feinarbeit",
+   "faktoren": [
+    9,
+    10
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Holz, Spielzeugherstellung",
+   "bereich": "Schleifen und Lackieren kleiner Teile",
+   "faktoren": [
+    3,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Metall, Klimageräteservice",
+   "bereich": "Reinigung von Verdampfern in Werkhallen",
+   "faktoren": [
+    3,
+    4
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t09",
+   "branche": "Holz, Möbelrestauration",
+   "bereich": "Schleifen mit Exzenterschleifer, Dauerbetrieb",
+   "faktoren": [
+    7,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Wärmepumpenmontage",
+   "bereich": "Montage im Technikraum bei Kunden",
+   "faktoren": [
+    1,
+    9,
+    2
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Holz, Dachstuhlbau",
+   "bereich": "Abbund und Aufrichten im Betrieb",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Fassadenreinigung",
+   "bereich": "Reinigung von Metallfassaden mit Hochdruck",
+   "faktoren": [
+    3,
+    8
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Holz, Möbelhandel",
+   "bereich": "Auslieferung und Aufbau beim Kunden unter Zeitdruck",
+   "faktoren": [
+    10,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Fertigungssteuerung",
+   "bereich": "Schichtleitung an der Montagelinie, Störungen",
+   "faktoren": [
+    10,
+    1
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Holz, Sauna-Heizungsbau",
+   "bereich": "Einbau von Saunaöfen",
+   "faktoren": [
+    6,
+    2
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Laborausstattung",
+   "bereich": "Kommissionierung und Verpackung von Glas und Stahl",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t08",
+   "branche": "Holz, Blockhausbau",
+   "bereich": "Rundholz schälen mit dem Schälmesser",
+   "faktoren": [
+    1,
+    9
+   ],
+   "thema": null
+  },
+  {
+   "gruppe": "t10",
+   "branche": "Metall, Trinkwasserbehälter",
+   "bereich": "Reinigung von Behältern mit Chlor",
+   "faktoren": [
+    3,
+    1
+   ],
+   "thema": null
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{"paket":"P1","pruefer":"A","eintraege":[
+ {"id":"R199","aussagen":[
+  {"id":"R199-M1","urteil":"gedeckt","belege":[
+   {"datei":"DGUV/DGUV-Vorschrift-3_Elektrische-Anlagen-und-Betriebsmittel.txt","stelle":"§ 6 Abs. 2","zitat":"Vor Beginn der Arbeiten an aktiven Teilen elektrischer Anlagen und Betriebsmittel muss der spannungsfreie Zustand hergestellt und für die Dauer der Arbeiten sichergestellt werden."},
+   {"datei":"DGUV/DGUV-Regel-109-608_Branche-Giessereien.txt","stelle":"Zu 4. Elektrische Gefährdungen, Abs. 1 (die 5 Sicherheitsregeln)","zitat":"Freischalten, gegen Wiedereinschalten sichern, Spannungsfreiheit feststellen, Erden und Kurzschließen, benachbarte unter Spannung stehende Teile abdecken oder abschranken"}]},
+  {"id":"R199-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"DGUV V3 § 3 Abs. 1 verlangt die Elektrofachkraft nur für Errichten, Ändern und Instandhalten; die Wendung unterwiesene Personen und eine trockene, isolierende Standfläche stehen weder in DGUV V3 noch in der BetrSichV (gesucht nach Elektrofachkraft, unterwiesen, Standfläche, isolierend im ganzen Textordner)."}],
+  "vorschlag":"Aufteilen: (a) Elektrische Anlagen nur durch Elektrofachkraft oder unter deren Leitung und Aufsicht instandhalten (DGUV V3 § 3 Abs. 1); (b) Standfläche gesondert ohne Fundstelle."}
+ ,
+ {"id":"R200","aussagen":[
+  {"id":"R200-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ArbSchG, DGUV V1 und im ganzen Textordner nach Schichtübergabe, Schichtwechsel, Übergabebuch; keine Pflicht zur schriftlichen Übergabe gefunden. Nur Einzelregelungen (z. B. DGUV V52 Krane, Ablöser unterrichten)."},
+  {"id":"R200-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ArbSchG, DGUV V1 und im ganzen Textordner nach Übergabe, Schichtwechsel, Zeit einplanen; nichts zur Übergabezeit gefunden."}]}
+ ,
+ {"id":"R201","aussagen":[
+  {"id":"R201-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"LasthandhabV § 2 Abs. 1 verlangt nur allgemein mechanische Ausrüstungen; Eimer nicht voll füllen und eine Winde mit passender Übersetzung stehen nirgends. Teil Eimer nicht voll füllen fehlt."},
+  {"id":"R201-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in LasthandhabV (Anhang nennt nur Erholungs- oder Ruhezeit als Beurteilungsmerkmal) und ArbSchG nach zu zweit, Wechsel, Pausen; keine Maßnahme verlangt."}],
+  "vorschlag":"M1 teilen: Hebehilfe oder mechanische Ausrüstung einsetzen (LasthandhabV § 2 Abs. 1) und Eimer nicht voll füllen ohne Fundstelle."}
+ ,
+ {"id":"R202","aussagen":[
+  {"id":"R202-M1","urteil":"gedeckt","belege":[{"datei":"DGUV/DGUV-Regel-109-009_Fahrzeuginstandhaltung.txt","stelle":"Abschnitt 5.13.2","zitat":"Abgase von Verbrennungsmotoren müssen an der Austrittsstelle, unabhängig von deren Position, sicher erfasst und abgeleitet werden."},{"datei":"TRGS/TRGS-554.txt","stelle":"Abgasabsaugungen Abs. 1","zitat":"dass sie die Abgase an der Austrittsstelle möglichst vollständig erfassen und aus dem Arbeitsbereich ins Freie ableiten."}],"bemerkung":"GefStoffV nennt dies nicht; TRGS 554 gilt für Dieselmotoren, DGUV Regel 109-009 für Verbrennungsmotoren allgemein."},
+  {"id":"R202-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"GefStoffV: nur allgemein angemessene Be- und Entlüftung (§ 7 Abs. 4). Allgemeiner Luftaustausch im Raum solange Motor läuft steht nur in Sonderfällen (Wartungsbereiche, Tunnel), nicht allgemein."},
+  {"id":"R202-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in GefStoffV, TRGS 554, DGUV Regel 109-009 nach nur bei laufender Absaugung betreiben und Unterweisung zur Abgasgefahr. Teil Betrieb nur mit Absaugung oder Lüftung allgemein nicht belegt; Unterweisung nur in TRGS 554 für Diesel."}],
+  "vorschlag":"M3 teilen: Beschäftigte unterweisen (GefStoffV § 14) und Betrieb nur mit Absaugung/Lüftung gesondert."}
+]}

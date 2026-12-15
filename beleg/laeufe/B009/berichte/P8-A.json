@@ -1,0 +1,27 @@
+{"paket":"P8","pruefer":"A","eintraege":[
+{"id":"R149","aussagen":[
+{"id":"R149-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ArbSchG.txt und im ganzen Textordner nach Umreif, Spannband, zurückschnell, Werkzeug mit Abstand: nichts gefunden. Das ArbSchG regelt nur allgemein."},
+{"id":"R149-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in ArbSchG.txt und im ganzen Textordner nach Umreifung, Spannband, seitlich stehen: nichts gefunden."},
+{"id":"R149-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Das ArbSchG nennt keine bestimmte PSA für Bänder. Im ganzen Textordner keine Stelle zu Umreifungsbändern mit Handschuhen, Brille und Gesichtsschutz gefunden."}]}
+,
+{"id":"R152","aussagen":[
+{"id":"R152-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in GefStoffV.txt und ArbSchG.txt nach Akku, Batterie, Auffangbehälter, auffangen: Die GefStoffV (Anhang I Nr. 1.2 Abs. 4) verlangt nur, ausgetretene flüssige Gefahrstoffe aufzufangen, nicht die Lagerung von Akkus in dichten Behältern. Akkus kommen in den Gesetzen nicht vor."},
+{"id":"R152-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht in GefStoffV.txt und ArbSchG.txt nach Akku, Lüftung, belüftet: keine Aussage zu beschädigten Akkus in gelüfteten Bereichen. Die GefStoffV nennt nur allgemein Be- und Entlüftung als technische Schutzmaßnahme."},
+{"id":"R152-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"GefStoffV § 8 nennt Haut- und Augenschutz nur allgemein für haut- oder augenschädigende Gefahrstoffe; zu Akkus steht nichts im Text, die Aussage ist spezieller."}]}
+,
+{"id":"R145","aussagen":[
+{"id":"R145-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht im ganzen Textordner nach Röntgen, Strahlenbereich, ionisierende Strahlung, Verriegelung: Strahlenschutzrecht (StrlSchG, StrlSchV) liegt nicht im Textordner, das ArbSchG regelt es nicht."},
+{"id":"R145-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht nach Warnlampe, Röntgen, Strahlenbereich im ganzen Textordner: nichts gefunden."},
+{"id":"R145-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht nach Röntgen, Strahlenbereich, Schlüssel abziehen im ganzen Textordner: nichts gefunden."},
+{"id":"R145-M4","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Gesucht nach Dosimeter im ganzen Textordner: keine Fundstelle."}],
+"vorschlag":"Quelle aus dem Strahlenschutzrecht (StrlSchG/StrlSchV) in den Textordner laden und dort prüfen."}
+,
+{"id":"R168","aussagen":[
+{"id":"R168-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"BetrSichV § 8 Abs. 2 verlangt nur allgemein Schutzmaßnahmen gegen heiße Teile von Arbeitsmitteln; Halter oder nicht brennbare Ablage für abgelegte heiße Geräte stehen nirgends (gesucht in BetrSichV.txt und per Suche im Textordner nach heiß, Ablage)."},
+{"id":"R168-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Nur im Halter ablegen und nach der Arbeit ausstecken: im Textordner nicht gefunden (gesucht nach heiß, Ablage, ausstecken, Netzstecker in BetrSichV.txt)."}]}
+,
+{"id":"R178","aussagen":[
+{"id":"R178-M1","urteil":"nicht-gedeckt","belege":[],"bemerkung":"BetrSichV und PSA-BV verlangen nur allgemein funktionsfähige Schutzeinrichtungen. Dass auch eine behandschuhte Hand nicht hineingelangen darf, steht nirgends (gesucht nach Handschuh, Einzug, Schutzeinrichtung im Textordner)."},
+{"id":"R178-M2","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Festlegen und Unterweisen, wo Handschuhe getragen werden dürfen: nicht gefunden. DGUV Regel 100-500 Kap. 2.7 verbietet Handschuhe nur an Drahtverwindemaschinen, Metallbau-Regel gilt für Maschinen ohne gesicherte Einzugsstelle, beides nicht der Fall von gilt_wenn."},
+{"id":"R178-M3","urteil":"nicht-gedeckt","belege":[],"bemerkung":"Eng anliegende Handschuhe ohne lose Fäden und Bänder: nicht gefunden. Die DGUV Regel 109-607 verlangt bei ungesicherter Einzugsstelle fingerlose Handschuhe, das ist etwas anderes."}]}
+]}

@@ -1,0 +1,78 @@
+{
+ "id": "R042-01",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Gleiche Gefahr (Haltung Kopf und Schultern), Maßnahme Arbeitshöhe und Erreichbarkeit passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "grund": "Starrer Takt ohne Pause entspricht gleichförmiger Arbeit und Hektik; Arbeitsabläufe gestalten passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Lötrauch ohne Absaugung; Absaugung bzw. Lüftung instand setzen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "grund": "Isopropanol: Dämpfe und Hautkontakt; Hautkontakt vermeiden und Handschuhe nach Datenblatt passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Person wird von Fahrzeug angefahren oder überrollt",
+   "grund": "Gabelstapler hinter den Tischen; Fahr- und Gehwege trennen passt."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hitze unter dem Dach; Lüftung und Trinkpausen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "urteil": "typisch",
+   "grund": "Lötstation am Fenster, Lötkolben gehören dazu."
+  },
+  {
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "urteil": "typisch",
+   "grund": "Isopropanol in offener Dose, Flussmittel und gasbetriebener Stapler."
+  },
+  {
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "urteil": "unbegruendet",
+   "grund": "Das Protokoll nennt keine ätzenden oder verklebenden Stoffe."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Einzelne Schrauben kullern auf den Boden."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "berechtigt",
+   "grund": "Schraubendreher, Pinzette, den ganzen Tag im Takt."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "An einer Stelle flackert eine Röhre."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Tuch mit Isopropanol in offener Dose auf dem Tisch."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "id": "R045-03",
+ "name": "R045-03",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Lösemittel zum Düsenreinigen aus offener Dose",
+   "material": "loesemittel",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Spritzkabine für die Lackierung der Möbelteile",
+   "bereich": "Lackiererei",
+   "personen": 1,
+   "umgebung": [
+    "laerm_umgebung",
+    "zeitdruck"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "hoehenarbeit",
+     "ausfuehrung": "leiter",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "abblasen",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "lackreste"
+     ]
+    },
+    {
+     "vorgang": "reinigen_hand",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage",
+      "loesemittel"
+     ]
+    },
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": []
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Filter sind Matten aus Glasfaser, die sich mit Lacknebel vollsetzen",
+   "fehlt": "Material für Glasfaser-Filtermatten mit Lacknebel"
+  },
+  {
+   "text": "Die Reinigung macht eine Person, die allein in der Kabine ist",
+   "fehlt": "Alleinarbeit nicht eindeutig: Kollege am Band in Rufweite, daher keine Umgebung Alleinarbeit gewählt"
+  },
+  {
+   "text": "Den Boden vor der Kabine wischt danach der Lackierer selbst mit einem Lappen auf",
+   "fehlt": "Nasses Wischen als Vorgang; Kehren nur als nächstliegender Vorgang"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Die alten Matten liegen dann lose in einem Container neben der Kabine, der nicht abgedeckt ist.",
+   "art": "stoff_lagerung",
+   "gegenstand": "Container mit Filtermatten"
+  },
+  {
+   "text": "ein Lösemittel, das man aus einer offenen Dose auf ein Tuch gibt",
+   "art": "stoff_lagerung",
+   "gegenstand": "Dose mit Lösemittel"
+  },
+  {
+   "text": "Die Lampen in der Kabine sind staubig, und eine Lampe flackert.",
+   "art": "beleuchtung",
+   "gegenstand": "Kabinenbeleuchtung"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Die Filter ... werden alle zwei Wochen gewechselt",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Zum Wechseln steigt man auf eine Leiter",
+   "sicher": false
+  },
+  {
+   "schritt": 3,
+   "stelle": "Die Düsen reinigt man mit einer Druckluftpistole",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "und einem Lösemittel, das man aus einer offenen Dose auf ein Tuch gibt",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Den Boden vor der Kabine wischt danach der Lackierer selbst mit einem Lappen auf",
+   "sicher": false
+  }
+ ]
+}

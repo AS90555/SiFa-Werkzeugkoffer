@@ -1,0 +1,39 @@
+{"runde": "R042",
+ "merkmale": [{"id": "u.passanten_offen", "name": "Passanten oder Kinder gehen am nicht abgesperrten Arbeitsbereich vorbei"}],
+ "gefaehrdungen": [{"id": "g-dritte-ungesichert", "faktor": 11, "name": "Passanten oder Kinder werden im nicht abgesperrten Arbeitsbereich getroffen oder gefährdet",
+   "anlass": [{"kennung": "R018-08", "stelle": "Der Platz ist nicht abgesperrt, Passanten gehen am Zaun entlang"}, {"kennung": "R042-07", "stelle": "Passanten gehen am Gehweg vorbei, eine Absperrung gibt es nicht"}]}],
+ "stammdaten": [
+  {"typ": "umgebung", "id": "passanten_offen", "name": "Passanten oder Kinder am nicht abgesperrten Arbeitsbereich", "merkmale": ["u.passanten_offen"],
+   "anlass": [{"kennung": "R042-07", "stelle": "Passanten gehen am Gehweg vorbei, eine Absperrung gibt es nicht"}, {"kennung": "R036-08", "stelle": "nach Schulschluss sind hier oft Kinder unterwegs"}]},
+  {"typ": "material", "id": "getreidestaub", "name": "Getreidestaub, Getreideschrot, feiner Futtermittelstaub", "merkmale": ["m.staub"],
+   "anlass": [{"kennung": "R042-04", "stelle": "Im Innern liegt überall feiner Staub aus Getreideschrot"}, {"kennung": "R042-05", "stelle": "überall liegt feiner Staub auf den Trägern"}]},
+  {"typ": "vorgang", "id": "auftragen_hand", "name": "Stoff von Hand auftragen: Ölen, Streichen, Farbe auftragen", "merkmale": ["v.stoff_auftragen"],
+   "anlass": [{"kennung": "R042-06", "stelle": "Zum Ölen liegt ein Eimer Holzöl bereit"}, {"kennung": "R034-06", "stelle": "trägt die Tusche, eine rote Farbe, mit der Hand auf die Auflage auf"}]}
+ ],
+ "woerter": [
+  {"worte": ["hubsteiger"], "vorgang": "hoehenarbeit", "ausfuehrung": "hubarbeitsbuehne"},
+  {"worte": ["lötstation", "lötkolben"], "vorgang": "loeten_brennschneiden"},
+  {"worte": ["getreidestaub", "getreideschrot", "futtermittelstaub"], "material": ["getreidestaub"]},
+  {"worte": ["leuchtbuchstaben", "leuchtbuchstabe"], "material": ["schild_alu"]},
+  {"worte": ["glasreiniger"], "material": ["glasreiniger"]},
+  {"worte": ["dielen", "terrassendielen"], "material": ["schnittholz"]},
+  {"worte": ["förderschnecke", "schneckenförderer"], "ausfuehrung": "stetigfoerderer"},
+  {"worte": ["schlagschrauber"], "vorgang": "verschrauben", "ausfuehrung": "handmaschine"},
+  {"worte": ["handkreissäge"], "vorgang": "saegen", "ausfuehrung": "handmaschine"},
+  {"worte": ["isopropanol"], "material": ["loesemittel"]},
+  {"worte": ["einölen", "nachölen"], "vorgang": "auftragen_hand"},
+  {"worte": ["passanten"], "umgebung": ["passanten_offen"]}
+ ],
+ "regeln": [{"name": "Passanten und Kinder am nicht abgesperrten Arbeitsbereich", "wenn": "u.passanten_offen",
+   "entsteht": "Dritte laufen am Arbeitsbereich vorbei, ohne dass der Gefahrenbereich abgesperrt ist; herabfallende Teile, Werkzeug, Kabel oder Fahrzeuge können sie treffen",
+   "gefaehrdung": "g-dritte-ungesichert",
+   "massnahmen": [{"art": "T", "text": "Arbeitsbereich und Bereich unter der Arbeitsstelle mit Absperrung oder Schutzzaun sichern"}, {"art": "O", "text": "Gefahrenbereich kennzeichnen, bei Bedarf Posten einsetzen, Wege für Passanten und Kinder umleiten"}],
+   "quellen": ["arbschg", "dguv-v1"],
+   "anlass": [{"kennung": "R018-08", "stelle": "Der Platz ist nicht abgesperrt, Passanten gehen am Zaun entlang"}, {"kennung": "R036-08", "stelle": "nach Schulschluss sind hier oft Kinder unterwegs"}, {"kennung": "R042-07", "stelle": "Passanten gehen am Gehweg vorbei, eine Absperrung gibt es nicht"}]}],
+ "nicht_aufgenommen": [
+  {"thema": "Spritzer beim Umfüllen von Fotochemikalien", "zu": "Chemikalien in Kanistern an der Dunkelkammer", "grund": "Rückfrage zum Gefahrstoff deckt es ab, noch nicht als eigene Regel nötig", "anlass": [{"kennung": "R042-03", "stelle": "Umgefüllt wird mit einem Schöpfbecher, es spritzt manchmal"}]},
+  {"thema": "Windlast auf große Tafeln im Hubsteigerkorb", "grund": "Einzelfall", "anlass": [{"kennung": "R042-07", "stelle": "Der Wind ist böig, die Tafeln wirken wie Segel"}]},
+  {"thema": "Funken auf brennbaren Holzbauteilen", "grund": "Einzelfall", "anlass": [{"kennung": "R042-08", "stelle": "Die Funken fliegen gegen die Holzbalken der Decke"}]},
+  {"thema": "Schimmel an Kellerwänden", "grund": "Einzelfall, Rückfrage deckt es ab", "anlass": [{"kennung": "R042-08", "stelle": "An den Kellerwänden sind schwarze Flecken"}]}
+ ],
+ "erledigt": ["Passanten und Kinder im nicht abgesperrten Arbeitsbereich", "Hautkontakt mit Farbe beim Auftragen von Hand"]}

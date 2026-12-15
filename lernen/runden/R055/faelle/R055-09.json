@@ -1,0 +1,25 @@
+{"id":"R055-09","name":"R055-09","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Benzin für den Motorfreischneider","material":"benzin","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Rasen- und Beetpflege mit Freischneider","bereich":"Außengelände Betriebsdienst","personen":1,"umgebung":["aussen","witterung","hitze","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"gruenpflege","ausfuehrung":"handmaschine","material":["gruenschnitt"]},
+   {"vorgang":"anmischen","ausfuehrung":"von_hand","material":["benzin"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["gruenschnitt"]}]}],
+ "wuensche":[
+  {"text":"Motorfreischneider, Benzinmotor, Schneidkopf mit Kunststofffaden an einer Stange","fehlt":"Eigene Ausführung für Motorfreischneider; derzeit nur allgemein handgeführte Maschine"},
+  {"text":"Wenn der Faden an einem Pfosten des Zauns entlangschlägt, fliegen Splitter und kleine Steine zur Seite, Richtung Gehweg","fehlt":"Umgebung oder Gefährdung für Splitter- und Steinflug auf Dritte"},
+  {"text":"Es gibt keine Absperrung zum Gehweg, nur ein Schild, das im Gras liegt","fehlt":"Umgebung Gehweg mit Passanten ist nicht ausdrücklich genannt; Absperrung fehlt als Mangelart nicht sicher zuordenbar"},
+  {"text":"keine Handschuhe mit Vibrationsdämpfung, die Griffe sind unumwickelt","fehlt":"Vibration wird nicht ausdrücklich als vorhanden genannt, nur der fehlende Schutz; Umgebung Vibration deshalb nicht gewählt"},
+  {"text":"Die Wasserflasche des Kollegen steht ... in der prallen Sonne","fehlt":"Kein Bezug zu einer Gefährdung; nur Hinweis auf Sonne und Hitze"}],
+ "maengel":[
+  {"text":"Ein Ohrenschutz liegt im Fahrzeug, wird aber nicht getragen","art":"psa","gegenstand":"Gehörschutz beim Freischneider"},
+  {"text":"keine Handschuhe mit Vibrationsdämpfung, die Griffe sind unumwickelt","art":"psa","gegenstand":"Schutzhandschuhe mit Vibrationsdämpfung"},
+  {"text":"Der Kraftstoff wird aus einem offenen Kanister am Rand der Fläche nachgefüllt, der daneben im Gras steht","art":"stoff_lagerung","gegenstand":"offener Benzinkanister im Gras"},
+  {"text":"Das Gras steht hoch, dazwischen liegen Steine, Dosen und Äste, die er vorher nicht absammelt","art":"arbeitsweise","gegenstand":"Fläche wird nicht vorher abgesammelt"},
+  {"text":"Es gibt keine Absperrung zum Gehweg, nur ein Schild, das im Gras liegt","gegenstand":"Absperrung zum Gehweg"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Pflege macht ein Kollege allein ... mit einem Motorfreischneider","sicher":true},
+  {"schritt":2,"stelle":"Der Kraftstoff wird aus einem offenen Kanister ... nachgefüllt","sicher":true},
+  {"schritt":3,"stelle":"der Schneidfaden wird mit einem Messer nachgezogen","sicher":true},
+  {"schritt":4,"stelle":"Gras wird dort von Hand umgefüllt","sicher":true}]}

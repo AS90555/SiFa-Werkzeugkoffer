@@ -1,0 +1,123 @@
+{
+ "id": "R049-02",
+ "name": "R049-02",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Wartung und Winterdienst",
+   "bereich": "Werkstatt eines landwirtschaftlichen Betriebs",
+   "personen": 2,
+   "umgebung": [
+    "werkstatt",
+    "kalt",
+    "funkenflug",
+    "brennbares_an_waermequelle",
+    "aussen",
+    "witterung",
+    "eis"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "anlage"
+     ]
+    },
+    {
+     "vorgang": "pruefen",
+     "ausfuehrung": "von_hand",
+     "material": []
+    },
+    {
+     "vorgang": "schweissen",
+     "ausfuehrung": "schweissgeraet",
+     "material": [
+      "stahlgestell",
+      "prozessrauch"
+     ]
+    },
+    {
+     "vorgang": "trennschleifen",
+     "ausfuehrung": "handmaschine",
+     "material": [
+      "stahlgestell"
+     ]
+    },
+    {
+     "vorgang": "sonderbetrieb",
+     "ausfuehrung": "hochdruckreiniger",
+     "material": [
+      "anlage"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Salz und Splitt werden mit dem Frontlader in den Behälter geladen, bis über den Kopf.",
+   "fehlt": "Frontlader als Ausführung und Material Salz oder Splitt fehlen; Schritt weggelassen"
+  },
+  {
+   "text": "Im Behälter steht manchmal Sole, die Schläuche liegen seitlich unter dem Schutzblech.",
+   "fehlt": "Sole als Stoff und Lage der Schläuche nicht zuzuordnen"
+  },
+  {
+   "text": "Im Winter wird draußen auf dem Hof gestreut, teils nachts.",
+   "fehlt": "Streuen im Freien nicht als Schritt zuordenbar; Dunkelheit nicht ausdrücklich genannt"
+  },
+  {
+   "text": "Stroh und Altöl liegen am Boden",
+   "fehlt": "Altöl und Stroh als Material am Boden, nur als Mangel erfasst"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "eine Absaugung gibt es nicht, die Halle hat nur ein Tor",
+   "art": "lueftung",
+   "gegenstand": "Absaugung beim Schweißen"
+  },
+  {
+   "text": "die Funken fliegen auf den Boden, wo Stroh und Altöl liegen",
+   "art": "stoff_lagerung",
+   "gegenstand": "Stroh und Altöl am Funkenflug"
+  },
+  {
+   "text": "eine Schmierstelle ... liegt unter einer offenen Abdeckung",
+   "art": "schutzeinrichtung",
+   "gegenstand": "offene Abdeckung an der Schmierstelle"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Zuerst wird der Streuteller abgebaut, danach werden das Förderband und der Behälter gereinigt; Verschleißteile tauscht man mit Schlüsseln aus",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "die Hydraulikschläuche prüft man auf Risse",
+   "sicher": true
+  },
+  {
+   "schritt": 3,
+   "stelle": "Schweißarbeiten am Rahmen macht der Mechaniker am Schweißgerät",
+   "sicher": true
+  },
+  {
+   "schritt": 4,
+   "stelle": "Geschliffen wird mit einem Winkelschleifer von Hand",
+   "sicher": true
+  },
+  {
+   "schritt": 5,
+   "stelle": "Der Helfer reinigt danach mit dem Hochdruckreiniger",
+   "sicher": true
+  }
+ ]
+}

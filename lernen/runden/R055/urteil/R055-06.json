@@ -1,0 +1,71 @@
+{
+ "id": "R055-06",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Einziehen beim Bandwechsel meint kein Eintrag; Anlauf und handgeführtes Werkzeug sind andere Gefahren."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Kabel im Wasser; beschädigte Betriebsmittel entziehen passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Holzstaub",
+   "grund": "Schleifstaub in der Luft; Absaugen mit Sauger passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Laute Maschine; Gehörschutz passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Bandwechsel von Hand an der Maschine gehört zu Instandhaltung und Sichern gegen Wiedereinschalten."
+  },
+  {
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "urteil": "berechtigt",
+   "grund": "Kanten werden mit der Handschleifmaschine auf den Knien bearbeitet."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Kabel quer durch den Flur und Pfütze."
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "urteil": "berechtigt",
+   "grund": "Schlauch hängt lose, Folie an der Tür nicht dicht, Staub in der Luft."
+  },
+  {
+   "gefaehrdung": "Brand oder Staubexplosion",
+   "urteil": "typisch",
+   "grund": "Feiner Schleifstaub von Holz und Lack ist brennbar."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "urteil": "berechtigt",
+   "grund": "Handschleifmaschine wird auf den Knien geführt."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Kraftbetriebene Trommelschleifmaschine verlangt Unterweisung und Betriebsanweisung."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Vibrationen schädigen auf Dauer Durchblutung und Nerven der Hände",
+   "urteil": "berechtigt",
+   "grund": "Die Maschine vibriert über den ganzen Körper."
+  }
+ ]
+}

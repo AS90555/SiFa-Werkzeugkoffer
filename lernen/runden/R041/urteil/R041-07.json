@@ -1,0 +1,79 @@
+{
+ "id": "R041-07",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Brand oder Staubexplosion",
+   "grund": "Pelletstaub wird abgeblasen, brennbare Staubschicht und Zündquellen vermeiden passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Offener Schaltkasten, Schaltschränke geschlossen halten passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Kabel quer über dem Gang, Stolperstellen beseitigen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Einzug von Hand oder Arm",
+   "grund": "Rollenbahn und Nähkopf beim Umrüsten, Reinigen und Entstören nur im Stillstand passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Tausend Säcke zu fünfzehn Kilo, Hebehilfe und Bewertung passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Lauter Motor, Gehörschutz und Lärmminderung passen."
+  },
+  {
+   "nr": 7,
+   "urteil": "unbegruendet",
+   "system": null,
+   "grund": "Monotonie und Ermüdung lassen sich aus dem achtstündigen Lauf der Maschine nicht ableiten und sind keine Hand-Arm-Beschwerden."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Holzstaub",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: feiner Pelletstaub wird mit Druckluft abgeblasen."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Abblasen von Staub mit der Druckluftpistole."
+  },
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: zeitweise kommt ein Staplerfahrer."
+  },
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "typisch",
+   "grund": "Tausend Säcke je Schicht, immer gleiche Handgriffe."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Anlage wird vom Bediener umgerüstet, Unterweisung gehört geprüft."
+  },
+  {
+   "gefaehrdung": "Stapel, Wagen oder Paket kippt",
+   "urteil": "berechtigt",
+   "grund": "Protokoll: Säcke je fünfzig Stück auf Paletten gestapelt."
+  }
+ ]
+}

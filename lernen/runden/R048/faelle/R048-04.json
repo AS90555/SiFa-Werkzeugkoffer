@@ -1,0 +1,34 @@
+{"id":"R048-04","name":"R048-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Armaturenmontage am Tankmantel","bereich":"Armaturenmontage am Tankmantel, Tankwagenbau","personen":2,"umgebung":["kalt","sommerwaerme","funkenflug","zwangshaltung"],"angaben":{"last_kg":30},
+  "schritte":[
+   {"vorgang":"hoehenarbeit","ausfuehrung":"leiter","material":["metallwerkstueck"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"verschrauben","ausfuehrung":"von_hand","material":["metallwerkstueck"]},
+   {"vorgang":"schweissen","ausfuehrung":"schweissgeraet","material":["metallwerkstueck","druckgasflasche"]},
+   {"vorgang":"auftragen_hand","ausfuehrung":"von_hand","material":["silikon_dichtstoff"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["metallspaene"]}
+  ]}],
+ "wuensche":[
+  {"text":"Die Armaturen sind Ventile aus Edelstahl, zwanzig bis dreißig Kilo schwer","fehlt":"Material Armatur, Ventil fehlt; metallwerkstueck gewählt; Gewicht als Spanne genannt, obere Grenze 30 kg eingetragen"},
+  {"text":"Zum Dichten wird Dichtmasse aufgetragen, die man mit der Hand verteilt","fehlt":"Dichtmasse als Gefahrstoff nicht eintragbar, Material nur als Dichtstoff silikon_dichtstoff angenähert, unsicher; Art der Dichtmasse nicht genannt"},
+  {"text":"Die Armaturen werden von oben oder von der Seite eingeschraubt","fehlt":"Ausführung des Einschraubens nicht genannt; von_hand gewählt, unsicher"},
+  {"text":"Ein Mitarbeiter steht dabei auf einer Leiter ... hält die Armatur mit beiden Händen über Kopf","fehlt":"Vorgang Halten einer Last über Kopf fehlt; hoehenarbeit mit Leiter gewählt, unsicher"},
+  {"text":"Der Tankmantel liegt auf zwei Böcken und ist etwa sieben Meter lang","fehlt":"Material Tankmantel (großer Behälter) liegt nicht als Stoff vor, keine Tätigkeit daran beschrieben"},
+  {"text":"Die Schweißgeräte rüstet der Schweißer selbst","fehlt":"Rüsten nicht beschrieben, daher kein Schritt Sonderbetrieb"},
+  {"text":"Zum Anschweißen gibt es ein Schutzgasgerät","fehlt":"Schweißrauch nicht genannt, daher kein Material prozessrauch"}
+ ],
+ "maengel":[
+  {"text":"steht auf einer Leiter, die nicht festgestellt ist","art":"absturzsicherung","gegenstand":"nicht festgestellte Leiter"},
+  {"text":"Sie werden zu zweit gehoben, aber der zweite steht meist zu weit weg","art":"arbeitsweise","gegenstand":"Heben der Armatur ohne zweite Person am Ventil"},
+  {"text":"die Flaschen stehen neben dem Tank, nicht angekettet","art":"last_ungesichert","gegenstand":"nicht angekettete Gasflaschen neben dem Tank"},
+  {"text":"die Späne bleiben liegen, wenn es schnell gehen muss","art":"weg_boden","gegenstand":"liegende Späne am Boden"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"steht auf einer Leiter, die nicht festgestellt ist, und hält die Armatur mit beiden Händen über Kopf","sicher":false},
+  {"schritt":2,"stelle":"Die Armaturen ... zwanzig bis dreißig Kilo schwer. Sie werden zu zweit gehoben","sicher":true},
+  {"schritt":3,"stelle":"Die Armaturen werden von oben oder von der Seite eingeschraubt","sicher":false},
+  {"schritt":4,"stelle":"Zum Anschweißen gibt es ein Schutzgasgerät, es sprühen Funken, und die Flaschen stehen neben dem Tank","sicher":true},
+  {"schritt":5,"stelle":"Zum Dichten wird Dichtmasse aufgetragen, die man mit der Hand verteilt","sicher":false},
+  {"schritt":6,"stelle":"gereinigt wird der Platz am Ende der Schicht mit dem Besen, und die Späne bleiben liegen","sicher":true}
+ ]}

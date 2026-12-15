@@ -1,0 +1,15 @@
+{"id":"R053-08",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Unfall durch eine gefährliche Arbeitsweise oder Lage","grund":"Gleicher Anlass: Schmieren im laufenden Betrieb und Greifen über das Geländer, sichere Arbeitsweise festlegen."},
+  {"nr":2,"urteil":"getroffen","system":"Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist","grund":"Offene Schutzgitter und nicht schließende Tür, Schutzeinrichtung herstellen."},
+  {"nr":3,"urteil":"getroffen","system":"Stolpern, Rutschen, Stürzen","grund":"Ölspuren auf dem Boden, Verunreinigungen beseitigen."},
+  {"nr":4,"urteil":"getroffen","system":"Gehörschaden durch Lärm","grund":"Laute Linie, Lärmminderung und Gehörschutz passen."},
+  {"nr":5,"urteil":"getroffen","system":"Unfall oder Fehlgriff durch unzureichende Beleuchtung","grund":"Schwache Beleuchtung am Ende der Linie, Beleuchtung instand setzen."},
+  {"nr":6,"urteil":"getroffen","system":"Verätzung, Reizung oder Verkleben von Haut und Augen","grund":"Hautkontakt beim Schmieren, Schutzhandschuhe und Hautschutzplan passen."},
+  {"nr":7,"urteil":"verfehlt","system":null,"grund":"Nichts zu psychischer Belastung oder Alleinarbeit in der Liste."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Unerwarteter Anlauf im Sonderbetrieb","urteil":"berechtigt","grund":"Schmieren an Lagern, Ketten und Zahnrädern ist Instandhaltung im laufenden Betrieb ohne Stillstand."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"Handschuhe hat er in der Tasche."},
+  {"gefaehrdung":"Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung","urteil":"berechtigt","grund":"Die Anleitung zum Schmieren hängt nicht aus, das Schmierintervall ist unklar."}
+ ]}

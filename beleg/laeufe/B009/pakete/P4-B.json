@@ -1,0 +1,186 @@
+{
+ "lauf": "B009",
+ "paket": "P4",
+ "pruefer": "B",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R184",
+   "fingerabdruck": "14152d18148a48d6",
+   "name": "Hoher Stapel kann kippen",
+   "gilt_wenn": "Hoher Stapel auf Palette oder Ladungsträger",
+   "entsteht": "Ein hoher oder schwerer Stapel kippt und trifft Personen, die daneben arbeiten oder vorbeigehen",
+   "gefaehrdung": "Stapel, Wagen oder Paket kippt",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R184-M1",
+     "text": "Stapel auf ebenem, tragfähigem Boden und standsicher aufbauen, gegen Kippen sichern"
+    },
+    {
+     "id": "R184-M2",
+     "text": "Stapelhöhe begrenzen und den Bereich neben dem Stapel von Personen und Verkehr freihalten"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R146",
+   "fingerabdruck": "b593c601c2e081c8",
+   "name": "Dichtstoff und Kleber: Dämpfe und Hautkontakt",
+   "gilt_wenn": "Dichtstoff oder Kleber aus Kartusche oder Kessel mit Geruch: Dämpfe und Hautkontakt",
+   "entsteht": "Beim Verarbeiten von Dichtstoff oder Kleber können Dämpfe eingeatmet werden und der Stoff kann auf die Haut gelangen",
+   "gefaehrdung": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R146-M1",
+     "text": "Für Frischluft oder Lüftung beim Verarbeiten sorgen, besonders in geschlossenen Räumen"
+    },
+    {
+     "id": "R146-M2",
+     "text": "Sicherheitsdatenblatt beachten und Beschäftigte zum Stoff unterweisen"
+    },
+    {
+     "id": "R146-M3",
+     "text": "Geeignete Schutzhandschuhe und Schutzbrille tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R179",
+   "fingerabdruck": "44febbd46ed5841e",
+   "name": "Hand an schwebender Last",
+   "gilt_wenn": "Kran, Kettenzug, Hebezeug UND (Schwebende Last von Hand oder an der Leitstange führen, Hand nahe an der Last)",
+   "entsteht": "Wer eine schwebende Last von Hand führt, hat die Hand zwischen Last und festen Teilen. Pendelt die Last oder bewegt sich der Kran, werden Hand oder Finger gequetscht.",
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R179-M1",
+     "text": "Last mit Führungsstange oder Führungsseil aus sicherem Abstand führen, nicht mit der Hand an der Last"
+    },
+    {
+     "id": "R179-M2",
+     "text": "Anweisen, dass die Last erst direkt über dem Absetzort berührt wird, wenn sie ruhig hängt; Verständigung zwischen Kranführer und Helfer festlegen"
+    },
+    {
+     "id": "R179-M3",
+     "text": "Schutzhandschuhe und Sicherheitsschuhe tragen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    },
+    {
+     "id": "dguv-v52",
+     "titel": "DGUV Vorschrift 52 Krane",
+     "stufe": "pflicht",
+     "textdateien": [
+      "DGUV/DGUV-Vorschrift-52_Krane.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R157",
+   "fingerabdruck": "ad3262bc43bb85a2",
+   "name": "Arbeit am Wasser: Absturz und Ertrinken",
+   "gilt_wenn": "Arbeit am oder über Wasser: Ponton, Schleuse, Steg, Bühne am Ufer",
+   "entsteht": "Wer am oder über Wasser arbeitet und stürzt, kann ertrinken, wenn Geländer fehlen oder Rettungsmittel nicht einsatzbereit sind",
+   "gefaehrdung": "Ertrinken nach Sturz ins Wasser bei Arbeit am Wasser",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R157-M1",
+     "text": "Geländer an allen offenen Seiten; Rettungsring mit freiem, einsatzbereitem Seil bereithalten"
+    },
+    {
+     "id": "R157-M2",
+     "text": "Rettungsmittel vor Arbeitsbeginn prüfen, Rettung üben, bei steigendem Wasser oder Glätte die Arbeit unterbrechen"
+    },
+    {
+     "id": "R157-M3",
+     "text": "Rettungsweste tragen, wo Geländer nicht möglich sind"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    },
+    {
+     "id": "trbs-2121",
+     "titel": "TRBS 2121 Gefährdung von Beschäftigten durch Absturz",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "TRBS/TRBS-2121.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R173",
+   "fingerabdruck": "8dc43738f003e89c",
+   "name": "Nachtdienst allein: Störung ohne Hilfe unter Druck",
+   "gilt_wenn": "Nachtdienst mit nur einer Person an der Anlage, Störungen allein beheben",
+   "entsteht": "Wer nachts allein an der Anlage ist, muss Störungen sofort und ohne Unterstützung beheben",
+   "gefaehrdung": "Psychische Belastung durch Zeitdruck, Störungen, Arbeitsmenge",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R173-M1",
+     "text": "Störungsbeseitigung für den Nachtdienst festlegen, wer was allein tun darf und wann Hilfe gerufen wird"
+    },
+    {
+     "id": "R173-M2",
+     "text": "Erreichbare Hilfe für den Nachtdienst benennen und die Beschäftigten unterweisen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    }
+   ]
+  }
+ ]
+}

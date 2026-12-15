@@ -1,0 +1,38 @@
+{
+ "runde": "R055",
+ "uebernommen": {
+  "merkmale": [
+   "m.abgas_co"
+  ],
+  "gefaehrdungen": [
+   "g-kohlenmonoxid"
+  ],
+  "stammdaten": [
+   "material/abgas_geschlossen",
+   "material/rohr_scharfkantig",
+   "material/holzpellets",
+   "ausfuehrung/silowagen_einblasen",
+   "vorgang/heizelementschweissen",
+   "material/kunststoffrohr",
+   "vorgang/splitterflug",
+   "ausfuehrung/walzenschleifer"
+  ],
+  "woerter": [
+   "kohlenmonoxid, kohlenstoffmonoxid",
+   "rohrenden, rohrende",
+   "holzpellets, pellets",
+   "silowagen",
+   "heizelement, heizelementschweißen, heizelementschweissen",
+   "polyethylenrohr, kunststoffrohr",
+   "splitterflug, steinflug",
+   "gehweg, gehsteig",
+   "walzenschleifmaschine, trommelschleifmaschine"
+  ],
+  "regeln": [
+   "R202 Kohlenmonoxid aus Abgasen im geschlossenen Raum"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 71
+}

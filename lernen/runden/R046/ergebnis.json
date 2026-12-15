@@ -1,0 +1,230 @@
+{
+ "runde": "R046",
+ "blind": true,
+ "regeln": 191,
+ "quote": 90,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 55,
+  "schritte": 59,
+  "maengel": 77
+ },
+ "faelle": [
+  {
+   "id": "R046-01",
+   "arbeitsplatz": "Bearbeitungszentrum, Späne sammeln und Behälter leeren",
+   "branche": "Metall, Späneaufbereitung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-02",
+   "arbeitsplatz": "Spritzgießwerkzeug, Entnahme von Teilen und Trennen der Angüsse",
+   "branche": "Kunststoff, Behälterbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-03",
+   "arbeitsplatz": "Versandbereich, Verpacken und Versand von Treppenwangen",
+   "branche": "Holz, Treppenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-04",
+   "arbeitsplatz": "Küchenabluftkanal, Reinigung",
+   "branche": "Metall, Lüftungstechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-05",
+   "arbeitsplatz": "Wartung der Kabelverseilmaschine",
+   "branche": "Metall, Kabelbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-06",
+   "arbeitsplatz": "Inspektion eines Druckkessels von innen",
+   "branche": "Metall, Wassertechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-07",
+   "arbeitsplatz": "Absaugung und Nebelabscheider warten",
+   "branche": "Metall, Zerspanung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-08",
+   "arbeitsplatz": "Gießplatz und Schmelzofen für Messingteile, Roste am Ofen",
+   "branche": "Metall, Kupferverarbeitung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-09",
+   "arbeitsplatz": "Putzen von Gussteilen an Schleifböcken",
+   "branche": "Metall, Gießerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-10",
+   "arbeitsplatz": "Lager für Beschläge und Kleinteile",
+   "branche": "Holz, Möbelfertigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-11",
+   "arbeitsplatz": "Heizraum mit Holzkessel im Betrieb, Kontrolle",
+   "branche": "Holz, Brennstoffhandel",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-12",
+   "arbeitsplatz": "Wartung der Blasfolienanlage am Extruder",
+   "branche": "Kunststoff, Folientechnik",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-13",
+   "arbeitsplatz": "Zwischensparrendämmung mit Schaum im Dachgeschoss",
+   "branche": "Holz, Dachausbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-14",
+   "arbeitsplatz": "Entleeren von Spänebehältern auf dem Betriebshof",
+   "branche": "Holz, Zimmerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-15",
+   "arbeitsplatz": "Ablängen von Sparren an der Kappsäge",
+   "branche": "Holz, Zimmerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R046-16",
+   "arbeitsplatz": "Reinigung von Metallfassaden mit Hochdruck von der Arbeitsbühne",
+   "branche": "Metall, Fassadenreinigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 33,
+   "verfehlt": 1
+  },
+  "2": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "3": {
+   "getroffen": 14,
+   "verfehlt": 1
+  },
+  "5": {
+   "getroffen": 3,
+   "verfehlt": 3
+  },
+  "6": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 5,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 9,
+   "verfehlt": 2
+  },
+  "9": {
+   "getroffen": 10,
+   "verfehlt": 2
+  },
+  "10": {
+   "getroffen": 3,
+   "verfehlt": 0
+  },
+  "11": {
+   "getroffen": 1,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 90,
+  "getroffen": 86,
+  "rueckfrage": 0,
+  "verfehlt": 10,
+  "unbegruendet": 0,
+  "zBerechtigt": 48,
+  "zTypisch": 21,
+  "zUnbegruendet": 19
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "runde": "R043",
+ "uebernommen": {
+  "merkmale": [
+   "u.notaus_fern",
+   "u.brennbar_an_waerme"
+  ],
+  "gefaehrdungen": [],
+  "stammdaten": [
+   "umgebung/notaus_fern",
+   "umgebung/brennbares_an_waermequelle",
+   "material/heissdraht"
+  ],
+  "woerter": [
+   "notaus-taster, not-aus-taste, notaus-taste",
+   "arbeitshosen, nasse kleidung",
+   "heißdraht",
+   "läuft quer"
+  ],
+  "regeln": [
+   "R187 Not-Aus nicht in Reichweite des Bedienplatzes",
+   "R188 Brennbares an oder unter einer Wärmequelle"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 58
+}

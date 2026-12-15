@@ -1053,6 +1053,262 @@
     "m.metall",
     "m.scharfkantig"
    ]
+  },
+  {
+   "id": "lamellenregister",
+   "name": "Lamellenregister aus Aluminium, Verdampfer mit scharfkantigen Lamellen",
+   "merkmale": [
+    "m.alu",
+    "m.metall",
+    "m.scharfkantig"
+   ]
+  },
+  {
+   "id": "holzmast",
+   "name": "Holzmast, lang und schwer",
+   "merkmale": [
+    "m.holz",
+    "m.langgut",
+    "m.schwer"
+   ]
+  },
+  {
+   "id": "getreidestaub",
+   "name": "Getreidestaub, Getreideschrot, feiner Futtermittelstaub",
+   "merkmale": [
+    "m.staub"
+   ]
+  },
+  {
+   "id": "heissdraht",
+   "name": "Heißdraht am Handschweißgerät für Folie",
+   "merkmale": [
+    "m.heiss"
+   ]
+  },
+  {
+   "id": "russ_ablagerung",
+   "name": "Ruß und Ablagerungen aus Abgasanlagen",
+   "merkmale": [
+    "m.staub_ablagerung"
+   ]
+  },
+  {
+   "id": "dachbahnrolle",
+   "name": "Schwere Dachbahnrolle, Bitumenbahn",
+   "merkmale": [
+    "m.sperrig"
+   ]
+  },
+  {
+   "id": "restschuettgut",
+   "name": "Restschüttgut und Ablagerungen im Silo",
+   "merkmale": [
+    "m.staub",
+    "m.staub_ablagerung"
+   ]
+  },
+  {
+   "id": "heisse_platte",
+   "name": "Heiße Platte frisch aus der Presse",
+   "merkmale": [
+    "m.heiss"
+   ]
+  },
+  {
+   "id": "holzkleinteil",
+   "name": "Kleine Holzteile, Rohlinge, Spielfiguren",
+   "merkmale": [
+    "m.holz"
+   ]
+  },
+  {
+   "id": "leuchtstoffroehre",
+   "name": "Leuchtstoffröhren und Altlampen, Glasbruch",
+   "merkmale": [
+    "m.glas",
+    "m.lampenbruch"
+   ]
+  },
+  {
+   "id": "vorschaltgeraet",
+   "name": "Vorschaltgerät mit Kondensator, Restladung möglich",
+   "merkmale": [
+    "m.spannungsfuehrend"
+   ]
+  },
+  {
+   "id": "moebel",
+   "name": "Möbel, Schränke, Kommoden, Schrankteile",
+   "merkmale": [
+    "m.holz",
+    "m.sperrig"
+   ]
+  },
+  {
+   "id": "dachfenster",
+   "name": "Dachfenster mit Metallrahmen",
+   "merkmale": [
+    "m.metall",
+    "m.sperrig"
+   ]
+  },
+  {
+   "id": "kunststoffstaub",
+   "name": "Kunststoffstaub, Staubreste und Staubablagerungen von zerkleinertem Kunststoff",
+   "merkmale": [
+    "m.staub",
+    "m.staub_ablagerung"
+   ]
+  },
+  {
+   "id": "holz_impraegniert",
+   "name": "Druckimprägniertes Holz, Pfosten oder Kantel mit anhaftendem Holzschutzmittel",
+   "merkmale": [
+    "m.holz",
+    "m.langgut",
+    "m.splitternd",
+    "m.holz_impraegniert"
+   ]
+  },
+  {
+   "id": "chlorloesung",
+   "name": "Chlorlösung, Chlorreiniger zum Desinfizieren von Behältern",
+   "merkmale": [
+    "m.gefahrstoff",
+    "m.reiniger"
+   ]
+  },
+  {
+   "id": "streusalz",
+   "name": "Streusalz, Sole, Salz-Splitt-Gemisch zum Streuen",
+   "merkmale": [
+    "m.streusalz"
+   ]
+  },
+  {
+   "id": "konstruktionsvollholz",
+   "name": "Konstruktionsvollholz, Balken, lang und schwer",
+   "merkmale": [
+    "m.holz",
+    "m.langgut",
+    "m.splitternd",
+    "m.schwer"
+   ]
+  },
+  {
+   "id": "gitterkorb",
+   "name": "Gitterkorb, Drahtkorb, Gitterblech aus Draht",
+   "merkmale": [
+    "m.metall",
+    "m.sperrig",
+    "m.scharfkantig"
+   ]
+  },
+  {
+   "id": "daempfe_weichmacher",
+   "name": "Dämpfe von Weichmacher aus Kunststoff oder Elastomer",
+   "merkmale": [
+    "m.freigesetzt"
+   ]
+  },
+  {
+   "id": "schaum_2k",
+   "name": "Zweikomponenten-Schaum (Dämmschaum), wird gespritzt",
+   "merkmale": [
+    "m.dichtstoff"
+   ]
+  },
+  {
+   "id": "abfallbehaelter_heiss",
+   "name": "Sammelbehälter mit brennbarem Abfall neben heißer Anlage",
+   "merkmale": [
+    "m.brennbarer_abfall"
+   ]
+  },
+  {
+   "id": "schleifschlamm",
+   "name": "Schlamm aus der Nassschleiferei, riecht nach Öl und Kühlmittel",
+   "merkmale": [
+    "m.oel"
+   ]
+  },
+  {
+   "id": "brunnenschlamm",
+   "name": "Schlamm und trübes, riechendes Wasser aus Brunnen, Schacht oder Sumpf",
+   "merkmale": [
+    "m.biostoff"
+   ]
+  },
+  {
+   "id": "filter_verschmutzt",
+   "name": "Verschmutzter, feuchter Filter einer Lüftungsanlage mit Staub, Schimmel oder Keimen",
+   "merkmale": [
+    "m.biostoff",
+    "m.staub_ablagerung"
+   ]
+  },
+  {
+   "id": "anlage_netzspannung",
+   "name": "Anlage mit Netzspannung hinter Abdeckung oder im Sockel (Zapfsäule, Verteiler, Schaltschrank)",
+   "merkmale": [
+    "m.netzspannung_gehaeuse"
+   ]
+  },
+  {
+   "id": "heisse_metallspaene",
+   "name": "Heiße Metallspäne, frisch von der Zerspanung",
+   "merkmale": [
+    "m.heiss",
+    "m.metall",
+    "m.scharfkantig"
+   ]
+  },
+  {
+   "id": "warmer_motor",
+   "name": "Warmer Motor oder Aggregat nach dem Betrieb",
+   "merkmale": [
+    "m.heiss"
+   ]
+  },
+  {
+   "id": "heisse_kokille",
+   "name": "Heiße Gießform aus Stahl (Kokille)",
+   "merkmale": [
+    "m.heiss"
+   ]
+  },
+  {
+   "id": "abgas_geschlossen",
+   "name": "Abgas aus Motor oder Feuerung im geschlossenen Raum, Kohlenmonoxid",
+   "merkmale": [
+    "m.abgas_co",
+    "m.freigesetzt"
+   ]
+  },
+  {
+   "id": "rohr_scharfkantig",
+   "name": "Rohre mit unbeschichteten, scharfkantigen Enden",
+   "merkmale": [
+    "m.metall",
+    "m.rollend",
+    "m.scharfkantig"
+   ]
+  },
+  {
+   "id": "holzpellets",
+   "name": "Holzpellets, Schüttgut aus gepresstem Holz",
+   "merkmale": [
+    "m.holzstaub"
+   ]
+  },
+  {
+   "id": "kunststoffrohr",
+   "name": "Kunststoffrohr, schwere Stange, zum Beispiel Polyethylen",
+   "merkmale": [
+    "m.langgut",
+    "m.rollend"
+   ]
   }
  ],
  "vorgang": [
@@ -1643,6 +1899,41 @@
     "v.heben",
     "v.last_fuehren_hand"
    ]
+  },
+  {
+   "id": "richten_hand",
+   "name": "Richten oder Nachbiegen von Hand mit Hammer oder Hebel",
+   "merkmale": [
+    "v.richten_hand"
+   ]
+  },
+  {
+   "id": "auftragen_hand",
+   "name": "Stoff von Hand auftragen: Ölen, Streichen, Farbe auftragen",
+   "merkmale": [
+    "v.stoff_auftragen"
+   ]
+  },
+  {
+   "id": "buehnenarbeit",
+   "name": "Arbeiten auf Bühne, Gerüst oder Podest mit offener Kante",
+   "merkmale": [
+    "v.hoehe"
+   ]
+  },
+  {
+   "id": "heizelementschweissen",
+   "name": "Heizelementschweißen von Kunststoffrohr, heiße Fläche ohne Lichtbogen",
+   "merkmale": [
+    "v.heiss"
+   ]
+  },
+  {
+   "id": "splitterflug",
+   "name": "Splitter und Steine fliegen seitlich weg",
+   "merkmale": [
+    "v.wegfliegend"
+   ]
   }
  ],
  "ausfuehrung": [
@@ -1955,6 +2246,45 @@
    "name": "Aufsitz-Kehrmaschine mit Batterie und Kehrwalze",
    "merkmale": [
     "a.batterie",
+    "a.drehteil_offen"
+   ]
+  },
+  {
+   "id": "schaber",
+   "name": "Schaber, Handwerkzeug zum Abschaben",
+   "merkmale": [
+    "a.handwerkzeug_klinge"
+   ]
+  },
+  {
+   "id": "erdbohrer_traktor",
+   "name": "Erdbohrer am Traktor, Zapfwellenantrieb",
+   "merkmale": [
+    "a.erdbohrer_traktor",
+    "a.maschine"
+   ]
+  },
+  {
+   "id": "handwinde",
+   "name": "Handwinde oder Handkurbel mit Seil",
+   "merkmale": [
+    "a.handwinde"
+   ]
+  },
+  {
+   "id": "silowagen_einblasen",
+   "name": "Einblasen aus dem Silowagen über Druckschlauch",
+   "merkmale": [
+    "a.hochdruck",
+    "a.maschine"
+   ]
+  },
+  {
+   "id": "walzenschleifer",
+   "name": "Walzen- oder Trommelschleifmaschine, von Hand geschoben, Schleifband über Walze",
+   "merkmale": [
+    "a.handmaschine",
+    "a.maschine",
     "a.drehteil_offen"
    ]
   }
@@ -2272,6 +2602,56 @@
    "name": "Baugrube oder Graben, Böschung nicht abgesichert",
    "merkmale": [
     "u.grubenwand"
+   ]
+  },
+  {
+   "id": "passanten_offen",
+   "name": "Passanten oder Kinder am nicht abgesperrten Arbeitsbereich",
+   "merkmale": [
+    "u.passanten_offen"
+   ]
+  },
+  {
+   "id": "notaus_fern",
+   "name": "Not-Aus nicht in Reichweite des Bedienplatzes",
+   "merkmale": [
+    "u.notaus_fern"
+   ]
+  },
+  {
+   "id": "brennbares_an_waermequelle",
+   "name": "Brennbares an oder unter einer Wärmequelle",
+   "merkmale": [
+    "u.brennbar_an_waerme"
+   ]
+  },
+  {
+   "id": "eis",
+   "name": "Eis oder Glätte im Freien",
+   "merkmale": [
+    "u.eis"
+   ]
+  },
+  {
+   "id": "kundendruck",
+   "name": "Kunden oder Abholer warten und drängen auf schnelle Abfertigung",
+   "merkmale": [
+    "u.zeitdruck"
+   ]
+  },
+  {
+   "id": "schacht_einstieg",
+   "name": "Brunnen- oder Kanalschacht: Einstieg von oben, Gase und Sauerstoffmangel möglich",
+   "merkmale": [
+    "u.silo",
+    "u.oeffnung"
+   ]
+  },
+  {
+   "id": "schichtuebergabe",
+   "name": "Schichtwechsel mit nur mündlicher oder knapper Übergabe",
+   "merkmale": [
+    "u.uebergabe_muendlich"
    ]
   }
  ]

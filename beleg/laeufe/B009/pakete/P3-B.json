@@ -1,0 +1,206 @@
+{
+ "lauf": "B009",
+ "paket": "P3",
+ "pruefer": "B",
+ "textordner": "/home/claude/regelwerk-text",
+ "eintraege": [
+  {
+   "art": "regel",
+   "id": "R159",
+   "fingerabdruck": "5c485650980a22b6",
+   "name": "Schleifen mit Handmaschine: Hand am laufenden Schleifmittel",
+   "gilt_wenn": "Schleifen UND Handgeführte Maschine",
+   "entsteht": "Bei der handgeführten Schleifmaschine kann die Hand an das laufende Schleifmittel geraten, besonders wenn der Platz eng ist und das Werkstück nah an Wand oder Kante liegt",
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R159-M1",
+     "text": "Schleifmaschine mit Schalter einsetzen, der beim Loslassen abschaltet, und mit möglichst weit abgedecktem Schleifmittel"
+    },
+    {
+     "id": "R159-M2",
+     "text": "Werkstück sicher auflegen und festlegen, damit es beim Schleifen nicht nachgreift oder wegrutscht"
+    },
+    {
+     "id": "R159-M3",
+     "text": "Arbeitsplatz so einrichten, dass die Maschine ohne Einklemmen der Hand zwischen Werkstück, Wand und Kante geführt werden kann"
+    },
+    {
+     "id": "R159-M4",
+     "text": "Beschäftigte zum sicheren Führen der Maschine unterweisen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    },
+    {
+     "id": "arbschg",
+     "titel": "Arbeitsschutzgesetz",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/ArbSchG.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R181",
+   "fingerabdruck": "1e2162f689807588",
+   "name": "Enger Gang mit Handhubwagen",
+   "gilt_wenn": "(Beengte oder verstellte Bewegungsfläche) UND Handhubwagen ohne Antrieb",
+   "entsteht": "In engen Gängen und an Ecken werden Personen beim Rangieren angefahren oder zwischen Fahrzeug und Regal eingeklemmt",
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R181-M1",
+     "text": "Gänge ausreichend breit halten und Ecken einsehbar machen, zum Beispiel mit Spiegel"
+    },
+    {
+     "id": "R181-M2",
+     "text": "Gänge und Fahrwege freihalten, an Ecken und bei Gegenverkehr anhalten, Rückwärtsfahren nur mit Sicht"
+    },
+    {
+     "id": "R181-M3",
+     "text": "Sicherheitsschuhe"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "asr-a1-8",
+     "titel": "ASR A1.8 Verkehrswege",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "ASR/ASR-A1-8.txt"
+     ]
+    },
+    {
+     "id": "dguv-v68",
+     "titel": "DGUV Vorschrift 68 Flurförderzeuge",
+     "stufe": "pflicht",
+     "textdateien": [
+      "DGUV/DGUV-Vorschrift-68_Flurfoerderzeuge.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R175",
+   "fingerabdruck": "732aea27a7ba58b2",
+   "name": "Laserstrahlung im Gerät",
+   "gilt_wenn": "Laserstrahlung im Gerät: unsichtbarer Strahl, Gefahr für Augen und Haut bei geöffnetem Gehäuse",
+   "entsteht": "Unsichtbarer Laserstrahl kann bei geöffnetem Gehäuse oder geöffneter Tür die Augen und die Haut schädigen",
+   "gefaehrdung": "Augen- und Hautschaden durch optische Strahlung",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R175-M1",
+     "text": "Gehäuse und Tür mit Verriegelung, die den Laser beim Öffnen sicher abschaltet"
+    },
+    {
+     "id": "R175-M2",
+     "text": "Reinigen der Optik, Rüsten und Einstellen nur bei ausgeschaltetem Laser; Betriebsanweisung und Unterweisung, nur beauftragte Personen"
+    },
+    {
+     "id": "R175-M3",
+     "text": "Laserschutzbrille passend zum Gerät, wenn bei offenem Gehäuse gearbeitet werden muss"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "ostrv",
+     "titel": "Arbeitsschutzverordnung zu künstlicher optischer Strahlung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/OStrV.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R156",
+   "fingerabdruck": "150102b0225c282f",
+   "name": "Zündquelle im Bereich entzündbarer Dämpfe",
+   "gilt_wenn": "Mögliche Zündquelle im Bereich von Dämpfen, Gasen oder Stäuben: Handy, Glühlampe, Heizlüfter",
+   "entsteht": "Eine Zündquelle im Spritz- oder Tankbereich kann Dämpfe oder Gase entzünden",
+   "gefaehrdung": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R156-M1",
+     "text": "Im gefährdeten Bereich nur dafür geeignete Leuchten und Betriebsmittel einsetzen, Heizgeräte und Mehrfachsteckdosen entfernen"
+    },
+    {
+     "id": "R156-M2",
+     "text": "Zündquellen im Bereich ausschließen: Handy, Feuerzeug und offene Flamme draußen lassen; Bereich in der Gefährdungsbeurteilung festlegen und kennzeichnen"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "gefstoffv",
+     "titel": "Gefahrstoffverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/GefStoffV.txt"
+     ]
+    },
+    {
+     "id": "trgs-800",
+     "titel": "TRGS 800 Brandschutzmaßnahmen",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "TRGS/TRGS-800.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "art": "regel",
+   "id": "R172",
+   "fingerabdruck": "e5690098678085a3",
+   "name": "Säge am Durchgang: Vorbeigehende im Gefahrenbereich",
+   "gilt_wenn": "Sägen UND Maschine mit offenem Werkzeug direkt am Durchgang, Vorbeigehende in Reichweite",
+   "entsteht": "Wer am Durchgang an der Säge vorbeigeht, kann in Reichweite des laufenden Sägeblatts oder des Plattenmaterials geraten",
+   "gefaehrdung": "Kontakt mit laufendem Werkzeug",
+   "verbindlichkeit": "pflicht",
+   "aussagen": [
+    {
+     "id": "R172-M1",
+     "text": "Gefahrenbereich der Säge gegen den Durchgang abtrennen, zum Beispiel durch Schutzwand oder Absperrung"
+    },
+    {
+     "id": "R172-M2",
+     "text": "Arbeitsplatz so legen, dass kein Verkehrsweg durch den Gefahrenbereich führt, und Gang freihalten"
+    }
+   ],
+   "quellen": [
+    {
+     "id": "betrsichv",
+     "titel": "Betriebssicherheitsverordnung",
+     "stufe": "pflicht",
+     "textdateien": [
+      "Gesetze-Verordnungen/BetrSichV.txt"
+     ]
+    },
+    {
+     "id": "asr-a1-8",
+     "titel": "ASR A1.8 Verkehrswege",
+     "stufe": "vermutungswirkung",
+     "textdateien": [
+      "ASR/ASR-A1-8.txt"
+     ]
+    }
+   ]
+  }
+ ]
+}

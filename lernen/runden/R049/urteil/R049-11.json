@@ -1,0 +1,72 @@
+{
+ "id": "R049-11",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Verletzung an einer Gefahrstelle, weil die Schutzeinrichtung fehlt oder unwirksam ist",
+   "grund": "Schutzgitter offen und nur Seitenschalter, Hauptschalter an; dieselbe Gefahr aus demselben Anlass."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Hautkontakt mit Reiniger und Öl; Handschuhe und Hautschutzplan passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Getränkte Lappen liegen herum; Sammelbehälter für Lappen passt zur Selbstentzündung."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Schlitten von 40 kg ohne Hebezeug; Hebehilfe passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Druckluftschlauch quer über dem Boden; Stolperstellen beseitigen passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "unbegruendet",
+   "grund": "Das Hydraulikaggregat läuft leise weiter; kein Lärmanlass im Protokoll."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "berechtigt",
+   "grund": "Beim Umrüsten bleibt der Hauptschalter an und das Gitter offen (Protokoll)."
+  },
+  {
+   "gefaehrdung": "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+   "urteil": "berechtigt",
+   "grund": "Reiniger im Kanister und Öl/Fett am Dorn (Protokoll)."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "typisch",
+   "grund": "Der 40 kg schwere Schlitten wird von Hand gewechselt und abgesetzt."
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "urteil": "typisch",
+   "grund": "Mit Druckluft wird abgeblasen, dabei wird Staub aufgewirbelt."
+  },
+  {
+   "gefaehrdung": "Nach einem Unfall bei Alleinarbeit kommt Hilfe zu spät",
+   "urteil": "berechtigt",
+   "grund": "Eine Person macht das allein, meist in der Mittagspause der anderen (Protokoll)."
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "urteil": "berechtigt",
+   "grund": "Reiniger im Kanister, Lappen liegt zum Trocknen in der Ecke (Protokoll)."
+  }
+ ]
+}

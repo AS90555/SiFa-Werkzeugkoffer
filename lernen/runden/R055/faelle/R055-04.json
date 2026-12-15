@@ -1,0 +1,21 @@
+{"id":"R055-04","name":"R055-04","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Rollenprüfstand für Bremsen","bereich":"Prüfhalle, Kfz-Prüfstelle","personen":2,
+  "umgebung":["werkstatt","laerm_umgebung","boden","gefahrbereich"],
+  "angaben":{},
+  "schritte":[
+   {"vorgang":"ladung_sichern","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["bremsbelagstaub"]}]}],
+ "wuensche":[
+  {"text":"Der Prüfer sitzt am Steuerpult ... er schaltet den Prüfstand über ein Pult","fehlt":"Bedienen des Prüfstands: Ausführung der Maschine passt nicht sicher (Rollen mit Motorkraft, Steuerung per Pult); Schritt weggelassen"},
+  {"text":"Der Motor läuft im Stand im Gang; Die Abgasabsaugung läuft über einen Schlauch","fehlt":"Abgase als Material ohne zugehörigen Schritt"},
+  {"text":"Es riecht nach Bremsflüssigkeit und Abgas","fehlt":"Bremsflüssigkeit nur als Geruch genannt, kein Tätigkeitsschritt"},
+  {"text":"Der Einweiser ... weist das Fahrzeug ein","fehlt":"Einweisen ist kein Vorgang in den Stammdaten"},
+  {"text":"Der Prüfstand wird von der Prüfstelle selbst gereinigt","fehlt":"Nur das Abblasen ist beschrieben, sonst nicht"}],
+ "maengel":[
+  {"text":"Der Einweiser steht während der Prüfung zwischen Fahrzeug und Rolle","art":"arbeitsweise","gegenstand":"Standort des Einweisers"},
+  {"text":"Der Boden um den Stand ist fleckig von Öl","art":"weg_boden","gegenstand":"Boden am Prüfstand"},
+  {"text":"Bremsstaub wird einmal am Tag mit Druckluft abgeblasen","art":"arbeitsweise","gegenstand":"Abblasen des Bremsstaubs mit Druckluft"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Gesichert wird das Fahrzeug mit einem Polyestergurt ... angezogen mit einer Ratsche von Hand","sicher":true},
+  {"schritt":2,"stelle":"Bremsstaub wird einmal am Tag mit Druckluft abgeblasen","sicher":true}]}

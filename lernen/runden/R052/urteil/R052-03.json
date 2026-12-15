@@ -1,0 +1,42 @@
+{
+ "id": "R052-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Motor am Kran, Niemand unter der Last und Prüfung der Anschlagmittel passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Verätzung, Reizung oder Verkleben von Haut und Augen",
+   "grund": "Offenes Becken mit Lack und Verdünner, Handschuhe und Betriebsanweisung passen zu Haut und Dämpfen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Entzündbare Flüssigkeit und Dämpfe, Zündquellen fernhalten passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf",
+   "grund": "Heiße Motoren und Ofentür, hitzebeständige Handschuhe und Ablageplatz passen."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "grund": "Mangel vor Ort „Abzug abgeschaltet“, Maßnahme Absaugung wirksam machen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "„Auf dem Boden liegen Lackreste“."
+  }
+ ]
+}

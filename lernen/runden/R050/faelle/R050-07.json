@@ -1,0 +1,36 @@
+{"id":"R050-07","name":"R050-07","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Holzbalkon im Obergeschoss montieren","bereich":"Baustelle Obergeschoss, Holzbalkon","personen":4,"umgebung":["aussen"],"angaben":{},
+  "schritte":[
+   {"vorgang":"saegen","ausfuehrung":"handmaschine","material":["schnittholz","holzstaub"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["konstruktionsvollholz"]},
+   {"vorgang":"hobeln_fraesen_bohren","ausfuehrung":"handmaschine","material":["konstruktionsvollholz"]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":["konstruktionsvollholz"]},
+   {"vorgang":"montieren","ausfuehrung":"von_hand","material":["konstruktionsvollholz"]},
+   {"vorgang":"buehnenarbeit","ausfuehrung":"von_hand"},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["restholz"]}
+  ]}],
+ "wuensche":[
+  {"text":"Bohrungen mit der Schlagbohrmaschine","fehlt":"Protokoll nennt nicht, ob in Holz oder Mauerwerk gebohrt wird; als Bohren in Holz eingetragen, Bohren in Stein (Bohrhammer) nicht sicher"},
+  {"text":"Der Vorarbeiter richtet die Teile aus und rüstet die Maschinen.","fehlt":"Rüsten ohne Beschreibung, was an der Maschine getan wird; kein Schritt Sonderbetrieb"},
+  {"text":"Aufräumen und Abfall sammeln machen wir alle am Ende der Schicht.","fehlt":"Abfall sammeln hat keinen eigenen Vorgang; als Kehren mit Restholz angenähert"},
+  {"text":"Das Holz ist Fichte, wird im Freien gelagert und ist teils nass.","fehlt":"Keine Umgebung oder Material für nasses Holz; Lagerung im Freien nicht als Schritt erfasst"},
+  {"text":"Die Balkonteile kommen per Kran hoch, der Kranführer wartet unten, und die Last schwingt.","fehlt":"Anschlagen und Führen der Last am Kran nicht beschrieben; nur Heben eingetragen"},
+  {"text":"Zu viert sind wir auf der Plattform, die Balkonträger liegen auf Böcken.","fehlt":"Plattform mit offener Kante: Ausführung für Arbeiten auf Plattform fehlt, von_hand gewählt"}
+ ],
+ "maengel":[
+  {"text":"Die Brüstung ist noch nicht vollständig gesetzt, an einer Seite fehlt das Geländer, dort steht nur ein Flatterband.","art":"absturzsicherung","gegenstand":"Geländer des Balkons"},
+  {"text":"Das Gerüst ist nur teilweise gestellt","art":"absturzsicherung","gegenstand":"Gerüst"},
+  {"text":"die Leiter zum Obergeschoss steht schräg am Gerüst","art":"absturzsicherung","gegenstand":"Leiter zum Obergeschoss"},
+  {"text":"den Staub saugt niemand ab","art":"lueftung","gegenstand":"Absaugung an der Handkreissäge"},
+  {"text":"Kollegen stehen dabei unter dem Kran.","art":"arbeitsweise","gegenstand":"Aufenthalt unter schwebender Last"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Bretter werden per Hand zugeschnitten, mit der Handkreissäge auf einem Montagebock, und den Staub saugt niemand ab","sicher":true},
+  {"schritt":2,"stelle":"Die Schrauben werden mit dem Akkuschrauber eingedreht","sicher":true},
+  {"schritt":3,"stelle":"Bohrungen mit der Schlagbohrmaschine","sicher":false},
+  {"schritt":4,"stelle":"Die Balkonteile kommen per Kran hoch","sicher":true},
+  {"schritt":5,"stelle":"Balkenträger und Bretter, die an der Hauswand verschraubt werden; Der Vorarbeiter richtet die Teile aus","sicher":false},
+  {"schritt":6,"stelle":"Zu viert sind wir auf der Plattform; an einer Seite fehlt das Geländer","sicher":false},
+  {"schritt":7,"stelle":"Aufräumen und Abfall sammeln machen wir alle am Ende der Schicht","sicher":false}
+ ]}

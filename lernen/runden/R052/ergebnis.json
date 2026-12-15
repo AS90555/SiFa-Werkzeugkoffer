@@ -1,0 +1,226 @@
+{
+ "runde": "R052",
+ "blind": true,
+ "regeln": 199,
+ "quote": 92,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 51,
+  "schritte": 56,
+  "maengel": 65
+ },
+ "faelle": [
+  {
+   "id": "R052-01",
+   "arbeitsplatz": "Prüfplatz der Gasanlage in der Halle mit Hebebühne",
+   "branche": "Kfz, Wohnwagenwerkstatt",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-02",
+   "arbeitsplatz": "Lagergang für Profile und Rohre mit Regalen bis unter die Decke",
+   "branche": "Holz, Bauelementehandel",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-03",
+   "arbeitsplatz": "Tränkstation mit Trockenofen für Wicklungen",
+   "branche": "Metall, Elektromotorenwicklerei",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-04",
+   "arbeitsplatz": "Federkernautomat mit Wechsel der Drahtrollen",
+   "branche": "Metall, Matratzenfederkernfertigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-05",
+   "arbeitsplatz": "Entladen am Hacker für Hackschnitzel",
+   "branche": "Holz, Sägewerk",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-06",
+   "arbeitsplatz": "Filterwechsel an der Ofenabsaugung",
+   "branche": "Metall, Schmelzbetrieb",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-07",
+   "arbeitsplatz": "Prüfen von Druckluftwerkzeugen am Prüfstand",
+   "branche": "Metall, Pressluftwerkzeugbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-08",
+   "arbeitsplatz": "Montage an der Linie, Gasfedern einpressen",
+   "branche": "Holz, Bürostuhlmontage",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-09",
+   "arbeitsplatz": "Gabelhubwagen im Palettenlager, Wareneingang",
+   "branche": "Metall, Hochregallager",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-10",
+   "arbeitsplatz": "Zusammenbau von Speichern auf Böcken",
+   "branche": "Metall, Pufferspeicherbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-11",
+   "arbeitsplatz": "Vulkanisieren von Gurtverbindungen vor Ort",
+   "branche": "Metall, Fördergurtservice",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-12",
+   "arbeitsplatz": "Gasflaschenwechsel an Staplern im Hof",
+   "branche": "Metall, Wartung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-13",
+   "arbeitsplatz": "Innenreinigung von Tankcontainern",
+   "branche": "Metall, Tankcontainerservice",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-14",
+   "arbeitsplatz": "Warmbiegen mit Induktion",
+   "branche": "Metall, Rohrbogenfertigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-15",
+   "arbeitsplatz": "Räumen der Schlammgrube der Nassschleiferei",
+   "branche": "Metall, Schleifschlammentsorgung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R052-16",
+   "arbeitsplatz": "Brecheranlage und Beschickung",
+   "branche": "Holz, Altholzaufbereitung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 34,
+   "verfehlt": 1
+  },
+  "2": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 10,
+   "verfehlt": 2
+  },
+  "5": {
+   "getroffen": 6,
+   "verfehlt": 1
+  },
+  "6": {
+   "getroffen": 4,
+   "verfehlt": 1
+  },
+  "7": {
+   "getroffen": 8,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 13,
+   "verfehlt": 1
+  },
+  "9": {
+   "getroffen": 5,
+   "verfehlt": 1
+  },
+  "10": {
+   "getroffen": 2,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 92,
+  "getroffen": 86,
+  "rueckfrage": 2,
+  "verfehlt": 5,
+  "unbegruendet": 0,
+  "zBerechtigt": 39,
+  "zTypisch": 27,
+  "zUnbegruendet": 9
+ }
+}

@@ -1,0 +1,24 @@
+{"id":"R055-12","name":"R055-12","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Geländermontage am Podest der Außentreppe","bereich":"Podest an unfertiger Außentreppe","personen":2,"umgebung":["aussen","witterung","nasser_boden","treppe","boden","kalt"],"angaben":{},
+  "schritte":[
+   {"vorgang":"montieren","ausfuehrung":"handmaschine","material":["stahlprofil"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["stahlprofil"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["stahlprofil"]}]}],
+ "wuensche":[
+  {"text":"Geländerstäbe, Rohre mit zwölf Millimetern","fehlt":"Werkstoff der Rohre nicht genannt; Stahlprofil, Rohr als nächstes Material gewählt"},
+  {"text":"Auf dem Gelände schwenkt ein Kran Lasten über den Köpfen","fehlt":"Umgebung für Lasten über Köpfen durch fremden Kran fehlt"},
+  {"text":"Das Podest hat keinen Absturzschutz an der Seite zum Hang","fehlt":"Arbeiten auf Podest mit offener Kante ist Vorgang, aber keine passende Ausführung; Schritt weggelassen"},
+  {"text":"Ein Schweißgerät steht unter einer Plane am Fuß der Treppe, das Kabel liegt im Wasser","fehlt":"Kein Schweißen beschrieben, nur Gerät; kein Schritt"}],
+ "maengel":[
+  {"text":"Das Podest hat keinen Absturzschutz an der Seite zum Hang","art":"absturzsicherung","gegenstand":"Seitlicher Absturzschutz am Podest"},
+  {"text":"das Kabel liegt im Wasser","art":"elektrik","gegenstand":"Kabel des Schweißgeräts"},
+  {"text":"Die Kollegen tragen Sicherheitsschuhe, aber keinen Helm","art":"psa","gegenstand":"Schutzhelm"},
+  {"text":"die Stahlstufen sind nass und mit Laub bedeckt","art":"weg_boden","gegenstand":"Stahlstufen der Außentreppe"},
+  {"text":"Schrauben und Dübelbox liegen verstreut auf dem Podest","art":"weg_boden","gegenstand":"Podest mit verstreutem Kleinmaterial"},
+  {"text":"einige Stäbe lehnen am Zaun","art":"last_ungesichert","gegenstand":"Geländerstäbe am Zaun"},
+  {"text":"Auf dem Gelände schwenkt ein Kran Lasten über den Köpfen","art":"arbeitsweise","gegenstand":"Kranlasten über Personen"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Stäbe werden von Hand an das Podest gehalten, mit einer Akkubohrmaschine werden die Dübel gesetzt","sicher":false},
+  {"schritt":2,"stelle":"dann wird mit einem Schlagschrauber angezogen","sicher":true},
+  {"schritt":3,"stelle":"Das Material wird morgens am Lkw abgeladen und von Hand hochgetragen","sicher":true}]}

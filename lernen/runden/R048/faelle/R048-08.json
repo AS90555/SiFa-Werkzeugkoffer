@@ -1,0 +1,25 @@
+{"id":"R048-08","name":"R048-08","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"grünliches Holzschutzmittel an den Pfosten","material":"impraegnierung","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Verladehof Pfosten","bereich":"Verladung","personen":2,"umgebung":["aussen","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":["kantelpaket","impraegnierung"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["kantel","impraegnierung"]},
+   {"vorgang":"ladung_sichern","ausfuehrung":"von_hand","material":["kantel"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"gabelstapler","material":["anlage"]},
+   {"vorgang":"kehren","ausfuehrung":"von_hand","material":["holzstaub"]}]}],
+ "wuensche":[
+  {"text":"Beim Ablängen auf Maß, das vorher stattfindet","fehlt":"Ausführung der Säge nicht genannt, Schritt weggelassen"},
+  {"text":"Teils wird ein Pfosten mit der Hand über den Rand gezogen","fehlt":"Gewicht und Griffe je Stunde nicht genannt"},
+  {"text":"druckimprägniertem Kiefernholz, etwa zwei Meter lang und zehn mal zehn Zentimeter","fehlt":"Pfosten als eigenes Material; als Kantel eingetragen, unsicher"},
+  {"text":"wer den Stapler fährt, rüstet die Gabeln um","fehlt":"Gabelstapler mit unbekanntem Antrieb, Rüsten nur knapp beschrieben"}],
+ "maengel":[
+  {"text":"Holzkeilen gegen Verrutschen gesichert ist, Keile fehlen aber teils","art":"last_ungesichert","gegenstand":"Pfostenstapel"},
+  {"text":"Getragen werden Stoffhandschuhe, manche ziehen die Ärmel nicht lang genug","art":"psa","gegenstand":"Handschutz beim Schutzmittel"},
+  {"text":"liegt viel Sägemehl auf dem Boden","art":"weg_boden","gegenstand":"Hof mit Sägemehl"},
+  {"text":"Die Pfosten sind feucht und glatt","gegenstand":"Pfosten"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Pakete hebt man mit dem Gabelstapler auf die Ladefläche","sicher":true},
+  {"schritt":2,"stelle":"die Person oben nimmt die Pfosten einzeln ab und stapelt sie","sicher":true},
+  {"schritt":3,"stelle":"Zum Sichern kommen Kettenspanngurte drauf","sicher":true},
+  {"schritt":4,"stelle":"wer den Stapler fährt, rüstet die Gabeln um","sicher":false},
+  {"schritt":5,"stelle":"Gereinigt wird der Hof mit dem Besen","sicher":true}]}
