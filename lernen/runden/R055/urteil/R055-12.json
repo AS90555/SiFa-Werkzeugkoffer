@@ -1,0 +1,73 @@
+{
+ "id": "R055-12",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Gleicher Anlass: Podest ohne Absturzschutz zum Hang."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Nasse Stufen, Maßnahmen zu nassen Flächen und Treppen passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Gleicher Anlass: Kran schwenkt Lasten über den Köpfen."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Elektrischer Schlag, Störlichtbogen",
+   "grund": "Gleicher Anlass: Kabel liegt im Wasser."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "grund": "Hochtragen von Hand, Hebehilfe und Bewertung passen."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Kälte, Kleidung gegen Kälte passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+   "urteil": "typisch",
+   "grund": "Schlagschrauber und Akkubohrmaschine, Drehmoment typisch."
+  },
+  {
+   "gefaehrdung": "Schnitt- und Stichverletzung",
+   "urteil": "unbegruendet",
+   "grund": "Protokoll nennt keine scharfen Kanten."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Es regnet seit dem Morgen."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Schlagschrauber, Bohrmaschine, Schweißgerät: Unterweisung prüfen."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "berechtigt",
+   "grund": "Einige Stäbe lehnen am Zaun."
+  },
+  {
+   "gefaehrdung": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "urteil": "berechtigt",
+   "grund": "Kollegen tragen keinen Helm."
+  }
+ ]
+}

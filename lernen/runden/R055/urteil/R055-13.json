@@ -1,0 +1,57 @@
+{
+ "id": "R055-13",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Absturz aus der Höhe",
+   "grund": "Gleicher Anlass: Geländer fehlt, Absturzsicherung herstellen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Schwebende Last fällt herab",
+   "grund": "Abgesenkte Prüfgewichte, niemand unter der Last passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Atemwegserkrankung durch Staub",
+   "grund": "Druckluft wirbelt Staub auf, Saugen statt Abblasen passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Halbdunkel im hinteren Bereich, Beleuchtung instand setzen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Beschwerden durch Zwangshaltung",
+   "grund": "Arbeit im Knien, Zwangshaltungen vermeiden passt."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "urteil": "berechtigt",
+   "grund": "Pumpenaggregat brummt laut."
+  },
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Gewichte laufen über den Kran, kein Heben von Hand genannt."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Boden feucht und glatt, Schlamm und Metallspäne."
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "urteil": "berechtigt",
+   "grund": "Kranführer hat keinen Blick nach unten."
+  }
+ ]
+}

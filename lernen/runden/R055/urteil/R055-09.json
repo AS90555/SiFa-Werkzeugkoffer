@@ -1,0 +1,74 @@
+{
+ "id": "R055-09",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Fliegende Splitter Richtung Gehweg: nichts in der Systemliste meint diese Gefahr."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "grund": "Gleicher Anlass (Steine, Dosen, Äste im hohen Gras), Maßnahme sichere Arbeitsweise passt."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "grund": "Gleicher Anlass: offener Kanister beim Nachfüllen, Behälter geschlossen halten."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Brand oder Explosion durch entzündbare Stoffe oder Gase",
+   "grund": "Kraftstoff, Zündquellen fernhalten passt zum Brandrisiko."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Gehörschaden durch Lärm",
+   "grund": "Gehörschutz muss getragen werden passt zum nicht getragenen Ohrenschutz."
+  },
+  {
+   "nr": 6,
+   "urteil": "getroffen",
+   "system": "Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt",
+   "grund": "Gleicher Anlass: keine Handschuhe mit Vibrationsdämpfung, Schutzausrüstung bereitstellen."
+  },
+  {
+   "nr": 7,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Hitze, Trinkpausen und Aufenthalt begrenzen passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "unbegruendet",
+   "grund": "Nur Gras von Hand umfüllen, kein schweres Heben beschrieben."
+  },
+  {
+   "gefaehrdung": "Unerwarteter Anlauf im Sonderbetrieb",
+   "urteil": "typisch",
+   "grund": "Gerätewartung macht der Kollege selbst, typisch am Motorgerät."
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "urteil": "berechtigt",
+   "grund": "Steine, Dosen und Äste im hohen Gras."
+  },
+  {
+   "gefaehrdung": "Belastung und Unfallgefahr durch Witterung im Freien",
+   "urteil": "berechtigt",
+   "grund": "Arbeit im Freien bei Hitze und Sonne."
+  },
+  {
+   "gefaehrdung": "Unfall durch falsche Bedienung der Maschine",
+   "urteil": "typisch",
+   "grund": "Motorfreischneider ist eine kraftbetriebene Maschine, Unterweisung und Betriebsanweisung prüfen."
+  }
+ ]
+}

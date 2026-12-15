@@ -1,0 +1,52 @@
+{
+ "id": "R055-03",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "grund": "Schieben und Ziehen der 150-kg-Behälter von Hand; Bewertung und Transportmittel passen."
+  },
+  {
+   "nr": 2,
+   "urteil": "getroffen",
+   "system": "Quetschen und Scheren an bewegten Teilen",
+   "grund": "Füße und Finger zwischen Last und Hindernis oder unter Rollen; Sicherheitsschuhe und Fahrwege passen."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Gassen mit Paletten zugestellt, Anstoßen und Stolpern."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "grund": "Flackernde Leuchtstofflampen; Leuchten instand setzen passt."
+  },
+  {
+   "nr": 5,
+   "urteil": "getroffen",
+   "system": "Belastung durch Kälte, Hitze oder Zugluft",
+   "grund": "Kalte Halle bei offenem Tor; Heizen und Kälteschutz passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen",
+   "urteil": "berechtigt",
+   "grund": "Hubwagen steht hinten und wird selten benutzt."
+  },
+  {
+   "gefaehrdung": "Augenbeschwerden durch Blendung und Spiegelungen",
+   "urteil": "berechtigt",
+   "grund": "Morgensonne blendet an den Gassen."
+  },
+  {
+   "gefaehrdung": "Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung",
+   "urteil": "berechtigt",
+   "grund": "Eine Anweisung zur Reihenfolge gibt es nicht."
+  }
+ ]
+}

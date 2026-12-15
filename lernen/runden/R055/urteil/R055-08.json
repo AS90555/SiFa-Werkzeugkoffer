@@ -1,0 +1,61 @@
+{
+ "id": "R055-08",
+ "wahrheit": [
+  {
+   "nr": 1,
+   "urteil": "getroffen",
+   "system": "Stapel, Wagen oder Paket kippt",
+   "grund": "Stapel bis zwei Meter, nicht gesichert; Stapel sichern und Höhe begrenzen passt."
+  },
+  {
+   "nr": 2,
+   "urteil": "verfehlt",
+   "system": null,
+   "grund": "Schnittgefahr durch scharfkantige Rohrenden wird von keinem Eintrag gemeint."
+  },
+  {
+   "nr": 3,
+   "urteil": "getroffen",
+   "system": "Stolpern, Rutschen, Stürzen",
+   "grund": "Verstellter, enger Durchgang; Verkehrswege freihalten passt."
+  },
+  {
+   "nr": 4,
+   "urteil": "getroffen",
+   "system": "Muskel-Skelett-Belastung durch Ziehen und Schieben von Lasten",
+   "grund": "Bündel mit dem Hubwagen von Hand ziehen; Bewertung und Transportmittel passen."
+  }
+ ],
+ "zusaetzlich": [
+  {
+   "gefaehrdung": "Person wird von Fahrzeug angefahren oder überrollt",
+   "urteil": "berechtigt",
+   "grund": "Staplerfahrer holt ab, enger Durchgang, Hubwagen."
+  },
+  {
+   "gefaehrdung": "Belastung durch Kälte, Hitze oder Zugluft",
+   "urteil": "berechtigt",
+   "grund": "Halle kühl und zugig, Rolltor oft offen."
+  },
+  {
+   "gefaehrdung": "Unfall oder Fehlgriff durch unzureichende Beleuchtung",
+   "urteil": "berechtigt",
+   "grund": "Neonröhre flackert."
+  },
+  {
+   "gefaehrdung": "Getroffen werden von Klammer oder Teil",
+   "urteil": "berechtigt",
+   "grund": "Umreifungsband wird mit Handschere gelöst."
+  },
+  {
+   "gefaehrdung": "Quetschen und Scheren an bewegten Teilen",
+   "urteil": "berechtigt",
+   "grund": "Rohre rollen beim Ziehen auf die Palette, Hände und Füße zwischen Last und Hindernis."
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "urteil": "berechtigt",
+   "grund": "Rohre rollen über den Boden, Paletten nicht immer gesichert."
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "runde": "R055",
+ "blind": true,
+ "regeln": 202,
+ "quote": 92,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 67,
+  "schritte": 53,
+  "maengel": 73
+ },
+ "faelle": [
+  {
+   "id": "R055-01",
+   "arbeitsplatz": "Einstieg in den Pumpenschacht zur Inspektion",
+   "branche": "Metall, Kläranlagenwartung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-02",
+   "arbeitsplatz": "Schweißen von Rohren mit dem Heizelement im Graben",
+   "branche": "Kunststoff, Rohrleitungsbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-03",
+   "arbeitsplatz": "Verschieben schwerer Behälter im Lager von Hand",
+   "branche": "Holz, Möbelspedition",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-04",
+   "arbeitsplatz": "Bremsenprüfung auf dem Rollenprüfstand mit Gurtsicherung",
+   "branche": "Kfz, Prüfdienst",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-05",
+   "arbeitsplatz": "Lager der Entwicklerchemikalien in Kanistern am Nebenraum",
+   "branche": "Holz, Fotoatelier-Ausbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-06",
+   "arbeitsplatz": "Abschleifen alter Böden mit der Walzenmaschine in Wohnräumen",
+   "branche": "Holz, Parkettservice",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-07",
+   "arbeitsplatz": "Profilieranlage, Coilwechsel",
+   "branche": "Metall, Wellblechfertigung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-08",
+   "arbeitsplatz": "Bereitstellen von Rohrpaletten im Durchgang des Lagers",
+   "branche": "Metall, Rohrgroßhandel",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-09",
+   "arbeitsplatz": "Pflege der Außenanlagen mit dem Freischneider",
+   "branche": "Metall, Betriebsdienste",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-10",
+   "arbeitsplatz": "Zuschnitt von Lamellen an der Gehrungssäge im Hof",
+   "branche": "Holz, Fassadenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-11",
+   "arbeitsplatz": "Befüllen und Entleeren der Lagerräume für Pellets",
+   "branche": "Holz, Pelletheizungsbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-12",
+   "arbeitsplatz": "Montage von Geländern am Podest",
+   "branche": "Metall, Treppenbau im Freien",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-13",
+   "arbeitsplatz": "Prüfen von Brückenwaagen in der Grube",
+   "branche": "Metall, Waagenservice",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-14",
+   "arbeitsplatz": "Reinigen von Rauchgaszügen bei kaltem Kessel",
+   "branche": "Metall, Kesselwartung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-15",
+   "arbeitsplatz": "Montage von Fangleitungen auf dem Flachdach",
+   "branche": "Metall, Blitzschutzbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R055-16",
+   "arbeitsplatz": "Rüsten der Rollformanlage",
+   "branche": "Metall, Regalbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 30,
+   "verfehlt": 4
+  },
+  "2": {
+   "getroffen": 6,
+   "verfehlt": 0
+  },
+  "3": {
+   "getroffen": 9,
+   "verfehlt": 2
+  },
+  "4": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "5": {
+   "getroffen": 5,
+   "verfehlt": 1
+  },
+  "6": {
+   "getroffen": 1,
+   "verfehlt": 0
+  },
+  "7": {
+   "getroffen": 6,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 10,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 7,
+   "verfehlt": 0
+  },
+  "11": {
+   "getroffen": 2,
+   "verfehlt": 0
+  }
+ },
+ "schiedsrichter": {
+  "quote": 92,
+  "getroffen": 77,
+  "rueckfrage": 1,
+  "verfehlt": 6,
+  "unbegruendet": 0,
+  "zBerechtigt": 56,
+  "zTypisch": 17,
+  "zUnbegruendet": 12
+ }
+}
