@@ -1,0 +1,93 @@
+{
+ "id": "R053-06",
+ "name": "R053-06",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Abschrecken im Ölbad",
+   "bereich": "Wärmebehandlung",
+   "personen": 1,
+   "umgebung": [
+    "hitze",
+    "boden",
+    "dunkel"
+   ],
+   "angaben": {},
+   "schritte": [
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "heisses_werkstueck",
+      "gitterkorb",
+      "oelbad_offen",
+      "prozessrauch"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Glühende Teile werden von Hand in das offene Ölbad gekippt und abgeschreckt",
+   "fehlt": "Vorgang Abschrecken, Härten im Ölbad; Handhaben nur ersatzweise gewählt"
+  },
+  {
+   "text": "Der Mann an der Wanne hält den Korb mit einer Zange",
+   "fehlt": "Ausführung Zange von Hand; von_hand gewählt"
+  },
+  {
+   "text": "Das Öl steht bei etwa achtzig Grad, es qualmt und es spritzt",
+   "fehlt": "Material Öldampf oder Spritzer heißes Öl (prozessrauch nur ersatzweise)"
+  },
+  {
+   "text": "Abschrecköl im offenen Ölbad (Stoff)",
+   "fehlt": "Stoff mit Datenblatt: Öl ist in den Stammdaten nur als Material ohne Gefahrstoff geführt"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Ein Deckel für die Wanne ist vorhanden, liegt aber daneben auf dem Boden.",
+   "art": "schutzeinrichtung",
+   "gegenstand": "Deckel der Ölwanne"
+  },
+  {
+   "text": "Die Absaugung über der Wanne ist abgeschaltet, sie ist defekt, steht auf einem Zettel.",
+   "art": "lueftung",
+   "gegenstand": "Absaugung über der Ölwanne"
+  },
+  {
+   "text": "Der Mann an der Wanne hält den Korb mit einer Zange, die schon etwas verbogen ist.",
+   "art": "arbeitsmittel_defekt",
+   "gegenstand": "Zange"
+  },
+  {
+   "text": "Ölflecken liegen auf dem Boden, rutschig.",
+   "art": "weg_boden",
+   "gegenstand": "Boden an der Wanne"
+  },
+  {
+   "text": "eine Gesichtsschutzscheibe gibt es nicht",
+   "art": "psa",
+   "gegenstand": "Gesichtsschutz"
+  },
+  {
+   "text": "Die Lampe über der Wanne flackert.",
+   "art": "beleuchtung",
+   "gegenstand": "Lampe über der Wanne"
+  },
+  {
+   "text": "Der Ölstand ist unklar, einige Liter fehlen wohl im Vorratsfass."
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "werden mit einem Drahtkorb vom Ofenwagen gehoben und von Hand in das Öl gekippt",
+   "sicher": false
+  }
+ ]
+}

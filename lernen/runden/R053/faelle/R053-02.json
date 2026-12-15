@@ -1,0 +1,29 @@
+{"id":"R053-02","name":"R053-02","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Kraftstoff (Benzin) im offenen Behälter","material":"benzin","sdb":null,"h":[]},
+  {"id":"s2","name":"Reinigungsmittel im offenen Kanister","material":"kaltreiniger","sdb":null,"h":[]}
+ ],
+ "stationen":[{"nr":1,"name":"Zapfsäule, Störungsbeseitigung bei Nacht","bereich":"Tankstelle","personen":2,"umgebung":["aussen","dunkel","nasser_boden","fahrverkehr"],"angaben":{},
+  "schritte":[
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","benzin"]}
+ ]}],
+ "wuensche":[
+  {"text":"Das Telefon liegt im Auto, weil man hier nachts meist allein ist","fehlt":"Alleinarbeit nur als Gewohnheit genannt, heute sind zwei Personen da; keine Umgebung gewählt"},
+  {"text":"Auf dem Tank daneben liegt ein offener Kanister mit Reinigungsmittel","fehlt":"Art des Reinigungsmittels unbekannt, Kaltreiniger nur als nächstliegendes Material gewählt"},
+  {"text":"Putzlappen liegen herum","fehlt":"Nicht klar, ob die Lappen ölig oder mit Kraftstoff getränkt sind, kein Material gewählt"},
+  {"text":"es riecht deutlich nach Benzin","fehlt":"Benzindämpfe und Zündgefahr (Handlampe, Taschenlampe) nicht eindeutig einer Umgebung zuzuordnen"},
+  {"text":"Der Pächter leuchtet mit der Taschenlampe","fehlt":"Helfen und Leuchten ist kein eigener Vorgang"}
+ ],
+ "maengel":[
+  {"text":"die Abdeckung liegt daneben auf dem Pflaster","art":"schutzeinrichtung","gegenstand":"Abdeckung der Zapfsäule"},
+  {"text":"Die Beleuchtung über der Zapfinsel ist defekt","art":"beleuchtung","gegenstand":"Beleuchtung über der Zapfinsel"},
+  {"text":"Ein Behälter mit Kraftstoff steht offen am Rand","art":"stoff_lagerung","gegenstand":"offener Kraftstoffbehälter"},
+  {"text":"Auf dem Tank daneben liegt ein offener Kanister mit Reinigungsmittel","art":"stoff_lagerung","gegenstand":"offener Kanister mit Reinigungsmittel"},
+  {"text":"Handschuhe hat der Techniker nicht an","art":"psa","gegenstand":"Handschuhe"},
+  {"text":"Das Telefon liegt im Auto","art":"notfall","gegenstand":"Notruf per Telefon"},
+  {"text":"niemand hat einen Feuerlöscher in Reichweite gesehen","art":"rettung_verstellt","gegenstand":"Feuerlöscher"},
+  {"text":"Der Boden ist nass","art":"weg_boden","gegenstand":"nasser Boden an der Zapfsäule"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"ein Techniker wurde wegen einer Störung gerufen; Der Techniker öffnet den Sockel und arbeitet am Ventil","sicher":true}
+ ]}

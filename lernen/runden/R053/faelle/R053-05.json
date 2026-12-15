@@ -1,0 +1,27 @@
+{"id":"R053-05","name":"R053-05","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Brunnenschacht reinigen","bereich":"Gelände","personen":2,"umgebung":["aussen","witterung","bodenoeffnung","zwangshaltung","nasser_boden","boden"],"angaben":{},
+  "schritte":[
+   {"vorgang":"reinigen_hand","ausfuehrung":"von_hand","material":[]},
+   {"vorgang":"heben","ausfuehrung":"hebezeug","material":[]}
+  ]}],
+ "wuensche":[
+  {"text":"Schlamm und trübes, riechendes Wasser im Brunnenschacht, teils mit dem Unterarm im Wasser","fehlt":"Material für Brunnenschlamm oder Brunnenwasser (Abwasser passt nicht sicher, Erreger unklar)"},
+  {"text":"Einer steigt unten in den Schacht aus Betonringen, vier Meter tief, Ringe niedrig","fehlt":"Umgebung für Einstieg in einen engen Schacht ohne Silo; Angabe Einstieg gilt nur für Silo oder Behälter"},
+  {"text":"Eimer wird mit alter Handkurbel und Seil hochgekurbelt","fehlt":"Ausführung Handwinde (Hebezeug von Hand); Hebezeug nur ersatzweise gewählt"},
+  {"text":"Eimer mit Schlamm oben auskippen","fehlt":"Material Schlamm im Eimer"}
+ ],
+ "maengel":[
+  {"text":"Die Abdeckung ist eine Holzplatte, die nur halb auf der Öffnung liegt, daneben ist ein Spalt frei.","art":"absturzsicherung","gegenstand":"Abdeckung des Brunnenschachts"},
+  {"text":"Eine Leiter ist da, sie ist rostig und an einer Seite lose.","art":"absturzsicherung","gegenstand":"Leiter im Schacht"},
+  {"text":"Ein Stromkabel für die Pumpe führt quer über den nassen Boden zum Schacht.","art":"elektrik","gegenstand":"Kabel der Pumpe"},
+  {"text":"Das Seil hat mehrere Knoten, und die Kurbel quietscht und hakt.","art":"arbeitsmittel_defekt","gegenstand":"Seil und Handkurbel"},
+  {"text":"Handschuhe trägt niemand.","art":"psa","gegenstand":"Handschuhe"},
+  {"text":"Eine Warnweste trägt keiner","art":"psa","gegenstand":"Warnweste"},
+  {"text":"ein Aushang zur Vorgehensweise ist nicht zu sehen","art":"organisation","gegenstand":"Aushang zur Vorgehensweise"},
+  {"text":"der Boden um den Schacht ist glitschig","art":"weg_boden","gegenstand":"Boden um den Schacht"}
+ ],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Der Mann unten füllt den Eimer mit einer Metallschaufel","sicher":false},
+  {"schritt":2,"stelle":"der andere kurbelt den Eimer hoch und kippt ihn oben aus","sicher":false}
+ ]}
