@@ -86,16 +86,6 @@
   ]
  },
  {
-  "thema": "Handkurbel und Schlammkübel überlasten Schultern und Rücken",
-  "seit": "R023",
-  "anlass": [
-   {
-    "kennung": "R023-01",
-    "stelle": "mit einer Handkurbel über eine Rolle hoch"
-   }
-  ]
- },
- {
   "thema": "Seitenschneider von Hand: Schnitt an Drahtenden",
   "seit": "R024",
   "anlass": [
@@ -488,16 +478,6 @@
   ]
  },
  {
-  "thema": "Lückenhafte Informationsweitergabe bei knapper Schichtübergabe",
-  "seit": "R043",
-  "anlass": [
-   {
-    "kennung": "R043-11",
-    "stelle": "Zum Schichtwechsel ist eine Übergabe von fünf Minuten vorgesehen"
-   }
-  ]
- },
- {
   "thema": "Stromschlag durch Handmaschine im leitfähigen engen Behälter",
   "seit": "R043",
   "anlass": [
@@ -584,16 +564,6 @@
    {
     "kennung": "R046-11",
     "stelle": "dunkel verfärbtes Material, es riecht leicht nach Rauch"
-   }
-  ]
- },
- {
-  "thema": "Stromschlag durch nassen Boden am Schaltschrank",
-  "seit": "R046",
-  "anlass": [
-   {
-    "kennung": "R046-05",
-    "stelle": "der Hallenboden ist im Bereich des Schaltschranks etwas nass vom Kühlwasser"
    }
   ]
  },
@@ -738,6 +708,36 @@
    {
     "kennung": "R052-11",
     "stelle": "Wegen des Regens wird ein Zelt aufgebaut, das aber im Wind flattert"
+   }
+  ]
+ },
+ {
+  "thema": "Psychische Belastung durch Alleinarbeit und Zeitdruck an laufender Linie",
+  "seit": "R053",
+  "anlass": [
+   {
+    "kennung": "R053-08",
+    "stelle": "die Linie läuft ohne Pause weiter"
+   }
+  ]
+ },
+ {
+  "thema": "Absturz vom halb fertigen Holzgerüst ohne Absturzsicherung",
+  "seit": "R053",
+  "anlass": [
+   {
+    "kennung": "R053-07",
+    "stelle": "Die Helfer klettern schon auf dem halb fertigen Gerüst."
+   }
+  ]
+ },
+ {
+  "thema": "Brennbare Späne am Boden nahe der Feuerstelle",
+  "seit": "R053",
+  "anlass": [
+   {
+    "kennung": "R053-03",
+    "stelle": "Der Boden ist mit Sägespänen bedeckt"
    }
   ]
  }

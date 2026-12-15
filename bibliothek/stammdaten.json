@@ -1232,6 +1232,28 @@
    "merkmale": [
     "m.oel"
    ]
+  },
+  {
+   "id": "brunnenschlamm",
+   "name": "Schlamm und trübes, riechendes Wasser aus Brunnen, Schacht oder Sumpf",
+   "merkmale": [
+    "m.biostoff"
+   ]
+  },
+  {
+   "id": "filter_verschmutzt",
+   "name": "Verschmutzter, feuchter Filter einer Lüftungsanlage mit Staub, Schimmel oder Keimen",
+   "merkmale": [
+    "m.biostoff",
+    "m.staub_ablagerung"
+   ]
+  },
+  {
+   "id": "anlage_netzspannung",
+   "name": "Anlage mit Netzspannung hinter Abdeckung oder im Sockel (Zapfsäule, Verteiler, Schaltschrank)",
+   "merkmale": [
+    "m.netzspannung_gehaeuse"
+   ]
   }
  ],
  "vorgang": [
@@ -2172,6 +2194,13 @@
     "a.erdbohrer_traktor",
     "a.maschine"
    ]
+  },
+  {
+   "id": "handwinde",
+   "name": "Handwinde oder Handkurbel mit Seil",
+   "merkmale": [
+    "a.handwinde"
+   ]
   }
  ],
  "umgebung": [
@@ -2522,6 +2551,21 @@
    "name": "Kunden oder Abholer warten und drängen auf schnelle Abfertigung",
    "merkmale": [
     "u.zeitdruck"
+   ]
+  },
+  {
+   "id": "schacht_einstieg",
+   "name": "Brunnen- oder Kanalschacht: Einstieg von oben, Gase und Sauerstoffmangel möglich",
+   "merkmale": [
+    "u.silo",
+    "u.oeffnung"
+   ]
+  },
+  {
+   "id": "schichtuebergabe",
+   "name": "Schichtwechsel mit nur mündlicher oder knapper Übergabe",
+   "merkmale": [
+    "u.uebergabe_muendlich"
    ]
   }
  ]

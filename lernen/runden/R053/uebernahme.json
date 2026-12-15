@@ -1,0 +1,37 @@
+{
+ "runde": "R053",
+ "uebernommen": {
+  "merkmale": [
+   "m.netzspannung_gehaeuse",
+   "u.uebergabe_muendlich",
+   "a.handwinde"
+  ],
+  "gefaehrdungen": [],
+  "stammdaten": [
+   "material/brunnenschlamm",
+   "material/filter_verschmutzt",
+   "material/anlage_netzspannung",
+   "ausfuehrung/handwinde",
+   "umgebung/schacht_einstieg",
+   "umgebung/schichtuebergabe"
+  ],
+  "woerter": [
+   "zapfsäule, zapfsäulenanlage",
+   "nebenherd, kochfeld",
+   "handkurbel, handwinde, seilwinde",
+   "schichtwechsel, schichtübergabe",
+   "brunnenschacht, brunnenschächte",
+   "brunnenschlamm",
+   "luftfilter, filterrahmen",
+   "kettensäge"
+  ],
+  "regeln": [
+   "R199 Anlage mit Netzspannung im Gehäuse bei nassem Boden",
+   "R200 Knappe oder mündliche Schichtübergabe",
+   "R201 Handwinde: Last mit Körperkraft hochkurbeln"
+  ]
+ },
+ "abgelehnt": [],
+ "zurueckgenommen": null,
+ "offeneThemen": 69
+}

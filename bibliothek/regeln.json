@@ -9109,5 +9109,106 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R199",
+  "name": "Anlage mit Netzspannung im Gehäuse bei nassem Boden",
+  "wenn": {
+   "alle": [
+    "u.nass",
+    "m.netzspannung_gehaeuse"
+   ]
+  },
+  "entsteht": "Nasser Boden und eine Hand im geöffneten Gehäuse erhöhen die Gefahr eines Stromschlags",
+  "gefaehrdung": "g-elektrisch",
+  "massnahmen": [
+   {
+    "id": "R199-M1",
+    "art": "T",
+    "text": "Anlage vor Arbeiten im Gehäuse freischalten, gegen Wiedereinschalten sichern und Spannungsfreiheit feststellen"
+   },
+   {
+    "id": "R199-M2",
+    "art": "O",
+    "text": "Arbeiten an elektrischen Teilen nur durch Elektrofachkräfte oder unterwiesene Personen; bei nassem Boden trockene, isolierende Standfläche schaffen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "dguv-v3",
+    "stelle": null
+   },
+   {
+    "id": "betrsichv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R200",
+  "name": "Knappe oder mündliche Schichtübergabe",
+  "wenn": "u.uebergabe_muendlich",
+  "entsteht": "Wichtige Hinweise zu Störungen, gesperrten Anlagen oder Gefahren gehen beim Schichtwechsel verloren",
+  "gefaehrdung": "g-organisation",
+  "massnahmen": [
+   {
+    "id": "R200-M1",
+    "art": "O",
+    "text": "Schichtübergabe schriftlich festhalten (Übergabebuch) mit Störungen, gesperrten Anlagen und offenen Arbeiten"
+   },
+   {
+    "id": "R200-M2",
+    "art": "O",
+    "text": "Ausreichend Zeit für die Übergabe einplanen und den Ablauf allen Beschäftigten bekannt machen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "arbschg",
+    "stelle": null
+   },
+   {
+    "id": "dguv-v1",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
+ },
+ {
+  "id": "R201",
+  "name": "Handwinde: Last mit Körperkraft hochkurbeln",
+  "wenn": "a.handwinde",
+  "entsteht": "Wiederholtes Hochkurbeln gefüllter Eimer oder Kübel mit Körperkraft belastet Schultern und Rücken",
+  "gefaehrdung": "g-heben-tragen",
+  "massnahmen": [
+   {
+    "id": "R201-M1",
+    "art": "T",
+    "text": "Motorisierte Winde oder Hebehilfe mit passender Übersetzung einsetzen; Eimer nicht voll füllen"
+   },
+   {
+    "id": "R201-M2",
+    "art": "O",
+    "text": "Zu zweit im Wechsel arbeiten und Pausen einplanen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "lasthandhabv",
+    "stelle": null
+   },
+   {
+    "id": "arbschg",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

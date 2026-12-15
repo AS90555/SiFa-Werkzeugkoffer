@@ -3319,5 +3319,73 @@
   "material": [
    "schleifschlamm"
   ]
+ },
+ {
+  "worte": [
+   "zapfsäule",
+   "zapfsäulenanlage"
+  ],
+  "material": [
+   "anlage_netzspannung"
+  ]
+ },
+ {
+  "worte": [
+   "nebenherd",
+   "kochfeld"
+  ],
+  "material": [
+   "beheizte_flaeche"
+  ]
+ },
+ {
+  "worte": [
+   "handkurbel",
+   "handwinde",
+   "seilwinde"
+  ],
+  "ausfuehrung": "handwinde"
+ },
+ {
+  "worte": [
+   "schichtwechsel",
+   "schichtübergabe"
+  ],
+  "umgebung": [
+   "schichtuebergabe"
+  ]
+ },
+ {
+  "worte": [
+   "brunnenschacht",
+   "brunnenschächte"
+  ],
+  "umgebung": [
+   "schacht_einstieg"
+  ]
+ },
+ {
+  "worte": [
+   "brunnenschlamm"
+  ],
+  "material": [
+   "brunnenschlamm"
+  ]
+ },
+ {
+  "worte": [
+   "luftfilter",
+   "filterrahmen"
+  ],
+  "material": [
+   "filter_verschmutzt"
+  ]
+ },
+ {
+  "worte": [
+   "kettensäge"
+  ],
+  "vorgang": "saegen",
+  "ausfuehrung": "handmaschine"
  }
 ]
