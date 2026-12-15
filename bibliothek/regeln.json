@@ -9210,5 +9210,38 @@
   "verbindlichkeit": "pflicht",
   "beleg": "offen",
   "freigabe": "entwurf"
+ },
+ {
+  "id": "R202",
+  "name": "Kohlenmonoxid aus Abgasen im geschlossenen Raum",
+  "wenn": "m.abgas_co",
+  "entsteht": "Abgase aus Motor oder Feuerung sammeln sich in einem Raum ohne ausreichenden Luftaustausch; Kohlenmonoxid ist nicht zu riechen",
+  "gefaehrdung": "g-kohlenmonoxid",
+  "massnahmen": [
+   {
+    "id": "R202-M1",
+    "art": "T",
+    "text": "Abgase an der Austrittsstelle erfassen und sicher ins Freie führen"
+   },
+   {
+    "id": "R202-M2",
+    "art": "T",
+    "text": "Für wirksamen Luftaustausch im Raum sorgen, solange Motor oder Feuerung laufen"
+   },
+   {
+    "id": "R202-M3",
+    "art": "O",
+    "text": "Motor oder Feuerung nur bei laufender Absaugung oder Lüftung betreiben und Beschäftigte über die Gefahr unterweisen"
+   }
+  ],
+  "quellen": [
+   {
+    "id": "gefstoffv",
+    "stelle": null
+   }
+  ],
+  "verbindlichkeit": "pflicht",
+  "beleg": "offen",
+  "freigabe": "entwurf"
  }
 ]

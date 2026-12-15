@@ -1277,6 +1277,38 @@
    "merkmale": [
     "m.heiss"
    ]
+  },
+  {
+   "id": "abgas_geschlossen",
+   "name": "Abgas aus Motor oder Feuerung im geschlossenen Raum, Kohlenmonoxid",
+   "merkmale": [
+    "m.abgas_co",
+    "m.freigesetzt"
+   ]
+  },
+  {
+   "id": "rohr_scharfkantig",
+   "name": "Rohre mit unbeschichteten, scharfkantigen Enden",
+   "merkmale": [
+    "m.metall",
+    "m.rollend",
+    "m.scharfkantig"
+   ]
+  },
+  {
+   "id": "holzpellets",
+   "name": "Holzpellets, Schüttgut aus gepresstem Holz",
+   "merkmale": [
+    "m.holzstaub"
+   ]
+  },
+  {
+   "id": "kunststoffrohr",
+   "name": "Kunststoffrohr, schwere Stange, zum Beispiel Polyethylen",
+   "merkmale": [
+    "m.langgut",
+    "m.rollend"
+   ]
   }
  ],
  "vorgang": [
@@ -1888,6 +1920,20 @@
    "merkmale": [
     "v.hoehe"
    ]
+  },
+  {
+   "id": "heizelementschweissen",
+   "name": "Heizelementschweißen von Kunststoffrohr, heiße Fläche ohne Lichtbogen",
+   "merkmale": [
+    "v.heiss"
+   ]
+  },
+  {
+   "id": "splitterflug",
+   "name": "Splitter und Steine fliegen seitlich weg",
+   "merkmale": [
+    "v.wegfliegend"
+   ]
   }
  ],
  "ausfuehrung": [
@@ -2223,6 +2269,23 @@
    "name": "Handwinde oder Handkurbel mit Seil",
    "merkmale": [
     "a.handwinde"
+   ]
+  },
+  {
+   "id": "silowagen_einblasen",
+   "name": "Einblasen aus dem Silowagen über Druckschlauch",
+   "merkmale": [
+    "a.hochdruck",
+    "a.maschine"
+   ]
+  },
+  {
+   "id": "walzenschleifer",
+   "name": "Walzen- oder Trommelschleifmaschine, von Hand geschoben, Schleifband über Walze",
+   "merkmale": [
+    "a.handmaschine",
+    "a.maschine",
+    "a.drehteil_offen"
    ]
   }
  ],

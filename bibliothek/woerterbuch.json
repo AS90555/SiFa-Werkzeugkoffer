@@ -3414,5 +3414,79 @@
   "material": [
    "heisse_kokille"
   ]
+ },
+ {
+  "worte": [
+   "kohlenmonoxid",
+   "kohlenstoffmonoxid"
+  ],
+  "material": [
+   "abgas_geschlossen"
+  ]
+ },
+ {
+  "worte": [
+   "rohrenden",
+   "rohrende"
+  ],
+  "material": [
+   "rohr_scharfkantig"
+  ]
+ },
+ {
+  "worte": [
+   "holzpellets",
+   "pellets"
+  ],
+  "material": [
+   "holzpellets"
+  ]
+ },
+ {
+  "worte": [
+   "silowagen"
+  ],
+  "ausfuehrung": "silowagen_einblasen"
+ },
+ {
+  "worte": [
+   "heizelement",
+   "heizelementschweißen",
+   "heizelementschweissen"
+  ],
+  "vorgang": "heizelementschweissen"
+ },
+ {
+  "worte": [
+   "polyethylenrohr",
+   "kunststoffrohr"
+  ],
+  "material": [
+   "kunststoffrohr"
+  ]
+ },
+ {
+  "worte": [
+   "splitterflug",
+   "steinflug"
+  ],
+  "vorgang": "splitterflug"
+ },
+ {
+  "worte": [
+   "gehweg",
+   "gehsteig"
+  ],
+  "umgebung": [
+   "passanten_offen"
+  ]
+ },
+ {
+  "worte": [
+   "walzenschleifmaschine",
+   "trommelschleifmaschine"
+  ],
+  "vorgang": "schleifen",
+  "ausfuehrung": "walzenschleifer"
  }
 ]

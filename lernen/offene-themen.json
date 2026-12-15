@@ -218,16 +218,6 @@
   ]
  },
  {
-  "thema": "Kohlenmonoxid aus Holzfeuerung im geschlossenen Raum",
-  "seit": "R032",
-  "anlass": [
-   {
-    "kennung": "R032-04",
-    "stelle": "Der Raum hat nur ein kleines Fenster, die Tür ist geschlossen."
-   }
-  ]
- },
- {
   "thema": "Schaufeln nasser Späne belastet Rücken und Schultern",
   "seit": "R032",
   "anlass": [
@@ -394,6 +384,10 @@
    {
     "kennung": "R038-03",
     "stelle": "In der Nähe riecht es nach Kraftstoff"
+   },
+   {
+    "kennung": "R055-01",
+    "stelle": "es riecht deutlich nach Faulgas"
    }
   ]
  },
@@ -758,6 +752,16 @@
    {
     "kennung": "R054-07",
     "stelle": "Der Mitarbeiter sprüht mit einer Handpistole ein Trennmittel auf"
+   }
+  ]
+ },
+ {
+  "thema": "Einziehen von Fingern beim Wechsel der Schleifbänder",
+  "seit": "R055",
+  "anlass": [
+   {
+    "kennung": "R055-06",
+    "stelle": "dabei hängen die Bänder über die Kante der Maschine"
    }
   ]
  }
