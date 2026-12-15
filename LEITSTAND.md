@@ -1,6 +1,6 @@
 # Leitstand
 
-Stand nach R055 und Beleg-Lauf B013. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
+Stand nach R055 und Beleg-Lauf B014. Diese Datei schreibt `node lernen/leitstand.js`; nicht von Hand ändern.
 
 ## Als Nächstes fällig
 
@@ -105,3 +105,4 @@ Stand nach R055 und Beleg-Lauf B013. Diese Datei schreibt `node lernen/leitstand
 | B011 | 4 | 0 | 1 | 2 | 0 | übernommen |
 | B012 | 4 | 2 | 2 | 0 | 0 | übernommen |
 | B013 | 2 | 1 | 1 | 0 | 0 | übernommen |
+| B014 | 4 | 0 | 4 | 0 | 0 | übernommen |

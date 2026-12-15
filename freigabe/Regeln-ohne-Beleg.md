@@ -1,6 +1,6 @@
 # Regeln ohne Beleg
 
-Stand 14.12.2026. 80 von 199 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
+Stand 15.12.2026. 84 von 203 Regeln. Zwei Prüfer haben im geladenen Regelwerk keine Stelle gefunden, die eine ihrer Maßnahmen wörtlich deckt. Die Regeln wirken trotzdem in der Auswertung, sind dort aber als „Entwurf“ gekennzeichnet.
 
 Je Regel entscheidest du: **Quelle** (du nennst das Dokument, es wird geladen und geprüft), **Erfahrung** (die Maßnahmen bleiben als deine Empfehlung), **ändern** (was anders sein soll) oder **streichen**.
 
@@ -565,3 +565,31 @@ Antwort im Gespräch, zum Beispiel: „R121 Quelle: DGUV Information 209-015“ 
 - **Gefährdung:** Brand oder Explosion durch entzündbare Stoffe oder Gase
 - **Maßnahmen:** Abfall in geschlossenen, nicht brennbaren Behältern sammeln und nicht neben heißen Teilen abstellen · Behälter regelmäßig leeren, Abfall nicht über Nacht an der Anlage lassen
 - **Genannte Quellen:** Arbeitsschutzgesetz
+
+## R199 Anlage mit Netzspannung im Gehäuse bei nassem Boden
+
+- **Gilt, wenn:** (Nasser Boden oder stehendes Wasser am Arbeitsplatz) UND (Anlage mit Netzspannung hinter Abdeckung oder im Sockel: Hand im Gehäuse, zum Beispiel Zapfsäule, Verteiler, Schaltschrank)
+- **Gefährdung:** Elektrischer Schlag, Störlichtbogen
+- **Maßnahmen:** Anlage vor Arbeiten im Gehäuse freischalten, gegen Wiedereinschalten sichern und Spannungsfreiheit feststellen · Arbeiten an elektrischen Teilen nur durch Elektrofachkräfte oder unterwiesene Personen; bei nassem Boden trockene, isolierende Standfläche schaffen
+- **Genannte Quellen:** DGUV Vorschrift 3 Elektrische Anlagen und Betriebsmittel, Betriebssicherheitsverordnung
+
+## R200 Knappe oder mündliche Schichtübergabe
+
+- **Gilt, wenn:** Schichtwechsel mit nur mündlicher oder knapper Übergabe
+- **Gefährdung:** Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung
+- **Maßnahmen:** Schichtübergabe schriftlich festhalten (Übergabebuch) mit Störungen, gesperrten Anlagen und offenen Arbeiten · Ausreichend Zeit für die Übergabe einplanen und den Ablauf allen Beschäftigten bekannt machen
+- **Genannte Quellen:** Arbeitsschutzgesetz, DGUV Vorschrift 1 Grundsätze der Prävention
+
+## R201 Handwinde: Last mit Körperkraft hochkurbeln
+
+- **Gilt, wenn:** Handwinde oder Handkurbel mit Seil: Last wird mit Körperkraft hochgekurbelt
+- **Gefährdung:** Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen
+- **Maßnahmen:** Motorisierte Winde oder Hebehilfe mit passender Übersetzung einsetzen; Eimer nicht voll füllen · Zu zweit im Wechsel arbeiten und Pausen einplanen
+- **Genannte Quellen:** Lastenhandhabungsverordnung, Arbeitsschutzgesetz
+
+## R202 Kohlenmonoxid aus Abgasen im geschlossenen Raum
+
+- **Gilt, wenn:** Abgas aus Verbrennung im geschlossenen Raum: Kohlenmonoxid
+- **Gefährdung:** Kohlenmonoxidvergiftung durch Abgase im geschlossenen Raum
+- **Maßnahmen:** Abgase an der Austrittsstelle erfassen und sicher ins Freie führen · Für wirksamen Luftaustausch im Raum sorgen, solange Motor oder Feuerung laufen · Motor oder Feuerung nur bei laufender Absaugung oder Lüftung betreiben und Beschäftigte über die Gefahr unterweisen
+- **Genannte Quellen:** Gefahrstoffverordnung
