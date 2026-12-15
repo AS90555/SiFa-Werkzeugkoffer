@@ -1,0 +1,16 @@
+{"id":"R053-05",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Absturz aus der Höhe","grund":"Halb aufliegende Abdeckung mit freiem Spalt, Öffnungen abdecken und Abdeckung sichern passt."},
+  {"nr":2,"urteil":"getroffen","system":"Unfall durch ein beschädigtes oder abgenutztes Arbeitsmittel","grund":"Seil mit Knoten und hakende Kurbel, Arbeitsmittel mit Mängeln nicht verwenden und instand setzen."},
+  {"nr":3,"urteil":"getroffen","system":"Elektrischer Schlag, Störlichtbogen","grund":"Stromkabel quer über den nassen Boden, Betriebsmittel entziehen und instand setzen."},
+  {"nr":4,"urteil":"verfehlt","system":null,"grund":"Nichts zu Gas oder Sauerstoffmangel im Schacht in der Liste, die Rückfrage betrifft Hand-Arm-Beschwerden."},
+  {"nr":5,"urteil":"verfehlt","system":null,"grund":"Nichts zu Infektion durch Keime; der Eintrag zur fehlenden Schutzausrüstung ist allgemein und meint die Infektionsgefahr nicht."},
+  {"nr":6,"urteil":"getroffen","system":"Muskel-Skelett-Beschwerden durch Zwangshaltung","grund":"Gebücktes Arbeiten in niedrigen Ringen, Zwangshaltung bewerten und vermeiden."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Schwebende Last fällt herab","urteil":"berechtigt","grund":"Der Metalleimer hängt am Seil und wird hochgekurbelt, während die Person unten im Schacht steht."},
+  {"gefaehrdung":"Stolpern, Rutschen, Stürzen","urteil":"berechtigt","grund":"Es regnet leicht, der Boden um den Schacht ist glitschig."},
+  {"gefaehrdung":"Belastung und Unfallgefahr durch Witterung im Freien","urteil":"berechtigt","grund":"Heute regnet es leicht, Arbeit im Freien am Brunnenschacht."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"Handschuhe trägt niemand, eine Warnweste trägt keiner."},
+  {"gefaehrdung":"Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung","urteil":"berechtigt","grund":"Ein Aushang zur Vorgehensweise ist nicht zu sehen."}
+ ]}

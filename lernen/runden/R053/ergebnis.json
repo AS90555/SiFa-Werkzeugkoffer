@@ -1,0 +1,150 @@
+{
+ "runde": "R053",
+ "blind": true,
+ "regeln": 199,
+ "quote": 82,
+ "summe": {
+  "getroffen": 0,
+  "nachfrage": 0,
+  "uebersehen": 0,
+  "ohneEintrag": 0,
+  "zusaetzlich": 0,
+  "wuensche": 33,
+  "schritte": 17,
+  "maengel": 55
+ },
+ "faelle": [
+  {
+   "id": "R053-01",
+   "arbeitsplatz": "Austausch von Backofenteilen in der Küche des Kunden",
+   "branche": "Holz, Gastronomieausbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R053-02",
+   "arbeitsplatz": "Notdienst bei Nacht an einer Zapfanlage",
+   "branche": "Metall, Tankstellenwartung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R053-03",
+   "arbeitsplatz": "Einbrennprobe eines holzbefeuerten Ofens in der Halle",
+   "branche": "Holz, Backofenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R053-04",
+   "arbeitsplatz": "Filterwechsel hinter der Revisionsklappe im Technikraum",
+   "branche": "Metall, Lüftungswartung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R053-05",
+   "arbeitsplatz": "Brunnenschacht auf dem Gelände, Reinigung mit Handkurbel und Eimer",
+   "branche": "Metall, Brunnenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R053-06",
+   "arbeitsplatz": "Ölbad zum Abschrecken, kleine Charge",
+   "branche": "Metall, Wärmebehandlung",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R053-07",
+   "arbeitsplatz": "Aufbau Klettergerüst auf dem Gelände",
+   "branche": "Holz, Freizeitanlagenbau",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  },
+  {
+   "id": "R053-08",
+   "arbeitsplatz": "Schmierdienst an Fertigungslinie im Schichtbetrieb",
+   "branche": "Metall, Maschinenpflege",
+   "getroffen": 0,
+   "nachfrage": 0,
+   "uebersehen": 0,
+   "ohneEintrag": 0,
+   "zusaetzlich": 0
+  }
+ ],
+ "jeFaktor": {
+  "1": {
+   "getroffen": 12,
+   "verfehlt": 1
+  },
+  "2": {
+   "getroffen": 2,
+   "verfehlt": 1
+  },
+  "3": {
+   "getroffen": 4,
+   "verfehlt": 3
+  },
+  "4": {
+   "getroffen": 0,
+   "verfehlt": 2
+  },
+  "5": {
+   "getroffen": 5,
+   "verfehlt": 0
+  },
+  "6": {
+   "getroffen": 2,
+   "verfehlt": 1
+  },
+  "7": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "8": {
+   "getroffen": 4,
+   "verfehlt": 0
+  },
+  "9": {
+   "getroffen": 5,
+   "verfehlt": 0
+  },
+  "10": {
+   "getroffen": 2,
+   "verfehlt": 1
+  }
+ },
+ "schiedsrichter": {
+  "quote": 82,
+  "getroffen": 40,
+  "rueckfrage": 1,
+  "verfehlt": 8,
+  "unbegruendet": 0,
+  "zBerechtigt": 32,
+  "zTypisch": 8,
+  "zUnbegruendet": 6
+ }
+}

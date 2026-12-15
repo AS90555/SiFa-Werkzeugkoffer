@@ -1,0 +1,15 @@
+{"id":"R053-03",
+ "wahrheit":[
+  {"nr":1,"urteil":"getroffen","system":"Stolpern, Rutschen, Stürzen","grund":"Scheite im Gang, Verkehrswege freihalten passt zur Stolper- und Versperrungsgefahr."},
+  {"nr":2,"urteil":"getroffen","system":"Umfallende Druckgasflasche, abgerissenes Ventil","grund":"Gasflasche ungesichert, Flasche gegen Umfallen sichern."},
+  {"nr":3,"urteil":"getroffen","system":"Verbrennung oder Verbrühung an heißen Flächen, Flüssigkeiten oder Dampf","grund":"Heiße Eisentür mit bloßen Händen, hitzebeständige Handschuhe passen."},
+  {"nr":4,"urteil":"getroffen","system":"Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren","grund":"Rauch zieht in die Halle, Lüftung bzw. Absaugung instand setzen passt."},
+  {"nr":5,"urteil":"getroffen","system":"Muskel-Skelett-Erkrankung durch Heben, Halten, Tragen","grund":"Holz von Hand aus dem Stapel eingelegt, Hebehilfe und Bewertung passen."},
+  {"nr":6,"urteil":"getroffen","system":"Gehörschaden durch Lärm","grund":"Laute Halle mit Kompressor, Lärmminderung und Gehörschutz passen."}
+ ],
+ "zusaetzlich":[
+  {"gefaehrdung":"Last fällt, rutscht oder trifft Personen","urteil":"berechtigt","grund":"Die Gasflasche steht ungesichert auf dem Hallenboden und kann kippen."},
+  {"gefaehrdung":"Quetschen und Scheren an bewegten Teilen","urteil":"unbegruendet","grund":"Maßnahmen beschreiben einen Probelauf von Maschine, Kran oder Tor; das Anheizen eines Ofens ist das nicht."},
+  {"gefaehrdung":"Verletzung oder Erkrankung, weil die vorgesehene Schutzausrüstung nicht benutzt wird oder nicht passt","urteil":"berechtigt","grund":"Die Eisentür wird mit bloßen Händen geöffnet, Handschuhe liegen auf einer Bank."},
+  {"gefaehrdung":"Gefährdung durch fehlende Unterweisung, Prüfung, Anweisung oder Kennzeichnung","urteil":"berechtigt","grund":"Niemand hat geprüft, ob der Feuerlöscher geladen ist."}
+ ]}
