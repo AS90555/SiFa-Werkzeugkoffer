@@ -1,0 +1,23 @@
+{"id":"R055-06","name":"R055-06","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Parkett abschleifen in der Wohnung","bereich":"Wohnung, Parkettboden","personen":2,"umgebung":["laerm_umgebung","vibration","eng","nasser_boden","zwangshaltung"],"angaben":{"hartholz":true},
+  "schritte":[
+   {"vorgang":"schleifen","ausfuehrung":"handmaschine","material":["holzstaub"]},
+   {"vorgang":"werkzeug_wechseln","ausfuehrung":"von_hand","material":["anlage"]},
+   {"vorgang":"schleifen","ausfuehrung":"handmaschine","material":["holzstaub"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","holzstaub"]}]}],
+ "wuensche":[
+  {"text":"der Boden ist mit altem Lack bedeckt, der beim Schleifen den Staub macht","fehlt":"Material 'Staub von altem Lackanstrich auf Holz' fehlt; nur Holzstaub vorhanden"},
+  {"text":"der andere räumt nach und hält den Staubsauger an","fehlt":"Vorgang für Nachräumen und Staubsauger führen ist unklar; kein Schritt angelegt"},
+  {"text":"Man sieht Staub in der Luft, die Fenster sind zu, und es ist warm","fehlt":"Umgebung nicht eindeutig stickig oder Hitze; nicht gewählt"},
+  {"text":"die Walzenschleifmaschine wird hin und her geschoben","fehlt":"Ausführung 'Walzen- oder Trommelschleifmaschine, von Hand geschoben' fehlt; handmaschine nur angenähert"}],
+ "maengel":[
+  {"text":"Der Schlauch hängt aber teilweise lose","art":"lueftung","gegenstand":"Absaugschlauch des Industriestaubsaugers"},
+  {"text":"an der Tür steht eine Folie, die nicht ganz dicht ist","art":"lueftung","gegenstand":"Folie an der Tür"},
+  {"text":"Die Kabel der Maschine liegen quer durch den Flur, teilweise im Wasser von einer Pfütze","art":"elektrik","gegenstand":"Kabel der Schleifmaschine"},
+  {"text":"dabei hängen die Bänder über die Kante der Maschine","gegenstand":"Schleifbänder beim Wechsel"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"ein Mann bedient die Walzenschleifmaschine","sicher":false},
+  {"schritt":2,"stelle":"Die Schleifbänder werden von Hand gewechselt","sicher":true},
+  {"schritt":3,"stelle":"die Kanten werden mit einer kleinen Handschleifmaschine bearbeitet, die man auf den Knien führt","sicher":true},
+  {"schritt":4,"stelle":"das Reinigen des Staubsacks erfolgt nach Feierabend im Transporter","sicher":false}]}

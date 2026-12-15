@@ -1,0 +1,21 @@
+{"id":"R055-03","name":"R055-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Zwischenlagerung","bereich":"Lagerhalle, Zwischenlagerung","personen":3,
+  "umgebung":["lager","gefaelle","dunkel","kalt","blendung","eng"],
+  "angaben":{"last_kg":150},
+  "schritte":[
+   {"vorgang":"ziehen_schieben","ausfuehrung":"von_hand","material":["stahlbehaelter"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["beschlag"]}]}],
+ "wuensche":[
+  {"text":"Gereinigt wird der Boden einmal in der Woche von einer Reinigungskraft mit einer Kehrmaschine","fehlt":"Art der Kehrmaschine nicht genannt (Aufsitz nicht ausdrücklich), Schritt weggelassen; Reinigungskraft gehört nicht zur Station"},
+  {"text":"Es wird in zwei Schichten gearbeitet","fehlt":"Kein Merkmal für Schichtbetrieb in den Stammdaten"},
+  {"text":"Holzkisten, Behälter aus Stahlblech und Paletten","fehlt":"Holzkisten und Paletten ohne Tätigkeit beschrieben, kein Schritt"},
+  {"text":"zwei Personen schieben, eine dritte zieht an einem Gurt","fehlt":"Ziehen am Gurt als Teil des Schiebens, keine eigene Ausführung"}],
+ "maengel":[
+  {"text":"Es gibt einen Hubwagen, der steht aber hinten an der Rampe und wird selten benutzt","art":"hilfsmittel","gegenstand":"Hubwagen"},
+  {"text":"Die Beleuchtung sind Leuchtstofflampen unter der Decke, teils flackernd","art":"beleuchtung","gegenstand":"Hallenbeleuchtung"},
+  {"text":"eine Anweisung zur Reihenfolge gibt es nicht","art":"organisation","gegenstand":"Anweisung zum Verschieben der Behälter"},
+  {"text":"Die Gassen sind mit Paletten teilweise zugestellt","art":"weg_boden","gegenstand":"Gassen"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Verschoben werden sie von Hand auf Rollen, zwei Personen schieben, eine dritte zieht an einem Gurt","sicher":true},
+  {"schritt":2,"stelle":"Die Behälter werden vom Lager selbst ausgeräumt","sicher":false}]}

@@ -1,0 +1,67 @@
+{
+ "id": "R055-05",
+ "gefaehrdungen": [
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Schwere Teile unten lagern",
+    "Sicherung gegen Durchschieben und Herabfallen",
+    "Regale regelmäßig prüfen"
+   ],
+   "entsteht": [
+    "Teile können herabfallen"
+   ]
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Rutschhemmende Beläge oder Roste auf nassen Standflächen vorsehen",
+    "Nasse Stellen beseitigen oder kennzeichnen, Wasser ableiten",
+    "Rutschhemmende Sicherheitsschuhe"
+   ],
+   "entsteht": [
+    "Nässe, Pfützen oder glatte nasse Flächen am Arbeitsplatz lassen Personen ausrutschen und stürzen"
+   ]
+  },
+  {
+   "gefaehrdung": "Kontakt, Verwechslung oder Brand durch offene, unbeschriftete oder falsch gelagerte Stoffe",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Behälter geschlossen halten, eindeutig kennzeichnen und von Zündquellen fernhalten",
+    "Behälter geschlossen halten, eindeutig kennzeichnen und von Zündquellen fernhalten"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: Die Deckel sind nicht alle fest verschlossen",
+    "Mangel vor Ort: an einem Kanister klebt ein handschriftliches Etikett, das kaum noch lesbar ist"
+   ]
+  },
+  {
+   "gefaehrdung": "Einatmen von Gasen, Rauchen oder Dämpfen aus dem Verfahren",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Lüftung oder Absaugung instand setzen und die Wirksamkeit prüfen"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: Eine Lüftung gibt es nur in der Tür zum Atelier"
+   ]
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Verkehrswege freihalten und Verunreinigungen unverzüglich beseitigen"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: Der Boden ist aus Beton, leicht feucht an der Stelle vor dem Waschbecken"
+   ]
+  }
+ ],
+ "rueckfragen": [
+  "Gesundheitsschaden durch Gefahrstoff nach Einstufung",
+  "Schädigung des ungeborenen Kindes",
+  "Hand-Arm-Beschwerden durch gleichförmige Arbeit",
+  "Brand oder Explosion durch entzündbare Stoffe oder Gase"
+ ]
+}

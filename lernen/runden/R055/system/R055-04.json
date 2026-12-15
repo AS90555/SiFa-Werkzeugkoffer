@@ -1,0 +1,86 @@
+{
+ "id": "R055-04",
+ "gefaehrdungen": [
+  {
+   "gefaehrdung": "Gehörschaden durch Lärm",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Über 80 dB(A): Gehörschutz bereitstellen, wenn die Lärmminderung den Wert nicht einhält; Vorsorge anbieten",
+    "Ab 85 dB(A): Gehörschutz muss getragen werden, Pflichtvorsorge",
+    "Über 85 dB(A): Lärmbereich kennzeichnen",
+    "Lärm am Entstehungsort verhindern oder verringern, zum Beispiel durch Kapselung oder Abschirmung",
+    "Gehörschutz nach den Stufen 80 und 85 dB(A)"
+   ],
+   "entsteht": [
+    "Lärm",
+    "Lärm von Nachbarplätzen und Aggregaten"
+   ]
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Verunreinigungen, die zu Gefährdungen führen können, unverzüglich beseitigen",
+    "Stolperstellen beseitigen oder kennzeichnen",
+    "Rutschhemmende Sicherheitsschuhe",
+    "Verkehrswege freihalten",
+    "Rutschhemmenden Fußboden vorsehen"
+   ],
+   "entsteht": [
+    "Späne, Öl, Pulver, Kabel, Kanten am Boden"
+   ]
+  },
+  {
+   "gefaehrdung": "Atemwegserkrankung durch Staub",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Saugen statt Abblasen",
+    "Schutzbrille",
+    "Staub an der Entstehungsstelle absaugen, nicht trocken ausblasen",
+    "Staub feucht oder mit geeignetem Sauger aufnehmen, nicht kehren; Arbeitsbereich abgrenzen",
+    "Atemschutz nach Gefährdungsbeurteilung tragen"
+   ],
+   "entsteht": [
+    "Aufgewirbelter Staub, wegfliegende Teile",
+    "Beim Abschleifen oder Ausblasen von Bremsbelägen steht Staub in der Luft und wird eingeatmet"
+   ]
+  },
+  {
+   "gefaehrdung": "Last fällt, rutscht oder trifft Personen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Geeignete, unbeschädigte Zurrmittel und Hilfsmittel (Kanthölzer, Antirutschmatten) verwenden",
+    "Zurrmittel regelmäßig prüfen und beschädigte oder verschlissene aussondern",
+    "Beschäftigte in der Ladungssicherung unterweisen; Ladung vor der Abfahrt kontrollieren"
+   ],
+   "entsteht": [
+    "Ungesicherte oder schlecht gezurrte Ladung verrutscht oder kippt, Gurte reißen oder sind verschlissen"
+   ]
+  },
+  {
+   "gefaehrdung": "Unfall durch eine gefährliche Arbeitsweise oder Lage",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Arbeit unterbrechen, sichere Arbeitsweise festlegen und unterweisen",
+    "Arbeit unterbrechen, sichere Arbeitsweise festlegen und unterweisen"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: Der Einweiser steht während der Prüfung zwischen Fahrzeug und Rolle",
+    "Mangel vor Ort: Bremsstaub wird einmal am Tag mit Druckluft abgeblasen"
+   ]
+  },
+  {
+   "gefaehrdung": "Stolpern, Rutschen, Stürzen",
+   "status": "trifft zu",
+   "massnahmen": [
+    "Verkehrswege freihalten und Verunreinigungen unverzüglich beseitigen"
+   ],
+   "entsteht": [
+    "Mangel vor Ort: Der Boden um den Stand ist fleckig von Öl"
+   ]
+  }
+ ],
+ "rueckfragen": [
+  "Hand-Arm-Beschwerden durch gleichförmige Arbeit"
+ ]
+}

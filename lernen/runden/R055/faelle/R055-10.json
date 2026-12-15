@@ -1,0 +1,23 @@
+{"id":"R055-10","name":"R055-10","betrieb":{},"angaben":{},
+ "stoffe":[{"id":"s1","name":"Holzschutzlasur","material":"impraegnierung","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Zuschnitt von Holzlamellen","bereich":"Hof hinter der Werkhalle unter offenem Vordach","personen":2,"umgebung":["aussen","fahrverkehr","hitze","kalt","witterung"],"angaben":{"last_kg":20,"gleichfoermig":true},
+  "schritte":[
+   {"vorgang":"saegen","ausfuehrung":"stationaer_handvorschub","material":["schnittholz","holzstaub"]},
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["schnittholz"]},
+   {"vorgang":"abblasen","ausfuehrung":"von_hand","material":["holzstaub"]},
+   {"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage"]}]}],
+ "wuensche":[
+  {"text":"Die Latten sind vier Meter lang, drei Zentimeter dick, und ein Bündel wiegt etwa zwanzig Kilo","fehlt":"Lärche ist Material Schnittholz gewählt; Lamellen als Langgut nicht eigens vorhanden"},
+  {"text":"Zum Schutz trägt der Kollege eine Staubmaske aus Papier","fehlt":"Eignung der Atemschutzmaske ist keine Angabe in den Stammdaten"},
+  {"text":"Späne und Staub ... mit Besen und Druckluftpistole weggeblasen","fehlt":"Besen und Druckluftpistole in einem Schritt; als Abblasen erfasst"}],
+ "maengel":[
+  {"text":"die Schutzhaube ist nach oben geklappt und sitzt am Blatt nicht fest","art":"schutzeinrichtung","gegenstand":"Schutzhaube der Kapp- und Gehrungssäge"},
+  {"text":"Die Lasur ist nicht verschlossen","art":"stoff_lagerung","gegenstand":"Kanister mit Holzschutzlasur"},
+  {"text":"Staubmaske aus Papier und Schutzbrille, die aber oft auf der Stirn sitzt","art":"psa","gegenstand":"Atemschutz und Schutzbrille"},
+  {"text":"Wege sind nicht markiert","art":"organisation","gegenstand":"Verkehrswege im Hof"},
+  {"text":"das Sägeblatt wird ohne Abschaltung gewechselt, wenn es klemmt","art":"arbeitsweise","gegenstand":"Sägeblattwechsel bei laufender Maschine"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Ein Kollege schneidet ... Kapp- und Gehrungssäge ... mit Handführung","sicher":true},
+  {"schritt":2,"stelle":"Die Latten werden von Hand vom Stapel gezogen und auf den Tisch gelegt","sicher":true},
+  {"schritt":3,"stelle":"Späne und Staub ... mit Besen und Druckluftpistole weggeblasen","sicher":true},
+  {"schritt":4,"stelle":"das Sägeblatt wird ohne Abschaltung gewechselt","sicher":true}]}

@@ -1,0 +1,21 @@
+{"id":"R055-16","name":"R055-16","betrieb":{},"angaben":{},"stoffe":[],
+"stationen":[{"nr":1,"name":"Rollformanlage für Regalprofile","bereich":"Rollformanlage","personen":2,
+"umgebung":["laerm_umgebung","boden","funkenflug"],"angaben":{},
+"schritte":[
+{"vorgang":"sonderbetrieb","ausfuehrung":"von_hand","material":["anlage","bandstahl"]},
+{"vorgang":"bewegen","ausfuehrung":"gabelstapler","material":["bandstahl"]},
+{"vorgang":"entgraten","ausfuehrung":"handmaschine","material":["bandstahl"]},
+{"vorgang":"probelauf","ausfuehrung":"vollautomat","material":["anlage"]}]}],
+"wuensche":[
+{"text":"eine Rolle wiegt rund eine Tonne, sie wird auf einen Haken am Gerüst gehoben","fehlt":"Unklar, womit die Rolle auf den Haken gehoben wird; Schritt Heben ohne Ausführung weggelassen"},
+{"text":"Das Stahlband läuft durch die Walzen und hat an den Kanten scharfe Grate","fehlt":"Normalbetrieb der Anlage (Profilieren) nicht als eigener Schritt beschrieben"},
+{"text":"Zwei Personen rüsten, eine an der Steuerung und eine an den Walzen","fehlt":"Keine Angabe für Verständigung und Aufgabenteilung"}],
+"maengel":[
+{"text":"Die Abdeckungen sind mit zwei Schrauben befestigt und stehen offen","art":"schutzeinrichtung","gegenstand":"Abdeckungen an den Walzengerüsten"},
+{"text":"Die Anlage läuft während des Rüstens manchmal kurz an, weil der Schalter nicht gesperrt ist","art":"schutzeinrichtung","gegenstand":"Schalter der Rollformanlage gegen Anlaufen gesperrt"},
+{"text":"Öl liegt auf dem Boden, unter den Walzen steht eine Lache","art":"weg_boden","gegenstand":"Boden unter den Walzen"}],
+"zuordnung":[
+{"schritt":1,"stelle":"Zum Rüsten wird das Profil gewechselt. Dafür werden die Walzen von Hand verstellt","sicher":true},
+{"schritt":2,"stelle":"Ein Gabelstapler bringt die Rollen mit Stahlband","sicher":true},
+{"schritt":3,"stelle":"Zum Entgraten wird eine Flex eingesetzt","sicher":true},
+{"schritt":4,"stelle":"danach wird probeweise gefahren","sicher":false}]}
