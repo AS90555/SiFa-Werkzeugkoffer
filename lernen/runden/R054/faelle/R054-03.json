@@ -1,0 +1,19 @@
+{"id":"R054-03","name":"R054-03","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Regalmontage im Verkaufsraum","bereich":"Verkaufsraum eines Ladens","personen":2,"umgebung":["betriebsfremde","passanten_offen","stoerlaerm","boden"],"angaben":{"last_kg":30},
+  "schritte":[
+   {"vorgang":"handhaben","ausfuehrung":"von_hand","material":["stahlprofil"]},
+   {"vorgang":"positionieren_hand","ausfuehrung":"von_hand","material":["stahlprofil"]},
+   {"vorgang":"verschrauben","ausfuehrung":"handmaschine","material":["stahlprofil"]}]}],
+ "wuensche":[
+  {"text":"Die Leiter steht auf dem Bodenbelag","fehlt":"Nicht beschrieben, dass jemand auf der Leiter arbeitet, daher kein Schritt"},
+  {"text":"Die Montage läuft im laufenden Betrieb, während Kunden einkaufen","fehlt":"Umgebung Kunden im Arbeitsbereich ist als Betriebsfremde und Passanten gewählt; eine Umgebung für Montage unter Publikumsverkehr fehlt genauer"}],
+ "maengel":[
+  {"text":"Die Leiter steht auf dem Bodenbelag, die Füße sind nicht gesichert","art":"absturzsicherung","gegenstand":"Leiter"},
+  {"text":"Eine Absperrung gibt es nicht, nur ein kleines Schild auf einem Stativ","gegenstand":"Absperrung des Montagebereichs"},
+  {"text":"Werkzeug liegt verstreut auf dem Boden, Schrauben liegen zum Teil in den Ecken","art":"weg_boden","gegenstand":"Boden im Montagebereich"},
+  {"text":"Das Material kommt auf einer Palette, die halb im Gang steht","art":"weg_boden","gegenstand":"Palette im Gang"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Die Stiele sind etwa zwei Meter hoch und rund dreißig Kilo pro Stück. Sie werden von Hand angehoben","sicher":true},
+  {"schritt":2,"stelle":"und in die Halterungen gesteckt","sicher":true},
+  {"schritt":3,"stelle":"der andere schraubt die Böden an; Akkuschrauber","sicher":true}]}

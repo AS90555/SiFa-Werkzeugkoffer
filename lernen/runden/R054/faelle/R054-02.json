@@ -1,0 +1,16 @@
+{"id":"R054-02","name":"R054-02","betrieb":{},"angaben":{},
+ "stoffe":[],
+ "stationen":[{"nr":1,"name":"Gitterrost vor dem Zinn-Schmelzofen","bereich":"Schmelzofen für Zinn","personen":2,"umgebung":["hitze","boden","zwangshaltung"],"angaben":{},
+  "schritte":[
+   {"vorgang":"giessen","ausfuehrung":"von_hand","material":["metallschmelze","prozessrauch"]},
+   {"vorgang":"giessen","ausfuehrung":"von_hand","material":["kraetze","metallschmelze","prozessrauch"]}]}],
+ "wuensche":[
+  {"text":"schieben Abfall vom Rost weg","fehlt":"Vorgang nicht eindeutig (Schieben von Abfall), daher kein Schritt"},
+  {"text":"Der Ofen wird mit Gas beheizt, der Brenner ist zwei Meter entfernt","fehlt":"Kein Hinweis, dass Gas oder Abgase bei der Arbeit freigesetzt werden; Material nicht gewählt"},
+  {"text":"Die Abstände zwischen den Gitterstäben sind so groß, dass kleine Teile durchfallen. Unter dem Rost steht eine Wanne mit Wasser","fehlt":"Wasserwanne unter heißem Metall (Spritzgefahr, Dampf) ist in den Stammdaten nicht abbildbar"}],
+ "maengel":[
+  {"text":"Der Boden ist zum Teil glatt, weil Schlackenreste und Wasser auf dem Stahl liegen","art":"weg_boden","gegenstand":"Gitterrost und Boden vor dem Ofen"},
+  {"text":"Die Abstände zwischen den Gitterstäben sind so groß, dass kleine Teile durchfallen","gegenstand":"Gitterrost"}],
+ "zuordnung":[
+  {"schritt":1,"stelle":"Sie nehmen die Barren mit einer Zange aus einer Kiste, legen sie in den Tiegel; Aus dem Ofen steigt beim Nachschieben Rauch auf","sicher":true},
+  {"schritt":2,"stelle":"Die Schlacke wird mit einer langen Kelle abgehoben und in einen Eimer gekippt","sicher":true}]}

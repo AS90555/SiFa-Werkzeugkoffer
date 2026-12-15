@@ -1,0 +1,95 @@
+{
+ "id": "R054-06",
+ "name": "R054-06",
+ "betrieb": {},
+ "angaben": {},
+ "stoffe": [
+  {
+   "id": "s1",
+   "name": "Kühlschmierstoff an den Spänen",
+   "material": "kuehlschmierstoff",
+   "sdb": null,
+   "h": []
+  }
+ ],
+ "stationen": [
+  {
+   "nr": 1,
+   "name": "Späneschaufeln an den Fräsmaschinen",
+   "bereich": "Halle mit Fräsmaschinen",
+   "personen": 2,
+   "umgebung": [
+    "laerm_umgebung",
+    "boden"
+   ],
+   "angaben": {
+    "last_kg": 20,
+    "griffe_tag": 40
+   },
+   "schritte": [
+    {
+     "vorgang": "kehren",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallspaene",
+      "kuehlschmierstoff"
+     ]
+    },
+    {
+     "vorgang": "handhaben",
+     "ausfuehrung": "von_hand",
+     "material": [
+      "metallspaene"
+     ]
+    }
+   ]
+  }
+ ],
+ "wuensche": [
+  {
+   "text": "Die Späne sind noch heiß vom Fräsen.",
+   "fehlt": "Kein passendes Material für heiße Metallspäne"
+  },
+  {
+   "text": "Der Container ist eine Gitterbox auf Rollen.",
+   "fehlt": "Gitterbox ohne gestapelte Ware, kein passendes Material gewählt"
+  },
+  {
+   "text": "Die Maschinen reinigt der Maschinenführer selbst",
+   "fehlt": "Bloße Aussage zum Reinigen, kein beschriebener Vorgang an der Maschine"
+  },
+  {
+   "text": "Ein Kübel fasst etwa zwanzig Kilo ... etwa vierzig Mal pro Schicht",
+   "fehlt": "Angabe je Stunde fehlt; vierzig je Schicht als Vorgänge je Arbeitstag eingetragen"
+  }
+ ],
+ "maengel": [
+  {
+   "text": "Einen Gehörschutz sehe ich hier nicht.",
+   "art": "psa",
+   "gegenstand": "Gehörschutz fehlt"
+  },
+  {
+   "text": "sie gehen durch die dünnen Arbeitshandschuhe",
+   "art": "psa",
+   "gegenstand": "Arbeitshandschuhe zu dünn gegen scharfkantige Späne"
+  },
+  {
+   "text": "Der Boden ist teilweise mit einer Ölschicht überzogen.",
+   "art": "weg_boden",
+   "gegenstand": "Boden mit Ölschicht"
+  }
+ ],
+ "zuordnung": [
+  {
+   "schritt": 1,
+   "stelle": "Gearbeitet wird mit einer Stahlschaufel und einem Besen",
+   "sicher": true
+  },
+  {
+   "schritt": 2,
+   "stelle": "Ein Kübel fasst etwa zwanzig Kilo, den muss man zum Container tragen und über den Rand heben.",
+   "sicher": true
+  }
+ ]
+}

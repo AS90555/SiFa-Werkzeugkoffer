@@ -1,0 +1,20 @@
+{"id":"R054-01","name":"R054-01","betrieb":{},"angaben":{},
+ "stoffe":[
+  {"id":"s1","name":"Klarlack","material":"lack","sdb":null,"h":[]},
+  {"id":"s2","name":"Beize","material":"beize_saeure","sdb":null,"h":[]},
+  {"id":"s3","name":"Verdünnung","material":"loesemittel","sdb":null,"h":[]},
+  {"id":"s4","name":"Spraydosen für Ausbesserungen","material":"spruehdose","sdb":null,"h":[]},
+  {"id":"s5","name":"Reiniger in Kanistern","material":"kaltreiniger","sdb":null,"h":[]}],
+ "stationen":[{"nr":1,"name":"Gefahrstoffschrank Lacke und Lösemittel","bereich":"Ausbesserung neben der Möbelmontage","personen":1,"umgebung":["dunkel","stickig"],"angaben":{},
+  "schritte":[{"vorgang":"lagern_regal","ausfuehrung":"von_hand","material":["lack","beize_saeure","loesemittel","spruehdose","kaltreiniger"]}]}],
+ "wuensche":[
+  {"text":"Man holt sich eine Dose, arbeitet damit am Tisch daneben","fehlt":"Die Tätigkeit am Tisch ist nicht beschrieben (welcher Vorgang), daher kein Schritt"},
+  {"text":"Gereinigt wird der Schrank einmal im Monat","fehlt":"Nicht beschrieben, was beim Reinigen getan wird, daher kein Schritt"},
+  {"text":"Die Auffangwanne ist leer","fehlt":"Unklar, ob die Wanne fehlt oder nur leer ist; Umgebung ohne Auffangwanne nicht gewählt"},
+  {"text":"Die Gebinde stehen teils auf dem Boden des Schranks, teils übereinander","fehlt":"Keine Mangelart für ungeordnete Lagerung von Gebinden im Schrank eindeutig"}],
+ "maengel":[
+  {"text":"An einer Verdünnung fehlt der Deckel, die Dose steht offen im Schrank","art":"stoff_lagerung","gegenstand":"Dose Verdünnung ohne Deckel"},
+  {"text":"Die Beschriftung an der Tür ist verblasst","art":"organisation","gegenstand":"Kennzeichnung des Gefahrstoffschranks"},
+  {"text":"Die Neonröhre über dem Schrank flackert","art":"beleuchtung","gegenstand":"Neonröhre über dem Schrank"},
+  {"text":"ein kleines Fenster, das nicht öffnet, und ein Ventilator steht ungenutzt in der Ecke","art":"lueftung","gegenstand":"Lüftung des Raums"}],
+ "zuordnung":[{"schritt":1,"stelle":"Man holt sich eine Dose ... und stellt sie danach zurück; Dosen mit Klarlack, Beize und Verdünnung, Spraydosen, Kanister Reiniger","sicher":false}]}
