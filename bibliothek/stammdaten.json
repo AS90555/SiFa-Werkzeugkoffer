@@ -1254,6 +1254,29 @@
    "merkmale": [
     "m.netzspannung_gehaeuse"
    ]
+  },
+  {
+   "id": "heisse_metallspaene",
+   "name": "Heiße Metallspäne, frisch von der Zerspanung",
+   "merkmale": [
+    "m.heiss",
+    "m.metall",
+    "m.scharfkantig"
+   ]
+  },
+  {
+   "id": "warmer_motor",
+   "name": "Warmer Motor oder Aggregat nach dem Betrieb",
+   "merkmale": [
+    "m.heiss"
+   ]
+  },
+  {
+   "id": "heisse_kokille",
+   "name": "Heiße Gießform aus Stahl (Kokille)",
+   "merkmale": [
+    "m.heiss"
+   ]
   }
  ],
  "vorgang": [
