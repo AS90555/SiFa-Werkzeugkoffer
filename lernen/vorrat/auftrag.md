@@ -8,16 +8,16 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 
 ## Gruppen und bisherige Zahl der Aufträge
 
-- t01: 45
-- t02: 44
-- t03: 44
-- t04: 47
-- t05: 47
-- t06: 47
-- t07: 48
-- t08: 45
-- t09: 48
-- t10: 49
+- t01: 51
+- t02: 53
+- t03: 53
+- t04: 51
+- t05: 51
+- t06: 51
+- t07: 50
+- t08: 51
+- t09: 51
+- t10: 50
 
 ## Die elf Gefährdungsfaktoren
 
@@ -33,7 +33,7 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 10. Psychische Belastung
 11. Sonstige Gefährdungen
 
-## Vorgemerkte Themen, die einen zweiten Fall brauchen (65)
+## Vorgemerkte Themen, die einen zweiten Fall brauchen (69)
 
 - Abtrennen des Angussrests mit dem Stanzwerkzeug: Schneiden oder Quetschen der Hände
 - Erfassen der Hände an Drahtführung und Werkzeug eines Federwindeautomaten
@@ -48,13 +48,11 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Quetschen der Hand beim Entnehmen von Angüssen am Spritzgießwerkzeug
 - Kippen eines Behälters auf Böcken
 - Alleinarbeit bei Nacht und Störung: psychischer Druck
-- Dämmschaum spritzen: Haut und Atemwege
 - Verbrennen an warmer Ofentür
 - Rückschlag eines motorbetriebenen Erdbohrers
 - Revisionsklappe nur mit Schrauben gehalten, ohne Zuhaltung
 - In den Durchgang ragende Palette mit Rohren: Anstoßen und Herabfallen
 - Anstoßen des Kopfes an niedriger Decke im Keller
-- Brand durch heiße ölgetränkte Späne im Sammelbehälter
 - Schleifen mit Handvorschub: Werkzeug wird ohne dichte Auflage weggerissen
 - Absturz beim Stehen auf dem Geländer
 - Kohlenmonoxid aus Holzfeuerung im geschlossenen Raum
@@ -100,6 +98,12 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Verrutschender Pfostenstapel auf der Ladefläche, Holzkeile fehlen
 - Verständigung per Handzeichen ohne Funk beim Kranbetrieb
 - Alte Nägel im Sand zwischen Palettenstapeln
+- Brand und Restinhalt in alten Fässern und Gasflaschen im Schrott
+- Hautkontakt beim Umfüllen von Wasserbehandlungschemie von Hand
+- Entzündung von Lösemittel-Reiniger und Schaumresten bei Zündquelle in der Nähe
+- Drahtende von Hand durch die Führung ziehen belastet Rücken, Schultern und Arme
+- Einklemmen zwischen handgeführtem Hubwagen und Rampe oder Regal beim Nebenherlaufen
+- Zelt im Wind umgestürzt oder flatternd am Arbeitsplatz im Freien
 
 ## Schon vorhanden (Branche: Bereich), nicht wiederholen
 
@@ -599,5 +603,53 @@ Lies zuerst deine Arbeitsanweisung vollständig: `/home/claude/sifa-werkzeugkoff
 - Metall, Kupferverarbeitung: Warenannahme und Wiegen von Altmetall
 - Holz, Fassbau: Spundlöcher fräsen und Fässer ausbrennen
 - Metall, Kabelbau: Wartung der Kabelverseilmaschine
+- Metall, Aluminiumguss: Entgraten von Druckgussteilen an der Beschneidepresse
+- Metall, Haushaltswaren: Drahtbügelautomat, Drahtwechsel und Einstellen
+- Kfz, Prüfstelle: Bremsenprüfung vor der Hauptuntersuchung
+- Holz, Sonnenschutzbau: Montage von Außenjalousien vom Hubsteiger
+- Metall, Elektrodenfertigung: Einlagern von Drahtrollen am Wickelplatz
+- Holz, Fensterhandel: Warenausgabe und Bereitstellung im Lager
+- Metall, Tankcontainerservice: Innenreinigung von Tankcontainern
+- Metall, Sandfangbau: Räumen eines Sandfangs im Betrieb
+- Metall, Kabelkonfektion: Ablängen und Abisolieren von Leitungen von Hand
+- Metall, Werkstoffprüfung: Farbeindringprüfung und Dunkelkammer
+- Kunststoff, Kfz-Zulieferer: Mehrkomponenten-Spritzguss, Teileentnahme
+- Metall, Pufferspeicherbau: Zusammenbau von Speichern auf Böcken
+- Metall, Betriebsdienste: Nachtbereitschaft der Instandhaltung
+- Holz, Fertigbau: Ausschäumen von Wandelementen
+- Metall, Kleinserienlackierung: Einbrennofen für Kleinteile in der Werkstatt
+- Holz, Carportbau: Fundamentlöcher bohren im Gelände
+- Holz, Spanplattenwerk: Wartung des Bandtrockners
+- Holz, Bauelementehandel: Lagergang für Profile und Rohre
+- Metall, Betriebselektrik: Zählerschrankmontage im Altbaukeller
+- Metall, Drehteilefertigung: Mehrspindelautomaten, Spänecontainer
+- Metall, Gartengerätefertigung: Schleifen von Spaten am Bandschleifer
+- Holz, Balkonbau: Montage von Holzbalkonen im Obergeschoss
+- Holz, Tischlerei: Beheizung der kleinen Werkstatt mit Kaminofen
+- Metall, Schleifschlammentsorgung: Räumen der Schlammgrube der Nassschleiferei
+- Metall, Pressluftwerkzeugbau: Prüfen von Druckluftwerkzeugen am Prüfstand
+- Metall, Rohrbogenfertigung: Warmbiegen mit Induktion
+- Holz, Bilderrahmenfertigung: Gehrungsschnitt und Heften
+- Metall, Regalbau: Rüsten der Rollformanlage
+- Metall, Gießerei: Reinigung des Becherwerks der Sandrückgewinnung
+- Metall, Schmelzbetrieb: Filterwechsel an der Ofenabsaugung
+- Metall, Kokillenguss: Sprühen der Kokillen und Entnahme der Teile
+- Metall, Sandguss: Wenden von Formkästen mit dem Kran
+- Holz, Sägewerk: Entladen am Hacker für Hackschnitzel
+- Holz, Holzspielzeug: Sägen an der Dekupiersäge
+- Holz, Besenfertigung: Bohren und Einziehen von Borsten
+- Metall, Betriebsdienste: Pflege der Außenanlagen mit dem Freischneider
+- Metall, Instandhaltung: Wartung des Kühlturms auf dem Betriebsgelände
+- Metall, Wartung: Gasflaschenwechsel an Staplern im Hof
+- Kfz, Wohnwagenwerkstatt: Prüfung der Gasanlage
+- Metall, Fördergurtservice: Vulkanisieren von Gurtverbindungen vor Ort
+- Holz, Bootsbau: Kranen von Rümpfen auf dem Werftgelände
+- Kunststoff, Schaumstoffzuschnitt: Heißdrahtschneiden
+- Metall, Wertstoffhof: Sortieren von Metallschrott von Hand
+- Holz, Altholzaufbereitung: Brecheranlage und Beschickung
+- Metall, Elektromotorenwicklerei: Tränken und Trocknen von Wicklungen
+- Holz, Schaukelbau: Handarbeit an der Hobelbank mit Ziehmesser
+- Metall, Betonfertigteile: Rüsten der Schalung
+- Metall, Sondermaschinen: Probelauf mit Kundenabnahme
 
 Ändere nichts außer deiner Vorschlagsdatei. Antworte am Ende nur mit einer Zeile: Zahl der Aufträge, davon zu vorgemerkten Themen.
